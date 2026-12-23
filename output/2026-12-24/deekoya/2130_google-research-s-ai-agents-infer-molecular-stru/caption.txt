@@ -1,0 +1,22 @@
+Google Research has introduced a scientist-guided AI system that infers molecular connectivity and proposes 3D structures from experimental NMR data!
+
+✅ Powered by Gemini 4 Argon agents combined with chemistry rules and spectral simulations.
+✅ Achieves 95% top-1 exact-match accuracy across 20 challenging curated test compounds.
+✅ Features an auditable workbench where chemists can inspect atom-to-peak relationships and judge reasoning.
+✅ Workflows can be reconstructed locally using arXiv materials and Antigravity's Teamwork.
+
+Save this post and share with fellow researchers! Follow @deekoya_ai for more AI updates.
+
+🔗 Visit https://deekoyaai.in and https://shop.deekoyaai.in
+Source: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#GoogleAI #AIResearch #ChemistryAI #MachineLearning #NMRData #GeminiAI #ScientificAI #TechNews #ArtificialIntelligence #DeekoyaAI

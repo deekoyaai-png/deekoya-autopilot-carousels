@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>DEEKOYA AI Official carousel</title>
+<style>
+/* ============================================================
+   BRAND THEME - override these variables per brand (see below)
+   ============================================================ */
+:root{
+
+  --bg0:#070A07; --bg1:#0A0D0A; --bg2:#040604;
+  --glow1:rgba(163,230,53,.22); --glow2:rgba(163,230,53,.10); --glow3:rgba(40,70,20,.30); --grid:rgba(163,230,53,.045);
+  --a1:#A3E635; --a2:#D9F99D; --a-ink:#07120A; --a-line:rgba(163,230,53,.55); --a-soft:rgba(163,230,53,.08); --a-border:rgba(163,230,53,.28);
+  --b1:#BEF264; --b2:#84CC16; --b-ink:#07120A; --b-line:rgba(190,242,100,.7); --b-soft:rgba(163,230,53,.09);
+  --text:#F5F8F2; --body:#D6DDD6; --soft:#B9C3B9; --muted:#9CA89C;
+  --card1:rgba(20,25,20,.95); --card2:rgba(12,16,12,.95); --imgbg:#070907; --logo-glow:rgba(163,230,53,.45);
+
+}
+@font-face{font-family:'Anton';src:url('file:///home/runner/work/deekoya-autopilot-carousels/deekoya-autopilot-carousels/assets/fonts/Anton-Regular.ttf')}
+@font-face{font-family:'Montserrat';src:url('file:///home/runner/work/deekoya-autopilot-carousels/deekoya-autopilot-carousels/assets/fonts/Montserrat-VariableFont_wght.ttf');font-weight:100 900}
+@font-face{font-family:'Inter';src:url('file:///home/runner/work/deekoya-autopilot-carousels/deekoya-autopilot-carousels/assets/fonts/Inter-Variable.ttf');font-weight:100 900}
+@font-face{font-family:'Noto Color Emoji';src:url('file:///home/runner/work/deekoya-autopilot-carousels/deekoya-autopilot-carousels/assets/fonts/NotoColorEmoji.ttf')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;background:var(--bg0)}
+body{color:var(--text);font-family:'Inter','Noto Color Emoji',sans-serif}
+.page{position:relative;width:1080px;height:1440px;overflow:hidden}
+.bg{position:absolute;inset:0;background:
+ radial-gradient(820px 640px at 92% -6%, var(--glow1), transparent 62%),
+ radial-gradient(700px 560px at -8% 104%, var(--glow2), transparent 62%),
+ radial-gradient(500px 500px at 50% 50%, var(--glow3), transparent 70%),
+ linear-gradient(var(--grid) 1px, transparent 1px) 0 0/60px 60px,
+ linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0/60px 60px,
+ linear-gradient(180deg,var(--bg1) 0%,var(--bg0) 55%,var(--bg2) 100%)}
+.bg:after{content:'';position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,var(--a1),var(--a2) 30%,var(--b1) 70%,var(--b2))}
+.slide{position:absolute;inset:0;padding:50px 60px 0;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;height:100px;flex:0 0 100px}
+.brand{display:flex;align-items:center;gap:18px}
+.brand img{width:98px;height:98px;object-fit:contain;filter:drop-shadow(0 0 20px var(--logo-glow))}
+.brand .nm{font-family:'Montserrat';font-weight:900;font-size:36px;letter-spacing:.5px;line-height:1;font-style:italic}
+.brand .nm b{color:#fff;font-weight:900}
+.brand .nm span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;color:transparent}
+.brand .tg{font-size:17px;color:var(--muted);margin-top:7px;letter-spacing:3px;font-weight:700}
+.cnt{font-family:'Montserrat';font-weight:800;font-size:26px;color:var(--soft);border:2px solid var(--b-line);padding:10px 22px;border-radius:999px;background:var(--b-soft)}
+.cnt b{color:var(--b1)}
+.content{flex:1 1 auto;display:flex;flex-direction:column;min-height:0;padding-bottom:124px}
+footer{position:absolute;left:60px;right:60px;bottom:36px;height:62px;display:flex;align-items:center;justify-content:space-between;border-top:2px solid rgba(255,255,255,.10);padding-top:20px}
+footer .l{font-size:24px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+footer .l b{color:#fff}
+footer .sw{font-family:'Montserrat';font-weight:900;font-size:25px;color:var(--b-ink);background:linear-gradient(90deg,var(--b1),var(--b2));padding:10px 26px;border-radius:999px;letter-spacing:1px}
+.s1 .pillwrap{flex:0 0 auto}
+.pill{display:inline-flex;align-items:center;gap:12px;align-self:flex-start;font-family:'Montserrat';font-weight:800;font-size:23px;letter-spacing:3px;color:var(--b1);border:2px solid var(--b-line);padding:10px 22px;border-radius:999px;background:var(--b-soft)}
+.pill i{width:12px;height:12px;border-radius:50%;background:var(--b1);box-shadow:0 0 16px var(--b1);display:inline-block}
+.kicker{font-family:'Montserrat';font-weight:800;font-size:23px;letter-spacing:4px;color:var(--b1);margin-top:30px;text-transform:uppercase}
+h2{font-family:'Anton';font-weight:400;font-size:84px;line-height:1.0;letter-spacing:1px;margin-top:12px;text-transform:uppercase}
+.h2fit{display:block}
+.hl1{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;color:transparent}
+.hl2{background:linear-gradient(90deg,var(--b1),var(--b2));-webkit-background-clip:text;color:transparent}
+.lead{font-size:31px;line-height:1.36;color:var(--body);margin-top:18px}
+.lead b,.pt .d b{color:#fff}
+.frame{position:relative;background:var(--card2);border-radius:30px;padding:14px;
+ box-shadow:0 0 0 3px var(--a-line),0 0 0 11px var(--a-soft),0 30px 70px rgba(0,0,0,.6)}
+.frame.goldf{box-shadow:0 0 0 3px var(--b-line),0 0 0 11px var(--b-soft),0 30px 70px rgba(0,0,0,.6)}
+.frame img{width:100%;height:100%;object-fit:contain;display:block;border-radius:18px;background:var(--imgbg)}
+.frame.cover img{object-fit:cover}
+.grow{flex:1 1 auto;min-height:0}
+.cap{position:absolute;left:30px;bottom:-22px;max-width:900px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:linear-gradient(90deg,var(--b1),var(--b2));color:var(--b-ink);font-weight:800;font-size:21px;padding:8px 18px;border-radius:10px;letter-spacing:.3px}
+.cap.bl{background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--a-ink)}
+.trend{position:absolute;right:28px;top:26px;background:rgba(3,8,20,.82);border:2px solid var(--b-line);color:var(--b1);font-family:Montserrat;font-weight:900;font-size:22px;letter-spacing:2px;padding:9px 18px;border-radius:999px}
+.card{background:linear-gradient(180deg,var(--card1),var(--card2));border:2px solid var(--a-border);border-radius:24px}
+.chips{display:flex;gap:14px;margin-top:22px;flex:0 0 auto}
+.chip{flex:1;text-align:center;padding:12px 10px;border-radius:18px;border:2px solid var(--b-line);background:var(--b-soft);min-width:0}
+.chip b{display:block;font-family:'Anton';font-size:46px;letter-spacing:1px;color:var(--b1);font-weight:400;white-space:nowrap;overflow:hidden}
+.chip span{display:block;font-size:20px;color:var(--soft);font-weight:600;line-height:1.25;margin-top:4px}
+.stats{display:flex;gap:16px;margin-top:34px}
+.stat{flex:1;padding:16px 14px;text-align:center;border-radius:22px;background:linear-gradient(180deg,var(--card1),var(--card2));border:2px solid var(--a-border);min-width:0}
+.stat .v{font-family:'Anton';font-size:56px;line-height:1;letter-spacing:1px;white-space:nowrap;overflow:hidden}
+.stat .k{font-size:21px;color:var(--soft);margin-top:8px;font-weight:600;line-height:1.25}
+.pts{display:flex;flex-direction:column;gap:14px;margin-top:32px}
+.pt{display:flex;gap:22px;align-items:center;padding:18px 24px;border-radius:22px;background:linear-gradient(180deg,var(--card1),var(--card2));border:2px solid var(--a-border)}
+.pt .ic{font-family:'Montserrat','Noto Color Emoji';flex:0 0 64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--a-ink);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900}
+.pt.g .ic{background:linear-gradient(135deg,var(--b1),var(--b2));color:var(--b-ink)}
+.pt .t{font-size:32px;font-weight:800;line-height:1.2}
+.pt .d{font-size:26px;color:var(--soft);line-height:1.32;margin-top:5px}
+.two{display:flex;gap:18px;margin-top:36px}
+.two .card{flex:1;padding:22px 24px}
+.two .h{font-family:Anton;font-size:42px;letter-spacing:1px}
+.two .p{font-size:26px;line-height:1.34;color:var(--body);margin-top:8px}
+.src{font-size:20px;color:var(--muted);margin-top:30px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.tile{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 0 0 3px var(--a-line),0 20px 50px rgba(0,0,0,.55);background:var(--imgbg);height:330px}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .lb{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 16px;background:linear-gradient(180deg,transparent,rgba(2,6,15,.92));font-size:25px;font-weight:800;line-height:1.2}
+.note{margin-top:30px;padding:20px 26px;border-radius:22px;background:linear-gradient(180deg,var(--card1),var(--card2));border:2px solid var(--b-line);font-size:29px;line-height:1.35;color:var(--body)}
+.note b{color:#fff}
+.note .lab{display:block;font-family:Montserrat;font-weight:900;font-size:22px;letter-spacing:3px;color:var(--b1);margin-bottom:8px}
+/* cover */
+.s1 .hero{position:relative;margin-top:28px;height:500px;flex:0 1 auto;min-height:230px}
+.s1 .hero.paper img{object-fit:contain;object-position:top;background:#fff}
+.s1 .hero.noimg{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%, var(--glow1), transparent 65%), var(--card2)}
+.s1 .hero.noimg img.biglogo{width:380px;height:380px;object-fit:contain;border-radius:0;background:transparent}
+.s1 h1{font-family:'Anton';font-weight:400;text-transform:uppercase;line-height:.97;letter-spacing:1px;margin-top:30px;flex:0 0 auto}
+.s1 .sub{font-size:33px;line-height:1.35;color:var(--body);margin-top:20px;font-weight:500;flex:0 0 auto}
+.s1 .sub b{color:#fff}
+/* CTA */
+.cta{align-items:center;text-align:center}
+.cta .biglogo{width:270px;height:270px;object-fit:contain;margin-top:18px;filter:drop-shadow(0 0 40px var(--logo-glow))}
+.cta h2{font-size:80px;margin-top:18px}
+.socials{width:100%;margin-top:26px;padding:24px 26px;border-radius:28px;background:linear-gradient(180deg,var(--card1),var(--card2));border:2px solid var(--a-border)}
+.socials .hd{font-family:Montserrat;font-weight:900;font-size:40px;color:var(--a2)}
+.socials .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.socials .so{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.04);border:2px solid rgba(255,255,255,.08);text-align:left}
+.socials .so.full{grid-column:1 / span 2;justify-content:center}
+.socials .so .ic{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:Montserrat;font-weight:900;font-size:28px;color:#fff;flex:0 0 54px}
+.socials .so .n{font-size:28px;font-weight:800}
+.socials .so .h{font-size:22px;color:var(--soft)}
+.links{display:flex;gap:18px;width:100%;margin-top:24px}
+.links .lk{flex:1;border-radius:24px;padding:20px 12px}
+.links .lk small{display:block;font-family:Montserrat;font-weight:800;font-size:19px;letter-spacing:2px}
+.links .lk b{display:block;font-family:Anton;font-size:54px;font-weight:400;margin-top:6px;letter-spacing:1px}
+.links .l1{background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--a-ink)}
+.links .l2{background:linear-gradient(135deg,var(--b1),var(--b2));color:var(--b-ink)}
+.cues{display:flex;gap:16px;width:100%;margin-top:24px}
+.cues div{flex:1;border:2px solid var(--b-line);border-radius:999px;padding:14px 10px;font-size:27px;font-weight:800;color:var(--b1);background:var(--b-soft)}
+
+/* layout safety: keep cover chips and verdict note clear of the footer */
+.s1 .hero{max-height:500px}
+.note{overflow-wrap:anywhere}
+
+</style></head>
+<body>
+<div class="page s1" id="s1"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>01</b> / 10</div></header><div class="content"><div style="margin-top:26px"><span class="pill"><i></i>AI RESEARCH PAPER · 23 DEC 2026</span></div><div class="hero frame goldf cover"><img src="media/img_00.jpg"><div class="cap">Source: unite.ai</div><div class="trend">🔥 TRENDING</div></div><h1 style="font-size:96px">Google AI infers molecular structures from <span class="hl1">NMR</span> <span class="hl2">data</span></h1><div class="sub">Scientist-guided AI system proposes 3D structures from experimental nuclear magnetic resonance data with evidence trails.</div><div class="chips"><div class="chip"><b class="hl1">95%</b><span>Top-1 exact-match accuracy</span></div><div class="chip"><b class="hl2">20</b><span>Curated compounds tested</span></div></div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s2"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>02</b> / 10</div></header><div class="content"><div class="kicker">KYA LAUNCH HUA?</div><h2>Google Research introduces scientist-guided <span class="hl1">AI</span> <span class="hl2">system</span></h2><div class="lead">Developed to infer molecular connectivity and propose 3D structures using experimental NMR data, returning ranked candidates with an evidence trail.</div><div class="frame fleximg" style="margin-top:34px;height:440px"><img src="media/shot_1.png"><div class="cap bl">Source: unite.ai</div></div><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">Gemini 4 Argon agents</div><div class="d">Paired with chemistry rules and spectral simulations to generate candidates without database access.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">Transparent audit trail</div><div class="d">Returns ranked candidates with an evidence trail for chemists to inspect.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s3"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>03</b> / 10</div></header><div class="content"><div class="kicker">YE ITNA TREND KYUN?</div><h2>Solving complex molecular <span class="hl2">reconstruction</span> <span class="hl1">challenges</span></h2><div class="frame fleximg" style="margin-top:34px;height:380px"><img src="media/shot_2.png"><div class="cap bl">Source: deekoyaai.in</div></div><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">NMR structural challenges</div><div class="d">Reconstructing structures from spectra is difficult when formulas permit vast candidate numbers and overlapping peaks.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">No catalog lookup</div><div class="d">Generates candidates without web, chemical-registry, or spectral-database access during inference.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s4"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>04</b> / 10</div></header><div class="content"><div class="kicker">KEY BENCHMARKS</div><h2>Strong performance on <span class="hl2">challenging</span> <span class="hl1">compounds</span></h2><div class="stats"><div class="stat"><div class="v hl1">95%</div><div class="k">Top-1 accuracy</div></div><div class="stat"><div class="v hl2">Top 3</div><div class="k">True connectivity found</div></div></div><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">Challenging benchmark</div><div class="d">Tested across 20 compounds from NMRBank, selected for difficulty.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">Reliable ranking</div><div class="d">The true connectivity appeared among the top three candidates in every evaluated case.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s5"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>05</b> / 10</div></header><div class="content"><div class="kicker">HOW IT WORKS</div><h2>Multi-agent reasoning and <span class="hl2">physical</span> <span class="hl1">verification</span></h2><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">Specialist teams</div><div class="d">Propose 2D connectivity candidates and 3D stereoisomers while adversarial critics inspect spectral mismatches.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">Repair cycles</div><div class="d">Flagged defects prompt targeted bond or geometry repairs with up to four repair cycles in the closed loop.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s6"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>06</b> / 10</div></header><div class="content"><div class="kicker">VERIFICATION PIPELINE</div><h2>RDKit gates and <span class="hl2">spectral</span> <span class="hl1">predictions</span></h2><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">Local verifier</div><div class="d">Rejects candidates failing any of 25 RDKit chemistry and stereochemistry gates.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">NMRNet models</div><div class="d">Uses 3D molecular shapes and public NMRNet models built on Uni-Mol to predict each survivor&#x27;s spectrum.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s7"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>07</b> / 10</div></header><div class="content"><div class="kicker">WHY IT MATTERS</div><h2>An auditable research workflow <span class="hl1">for</span> <span class="hl2">chemists</span></h2><div class="frame fleximg" style="margin-top:34px;height:380px"><img src="media/img_00.jpg"><div class="cap bl">Source: unite.ai</div></div><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">Gemini-built workbench</div><div class="d">Lets chemists compare candidates, overlay spectra, enter custom structures, and review judges&#x27; rationale.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">Focused follow-ups</div><div class="d">Can predict 2D correlations when 1D evidence leaves close candidates tied to suggest discriminating cross-peaks.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s8"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>08</b> / 10</div></header><div class="content"><div class="kicker">PRICING · ACCESS · INDIA</div><h2>Open arXiv materials and <span class="hl1">workflow</span> <span class="hl2">reconstruction</span></h2><div class="frame fleximg" style="margin-top:34px;height:380px"><img src="media/shot_1.png"><div class="cap bl">Source: unite.ai</div></div><div class="pts"><div class="pt"><div class="ic">1</div><div><div class="t">Reconstruct workflow</div><div class="d">Researchers can use the report and Antigravity&#x27;s Teamwork to reconstruct the workflow on local computers.</div></div></div><div class="pt g"><div class="ic">2</div><div><div class="t">Interface support</div><div class="d">Teamwork documentation lists support for Antigravity&#x27;s app, CLI, and IDE interfaces on paid plans.</div></div></div></div><div class="src">Source: deekoyaai.in + unite.ai</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s9"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>09</b> / 10</div></header><div class="content"><div class="kicker">PROS · LIMITS · VERDICT</div><h2>Quick verdict</h2><div class="two"><div class="card" style="border-color:var(--a-line)"><div class="h hl1">■ PROS</div><ul class="p" style="padding-left:26px"><li>95% top-1 accuracy on a difficult 20-compound test set</li><li>Auditable evidence trail for every candidate ranking</li><li>No web or database lookup required during inference</li></ul></div><div class="card" style="border-color:var(--b-line)"><div class="h hl2">▲ LIMITS</div><ul class="p" style="padding-left:26px"><li>Exact match ignores stereochemistry and 3D proposals are unscored</li><li>Enantiomers remain indistinguishable in achiral solvents</li><li>Evaluation did not cover raw spectrometer output or mixtures</li></ul></div></div><div class="tiles"><div class="tile"><img src="media/shot_1.png"><div class="lb"><small>UNITE.AI</small></div></div><div class="tile"><img src="media/shot_2.png"><div class="lb"><small>DEEKOYAAI.IN</small></div></div></div><div class="note"><span class="lab">DEEKOYA AI KI RAI</span>Google&#x27;s scientist-guided AI system offers an auditable workflow for narrowing NMR candidates, though practical reach depends on larger evaluations and direct stereochemistry grading.</div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">SWIPE →</div></footer></div>
+<div class="page" id="s10"><div class="bg"></div><div class="slide"><header><div class="brand"><img src="media/brand_logo.png"><div><div class="nm"><b>DEEKOYA</b> <span>AI</span></div><div class="tg">ONESHOT AI SOLUTION FOR EVERYTHING</div></div></div><div class="cnt"><b>10</b> / 10</div></header><div class="content cta"><img class="biglogo" src="media/brand_logo.png"><h2>AISE HI <span class="hl2">AI UPDATES</span> KE LIYE<br><span class="hl1">FOLLOW KARO!</span></h2><div class="socials"><div class="hd">@deekoya_ai</div><div class="grid"><div class="so"><div class="ic" style="background:#E1306C">◎</div><div><div class="n">Instagram</div><div class="h">@deekoya_ai</div></div></div><div class="so"><div class="ic" style="background:#111111">@</div><div><div class="n">Threads</div><div class="h">@deekoya_ai</div></div></div><div class="so"><div class="ic" style="background:#FF0000">▶</div><div><div class="n">YouTube</div><div class="h">@deekoyaai.official</div></div></div><div class="so"><div class="ic" style="background:#1877F2">f</div><div><div class="n">Facebook</div><div class="h">Deekoya AI Academy</div></div></div><div class="so full"><div class="ic" style="background:#000000">𝕏</div><div><div class="n">X (Twitter)</div><div class="h">@deekoyaai</div></div></div></div></div><div class="links"><div class="lk l1"><small>AI TOOLS · NEWS · RESEARCH</small><b>deekoyaai.in</b></div><div class="lk l2"><small>AI PRODUCTS &amp; DEALS</small><b>shop.deekoyaai.in</b></div></div><div class="cues"><div>📌 SAVE karo</div><div>📤 SHARE karo</div><div>💬 Comment karo</div></div></div></div><footer><div class="l"><b>DEEKOYA AI</b> · AI News, Tools &amp; Research</div><div class="sw">FOLLOW +</div></footer></div>
+<script>
+// Auto-fit: shrink headings/blocks that would overflow, then report problems.
+(async () => {
+  await document.fonts.ready;
+  const report = {};
+  const GAP = 16; // minimum clear space between content and the footer line
+  const shrink = (els, step, min) => {
+    let changed = false;
+    els.forEach(e => {
+      const cs = parseFloat(getComputedStyle(e).fontSize);
+      if (cs - step >= min) { e.style.fontSize = (cs - step) + 'px'; changed = true; }
+    });
+    return changed;
+  };
+  document.querySelectorAll('.page').forEach(pg => {
+    const issues = [];
+    pg.querySelectorAll('h1,h2').forEach(h => {
+      let size = parseFloat(getComputedStyle(h).fontSize);
+      let guard = 0;
+      while (guard++ < 40 && size > 44 && (h.scrollWidth > h.clientWidth + 1 || h.getBoundingClientRect().height > 330)) {
+        size -= 2; h.style.fontSize = size + 'px';
+      }
+    });
+    pg.querySelectorAll('.chip b,.stat .v').forEach(e => {
+      let size = parseFloat(getComputedStyle(e).fontSize); let g = 0;
+      while (g++ < 30 && size > 22 && e.scrollWidth > e.clientWidth + 1) { size -= 2; e.style.fontSize = size + 'px'; }
+    });
+    const foot = pg.querySelector('footer').getBoundingClientRect();
+    const content = pg.querySelector('.content');
+    const limit = foot.top - GAP;
+    const lowest = () => {
+      let m = 0;
+      content.querySelectorAll('*').forEach(e => {
+        const b = e.getBoundingClientRect();
+        if (b.height > 0 && b.width > 0 && b.bottom > m) m = b.bottom;
+      });
+      return m;
+    };
+    const over = () => lowest() > limit || content.scrollHeight > content.clientHeight + 2;
+    const shrinkBox = (sel, step, min) => {
+      let changed = false;
+      content.querySelectorAll(sel).forEach(f => {
+        const h = f.getBoundingClientRect().height;
+        if (h - step >= min) { f.style.height = (h - step) + 'px'; f.style.flexBasis = (h - step) + 'px'; changed = true; }
+      });
+      return changed;
+    };
+    let g = 0;
+    while (g++ < 60 && over()) {
+      let did = false;
+      // 1) images give up height first
+      did = shrinkBox('.frame.fleximg', 30, 190) || did;
+      if (!did) did = shrinkBox('.s1 .hero', 24, 230) || did;
+      if (!did) did = shrinkBox('.tiles .tile', 20, 170) || did;
+      if (did) continue;
+      // 2) then tighten point cards
+      let pad = false;
+      content.querySelectorAll('.pts .pt').forEach(p => {
+        const pt = parseFloat(getComputedStyle(p).paddingTop);
+        if (pt > 8) { p.style.paddingTop = (pt - 2) + 'px'; p.style.paddingBottom = (pt - 2) + 'px'; pad = true; }
+      });
+      if (pad) continue;
+      // 3) then body text sizes
+      did = shrink([
+        ...content.querySelectorAll('.lead,.pt .d,.pt .t,.note,.two .p,.sub,.chip span,.src')
+      ], 1, 19);
+      if (did) continue;
+      // 4) then vertical margins
+      let mg = false;
+      content.querySelectorAll('.pts,.two,.tiles,.note,.stats,.chips,.lead,.s1 .hero,.frame.fleximg').forEach(e => {
+        const mt = parseFloat(getComputedStyle(e).marginTop);
+        if (mt > 8) { e.style.marginTop = (mt - 4) + 'px'; mg = true; }
+      });
+      content.querySelectorAll('.pts').forEach(e => {
+        const gp = parseFloat(getComputedStyle(e).rowGap || getComputedStyle(e).gap);
+        if (gp > 8) { e.style.gap = (gp - 2) + 'px'; mg = true; }
+      });
+      if (mg) continue;
+      // 5) finally headings
+      did = shrink([...content.querySelectorAll('h1,h2')], 2, 40);
+      if (!did) break;
+    }
+    if (over()) issues.push('content still overflows footer');
+    const r = pg.getBoundingClientRect();
+    pg.querySelectorAll('.slide *').forEach(e => {
+      const b = e.getBoundingClientRect();
+      if (b.width && b.height && (b.right > r.right + 1 || b.left < r.left - 1 || b.bottom > r.bottom + 1)) issues.push('outside: ' + e.tagName + '.' + e.className);
+      if (b.height && b.bottom > foot.top - 4 && !e.closest('footer') && !e.classList.contains('content') && !e.closest('.content')) issues.push('hits footer: ' + e.tagName + '.' + e.className);
+    });
+    content.querySelectorAll('*').forEach(e => {
+      const b = e.getBoundingClientRect();
+      if (b.height > 0 && b.bottom > foot.top - 4) issues.push('hits footer: ' + e.tagName + '.' + e.className);
+    });
+    report[pg.id] = [...new Set(issues)];
+  });
+  window.__qa = report;
+  window.__fitDone = true;
+})();
+</script>
+</body></html>

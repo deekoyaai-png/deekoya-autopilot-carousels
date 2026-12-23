@@ -1,0 +1,177 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google AI infers molecular structures from NMR data",
+      "subtitle": "Scientist-guided AI system proposes 3D structures from experimental nuclear magnetic resonance data with evidence trails.",
+      "stats": [
+        {
+          "value": "95%",
+          "label": "Top-1 exact-match accuracy"
+        },
+        {
+          "value": "20",
+          "label": "Curated compounds tested"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google Research introduces scientist-guided AI system",
+      "lead": "Developed to infer molecular connectivity and propose 3D structures using experimental NMR data, returning ranked candidates with an evidence trail.",
+      "points": [
+        {
+          "title": "Gemini 4 Argon agents",
+          "desc": "Paired with chemistry rules and spectral simulations to generate candidates without database access."
+        },
+        {
+          "title": "Transparent audit trail",
+          "desc": "Returns ranked candidates with an evidence trail for chemists to inspect."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving complex molecular reconstruction challenges",
+      "lead": "",
+      "points": [
+        {
+          "title": "NMR structural challenges",
+          "desc": "Reconstructing structures from spectra is difficult when formulas permit vast candidate numbers and overlapping peaks."
+        },
+        {
+          "title": "No catalog lookup",
+          "desc": "Generates candidates without web, chemical-registry, or spectral-database access during inference."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY BENCHMARKS",
+      "title": "Strong performance on challenging compounds",
+      "stats": [
+        {
+          "value": "95%",
+          "label": "Top-1 accuracy"
+        },
+        {
+          "value": "Top 3",
+          "label": "True connectivity found"
+        }
+      ],
+      "points": [
+        {
+          "title": "Challenging benchmark",
+          "desc": "Tested across 20 compounds from NMRBank, selected for difficulty."
+        },
+        {
+          "title": "Reliable ranking",
+          "desc": "The true connectivity appeared among the top three candidates in every evaluated case."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Multi-agent reasoning and physical verification",
+      "lead": "",
+      "points": [
+        {
+          "title": "Specialist teams",
+          "desc": "Propose 2D connectivity candidates and 3D stereoisomers while adversarial critics inspect spectral mismatches."
+        },
+        {
+          "title": "Repair cycles",
+          "desc": "Flagged defects prompt targeted bond or geometry repairs with up to four repair cycles in the closed loop."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "VERIFICATION PIPELINE",
+      "title": "RDKit gates and spectral predictions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Local verifier",
+          "desc": "Rejects candidates failing any of 25 RDKit chemistry and stereochemistry gates."
+        },
+        {
+          "title": "NMRNet models",
+          "desc": "Uses 3D molecular shapes and public NMRNet models built on Uni-Mol to predict each survivor's spectrum."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "An auditable research workflow for chemists",
+      "lead": "",
+      "points": [
+        {
+          "title": "Gemini-built workbench",
+          "desc": "Lets chemists compare candidates, overlay spectra, enter custom structures, and review judges' rationale."
+        },
+        {
+          "title": "Focused follow-ups",
+          "desc": "Can predict 2D correlations when 1D evidence leaves close candidates tied to suggest discriminating cross-peaks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Open arXiv materials and workflow reconstruction",
+      "lead": "",
+      "points": [
+        {
+          "title": "Reconstruct workflow",
+          "desc": "Researchers can use the report and Antigravity's Teamwork to reconstruct the workflow on local computers."
+        },
+        {
+          "title": "Interface support",
+          "desc": "Teamwork documentation lists support for Antigravity's app, CLI, and IDE interfaces on paid plans."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "95% top-1 accuracy on a difficult 20-compound test set",
+        "Auditable evidence trail for every candidate ranking",
+        "No web or database lookup required during inference"
+      ],
+      "limits": [
+        "Exact match ignores stereochemistry and 3D proposals are unscored",
+        "Enantiomers remain indistinguishable in achiral solvents",
+        "Evaluation did not cover raw spectrometer output or mixtures"
+      ],
+      "verdict": "Google's scientist-guided AI system offers an auditable workflow for narrowing NMR candidates, though practical reach depends on larger evaluations and direct stereochemistry grading."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Research AI Infers Molecular Structures From NMR Data",
+  "description": "Google Research developed an AI system using Gemini 4 Argon agents to infer molecular structures and connectivity from NMR data with 95% top-1 accuracy.",
+  "caption": "Google Research has introduced a scientist-guided AI system that infers molecular connectivity and proposes 3D structures from experimental NMR data!\n\n✅ Powered by Gemini 4 Argon agents combined with chemistry rules and spectral simulations.\n✅ Achieves 95% top-1 exact-match accuracy across 20 challenging curated test compounds.\n✅ Features an auditable workbench where chemists can inspect atom-to-peak relationships and judge reasoning.\n✅ Workflows can be reconstructed locally using arXiv materials and Antigravity's Teamwork.\n\nSave this post and share with fellow researchers! Follow @deekoya_ai for more AI updates.\n\n🔗 Visit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v",
+  "hashtags": [
+    "#GoogleAI",
+    "#AIResearch",
+    "#ChemistryAI",
+    "#MachineLearning",
+    "#NMRData",
+    "#GeminiAI",
+    "#ScientificAI",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
