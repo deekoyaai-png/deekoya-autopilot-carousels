@@ -6,20 +6,22 @@
     "https://lufkindailynews.com/news_reuters/top_news/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china/article_31f438f0-48ac-5565-91bf-265eed49be1e.html"
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
-  "title": "Europe Bets on Factory Know-How in AI Robot Race vs US & China",
-  "description": "Discover how European startups are leveraging manufacturing expertise and industrial partnerships to compete in the global AI humanoid robot race against US and Chinese rivals.",
-  "caption": "✅ Europe's robotics sector is leveraging deep industrial know-how to compete with US and China.\n✅ Startups like Humanoid and NEURA Robotics are partnering directly with automotive suppliers like Bosch and Schaeffler.\n✅ Despite lower funding compared to the US ($7B) and China ($11B), Europe focuses on practical factory floor efficiency.\n✅ Strict EU safety regulations give local firms a trusted edge in highly regulated industrial environments.\n\nSave this post if you find AI and robotics news interesting, share with tech friends, and follow @ai_by_arjun_dayaveer for daily updates!\n\nRead more: https://deekoyaai.in/news/cmxzp2jkz00033qoqzag8lf9s\nCheck our shop: https://shop.deekoyaai.in\nSource: Reuters",
+  "title": "Europe bets on factory know-how in AI robot race against US, China",
+  "description": "Discover how European startups are leveraging industrial know-how, automotive partnerships, and factory data to compete against US and China in the AI robot race.",
+  "caption": "✅ Europe is leveraging factory know-how to compete in the global AI robot race against the US and China.\n✅ Startups like Humanoid and NEURA are partnering with automotive giants like Bosch and Schaeffler.\n✅ While China and US lead in funding, Europe bets on practical efficiency and rigorous safety standards.\n✅ Bank of America expects humanoid AI robot shipments to reach 1.2 million by 2030.\n\nSave this post, share with tech enthusiasts, and follow @ai_by_arjun_dayaveer for more AI updates!\n\nRead more on https://deekoyaai.in/news/cmxzp2jkz00033qoqzag8lf9s\nCheck out our shop at https://shop.deekoyaai.in\n\nSource: lufkindailynews.com",
   "hashtags": [
-    "#AIRobots",
+    "#AIRobotics",
     "#HumanoidRobots",
-    "#ArtificialIntelligence",
-    "#TechNews",
-    "#Automation",
     "#EuropeanTech",
+    "#ArtificialIntelligence",
+    "#FactoryAutomation",
+    "#TechNews",
+    "#AIStartups",
     "#Robotics",
-    "#AIBYArjunDayaveer",
+    "#FutureOfWork",
+    "#MachineLearning",
     "#TechTrends",
-    "#Innovation"
+    "#AIbyArjunDayaveer"
   ],
   "writer": "gemini",
   "images_used": [
@@ -27,6 +29,5 @@
     "https://lufkindailynews.com/news_reuters/top_news/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china/article_31f438f0-48ac-5565-91bf-265eed49be1e.html",
     "https://deekoyaai.in/news/cmxzp2jkz00033qoqzag8lf9s"
   ],
-  "qa_issues": {},
-  "model": "gemini-flash-lite-latest"
+  "qa_issues": {}
 }

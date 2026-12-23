@@ -3,149 +3,137 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Europe's AI Robot Race",
-      "subtitle": "Betting on factory know-how against US and China rivals.",
+      "title": "Europe's AI Robot Bet on Factories",
+      "subtitle": "How European startups are competing against the US and China using industrial know-how.",
       "stats": [
         {
           "value": "$3B",
-          "label": "Europe Robotics Funding"
+          "label": "Europe robotics funding"
         },
         {
-          "value": "$11B",
-          "label": "China Robotics Funding"
+          "value": "20K",
+          "label": "Robots shipped worldwide"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Factory-Focused Robots",
-      "lead": "European startups are deploying practical AI-powered robots designed for real factory floor efficiency rather than flashy social media stunts.",
+      "title": "Europe enters AI robot race",
+      "lead": "While US leads in AI models and China dominates shipments, European startups are betting on factory expertise and practical applications.",
       "points": [
         {
-          "title": "Wheels Over Legs",
-          "desc": "Humanoid's industrial model uses wheels because factory customers prioritize efficiency and consistency over legs."
+          "title": "Practical wheels over legs",
+          "desc": "Humanoid's industrial model uses wheels because efficiency and consistency matter most on the factory floor."
         },
         {
-          "title": "Practical Focus",
-          "desc": "Focusing on real-world industrial tasks rather than martial arts or sprinting demos."
+          "title": "Real-world industrial focus",
+          "desc": "European firms focus on cooperation with industrial partners to tackle tasks resisting automation."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "The Global AI Robot Race",
-      "lead": "",
+      "title": "Facing US and China rivals",
+      "lead": "Europe is leveraging its dense network of manufacturers to catch up in the global AI robotics race.",
       "points": [
         {
-          "title": "US & China Lead",
-          "desc": "US competitors lead in AI models and funding, while China draws on massive industrial robot markets."
+          "title": "Funding gap",
+          "desc": "Europe attracted $3 billion in general-purpose robotics funding, compared to $7 billion in the US and $11 billion in China."
         },
         {
-          "title": "Funding Gap",
-          "desc": "Europe attracted $3 billion in robotics funding compared to $7 billion in the US and $11 billion in China."
-        },
-        {
-          "title": "Reliability Issues",
-          "desc": "Many Chinese humanoid shipments are too slow or unreliable for routine factory work without extensive training."
+          "title": "China's shipment share",
+          "desc": "China accounted for 95% of humanoid robot shipments last year, but many are too slow or unreliable for routine factory work."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "MARKET NUMBERS",
-      "title": "Robotics By The Numbers",
+      "kicker": "FUNDING & NUMBERS",
+      "title": "Massive capital in AI robotics",
       "stats": [
         {
-          "value": "20,000",
-          "label": "Humanoids Shipped"
+          "value": "$1.4B",
+          "label": "NEURA Robotics funding"
         },
         {
           "value": "1.2M",
-          "label": "Projected 2030 Shipments"
+          "label": "BofA 2030 shipment forecast"
         }
       ],
       "points": [
         {
-          "title": "Current Shipments",
-          "desc": "Bank of America estimates around 20,000 humanoids shipped worldwide last year."
+          "title": "Big startup rounds",
+          "desc": "NEURA Robotics raised $1.4 billion at a $7 billion valuation, and Agile Robots raised $500 million."
         },
         {
-          "title": "Massive Growth",
-          "desc": "BofA expects annual humanoid AI robot shipments to soar to 1.2 million by 2030."
+          "title": "Market growth",
+          "desc": "Bank of America expects annual humanoid AI robot shipments to soar to 1.2 million by 2030."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT WORKS",
-      "title": "Industrial Know-How",
-      "lead": "European firms are leveraging deep manufacturing expertise to build robots that tackle complex factory automation jobs.",
+      "kicker": "FACTORY KNOW-HOW",
+      "title": "Tapping deep manufacturing roots",
+      "lead": "Europe's heavily automated factories offer a wealth of real-world data and supplier networks.",
       "points": [
         {
-          "title": "Real-World Data",
-          "desc": "Factories offer a wealth of know-how, real-world data, and a dense network of suppliers."
+          "title": "Automotive partnerships",
+          "desc": "German suppliers like Schaeffler and Bosch are working closely with robot developers on joints and manufacturing."
         },
         {
-          "title": "Tackling Hard Jobs",
-          "desc": "AI robots are aimed at moving irregular components and switching tasks using different tools."
+          "title": "AI reduces programming",
+          "desc": "AI promises to reduce the costly programming needed to adapt conventional robots to new tasks."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "STRATEGY",
-      "title": "Partnering With Giants",
-      "lead": "Startups are working directly with automotive suppliers and tech giants to build practical industrial solutions.",
+      "kicker": "REAL DEPLOYMENTS",
+      "title": "Robots heading to German sites",
+      "lead": "Startups are moving past hype videos and launching direct integrations on actual factory floors.",
       "points": [
         {
-          "title": "Nvidia & Bosch",
-          "desc": "Humanoid's AI runs on Nvidia chips, while Bosch provides contract manufacturing and Schaeffler supplies actuators."
+          "title": "Schaeffler deployment",
+          "desc": "Humanoid is set to start deployments at Schaeffler's two German sites targeting up to 2,000 robots by 2032."
         },
         {
-          "title": "Agile Robots Deal",
-          "desc": "Agile Robots bought parts of Thyssenkrupp's automation business to gain established customers."
+          "title": "Testing reliability",
+          "desc": "The deployment aims to show robots can reliably work 16 hours a day over three to six months."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "Impact on Manufacturing",
-      "lead": "",
+      "title": "Strict safety as an advantage",
+      "lead": "European standards may help companies build trust globally in regulated environments.",
       "points": [
         {
-          "title": "Reduced Programming",
-          "desc": "AI promises to reduce costly programming needed to adapt conventional robots to new tasks."
+          "title": "Stringent EU safety",
+          "desc": "Strict regulatory requirements give local firms an edge in proving humanoid robotics work in industrial environments."
         },
         {
-          "title": "Safety Standards",
-          "desc": "Europe's stringent safety requirements help local firms win trust in highly regulated industrial environments."
-        },
-        {
-          "title": "Automotive Ties",
-          "desc": "German automotive suppliers like Schaeffler and Bosch are working closely with robot developers."
+          "title": "Overcoming challenges",
+          "desc": "While European automakers face cost pressures, local startups are prioritizing real industrial use cases over hype."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Deployments & Funding",
-      "lead": "",
+      "title": "Funding rounds and expansion",
+      "lead": "Major investments are fueling global expansion and training center rollouts.",
       "points": [
         {
-          "title": "Humanoid Deployments",
-          "desc": "Humanoid is deploying robots at Schaeffler's German sites targeting 1,000 to 2,000 robots by 2032."
+          "title": "Recent investments",
+          "desc": "Humanoid closed a $152 million funding round backed by Bosch and Schaeffler."
         },
         {
-          "title": "Massive Valuations",
-          "desc": "NEURA Robotics raised $1.4B at a $7B valuation, and Agile Robots raised $500M at an $8.5B valuation."
-        },
-        {
-          "title": "Global Expansion",
-          "desc": "Some European startups like RobCo are accelerating US expansion while navigating local automotive market pressures."
+          "title": "New training centres",
+          "desc": "NEURA Robotics is opening a training centre on a Bosch site near Stuttgart next spring."
         }
       ]
     },
@@ -154,35 +142,36 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Deep industrial know-how and partnerships",
-        "Stringent safety rules build high trust",
-        "Real focus on factory floor efficiency"
+        "Deep industrial know-how and real factory data",
+        "Strong backing from automotive giants like Bosch and Schaeffler",
+        "Focus on practical efficiency over hype"
       ],
       "limits": [
-        "Lower overall funding than US and China",
-        "Automotive industry customers curbing investments",
-        "Fierce competition from Chinese robot factories"
+        "Lower overall funding compared to US and China",
+        "Automotive industry partners are under profit pressures"
       ],
-      "verdict": "Europe is leveraging its manufacturing roots and strict safety standards to carve out a practical niche in the AI robot race against US and Chinese giants."
+      "verdict": "Europe is leveraging its manufacturing heritage and industrial partnerships to build practical AI robots, prioritizing factory floor efficiency over speed and hype."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Europe Bets on Factory Know-How in AI Robot Race vs US & China",
-  "description": "Discover how European startups are leveraging manufacturing expertise and industrial partnerships to compete in the global AI humanoid robot race against US and Chinese rivals.",
-  "caption": "✅ Europe's robotics sector is leveraging deep industrial know-how to compete with US and China.\n✅ Startups like Humanoid and NEURA Robotics are partnering directly with automotive suppliers like Bosch and Schaeffler.\n✅ Despite lower funding compared to the US ($7B) and China ($11B), Europe focuses on practical factory floor efficiency.\n✅ Strict EU safety regulations give local firms a trusted edge in highly regulated industrial environments.\n\nSave this post if you find AI and robotics news interesting, share with tech friends, and follow @ai_by_arjun_dayaveer for daily updates!\n\nRead more: https://deekoyaai.in/news/cmxzp2jkz00033qoqzag8lf9s\nCheck our shop: https://shop.deekoyaai.in\nSource: Reuters",
+  "seo_title": "Europe bets on factory know-how in AI robot race against US, China",
+  "description": "Discover how European startups are leveraging industrial know-how, automotive partnerships, and factory data to compete against US and China in the AI robot race.",
+  "caption": "✅ Europe is leveraging factory know-how to compete in the global AI robot race against the US and China.\n✅ Startups like Humanoid and NEURA are partnering with automotive giants like Bosch and Schaeffler.\n✅ While China and US lead in funding, Europe bets on practical efficiency and rigorous safety standards.\n✅ Bank of America expects humanoid AI robot shipments to reach 1.2 million by 2030.\n\nSave this post, share with tech enthusiasts, and follow @ai_by_arjun_dayaveer for more AI updates!\n\nRead more on https://deekoyaai.in/news/cmxzp2jkz00033qoqzag8lf9s\nCheck out our shop at https://shop.deekoyaai.in\n\nSource: lufkindailynews.com",
   "hashtags": [
-    "#AIRobots",
+    "#AIRobotics",
     "#HumanoidRobots",
-    "#ArtificialIntelligence",
-    "#TechNews",
-    "#Automation",
     "#EuropeanTech",
+    "#ArtificialIntelligence",
+    "#FactoryAutomation",
+    "#TechNews",
+    "#AIStartups",
     "#Robotics",
-    "#AIBYArjunDayaveer",
+    "#FutureOfWork",
+    "#MachineLearning",
     "#TechTrends",
-    "#Innovation"
+    "#AIbyArjunDayaveer"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"
