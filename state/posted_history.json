@@ -171,6 +171,33 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-23T20:52:35.856756+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0cn4ar00053qlc06pfk06i",
+      "title": "Large language model use distorts the scientific record with hallucinated citations",
+      "tokens": [
+        "citations",
+        "distorts",
+        "hallucinated",
+        "language",
+        "large",
+        "model",
+        "record",
+        "scientific",
+        "use"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
     }
   ]
 }
