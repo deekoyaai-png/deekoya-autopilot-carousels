@@ -69,6 +69,29 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-23T19:32:37.098328+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb",
+      "title": "Claude is refusing to do a ton of math now",
+      "tokens": [
+        "claude",
+        "math",
+        "now",
+        "refusing",
+        "ton"
+      ],
+      "slot_ist": "18:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
     }
   ]
 }

@@ -1,0 +1,181 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Claude is refusing to do a ton of math now",
+      "subtitle": "The Verge AI · 23 Dec 2026 On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it…",
+      "stats": []
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "The Verge AI · 23 Dec 2026 On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+      "points": [
+        {
+          "title": "Anthropic has blocked Claude",
+          "desc": "Anthropic has blocked Claude from helping pretrain AI tools mentioned: Claude."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Much of modern cryptography, including",
+          "desc": "Much of modern cryptography, including widely used systems like RSA and elliptic curve cryptography, rests on the assumption that certain mathematical problems are prohibitively difficult to solve —…"
+        },
+        {
+          "title": "AI companies like Anthropic fear",
+          "desc": "AI companies like Anthropic fear that these shortcuts could upend the security of systems used to protect everything from financial transactions to private messages."
+        },
+        {
+          "title": "But mathematicians who spoke",
+          "desc": "But mathematicians who spoke to The Verge say that while safeguards are clearly warranted, Anthropic’s heavy-handed approach goes well beyond what is reasonable, rendering its new flagship model…"
+        },
+        {
+          "title": "It did not take long",
+          "desc": "It did not take long for mathematicians — many of whom use AI tools in their work — to discover the limits of the new Claude."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
+      "points": [
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available."
+        },
+        {
+          "title": "Anthropic has blocked Claude",
+          "desc": "Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as “conservative” safeguards in potentially risky fields like biology and mathematics."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "The latter forms the foundation",
+          "desc": "The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure."
+        },
+        {
+          "title": "Given mounting concerns within",
+          "desc": "Given mounting concerns within the AI industry that its AI models could be dangerously close to cracking modern encryption with new mathematical discoveries, it’s not surprising that Anthropic is…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Much of modern cryptography, including",
+          "desc": "Much of modern cryptography, including widely used systems like RSA and elliptic curve cryptography, rests on the assumption that certain mathematical problems are prohibitively difficult to solve —…"
+        },
+        {
+          "title": "AI companies like Anthropic fear",
+          "desc": "AI companies like Anthropic fear that these shortcuts could upend the security of systems used to protect everything from financial transactions to private messages."
+        },
+        {
+          "title": "Much of modern cryptography, including",
+          "desc": "Much of modern cryptography, including widely used systems like RSA and elliptic curve cryptography, rests on the assumption that certain mathematical problems are prohibitively difficult to solve —…"
+        },
+        {
+          "title": "AI companies like Anthropic fear",
+          "desc": "AI companies like Anthropic fear that these shortcuts could upend the security of systems used to protect everything from financial transactions to private messages."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Much of modern cryptography, including",
+          "desc": "Much of modern cryptography, including widely used systems like RSA and elliptic curve cryptography, rests on the assumption that certain mathematical problems are prohibitively difficult to solve —…"
+        },
+        {
+          "title": "AI companies like Anthropic fear",
+          "desc": "AI companies like Anthropic fear that these shortcuts could upend the security of systems used to protect everything from financial transactions to private messages."
+        },
+        {
+          "title": "But mathematicians who spoke",
+          "desc": "But mathematicians who spoke to The Verge say that while safeguards are clearly warranted, Anthropic’s heavy-handed approach goes well beyond what is reasonable, rendering its new flagship model…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "Much of modern cryptography, including",
+          "desc": "Much of modern cryptography, including widely used systems like RSA and elliptic curve cryptography, rests on the assumption that certain mathematical problems are prohibitively difficult to solve —…"
+        },
+        {
+          "title": "AI companies like Anthropic fear",
+          "desc": "AI companies like Anthropic fear that these shortcuts could upend the security of systems used to protect everything from financial transactions to private messages."
+        },
+        {
+          "title": "But mathematicians who spoke",
+          "desc": "But mathematicians who spoke to The Verge say that while safeguards are clearly warranted, Anthropic’s heavy-handed approach goes well beyond what is reasonable, rendering its new flagship model…"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "The Verge AI · 23 Dec 2026 On Monday, Anthropic released Claude Opus 5.6 and Claude…",
+        "So capable, apparently, that the company felt compelled to throttle them.",
+        "Anthropic has blocked Claude from helping pretrain AI tools mentioned: Claude.",
+        "SOURCE ARTICLE: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two…"
+      ],
+      "limits": [
+        "“So maybe OAI [OpenAI] has a better way to monitor the models,” he wondered.",
+        "But questions on fairness and double standards when it comes to AI safety are hardly new.",
+        "Anthropic has long preached caution about the speed of AI development while aggressively…"
+      ],
+      "verdict": "The Verge AI · 23 Dec 2026 On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Claude is refusing to do a ton of math now",
+  "description": "The Verge AI · 23 Dec 2026 On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+  "caption": "🔥 Claude is refusing to do a ton of math now\n\nThe Verge AI · 23 Dec 2026 On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.\n\n✅ SOURCE ARTICLE: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made…\n✅ Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as “conservative” safeguards in potentially risky fields…\n✅ The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption…\n✅ Given mounting concerns within the AI industry that its AI models could be dangerously close to cracking modern encryption with new mathematical discoveries…\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ],
+  "llm_rejected_numbers": [
+    "50"
+  ]
+}
