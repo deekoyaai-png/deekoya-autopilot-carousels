@@ -1,1 +1,29 @@
-{"items": []}
+{
+  "items": [
+    {
+      "date": "2026-12-23T17:30:03.019584+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/mistral-ai-unveils-discovery-research-team-for-open-ai-science",
+      "title": "Mistral AI Unveils Discovery Research Team for Open AI Science",
+      "tokens": [
+        "discovery",
+        "mistral",
+        "open",
+        "research",
+        "science",
+        "team",
+        "unveils"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
+    }
+  ]
+}

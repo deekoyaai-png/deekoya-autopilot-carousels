@@ -578,7 +578,7 @@
           "team",
           "unveils"
         ],
-        "status": "dry-run",
+        "status": "published",
         "output_dir": "output/2026-12-23/deekoya/1600_mistral-ai-unveils-discovery-research-team-for-o",
         "publish_results": {
           "manual_export": {
@@ -1342,38 +1342,8 @@
           "race",
           "robot"
         ],
-        "status": "dry-run",
-        "output_dir": "output/2026-12-23/arjun/1430_europe-bets-on-factory-know-how-in-ai-robot-race",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-23/arjun/1430"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_ARJUN/FB_PAGE_TOKEN_ARJUN not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_ARJUN (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_ARJUN/THREADS_ACCESS_TOKEN_ARJUN not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "skipped",
-            "reason": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_ARJUN not set"
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-23/arjun/1430_europe-bets-on-factory-know-how-in-ai-robot-race"
       },
       {
         "slot_index": 5,
