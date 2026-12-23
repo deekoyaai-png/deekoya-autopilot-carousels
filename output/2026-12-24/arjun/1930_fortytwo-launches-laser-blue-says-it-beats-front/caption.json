@@ -1,0 +1,35 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+  "source_url": "https://deekoyaai.in/news/cmy0bxoi700043qcvvcgt67iq",
+  "official_sources": [
+    "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Fortytwo Launches Laser Blue AI Model to Beat Frontier Models in ML Research",
+  "description": "Discover Fortytwo MENA's Laser Blue, a new swarm inference AI model claiming to beat frontier models at machine learning research with high token efficiency.",
+  "caption": "🚀 Fortytwo MENA has launched Laser Blue, a new general-purpose AI model designed to beat frontier models at machine learning research!\n\n✅ Laser Blue uses a test-time scaling approach where the model steers its own reasoning as it generates answers.\n✅ Powered by a Swarm Decoder coordinating multiple DeepSeek V4.1 Flash instances in parallel.\n✅ Achieved token use up to 90% below its base model and top scores on KernelBench CUDA and Mega.\n✅ Available today through an OpenAI-compatible API or for on-premises enterprise deployment.\n\nSave this post and share with your tech circle! Follow @ai_by_arjun_dayaveer for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0bxoi700043qcvvcgt67iq",
+  "hashtags": [
+    "#LaserBlue",
+    "#FortytwoAI",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
+    "#DeepSeek",
+    "#AIResearch",
+    "#TechNews",
+    "#Inference",
+    "#SoftwareDev",
+    "#AIModel",
+    "#DeekoyaAI",
+    "#AIUpdates"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://images.siliconangle.com/blogs.dir/1/files/2026/12/fortytwo.png",
+    "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+    "https://deekoyaai.in/news/cmy0bxoi700043qcvvcgt67iq"
+  ],
+  "qa_issues": {},
+  "caption_long": "🚀 Fortytwo MENA has launched Laser Blue, a new general-purpose AI model designed to beat frontier models at machine learning research!\n\n✅ Laser Blue uses a test-time scaling approach where the model steers its own reasoning as it generates answers.\n✅ Powered by a Swarm Decoder coordinating multiple DeepSeek V4.1 Flash instances in parallel.\n✅ Achieved token use up to 90% below its base model and top scores on KernelBench CUDA and Mega.\n✅ Available today through an OpenAI-compatible API or for on-premises enterprise deployment.\n\nSave this post and share with your tech circle! Follow @ai_by_arjun_dayaveer for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0bxoi700043qcvvcgt67iq\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#LaserBlue #FortytwoAI #MachineLearning #ArtificialIntelligence #DeepSeek #AIResearch #TechNews #Inference #SoftwareDev #AIModel #DeekoyaAI #AIUpdates",
+  "caption_short": "Fortytwo Launches Laser Blue AI Model to Beat Frontier Models in ML Research\n\n#LaserBlue #FortytwoAI #MachineLearning\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

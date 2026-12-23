@@ -1,0 +1,178 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Laser Blue AI Model Launch",
+      "subtitle": "Fortytwo launches new AI model claiming to beat frontier models at machine learning research.",
+      "stats": [
+        {
+          "value": "90%",
+          "label": "Token use reduction"
+        },
+        {
+          "value": "$5",
+          "label": "Estimated API spend per task"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Laser Blue by Fortytwo MENA",
+      "lead": "Swarm inference startup Fortytwo MENA Ltd. has launched Laser Blue, a general-purpose artificial intelligence model designed to excel at machine learning research.",
+      "points": [
+        {
+          "title": "General-Purpose AI",
+          "desc": "Built to handle complex tasks in software development, workflow automation, deep research, and scientific problem solving."
+        },
+        {
+          "title": "Test-Time Scaling",
+          "desc": "Improves answers by giving the model more computing power while it responds rather than during training, steering its own reasoning."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Beating Frontier Models in ML Research",
+      "lead": "",
+      "points": [
+        {
+          "title": "Swarm Decoder Core",
+          "desc": "Trained to coordinate several instances of DeepSeek V4.1 Flash 1214, an open-weight model from Hangzhou DeepSeek."
+        },
+        {
+          "title": "Parallel Exploration",
+          "desc": "Each instance explores possible next steps in parallel, evaluating proposals and merging judgments in real time."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE NUMBERS",
+      "title": "Efficiency and Benchmarks",
+      "stats": [
+        {
+          "value": "10x",
+          "label": "Token efficiency gain"
+        },
+        {
+          "value": "Top",
+          "label": "Scores on KernelBench"
+        }
+      ],
+      "points": [
+        {
+          "title": "Token Savings",
+          "desc": "On more than 100 software development tasks, Laser Blue used up to 90% fewer tokens than its base model per successful task."
+        },
+        {
+          "title": "KernelBench Scores",
+          "desc": "Achieved highest scores in comparison on both KernelBench CUDA and KernelBench Mega in goal mode."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Catching Mistakes Early",
+      "lead": "",
+      "points": [
+        {
+          "title": "Reducing Inefficiencies",
+          "desc": "CTO Vlad Larin noted that reasoning models recovering from mistakes ranks among the biggest inefficiencies in AI."
+        },
+        {
+          "title": "Saving Tokens",
+          "desc": "Catching a single mistake early can save thousands of tokens on complex tasks."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "COMPARED MODELS",
+      "title": "Beating Major Industry Rivals",
+      "lead": "",
+      "points": [
+        {
+          "title": "Outperforming Competitors",
+          "desc": "Outscored Google's Gemini 4 Neon, DeepSeek V4.1 Flash, and Anthropic's Claude Sonnet 5.5, Opus 5.5, and Fable 5.2 in tests."
+        },
+        {
+          "title": "Lower API Spend",
+          "desc": "Estimated API spend of under $5 per task was about 90% lower than Claude Sonnet 5.5 on KernelBench CUDA and Gemini 4 Neon on Mega."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Research Capability for Researchers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Setting the Pace",
+          "desc": "CEO Ivan Nikitin stated that whoever has the models with the strongest research abilities sets the pace for everyone else."
+        },
+        {
+          "title": "Opening Access",
+          "desc": "Nikitin believes research capability belongs with the people doing the research rather than being held back inside labs."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "How to Access Laser Blue",
+      "lead": "",
+      "points": [
+        {
+          "title": "OpenAI-Compatible API",
+          "desc": "Laser Blue is available today through an OpenAI-compatible API for developers and enterprises."
+        },
+        {
+          "title": "On-Premises Deployment",
+          "desc": "Enterprises can also deploy the new general-purpose model on-premises according to their infrastructure needs."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Up to 90% lower token use compared to base model",
+        "High scores on KernelBench CUDA and Mega",
+        "Available via OpenAI-compatible API and on-premises"
+      ],
+      "limits": [
+        "Tested with code refinement rounds rather than single-pass scores",
+        "Estimated API spend is under $5 per task"
+      ],
+      "verdict": "Fortytwo's Laser Blue introduces a powerful swarm inference approach to test-time scaling, delivering high efficiency and strong machine learning research capabilities."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Fortytwo Launches Laser Blue AI Model to Beat Frontier Models in ML Research",
+  "description": "Discover Fortytwo MENA's Laser Blue, a new swarm inference AI model claiming to beat frontier models at machine learning research with high token efficiency.",
+  "caption": "🚀 Fortytwo MENA has launched Laser Blue, a new general-purpose AI model designed to beat frontier models at machine learning research!\n\n✅ Laser Blue uses a test-time scaling approach where the model steers its own reasoning as it generates answers.\n✅ Powered by a Swarm Decoder coordinating multiple DeepSeek V4.1 Flash instances in parallel.\n✅ Achieved token use up to 90% below its base model and top scores on KernelBench CUDA and Mega.\n✅ Available today through an OpenAI-compatible API or for on-premises enterprise deployment.\n\nSave this post and share with your tech circle! Follow @ai_by_arjun_dayaveer for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0bxoi700043qcvvcgt67iq",
+  "hashtags": [
+    "#LaserBlue",
+    "#FortytwoAI",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
+    "#DeepSeek",
+    "#AIResearch",
+    "#TechNews",
+    "#Inference",
+    "#SoftwareDev",
+    "#AIModel",
+    "#DeekoyaAI",
+    "#AIUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
