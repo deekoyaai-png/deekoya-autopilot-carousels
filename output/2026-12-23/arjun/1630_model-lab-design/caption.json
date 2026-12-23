@@ -1,0 +1,32 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Model Lab",
+  "source_url": "https://deekoyaai.in/tools/model-lab",
+  "official_sources": [
+    "https://kybern.dev"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Model Lab: Open-Source AI Tool to Build Language Models from YAML",
+  "description": "Model Lab ke baare me jaanein jo ek free open-source AI tool hai language models YAML se build aur study karne ke liye. CPU, CUDA, Apple MLX support.",
+  "caption": "Model Lab ek naya open-source AI tool hai jisse aap YAML ke zariye language models build aur study kar sakte hain!\n\n✅ Build and study language models from YAML\n✅ Keep verifiable record of every run\n✅ Support for CPU, CUDA, ROCm, Intel XPU and Apple MLX\n✅ Listed as free with 76 GitHub stars\n\nSave karo is post ko aur share karo AI developers ke sath!\nFollow @ai_by_arjun_dayaveer for more.\n\nVisit https://deekoyaai.in/tools/model-lab and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/model-lab",
+  "hashtags": [
+    "#ModelLab",
+    "#AITools",
+    "#MachineLearning",
+    "#OpenSourceAI",
+    "#LanguageModels",
+    "#DeepLearning",
+    "#AppleMLX",
+    "#CUDA",
+    "#AIbyArjunDayaveer",
+    "#TechNewsIndia"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://kybern.dev/images/kybern-lab-social.png",
+    "https://kybern.dev",
+    "https://deekoyaai.in/tools/model-lab"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Model Lab",
+  "url": "https://deekoyaai.in/tools/model-lab",
+  "section": "tools",
+  "description": "Model Lab is an AI tool for design. Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a…",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX.\nWhat is Model Lab ?: Model Lab is an open-source AI tool in the Design category: Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX. The code is on GitHub at supernovae/model-lab, where it had 76 stars when we last checked. Repository topics: apple-silicon, cuda, deep-learning and evaluat. It is listed as free.\nModel Lab pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Model Lab.\nWhat is Model Lab? Model Lab is an open-source AI tool in the Design category: Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX.\nIs Model Lab free? Model Lab is listed as free."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Model Lab?",
+      "a": "Model Lab is an open-source AI tool in the Design category: Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX."
+    },
+    {
+      "q": "Is Model Lab free?",
+      "a": "Model Lab is listed as free."
+    },
+    {
+      "q": "What are the best alternatives to Model Lab?",
+      "a": "Alternatives in Design include Canva, PDFMathTranslate, Dyad, Draw A Ui, Blinko."
+    }
+  ],
+  "sources": [
+    "https://kybern.dev"
+  ],
+  "text": "Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX.\nWhat is Model Lab ?: Model Lab is an open-source AI tool in the Design category: Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX. The code is on GitHub at supernovae/model-lab, where it had 76 stars when we last checked. Repository topics: apple-silicon, cuda, deep-learning and evaluat. It is listed as free.\nModel Lab pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Model Lab.\nWhat is Model Lab? Model Lab is an open-source AI tool in the Design category: Build and study language models from YAML: train, compare changes against a baseline with probes, and keep a verifiable record of every run. CPU, CUDA, ROCm, Intel XPU and Apple MLX.\nIs Model Lab free? Model Lab is listed as free.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "kybern.dev",
+      "kind": "photo",
+      "source": "https://kybern.dev/images/kybern-lab-social.png"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "kybern.dev",
+      "kind": "screenshot",
+      "source": "https://kybern.dev"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/tools/model-lab"
+    }
+  ]
+}

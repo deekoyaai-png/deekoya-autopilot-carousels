@@ -1,0 +1,177 @@
+{
+  "category": "INDIA AI",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Indian Army Ka Apna AI Model PRATHAM",
+      "subtitle": "10-Billion-Parameter domain-specific LLM air-gapped network par launch हुआ.",
+      "stats": [
+        {
+          "value": "10B",
+          "label": "Parameters"
+        },
+        {
+          "value": "2T",
+          "label": "Tokens Trained"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "PRATHAM AI Model Ka Inauguration",
+      "lead": "President Droupadi Murmu ne Indian Army ke liye homegrown LLM PRATHAM launch kiya.",
+      "points": [
+        {
+          "title": "Neuralix AI ne Banaya",
+          "desc": "Startup Neuralix AI ne 10B parameter model ko ground up build kiya hai."
+        },
+        {
+          "title": "Air-Gapped Infrastructure",
+          "desc": "Model internet se bilkul isolated, Army ke air-gapped network par chalta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Defense Sector Mein Sovereign AI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Military Data Security",
+          "desc": "Sensitive data aur model weights strictly Army ke internal control mein rehte hain."
+        },
+        {
+          "title": "Domain-Specific Architecture",
+          "desc": "General LLM fine-tuning ke bajaye isse military needs ke liye scratch se train kiya gaya."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "HARDWARE & FUNDING",
+      "title": "Tech Setup Aur Investment",
+      "stats": [
+        {
+          "value": "₹50 Cr",
+          "label": "Total Investment"
+        },
+        {
+          "value": "40 GPUs",
+          "label": "NVIDIA H200 Used"
+        }
+      ],
+      "points": [
+        {
+          "title": "5 On-Premises DGX Nodes",
+          "desc": "Training me 5 DGX nodes use hue aur cryptographic hashes se verify kiya gaya."
+        },
+        {
+          "title": "iDEX ADITI 2.0 Scheme",
+          "desc": "Ministry of Defence aur Neuralix AI ne ₹25-25 crore contribute kiye hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DATA & TRAINING",
+      "title": "Army Data Par Special Training",
+      "lead": "",
+      "points": [
+        {
+          "title": "2 Trillion Tokens Data",
+          "desc": "Army ke internal SOPs, doctrines, journals aur manuals se model train hua."
+        },
+        {
+          "title": "Multiple Directorates Se Data",
+          "desc": "Command HQ, corps, aur training establishments se military datasets liye gaye."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "EKAM AI INTEGRATION",
+      "title": "Platform Integration Aur Features",
+      "lead": "",
+      "points": [
+        {
+          "title": "EKAM AI Platform",
+          "desc": "Army ke unified platform EKAM AI par deployed hai jahan 3,000+ active users hain."
+        },
+        {
+          "title": "Key Use Cases",
+          "desc": "Intelligence analysis, battlefield assessment, translation aur document drafting karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "India Defense Tech Ka Step Ahead",
+      "lead": "",
+      "points": [
+        {
+          "title": "Technological Self-Reliance",
+          "desc": "Third-party internet AI risk hata kar sovereign AI par Army ka full control hai."
+        },
+        {
+          "title": "Startup Defense Ecosystem",
+          "desc": "Neuralix AI jaise Indian startups ka defense sector me bada role emerge ho raha hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access Aur Future Scope",
+      "lead": "",
+      "points": [
+        {
+          "title": "Internal Military Access",
+          "desc": "Yeh system internet connection ke bina strictly military personnel ke paas hai."
+        },
+        {
+          "title": "Navy Aur Air Force Plans",
+          "desc": "Neuralix AI is technology ko Navy aur Air Force ke liye bhi expand karna chahta hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Air-gapped secure environment without internet connectivity",
+        "Trained on 2T tokens of military domain data",
+        "Guardrails built to reduce hallucinations"
+      ],
+      "limits": [
+        "Focused exclusively on military applications",
+        "Not available for public or general commercial use"
+      ],
+      "verdict": "PRATHAM Indian Army ke liye ek highly secure, domain-specific AI model hai jo defense sovereign AI mein ek bada milestone set karta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "PRATHAM: Indian Army Unveils Homegrown 10B Parameter LLM",
+  "description": "Indian Army ne 10-billion parameter homegrown LLM PRATHAM launch kiya hai. Neuralix AI dwara built yeh model 2 trillion tokens par train hua hai.",
+  "caption": "President Droupadi Murmu ne Indian Army ke liye homegrown AI model PRATHAM launch kiya! 🇮🇳🤖\n\n✅ 10-Billion parameter domain-specific LLM trained from scratch.\n✅ 2 Trillion tokens internal military data par training hui.\n✅ 40 NVIDIA H200 GPUs aur 5 DGX nodes in air-gapped network.\n✅ Integrated in EKAM AI platform with 3,000+ active users.\n✅ ₹50 Crore project under iDEX ADITI 2.0 initiative.\n\nDefense technology aur Indian AI updates ke liye post save & share karein!\nFollow @deekoya_ai for more AI updates.\n\nRead full article: https://deekoyaai.in/posts/pratham-indian-army-unveils-homegrown-10-billion-parameter-llm\nExplore tech store: https://shop.deekoyaai.in",
+  "hashtags": [
+    "#IndiaAI",
+    "#IndianArmy",
+    "#PRATHAM",
+    "#NeuralixAI",
+    "#DefenseTech",
+    "#SovereignAI",
+    "#DeekoyaAI",
+    "#TechNewsIndia",
+    "#ArtificialIntelligence",
+    "#MilitaryAI",
+    "#NVIDIAH200",
+    "#iDEX"
+  ],
+  "writer": "gemini"
+}

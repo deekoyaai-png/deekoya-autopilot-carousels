@@ -1,0 +1,34 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Claude AI Helps Physicists Design Lower-Cost Dark Matter Detector",
+  "source_url": "https://deekoyaai.in/posts/claude-ai-helps-physicists-design-lower-cost-dark-matter-detector",
+  "official_sources": [
+    "https://www.unite.ai/claude-helped-physicists-design-a-lower-cost-axion-detector/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Claude AI Helps Physicists Design Lower-Cost Dark Matter Detector",
+  "description": "UC Berkeley physicists used Anthropic's Claude AI to build axionMultiPhysics, an open-source simulator optimizing dark matter detector designs at half the cost.",
+  "caption": "✅ UC Berkeley physicists used Claude AI to build axionMultiPhysics simulator\n✅ Optimized dark matter detector layout costs roughly half of rival designs\n✅ Adversarial AI reviews caught 71 of 72 planted software bugs\n✅ Software is calculating coil placements for CAL-Pathfinder operating in 2027\n\nSave this post and share with your tech friends!\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\nWebsite: https://deekoyaai.in\nMerch: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/claude-ai-helps-physicists-design-lower-cost-dark-matter-detector",
+  "hashtags": [
+    "#ClaudeAI",
+    "#DarkMatter",
+    "#UCBerkeley",
+    "#Anthropic",
+    "#PhysicsAI",
+    "#AIResearch",
+    "#OpenSourceAI",
+    "#MachineLearning",
+    "#ScienceNews",
+    "#AIBot",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://www.unite.ai/wp-content/uploads/2026/12/claude-helped-physicists-design-a-lower-cost-axion-detector.webp",
+    "https://deekoyaai.in/posts/claude-ai-helps-physicists-design-lower-cost-dark-matter-detector/opengraph-image",
+    "https://www.unite.ai/claude-helped-physicists-design-a-lower-cost-axion-detector/"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "India entered the AI race late, but can it still build companies that compete globally? Peak XV Partners's Rajan Anandan breaks down India's AI opportunity, explaining how GPU availability has grown from under 10,000 to nearly 100,000 and why Indian AI star",
+  "url": "https://deekoyaai.in/news/cmxzpf82m00023qvqbgqvtfah",
+  "section": "news",
+  "description": "India entered the AI race late, but can it still build companies that compete globally? Peak XV Partners's Rajan…",
+  "published": "2026-12-23T05:30:04.000Z",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "India entered the AI race late, but can it still build companies that compete globally? Peak XV Partners's Rajan Anandan breaks down India's AI opportunity, explaining how GPU availability has grown from under 10,000 to nearly 100,000 and why Indian AI star”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.linkedin.com/posts/analytics-india-magazine_rajananandan-peakxv-indianai-activity-7541374549003575296-sj3Z",
+    "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html"
+  ],
+  "text": "India entered the AI race late, but can it still build companies that compete globally? Peak XV Partners's Rajan Anandan breaks down India's AI opportunity, explaining how GPU availability has grown from under 10,000 to nearly 100,000 and why Indian AI star”\nSOURCE (business-standard.com): India's startup and artificial intelligence (AI) boom is still in its early stages, with significant opportunities ahead for entrepreneurs as the country builds computing infrastructure, develops indigenous models and expands AI applications, Rajan Anandan, managing director of Peak XV Partners and head of its Surge programme, said. Anandan rejected the view that India had missed the global AI opportunity: \"The view that India has missed the AI wave cannot be further from the truth,\" he said. India's active graphics processing unit (GPU) capacity has increased from fewer than 10,000 at the end of 2025 to nearly 100,000 and could reach one million within two years, he said. He attributed the expansion to multi-year investments announced by Reliance Industries, Tata Group, Adani Group, Amazon Web Services, Google Cloud and domestic neocloud companies. \"We believe that India has a real shot at becoming an AI data centre capital of the world, because we have very low-cost energy, and our states are welcoming data centres as opposed to being concerned about it,\" he said. Anandan said six or seven Indian companies had launched foundational models since the end of 2025, with Sarvam among the early entrants. Models with 30 billion to 100 billion parameters could address 90-95 per cent of enterprise requirements, he said. India's opportunity lies in developing models tailored to the needs of domestic businesses and consumers, rather than competing only on the scale of frontier models. \"To win in India, you need models that work, that are extremely affordable, that are super-fast,\" he said. More than 40 venture-backed listed startups now have market capitalisations exceeding $1 billion, he said, adding that another five companies could enter the Rs 1 trillion market-capitalisation club within the next two years. He also said India had more consumer AI startups than the US, pointing to the country's potential to build applications for a large domestic user base. Coders who are not proficient in using AI tools \"will not have a job\", he said, while describing an AI-fluent computer science graduate with demonstrable projects as someone who could secure employment extremely quickly.\nSOURCE (ndtv.com): Anandan said while the initiative started late in India, as with most things, the country catches up remarkably fast. The big impediment for developing AI in India was the lack of GPUs. Instead of the elaborate 15, 20 trillion parameter models that the US firms are building to train AGI, India is building 100 billion parameters, and they are doing it at an extremely low cost.",
+  "images": [
+    {
+      "path": "supp_00.jpg",
+      "caption": "business-standard.com",
+      "kind": "photo",
+      "source": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/28/full/1795856059-8725.jpg"
+    },
+    {
+      "path": "supp_01.jpg",
+      "caption": "techgig.com",
+      "kind": "photo",
+      "source": "https://etimg.etb2bimg.com/photo/136277919.cms"
+    },
+    {
+      "path": "shot_0.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmxzpf82m00023qvqbgqvtfah"
+    }
+  ]
+}

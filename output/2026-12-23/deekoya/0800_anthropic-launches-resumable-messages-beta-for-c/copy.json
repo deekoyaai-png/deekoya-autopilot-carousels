@@ -1,0 +1,177 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic Launches Resumable Claude API",
+      "subtitle": "Continue interrupted Claude responses without restarting generation turns.",
+      "stats": [
+        {
+          "value": "24 hours",
+          "label": "Token Validity"
+        },
+        {
+          "value": "60 mins",
+          "label": "Server Timeout"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Resumable Messages Beta",
+      "lead": "Anthropic introduced a beta feature called Resumable Messages for its Messages API on December 22, 2026, allowing developers to pick up interrupted Claude responses.",
+      "points": [
+        {
+          "title": "Seamless Recovery",
+          "desc": "Pick up interrupted Claude responses after timeouts, token limits, or tool execution pauses."
+        },
+        {
+          "title": "Beta Header Access",
+          "desc": "Enabled by providing the resumption-2026-10-08 beta header and setting resumption to enabled."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving API Interruptions",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Full Restarts",
+          "desc": "Previously, cut-off responses required restarting the generation turn entirely, wasting compute resources."
+        },
+        {
+          "title": "Persistent Tokens",
+          "desc": "Generates opaque resumption tokens allowing incomplete assistant responses to pick up precisely where interrupted."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS & TRIGGERS",
+      "title": "Jab Miltah Hai Token",
+      "stats": [
+        {
+          "value": "max_tokens",
+          "label": "Output Limit Trigger"
+        },
+        {
+          "value": "pause_turn",
+          "label": "Server Tool Execution"
+        }
+      ],
+      "points": [
+        {
+          "title": "Server Timeout",
+          "desc": "Tokens are issued upon reaching max_tokens output limits, server timeouts, or tool pauses."
+        },
+        {
+          "title": "24-Hour Expiry",
+          "desc": "Standard tokens remain valid for 24 hours after generation on the first-party API."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TECHNICAL BREAKDOWN",
+      "title": "Handling Stream Output",
+      "lead": "",
+      "points": [
+        {
+          "title": "Incomplete Content",
+          "desc": "Request flow separates finished content from unfinished content stored in an incomplete_content field."
+        },
+        {
+          "title": "Streaming Replays",
+          "desc": "For streaming implementations, replayed portions are labeled with replayed: true."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "API RULES & TIMEOUTS",
+      "title": "Server Timeout Controls",
+      "lead": "",
+      "points": [
+        {
+          "title": "Adjustable Timeout",
+          "desc": "Establishes a default 60-minute server timeout, adjustable between 15 and 60 minutes using server_timeout_minutes."
+        },
+        {
+          "title": "Permitted Changes",
+          "desc": "Resuming requests may change max_tokens, stream, server_timeout_minutes, service_tier, and thread."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "SUPPORTED MODELS",
+      "title": "Cloud Platform Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "First-Party Support",
+          "desc": "Supported by Claude Opus 4.8, Claude 5, and subsequent model releases on the first-party API."
+        },
+        {
+          "title": "Cloud Providers",
+          "desc": "Access extends across AWS, Google Cloud, and Microsoft Foundry with varying rules."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Billing Mechanics & SDKs",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cumulative Billing",
+          "desc": "Anthropic charges for every served request in a resumed sequence, billing visible output as prompt input."
+        },
+        {
+          "title": "Manual SDK Handling",
+          "desc": "Official SDKs lack typed field support; developers must pass undocumented parameters and parse raw JSON."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Prevents full sequence restarts on token caps or server timeouts",
+        "Supports Zero Data Retention compliance securely",
+        "Streamlines multi-step reasoning and agentic workflows"
+      ],
+      "limits": [
+        "Leaves turn orchestration and cost tracking to developers",
+        "Lack of native typed SDK support requires manual JSON parsing",
+        "Unavailable in Message Batches"
+      ],
+      "verdict": "Resumable Messages beta is a powerful upgrade for developers running complex Claude workflows, saving compute resources despite requiring custom JSON handling and turn orchestration."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Launches Resumable Messages Beta for Claude API | Deekoya AI",
+  "description": "Anthropic introduced Resumable Messages beta for Claude API on December 22, 2026. Learn how it lets developers resume interrupted responses.",
+  "caption": "Anthropic has launched Resumable Messages beta for the Claude API, letting developers continue interrupted responses without restarting generation turns! 🚀\n\n✅ Feature launched on December 22, 2026, for Claude API\n✅ Supported on Claude Opus 4.8, Claude 5, AWS, GCP, and Microsoft Foundry\n✅ Generates opaque resumption tokens upon token limits, timeouts, or tool pauses\n✅ Requires manual JSON parsing as official SDKs currently lack typed field support\n\nSave and share this post with your dev friends! Follow @deekoya_ai for daily AI updates.\n\nRead more: https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api\nCheck out our shop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api",
+  "hashtags": [
+    "#Anthropic",
+    "#ClaudeAI",
+    "#AIAPI",
+    "#DeekoyaAI",
+    "#AIBeta",
+    "#MachineLearning",
+    "#TechNews",
+    "#AIDevelopers",
+    "#CloudComputing",
+    "#ArtificialIntelligence",
+    "#IndiaAI"
+  ],
+  "writer": "gemini"
+}

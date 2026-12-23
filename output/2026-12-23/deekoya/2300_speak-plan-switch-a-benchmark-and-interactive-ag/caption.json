@@ -1,0 +1,35 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+  "source_url": "https://deekoyaai.in/research/cmxzp3dm3000o3q45n1urkbqj",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.37610v1",
+    "https://arxiv.org/pdf/2612.37610v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Speak, Plan, Switch: New Robotic AI Benchmark and SHINE Agent Harness",
+  "description": "Explore Talk2Switch and SHINE, a new robotic benchmark and multi-agent harness enabling spoken interaction and non-reset task switching with massive success rate gains.",
+  "caption": "🤖 Big breakthrough in robotic AI manipulation! Researchers introduced Talk2Switch and SHINE.\n\n✅ Talk2Switch benchmark includes LIBERO-Goal-Switch and Audio-Switch for spoken interaction.\n✅ SHINE harness uses role-specific prompts and time-indexed scene memory to guide VLA executors.\n✅ Achieves a 63.83% absolute Instr. SR boost on LIBERO-Goal-Switch over original pi0.5.\n✅ Improves Inter. SR by 41.19% absolute on Audio-Switch over baseline systems.\n\nSave & share this post to stay updated with cutting-edge AI research! Follow @deekoya_ai for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmxzp3dm3000o3q45n1urkbqj",
+  "hashtags": [
+    "#AIResearch",
+    "#Robotics",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#TechNews",
+    "#Tsinghua",
+    "#VLA",
+    "#Automation",
+    "#DeekoyaAI",
+    "#DeepLearning",
+    "#FutureTech"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.37610v1",
+    "https://arxiv.org/pdf/2612.37610v1",
+    "https://arxiv.org/pdf/2612.37610v1",
+    "https://arxiv.org/pdf/2612.37610v1"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

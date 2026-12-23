@@ -1,0 +1,32 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash",
+  "source_url": "https://deekoyaai.in/news/cmxzfpk0z00013qjfl30hcko8",
+  "official_sources": [
+    "https://www.unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Anthropic Releases Claude Post-Quantum Notes on Bitcoin and Zcash",
+  "description": "Anthropic has published working cryptography notes featuring Claude's review of Bitcoin output types and post-quantum Zcash ledgers.",
+  "caption": "🤖 Anthropic has published a repository of working cryptography notes featuring Claude's review of Bitcoin and post-quantum Zcash ledgers!\n\n✅ Claude's 17-chapter Bitcoin analysis reviews proposed output types and backup schemes.\n✅ Stateless SHRINCS backups reduce block capacity from ~4,700 to just over 300 payments.\n✅ Zcash study explores twelve experimental ledgers using hashes and lattices.\n✅ Includes 156 SHRINCS verifier test vectors and executable checks.\n\nSave this post if you found it useful, share it with fellow developers, and follow @deekoya_ai for more AI updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmxzfpk0z00013qjfl30hcko8",
+  "hashtags": [
+    "#ClaudeAI",
+    "#Anthropic",
+    "#Bitcoin",
+    "#Zcash",
+    "#PostQuantum",
+    "#Cryptography",
+    "#AIResearch",
+    "#Blockchain",
+    "#DeekoyaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-releases-claudes-post-quantum-notes-bitcoin-zcash.webp",
+    "https://www.unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash/",
+    "https://deekoyaai.in/news/cmxzfpk0z00013qjfl30hcko8"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

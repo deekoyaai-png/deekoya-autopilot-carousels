@@ -1,0 +1,12 @@
+🤖 Anthropic has published a repository of working cryptography notes featuring Claude's review of Bitcoin and post-quantum Zcash ledgers!
+
+✅ Claude's 17-chapter Bitcoin analysis reviews proposed output types and backup schemes.
+✅ Stateless SHRINCS backups reduce block capacity from ~4,700 to just over 300 payments.
+✅ Zcash study explores twelve experimental ledgers using hashes and lattices.
+✅ Includes 156 SHRINCS verifier test vectors and executable checks.
+
+Save this post if you found it useful, share it with fellow developers, and follow @deekoya_ai for more AI updates!
+
+Visit https://deekoyaai.in and https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/news/cmxzfpk0z00013qjfl30hcko8

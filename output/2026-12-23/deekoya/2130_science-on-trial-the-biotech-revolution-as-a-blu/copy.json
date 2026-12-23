@@ -1,0 +1,172 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Science on trial: biotech regulation as AI blueprint",
+      "subtitle": "Can past genetic engineering fears guide today's AI safety debate?",
+      "stats": [
+        {
+          "value": "4",
+          "label": "States joined court intervention"
+        },
+        {
+          "value": "7",
+          "label": "Cambridge board residents"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AI safety lawsuits and court actions",
+      "lead": "States and attorneys general are taking legal steps to block dangerous AI development pending safety measures.",
+      "points": [
+        {
+          "title": "Four states file lawsuits",
+          "desc": "Four states pursued court intervention to block tech companies from developing dangerous AI systems."
+        },
+        {
+          "title": "Seeking safety assessment",
+          "desc": "State governments seek a brake on future AI development until societal dangers are fully assessed."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Parallels with genetic biotech fears",
+      "lead": "",
+      "points": [
+        {
+          "title": "History repeating",
+          "desc": "Fifty years ago, genetic engineering raised fears of catastrophic consequences, much like AI does today."
+        },
+        {
+          "title": "Unclear future oversight",
+          "desc": "Economic interests and political gain drive the issue while typical societal checks have not been triggered."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "The legal and political landscape",
+      "stats": [
+        {
+          "value": "1",
+          "label": "Supreme Court potential review"
+        }
+      ],
+      "points": [
+        {
+          "title": "Judiciary involvement",
+          "desc": "Without settlement, it is highly likely the future of AI will be decided by the Supreme Court."
+        },
+        {
+          "title": "Lack of federal laws",
+          "desc": "Congress has yet to introduce far-reaching legislation regarding these advanced technologies."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BIOTECH LESSONS",
+      "title": "How Cambridge handled DNA research",
+      "lead": "",
+      "points": [
+        {
+          "title": "Public trial format",
+          "desc": "Cambridge city council held a public forum billed as a trial with scientists, students, and activists."
+        },
+        {
+          "title": "The zero risk question",
+          "desc": "The seminal issue was whether scientists could make an absolute guarantee of zero risk from experimentation."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "COMMUNITY ACTION",
+      "title": "The Cambridge Review Board",
+      "lead": "",
+      "points": [
+        {
+          "title": "Appointed local board",
+          "desc": "The City Council appointed a committee of seven Cambridge residents to hear expert testimony."
+        },
+        {
+          "title": "Broader restrictions",
+          "desc": "Their proposal applied to everyone doing research, whether federally or privately funded."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Public policy versus science",
+      "lead": "",
+      "points": [
+        {
+          "title": "Social policy issue",
+          "desc": "Deciding whether to proceed with risky research is a social policy issue, not just a scientific one."
+        },
+        {
+          "title": "Profit motive worries",
+          "desc": "The public worried that when there is a profit motive, people cut corners and safety is compromised."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Evidence and federal action",
+      "lead": "",
+      "points": [
+        {
+          "title": "Federal bills introduced",
+          "desc": "More than a dozen federal bills regulating recombinant DNA were introduced but eventually tabled."
+        },
+        {
+          "title": "Accumulating evidence",
+          "desc": "The scientific community persuaded lawmakers that risks were manageable as evidence of safety grew."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Public forums successfully bridged science and policy",
+        "Local oversight boards created stricter safety rules",
+        "Tangible benefits eventually emerged safely"
+      ],
+      "limits": [
+        "Economic and political interests often drive debates",
+        "Legislative discord can stall necessary regulations"
+      ],
+      "verdict": "History shows that public engagement, rigorous local oversight, and accumulating safety evidence can successfully tame fears around revolutionary new sciences like biotech and AI."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Science on trial: biotech revolution as a blueprint for AI regulation",
+  "description": "Explore how historical lessons from the genetic engineering biotech revolution can guide modern AI safety regulation and court battles.",
+  "caption": "✅ Science on trial: looking at biotech as an AI blueprint\n✅ Four states pursue court intervention against dangerous AI\n✅ Cambridge historical review board offers lessons for oversight\n✅ Supreme Court may ultimately decide the future of AI regulation\n\nSave this post, share with tech enthusiasts, and follow @deekoya_ai for daily updates!\n\nRead more: https://deekoyaai.in/news/cmxzp2fb000023qoqc148izls\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmxzp2fb000023qoqc148izls",
+  "hashtags": [
+    "#AIRegulation",
+    "#AISafety",
+    "#ArtificialIntelligence",
+    "#BiotechRevolution",
+    "#TechLaw",
+    "#AI101",
+    "#OpenAI",
+    "#DeekoyaAI",
+    "#TechNews",
+    "#PublicPolicy"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

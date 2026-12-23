@@ -1,0 +1,12 @@
+Mistral AI has launched Mistral Discovery, a dedicated 12-scientist research team focused on open physical simulation, mathematics, and scientific reasoning!
+
+✅ Mistral 5 Flash and Nano lead open-weight models on CritPt physics and RiemannBench.
+✅ Flash scored a perfect 42/42 on 2026 IMO problems for under $1 compute cost.
+✅ Partnering with CERN to build a Large Physics Model on LHC particle collisions.
+✅ Democratizes scientific compute for academic hardware and student laptops.
+
+Save and share this post with your tech friends! Follow @deekoya_ai for daily AI updates.
+
+Read more: https://deekoyaai.in/posts/mistral-ai-unveils-discovery-research-team-for-open-ai-science
+Store: https://shop.deekoyaai.in
+Source: unite.ai

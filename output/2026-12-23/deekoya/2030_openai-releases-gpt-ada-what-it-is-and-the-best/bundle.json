@@ -1,0 +1,34 @@
+{
+  "title": "OpenAI Releases GPT-Ada: What It Is and the Best Use Cases So Far",
+  "url": "https://deekoyaai.in/news/cmxz31ygf00063qxpnmp4pq1b",
+  "section": "news",
+  "description": "OpenAI released GPT-Ada on December 21, 2026, as the first model in OpenAI Voyager, an invite-only program for companies and research organizations…",
+  "published": "2026-12-23T00:00:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "OpenAI released GPT-Ada on December 21, 2026, as the first model in OpenAI Voyager, an invite-only program for companies and research organizations. The standout demos are games and 3D worlds: two playable games built in about two weeks, and a recreation of the Maldives capital stored in 24 MB of code. Most people can't use GPT-Ada yet, but GPT-6.3 Astra is widely available. For characters a."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.meshy.ai/blog/gpt-ada-release",
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  ],
+  "text": "OpenAI released GPT-Ada on December 21, 2026, as the first model in OpenAI Voyager, an invite-only program for companies and research organizations. The standout demos are games and 3D worlds: two playable games built in about two weeks, and a recreation of the Maldives capital stored in 24 MB of code. Most people can't use GPT-Ada yet, but GPT-6.3 Astra is widely available. For characters a.\nSOURCE (cnbc.com): OpenAI announced Voyager, a program that will give select companies and researchers access to advanced AI capabilities that are not broadly available. The AI lab is making a new model called GPT-Ada, which has \"already been transformative within OpenAI,\" available through the program. OpenAI shared early results from its own use of GPT-Ada, including advancements across chip design, robotics, software engineering and animation. The company said the program, which is called Voyager, is intended to help organizations solve \"longstanding problems.\" OpenAI plans to work with partners over time to introduce new capabilities, refine safeguards, and assess risks and performance. OpenAI said that GPT-Ada underwent extensive safety testing, including from third parties, and that it's equipped with built-in safeguards. The model's advanced capabilities \"warrant particular care,\" according to the blog post, which is why OpenAI opted to limit the rollout. In robotics, for instance, OpenAI said GPT-Ada is able to help robots learn from feedback and handle objects and tasks that they've never encountered, notoriously hard problems that the field has grappled with for years. Companies including Advanced Micro Devices, Epic Games, Shopify, Higgsfield AI and Diode Computers have been testing GPT-Ada ahead of the launch of Voyager. OpenAI said that it will grant program participants access to new models and capabilities in the future, and that it plans to bring \"some\" capabilities to its publicly available offerings.",
+  "images": [
+    {
+      "path": "supp_00.jpg",
+      "caption": "cnbc.com",
+      "kind": "photo",
+      "source": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg"
+    },
+    {
+      "path": "shot_0.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmxz31ygf00063qxpnmp4pq1b"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Model Lab ek naya open-source AI tool hai jisse aap YAML ke zariye language models build aur study kar sakte hain!
+
+✅ Build and study language models from YAML
+✅ Keep verifiable record of every run
+✅ Support for CPU, CUDA, ROCm, Intel XPU and Apple MLX
+✅ Listed as free with 76 GitHub stars
+
+Save karo is post ko aur share karo AI developers ke sath!
+Follow @ai_by_arjun_dayaveer for more.
+
+Visit https://deekoyaai.in/tools/model-lab and https://shop.deekoyaai.in
+Source: https://deekoyaai.in/tools/model-lab

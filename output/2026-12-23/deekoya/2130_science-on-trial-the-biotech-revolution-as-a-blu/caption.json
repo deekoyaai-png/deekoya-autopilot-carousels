@@ -1,0 +1,32 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Science on trial: the biotech revolution as a blueprint for AI regulation",
+  "source_url": "https://deekoyaai.in/news/cmxzp2fb000023qoqc148izls",
+  "official_sources": [
+    "https://www.acsh.org/news/2026/12/23/science-trial-biotech-revolution-blueprint-ai-regulation-50540"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Science on trial: biotech revolution as a blueprint for AI regulation",
+  "description": "Explore how historical lessons from the genetic engineering biotech revolution can guide modern AI safety regulation and court battles.",
+  "caption": "✅ Science on trial: looking at biotech as an AI blueprint\n✅ Four states pursue court intervention against dangerous AI\n✅ Cambridge historical review board offers lessons for oversight\n✅ Supreme Court may ultimately decide the future of AI regulation\n\nSave this post, share with tech enthusiasts, and follow @deekoya_ai for daily updates!\n\nRead more: https://deekoyaai.in/news/cmxzp2fb000023qoqc148izls\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmxzp2fb000023qoqc148izls",
+  "hashtags": [
+    "#AIRegulation",
+    "#AISafety",
+    "#ArtificialIntelligence",
+    "#BiotechRevolution",
+    "#TechLaw",
+    "#AI101",
+    "#OpenAI",
+    "#DeekoyaAI",
+    "#TechNews",
+    "#PublicPolicy"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://www.acsh.org/sites/default/files/styles/share_large/public/articles/justice-scale-of-dna-and-technology.png?itok=5YDrCAE9",
+    "https://www.acsh.org/news/2026/12/23/science-trial-biotech-revolution-blueprint-ai-regulation-50540",
+    "https://deekoyaai.in/news/cmxzp2fb000023qoqc148izls"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

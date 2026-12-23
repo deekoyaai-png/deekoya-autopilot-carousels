@@ -1,0 +1,134 @@
+{
+  "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Amid Safeguards Backlash",
+  "url": "https://deekoyaai.in/posts/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-amid-safeguards-backlash",
+  "section": "posts",
+  "description": "DEEKOYA AI reports on Anthropic releasing Claude Opus 5.6 and Sonnet 5.6, detailing new coding benchmarks, pricing, and the controversial pretraining block.",
+  "published": "2026-12-22T01:13:12+00:00",
+  "tags": [
+    "Anthropic",
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "AI Models",
+    "Coding"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: Anthropic PBC has released Claude Opus 5.6 and Claude Sonnet 5.6, updated high-end and midsized large language models tailored for coding, analysis, and design. The release arrives amid intense backlash from developers over a controversial new safeguard blocking external pretraining research. Both models introduce advanced visual, spatial, and agentic capabilities while maintaining previous-generation pricing."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "Anthropic released updated high-end and midsized models, Claude Opus 5.6 and Claude Sonnet 5.6. Opus 5.6 scored 57.6% on the FrontierCode 2.0 benchmark, outperforming competing models from OpenAI and Google. A new safeguard restricts external research on pretraining large language models, sparking developer criticism. Pricing remains unchanged from the previous generation, starting at $2 and $4 per million input tokens."
+    },
+    {
+      "heading": "What happened",
+      "text": "Artificial intelligence model developer Anthropic PBC has officially launched Claude Opus 5.6 and Claude Sonnet 5.6, which are updated versions of its high-end and midsized large language models. According to the company, the general release of Opus 5.6 was delayed until its safety safeguards could be strengthened. The model launch arrives alongside a contentious new block on external pretraining research that has drawn significant criticism from developers and researchers since it was announced."
+    },
+    {
+      "heading": "Background and context",
+      "text": "Anthropic is positioning the new models specifically for coding, analysis, and design tasks. Opus 5.6 incorporates a number of safety measures, including meeting the CB-2 threshold in Anthropic’s Responsible Scaling Policy without safeguards, which relates to providing scarce expertise toward novel chemical or biological weapons. Users are notified when biology-related requests are redirected to older models, and a new classifier handles specific research domains such as cryptography, number theory, complexity theory, and quantum algorithms. The most controversial policy accompanying Opus 5.6 is a separate classifier designed to block research on pretraining large language models. This restriction routes work concerning pretraining data, tokenizers, architectures, optimizers, and scaling to Opus 5.5. Anthropic estimates this classifier will impact fewer than 0.1% of sessions, while fine-tuning and traditional machine learning research are intended to remain unaffected."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "Anthropic PBC developed and released the models, with co-founder Sam McCandlish announcing the pretraining block. The decision drew sharp public criticism from technology figures, including Hugging Face Inc. Chief Executive Clément Delangue, who replied to McCandlish on X to call the move a dangerous decision that concentrates power in fewer hands. Other developers and researchers have similarly criticized the block as anticompetitive, pointing out that Anthropic's internal researchers are not bound by the same restrictions."
+    },
+    {
+      "heading": "Claude Opus 5.6 Capabilities",
+      "text": "Opus 5.6 brings major enhancements over the previous Opus 5.5 model, including improved vision and spatial awareness, stronger front-end web development capabilities, and more accurate interpretation of dense charts and documents. Although it is not trained specifically as an image or video model, it can generate both by writing code."
+    },
+    {
+      "heading": "Claude Sonnet 5.6 Improvements",
+      "text": "Sonnet 5.6 has been designated as the default model for users on Claude’s free plan. Anthropic describes this updated midsized model as more dependable for high-volume work, showing marked improvements on programming benchmarks compared to its predecessor."
+    },
+    {
+      "heading": "Claude 3D Builds and Duet Integration",
+      "text": "Both new models support Claude 3D Builds, a novel artifact type enabling users to design 3D models that can be refined and exported for manufacturing or 3D printing. Additionally, the models are rolling out within Claude Duet, the proactive AI agent that Anthropic recently transitioned out of its research preview phase."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "On the FrontierCode 2.0 coding benchmark, Opus 5.6 achieved a score of 57.6%. This placed it ahead of competing models, including OpenAI Group PBC’s GPT-6.3 Astra at 44.1% and Google LLC’s Gemini 4 Neon at 46.2%. Furthermore, Opus 5.6 attained a score of 73% on the Terminal-Bench 4.1 agentic coding test, surpassing GPT-6.3 Astra's score of 67.3%. Anthropic notes that at high effort, Opus 5.6 matches Astra’s best performance on the Artificial Analysis Intelligence Index while operating at approximately one-third of the cost. For the midsized tier, Sonnet 5.5 previously achieved 15% on FrontierCode 2.0 at medium effort, whereas the new Sonnet 5.6 model reached 47% on the same evaluation."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "According to DEEKOYA AI's view of the released material, the primary benefit of the new generation lies in significantly enhanced coding proficiency, advanced spatial reasoning, and lower operational costs for high-effort tasks compared to certain market alternatives. However, limitations include strict safety classifications and the newly imposed pretraining research block, which critics argue creates barriers for external researchers while centralizing advanced AI development capabilities. Figures as reported by SiliconANGLE AI. Chart: DEEKOYA AI."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The release underscores the ongoing tension between AI safety protocols and open research access within the global technology sector. While Anthropic defends its pretraining block as a necessary safeguard, the industry backlash highlights growing concerns over gatekeeping and the centralization of foundational AI capabilities among a small group of labs."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "From DEEKOYA AI's perspective, Anthropic's aggressive benchmarking performance against offerings from OpenAI and Google illustrates the intense competitive pressure in the high-end LLM market. At the same time, the controversy surrounding safety guardrails that restrict external pretraining research could influence how regulatory policies and industry standards evolve regarding access to model architectures and training data."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "As observed by DEEKOYA AI, developers, enterprises, and research organizations in India utilizing global cloud platforms can access Claude Opus 5.6 and Sonnet 5.6 through Amazon Web Services, Google Cloud, and Microsoft Foundry, as well as via the Claude platform and official apps. Indian engineering teams leveraging these models can benefit from enhanced coding accuracy and 3D design generation, though they must navigate the operational boundaries enforced by Anthropic's new safety classifiers."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Anthropic has not disclosed further updates regarding its classification policies, though the company noted it has chosen to delay its own next major pretraining run by at least six weeks in response to fairness arguments regarding its research restrictions. Pricing remains set at $4 per million input tokens and $20 per million output tokens for Opus 5.6, and $2 and $10 for Sonnet 5.6, with a faster mode for Opus 5.6 available on Google Cloud at double standard rates."
+    },
+    {
+      "heading": "What models did Anthropic release?",
+      "text": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, which are updated high-end and midsized large language models."
+    },
+    {
+      "heading": "How much do the new models cost?",
+      "text": "Pricing is unchanged from the previous generation: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens."
+    },
+    {
+      "heading": "What is the controversy surrounding Opus 5.6?",
+      "text": "Opus 5.6 introduces a separate classifier designed to block research on pretraining large language models, drawing backlash from external developers and researchers who criticize the move as anticompetitive."
+    },
+    {
+      "heading": "Where can users access Claude Opus 5.6 and Sonnet 5.6?",
+      "text": "The models are available on the Claude Platform, through Amazon Web Services Inc., Google Cloud, and Microsoft Foundry, and inside Claude apps on all paid plans."
+    },
+    {
+      "heading": "Sources",
+      "text": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block — SiliconANGLE AI (22 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What models did Anthropic release?",
+      "a": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, which are updated high-end and midsized large language models."
+    },
+    {
+      "q": "How much do the new models cost?",
+      "a": "Pricing is unchanged from the previous generation: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens."
+    },
+    {
+      "q": "What is the controversy surrounding Opus 5.6?",
+      "a": "Opus 5.6 introduces a separate classifier designed to block research on pretraining large language models, drawing backlash from external developers and researchers who criticize the move as anticompetitive."
+    },
+    {
+      "q": "Where can users access Claude Opus 5.6 and Sonnet 5.6?",
+      "a": "The models are available on the Claude Platform, through Amazon Web Services Inc., Google Cloud, and Microsoft Foundry, and inside Claude apps on all paid plans."
+    }
+  ],
+  "sources": [
+    "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+  ],
+  "text": "Quick answer: Anthropic PBC has released Claude Opus 5.6 and Claude Sonnet 5.6, updated high-end and midsized large language models tailored for coding, analysis, and design. The release arrives amid intense backlash from developers over a controversial new safeguard blocking external pretraining research. Both models introduce advanced visual, spatial, and agentic capabilities while maintaining previous-generation pricing.\nKey takeaways: Anthropic released updated high-end and midsized models, Claude Opus 5.6 and Claude Sonnet 5.6. Opus 5.6 scored 57.6% on the FrontierCode 2.0 benchmark, outperforming competing models from OpenAI and Google. A new safeguard restricts external research on pretraining large language models, sparking developer criticism. Pricing remains unchanged from the previous generation, starting at $2 and $4 per million input tokens.\nWhat happened: Artificial intelligence model developer Anthropic PBC has officially launched Claude Opus 5.6 and Claude Sonnet 5.6, which are updated versions of its high-end and midsized large language models. According to the company, the general release of Opus 5.6 was delayed until its safety safeguards could be strengthened. The model launch arrives alongside a contentious new block on external pretraining research that has drawn significant criticism from developers and researchers since it was announced.\nBackground and context: Anthropic is positioning the new models specifically for coding, analysis, and design tasks. Opus 5.6 incorporates a number of safety measures, including meeting the CB-2 threshold in Anthropic’s Responsible Scaling Policy without safeguards, which relates to providing scarce expertise toward novel chemical or biological weapons. Users are notified when biology-related requests are redirected to older models, and a new classifier handles specific research domains such as cryptography, number theory, complexity theory, and quantum algorithms. The most controversial policy accompanying Opus 5.6 is a separate classifier designed to block research on pretraining large language models. This restriction routes work concerning pretraining data, tokenizers, architectures, optimizers, and scaling to Opus 5.5. Anthropic estimates this classifier will impact fewer than 0.1% of sessions, while fine-tuning and traditional machine learning research are intended to remain unaffected.\nWho is involved: Anthropic PBC developed and released the models, with co-founder Sam McCandlish announcing the pretraining block. The decision drew sharp public criticism from technology figures, including Hugging Face Inc. Chief Executive Clément Delangue, who replied to McCandlish on X to call the move a dangerous decision that concentrates power in fewer hands. Other developers and researchers have similarly criticized the block as anticompetitive, pointing out that Anthropic's internal researchers are not bound by the same restrictions.\nClaude Opus 5.6 Capabilities: Opus 5.6 brings major enhancements over the previous Opus 5.5 model, including improved vision and spatial awareness, stronger front-end web development capabilities, and more accurate interpretation of dense charts and documents. Although it is not trained specifically as an image or video model, it can generate both by writing code.\nClaude Sonnet 5.6 Improvements: Sonnet 5.6 has been designated as the default model for users on Claude’s free plan. Anthropic describes this updated midsized model as more dependable for high-volume work, showing marked improvements on programming benchmarks compared to its predecessor.\nClaude 3D Builds and Duet Integration: Both new models support Claude 3D Builds, a novel artifact type enabling users to design 3D models that can be refined and exported for manufacturing or 3D printing. Additionally, the models are rolling out within Claude Duet, the proactive AI agent that Anthropic recently transitioned out of its research preview phase.\nTechnical breakdown: On the FrontierCode 2.0 coding benchmark, Opus 5.6 achieved a score of 57.6%. This placed it ahead of competing models, including OpenAI Group PBC’s GPT-6.3 Astra at 44.1% and Google LLC’s Gemini 4 Neon at 46.2%. Furthermore, Opus 5.6 attained a score of 73% on the Terminal-Bench 4.1 agentic coding test, surpassing GPT-6.3 Astra's score of 67.3%. Anthropic notes that at high effort, Opus 5.6 matches Astra’s best performance on the Artificial Analysis Intelligence Index while operating at approximately one-third of the cost. For the midsized tier, Sonnet 5.5 previously achieved 15% on FrontierCode 2.0 at medium effort, whereas the new Sonnet 5.6 model reached 47% on the same evaluation.\nBenefits and limitations: According to DEEKOYA AI's view of the released material, the primary benefit of the new generation lies in significantly enhanced coding proficiency, advanced spatial reasoning, and lower operational costs for high-effort tasks compared to certain market alternatives. However, limitations include strict safety classifications and the newly imposed pretraining research block, which critics argue creates barriers for external researchers while centralizing advanced AI development capabilities. Figures as reported by SiliconANGLE AI. Chart: DEEKOYA AI.\nWhy it matters: The release underscores the ongoing tension between AI safety protocols and open research access within the global technology sector. While Anthropic defends its pretraining block as a necessary safeguard, the industry backlash highlights growing concerns over gatekeeping and the centralization of foundational AI capabilities among a small group of labs.\nImpact on the global AI industry: From DEEKOYA AI's perspective, Anthropic's aggressive benchmarking performance against offerings from OpenAI and Google illustrates the intense competitive pressure in the high-end LLM market. At the same time, the controversy surrounding safety guardrails that restrict external pretraining research could influence how regulatory policies and industry standards evolve regarding access to model architectures and training data.\nWhat it means for users and businesses in India: As observed by DEEKOYA AI, developers, enterprises, and research organizations in India utilizing global cloud platforms can access Claude Opus 5.6 and Sonnet 5.6 through Amazon Web Services, Google Cloud, and Microsoft Foundry, as well as via the Claude platform and official apps. Indian engineering teams leveraging these models can benefit from enhanced coding accuracy and 3D design generation, though they must navigate the operational boundaries enforced by Anthropic's new safety classifiers.\nWhat happens next: Anthropic has not disclosed further updates regarding its classification policies, though the company noted it has chosen to delay its own next major pretraining run by at least six weeks in response to fairness arguments regarding its research restrictions. Pricing remains set at $4 per million input tokens and $20 per million output tokens for Opus 5.6, and $2 and $10 for Sonnet 5.6, with a faster mode for Opus 5.6 available on Google Cloud at double standard rates.\nWhat models did Anthropic release?: Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, which are updated high-end and midsized large language models.\nHow much do the new models cost?: Pricing is unchanged from the previous generation: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens.\nWhat is the controversy surrounding Opus 5.6?: Opus 5.6 introduces a separate classifier designed to block research on pretraining large language models, drawing backlash from external developers and researchers who criticize the move as anticompetitive.\nWhere can users access Claude Opus 5.6 and Sonnet 5.6?: The models are available on the Claude Platform, through Amazon Web Services Inc., Google Cloud, and Microsoft Foundry, and inside Claude apps on all paid plans.\nSources: Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block — SiliconANGLE AI (22 Dec 2026)\nSOURCE (siliconangle.com): Artificial intelligence model developer Anthropic PBC today released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its high-end and midsized large language models. Anthropic is pitching the new models at coding, analysis and design work. According to the company, the general release of Opus 5.6 was held back until its safeguards could be strengthened. Opus 5.6 also arrives with a block on pretraining research that has drawn a backlash since it was announced last week. Among the improvements Opus 5.6 brings over Opus 5.5 are better vision and spatial awareness, stronger front-end web development and more accurate reading of dense charts and documents. Although it was not trained as an image or video model, Opus 5.6 can create both by writing code. On FrontierCode 2.0, a coding benchmark, Opus 5.6 scored 57.6%, ahead of 44.1% for OpenAI Group PBC’s GPT-6.3 Astra and 46.2% for Google LLC’s Gemini 4 Neon. A score of 73% on the Terminal-Bench 4.1 agentic coding test also put it in front of GPT-6.3 Astra, which scored 67.3%. At high effort, according to Anthropic, Opus 5.6 matches Astra’s best result on the Artificial Analysis Intelligence Index for about a third of the cost. Sonnet 5.6, now the default model for users on Claude’s free plan, is described by Anthropic as more dependable on high-volume work. Sonnet 5.5 managed 15% on FrontierCode 2.0 at medium effort, where the new midsize model reached 47%. Both models support Claude 3D Builds, a new artifact type for designing 3D models that can be refined before being exported for building or 3D printing. The pair are also rolling out in Claude Duet, the proactive AI agent Anthropic took out of research preview this month. Without safeguards, Opus 5.6 meets the CB-2 threshold in Anthropic’s Responsible Scaling Policy, which covers providing scarce expertise toward a novel chemical or biological weapon. Users are notified when biology requests that trip the company’s classifiers are redirected to older models. A new classifier now handles most research in cryptography, number theory, complexity theory and quantum algorithms, passing those requests to Opus 5.5 or Sonnet 5.5. The most contentious of the new safeguards applies to Opus 5.6 alone. Designed to block research on pretraining large language models, a separate classifier routes work on pretraining data, tokenizers, architectures, optimizers and scaling to Opus 5.5. Anthropic expects the classifier to affect fewer than 0.1% of sessions. Fine-tuning and traditional machine learning research are not meant to be caught by it. Developers and researchers have led the criticism since Anthropic co-founder Sam McCandlish announced the block on Friday. Many have called it anticompetitive. Some have also pointed out that Anthropic’s own researchers are not subject to it. Replying to McCandlish on X, Hugging Face Inc. Chief Executive Clément Delangue called the move “a very bad decision that makes the world much more unsafe,” arguing that it speeds up the concentration of extreme power and capabilities in fewer hands. Anthropic acknowledged the criticism in today’s announcement but said it continues to believe that blocking external pretraining research is the right call. In response to arguments that its own research should face limits as well, the company pointed to its decision to delay its own next major pretraining run by at least six weeks. Pricing is unchanged from the previous generation, at $4 per million input tokens and $20 per million output tokens for Opus 5.6 and $2 and $10 for Sonnet 5.6. Both models are available on the Claude Platform and through Amazon Web Services Inc., Google Cloud and Microsoft Foundry, as well as in the Claude apps on all paid plans. A faster mode for Opus 5.6 is offered on Google Cloud at double the standard rates. Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities. 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations. The geography of risk: How geospatial intelligence informs AI infrastructure investment The geography of risk: How geospatial intelligence informs AI infrastructure investment OpenAI makes safety cases mandatory for all frontier AI research projects OpenAI makes safety cases mandatory for all frontier AI research projects Google reportedly testing new advertising features in AI search results Google reportedly testing new advertising features in AI search results The Browser Company kills off Arc, despite attracting a cult following The Browser Company kills off Arc, despite attracting a cult following AI inference meets infrastructure reality as SambaNova puts existing data centers to work AI inference meets infrastructure reality as SambaNova puts existing data centers to work Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week The geography of risk: How geospatial intelligence informs AI infrastructure investment INFRA - BY VICTORIA GAYTON. 4 HOURS AGO The geography of risk: How geospatial intelligence informs AI infrastructure investment OpenAI makes safety cases mandatory for all frontier AI research projects AI - BY MIKE WHEATLEY. 5 HOURS AGO OpenAI makes safety cases mandatory for all frontier AI research projects Google reportedly testing new advertising features in AI search results AI - BY MARIA DEUTSCHER. 6 HOURS AGO Google reportedly testing new advertising features in AI search results The Browser Company kills off Arc, despite attracting a cult following APPS - BY MIKE WHEATLEY. 6 HOURS AGO The Browser Company kills off Arc, despite attracting a cult following AI inference meets infrastructure reality as SambaNova puts existing data centers to work AI - BY DEVONY HOF. 7 HOURS AGO AI inference meets infrastructure reality as SambaNova puts existing data centers to work Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week AI - BY MARK ALBERTSON. 7 HOURS AGO Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "siliconangle.com",
+      "kind": "photo",
+      "source": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/cluadeopussommet56-800x420.png"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-amid-safeguards-backlash/opengraph-image"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "siliconangle.com",
+      "kind": "screenshot",
+      "source": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+    }
+  ]
+}

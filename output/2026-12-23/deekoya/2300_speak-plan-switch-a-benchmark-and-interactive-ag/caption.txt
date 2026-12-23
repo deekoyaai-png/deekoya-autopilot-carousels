@@ -1,0 +1,11 @@
+🤖 Big breakthrough in robotic AI manipulation! Researchers introduced Talk2Switch and SHINE.
+
+✅ Talk2Switch benchmark includes LIBERO-Goal-Switch and Audio-Switch for spoken interaction.
+✅ SHINE harness uses role-specific prompts and time-indexed scene memory to guide VLA executors.
+✅ Achieves a 63.83% absolute Instr. SR boost on LIBERO-Goal-Switch over original pi0.5.
+✅ Improves Inter. SR by 41.19% absolute on Audio-Switch over baseline systems.
+
+Save & share this post to stay updated with cutting-edge AI research! Follow @deekoya_ai for more updates.
+
+Visit https://deekoyaai.in and https://shop.deekoyaai.in
+Source: https://deekoyaai.in/research/cmxzp3dm3000o3q45n1urkbqj

@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Why teach Java in the AI era?",
+      "subtitle": "Ex-Infosys CEO Vishal Sikka questions university courses at IIT Delhi.",
+      "stats": [
+        {
+          "value": "IIT Delhi",
+          "label": "Special address location"
+        },
+        {
+          "value": "Vianai",
+          "label": "Founder company"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Vishal Sikka questions old tech courses",
+      "lead": "Former Infosys CEO and founder of Vianai Systems raised serious concerns over universities relying on conventional programming.",
+      "points": [
+        {
+          "title": "Outdated curriculum",
+          "desc": "Universities are still preparing students for a technology landscape that is fast becoming outdated."
+        },
+        {
+          "title": "IndiaAI Mission event",
+          "desc": "The remarks were made during a special address organised by the IndiaAI Mission at IIT Delhi."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Traditional skills questioned",
+      "lead": "",
+      "points": [
+        {
+          "title": "Java & Cisco courses",
+          "desc": "Sikka questioned degrees focused on Java programming, Cisco router administration and Power BI dashboards."
+        },
+        {
+          "title": "Claude vs Power BI",
+          "desc": "He asked why universities teach Power BI when Claude can build a 1,000 times better dashboard at zero cost."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "CLASSROOM VS REALITY",
+      "title": "Growing disconnect in education",
+      "stats": [
+        {
+          "value": "Top",
+          "label": "IIT status in ecosystem"
+        },
+        {
+          "value": "Majority",
+          "label": "Other universities questioned"
+        }
+      ],
+      "points": [
+        {
+          "title": "Keeps me awake at night",
+          "desc": "Sikka called this disconnect a serious concern that troubles him deeply."
+        },
+        {
+          "title": "Classroom vs industry",
+          "desc": "A vast majority of universities follow curricula that do not match the demands of tech companies."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SKILL PYRAMID",
+      "title": "New learning framework for AI era",
+      "lead": "",
+      "points": [
+        {
+          "title": "Foundation level",
+          "desc": "Basic AI usage sits at the very foundation of the new skill pyramid."
+        },
+        {
+          "title": "Building applications",
+          "desc": "The next levels involve using AI to build apps, develop AI agents, and identify limitations."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ADVANCED SKILLS",
+      "title": "Building advanced AI models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Deep technical levels",
+          "desc": "Specialised capabilities should be developed by those seeking to work at deeper technical levels."
+        },
+        {
+          "title": "Widespread AI literacy",
+          "desc": "The core idea is to make AI literacy widespread across all technical graduates."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT FOR INDIA",
+      "title": "Opportunities for tech workforce",
+      "lead": "",
+      "points": [
+        {
+          "title": "Renewing systems",
+          "desc": "Sikka believes AI will not eliminate jobs but create substantial work to renew existing tech systems."
+        },
+        {
+          "title": "Transforming business",
+          "desc": "There is enough work to transform how businesses operate for those willing to upgrade skills."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "What universities must do next",
+      "lead": "",
+      "points": [
+        {
+          "title": "Integrate AI fully",
+          "desc": "Make AI an integral part of teaching rather than treating it as an optional extra subject."
+        },
+        {
+          "title": "Focus on problem solving",
+          "desc": "Equip students to build, question, and work alongside AI systems shaping tomorrow's workplace."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Highlights urgent need for modern AI curriculums in Indian universities",
+        "Creates massive opportunities to renew legacy tech systems using AI"
+      ],
+      "limits": [
+        "Traditional degree programs risk producing graduates with obsolete skills",
+        "Fast-moving AI landscape requires continuous skill upgrades"
+      ],
+      "verdict": "Universities must move beyond teaching individual programming languages and embrace AI literacy to prepare students for the modern tech workplace."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Why teach Java in AI era? Ex-Infosys CEO Vishal Sikka questions university courses",
+  "description": "Ex-Infosys CEO Vishal Sikka questioned traditional university courses like Java and Power BI at IIT Delhi, urging institutions to integrate AI into their curriculums.",
+  "caption": "Ex-Infosys CEO Vishal Sikka recently questioned why universities continue teaching conventional programming like Java and Power BI in the age of AI. Speaking at IIT Delhi, he emphasized that AI literacy must become core to education.\n\n✅ Vishal Sikka questions relevance of Java and Power BI courses\n✅ Says Claude can build superior dashboards at zero cost\n✅ Outlines a new skill pyramid starting with basic AI usage\n✅ Urges Indian universities to integrate AI into curriculums\n\nSave this post and share with engineering students!\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmxzp360z00093qoqw9i3po87",
+  "hashtags": [
+    "#AI",
+    "#VishalSikka",
+    "#Infosys",
+    "#Java",
+    "#IITDelhi",
+    "#IndiaAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#Coding",
+    "#FutureOfWork",
+    "#Education"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

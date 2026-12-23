@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+logs/
+*.log
+# secrets / tokens / cookies must never be committed
+*secret*
+*token*.json
+*cookies*.json
+cookies.txt
+credentials*.json
+*.pem
+*.key
+
+# Source media downloaded per carousel (slides are rendered PNGs; not needed for publishing)
+output/*/*/*/media/
+
+# Manual-upload copies (duplicates of the rendered slides)
+output/ready_to_upload/

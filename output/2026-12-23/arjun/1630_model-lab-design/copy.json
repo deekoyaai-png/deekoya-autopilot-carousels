@@ -1,0 +1,168 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Model Lab se language models banao",
+      "opo": "",
+      "subtitle": "Build aur study karo language models ko seedhe YAML se.",
+      "stats": [
+        {
+          "value": "Free",
+          "label": "Open source tool"
+        },
+        {
+          "value": "76",
+          "label": "GitHub stars"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Model Lab kya hai?",
+      "lead": "Model Lab ek open-source AI tool hai jo Design category me aata hai. Iski madad se aap YAML files ke zariye language models build aur study kar sakte hain.",
+      "points": [
+        {
+          "title": "YAML se training",
+          "desc": "Build aur study language models directly from YAML."
+        },
+        {
+          "title": "Probes ke sath compare",
+          "desc": "Baseline ke against changes ko probes ke sath compare karo."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Har run ka verifiable record",
+      "lead": "",
+      "points": [
+        {
+          "title": "Verifiable records",
+          "desc": "Keep a verifiable record of every single run."
+        },
+        {
+          "title": "GitHub repository",
+          "desc": "Code GitHub par supernovae/model-lab par available hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "STATS AUR METRICS",
+      "title": "GitHub aur popularity stats",
+      "stats": [
+        {
+          "value": "76",
+          "label": "Stars on GitHub"
+        },
+        {
+          "value": "Free",
+          "label": "Tool pricing"
+        }
+      ],
+      "points": [
+        {
+          "title": "Repository topics",
+          "desc": "Topics me apple-silicon, cuda, deep-learning aur evaluat shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HARDWARE SUPPORT",
+      "title": "Multiple hardware platforms",
+      "lead": "Model Lab kaafi saare hardware options ko support karta hai taaki aap apni requirement ke hisaab se train kar sakein.",
+      "points": [
+        {
+          "title": "CPU aur CUDA",
+          "desc": "CPU aur CUDA support available hai training ke liye."
+        },
+        {
+          "title": "ROCm aur Intel XPU",
+          "desc": "ROCm aur Intel XPU hardware bhi supported hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "APPLE SUPPORT",
+      "title": "Apple MLX support",
+      "lead": "Apple users ke liye bhi Model Lab me specific hardware support diya gaya hai.",
+      "points": [
+        {
+          "title": "Apple MLX",
+          "desc": "Apple MLX aur apple-silicon topics supported hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "KEY FEATURES",
+      "title": "Train, compare aur track karo",
+      "lead": "",
+      "points": [
+        {
+          "title": "Train models",
+          "desc": "Train language models easily using YAML configurations."
+        },
+        {
+          "title": "Baseline comparison",
+          "desc": "Compare changes against a baseline using probes."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur pricing ki jankari",
+      "lead": "",
+      "points": [
+        {
+          "title": "Listed as free",
+          "desc": "Model Lab ko free list kiya gaya hai."
+        },
+        {
+          "title": "Official site pricing",
+          "desc": "Detailed prices haven't been checked from the official site yet."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source aur free to use hai",
+        "Multi-hardware support (CPU, CUDA, ROCm, Intel XPU, Apple MLX)",
+        "YAML-based language model building aur tracking"
+      ],
+      "limits": [
+        "Detailed official pricing check nahi ki gayi hai abhi tak"
+      ],
+      "verdict": "Model Lab ek behtareen open-source tool hai developers ke liye jo YAML se language models train aur study karna chahte hain multiple hardware par."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Model Lab: Open-Source AI Tool to Build Language Models from YAML",
+  "description": "Model Lab ke baare me jaanein jo ek free open-source AI tool hai language models YAML se build aur study karne ke liye. CPU, CUDA, Apple MLX support.",
+  "caption": "Model Lab ek naya open-source AI tool hai jisse aap YAML ke zariye language models build aur study kar sakte hain!\n\n✅ Build and study language models from YAML\n✅ Keep verifiable record of every run\n✅ Support for CPU, CUDA, ROCm, Intel XPU and Apple MLX\n✅ Listed as free with 76 GitHub stars\n\nSave karo is post ko aur share karo AI developers ke sath!\nFollow @ai_by_arjun_dayaveer for more.\n\nVisit https://deekoyaai.in/tools/model-lab and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/model-lab",
+  "hashtags": [
+    "#ModelLab",
+    "#AITools",
+    "#MachineLearning",
+    "#OpenSourceAI",
+    "#LanguageModels",
+    "#DeepLearning",
+    "#AppleMLX",
+    "#CUDA",
+    "#AIbyArjunDayaveer",
+    "#TechNewsIndia"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

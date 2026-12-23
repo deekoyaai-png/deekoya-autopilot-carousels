@@ -1,0 +1,14 @@
+Anthropic has launched Resumable Messages beta for the Claude API, letting developers continue interrupted responses without restarting generation turns! 🚀
+
+✅ Feature launched on December 22, 2026, for Claude API
+✅ Supported on Claude Opus 4.8, Claude 5, AWS, GCP, and Microsoft Foundry
+✅ Generates opaque resumption tokens upon token limits, timeouts, or tool pauses
+✅ Requires manual JSON parsing as official SDKs currently lack typed field support
+
+Save and share this post with your dev friends! Follow @deekoya_ai for daily AI updates.
+
+Read more: https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api
+Check out our shop: https://shop.deekoyaai.in
+Source: https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api
+
+#Anthropic #ClaudeAI #AIAPI #DeekoyaAI #AIBeta #MachineLearning #TechNews #AIDevelopers #CloudComputing #ArtificialIntelligence #IndiaAI

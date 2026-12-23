@@ -1,0 +1,33 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "PRATHAM: Indian Army Unveils Homegrown 10-Billion-Parameter LLM",
+  "source_url": "https://deekoyaai.in/posts/pratham-indian-army-unveils-homegrown-10-billion-parameter-llm",
+  "official_sources": [
+    "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "PRATHAM: Indian Army Unveils Homegrown 10B Parameter LLM",
+  "description": "Indian Army ne 10-billion parameter homegrown LLM PRATHAM launch kiya hai. Neuralix AI dwara built yeh model 2 trillion tokens par train hua hai.",
+  "caption": "President Droupadi Murmu ne Indian Army ke liye homegrown AI model PRATHAM launch kiya! 🇮🇳🤖\n\n✅ 10-Billion parameter domain-specific LLM trained from scratch.\n✅ 2 Trillion tokens internal military data par training hui.\n✅ 40 NVIDIA H200 GPUs aur 5 DGX nodes in air-gapped network.\n✅ Integrated in EKAM AI platform with 3,000+ active users.\n✅ ₹50 Crore project under iDEX ADITI 2.0 initiative.\n\nDefense technology aur Indian AI updates ke liye post save & share karein!\nFollow @deekoya_ai for more AI updates.\n\nRead full article: https://deekoyaai.in/posts/pratham-indian-army-unveils-homegrown-10-billion-parameter-llm\nExplore tech store: https://shop.deekoyaai.in",
+  "hashtags": [
+    "#IndiaAI",
+    "#IndianArmy",
+    "#PRATHAM",
+    "#NeuralixAI",
+    "#DefenseTech",
+    "#SovereignAI",
+    "#DeekoyaAI",
+    "#TechNewsIndia",
+    "#ArtificialIntelligence",
+    "#MilitaryAI",
+    "#NVIDIAH200",
+    "#iDEX"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1797910749582-nbofi.jpg&v=2",
+    "https://deekoyaai.in/posts/pratham-indian-army-unveils-homegrown-10-billion-parameter-llm/opengraph-image",
+    "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm"
+  ],
+  "qa_issues": {}
+}

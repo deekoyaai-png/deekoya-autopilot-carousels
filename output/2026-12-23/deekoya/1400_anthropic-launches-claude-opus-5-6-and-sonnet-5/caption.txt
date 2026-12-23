@@ -1,0 +1,10 @@
+✅ Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with massive coding and spatial upgrades.
+✅ Opus 5.6 scores 57.6% on FrontierCode 2.0, beating rival models at a fraction of the cost.
+✅ New safety classifiers block external pretraining research, sparking developer backlash.
+✅ Available now on AWS, Google Cloud, Microsoft Foundry, and Claude platforms.
+
+Save this post and share with your tech circle! Follow @deekoya_ai for daily AI updates.
+
+🔗 Read full story: https://deekoyaai.in/posts/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-amid-safeguards-backlash
+🌐 Visit: https://deekoyaai.in | 🛍️ Shop: https://shop.deekoyaai.in
+Source: SiliconANGLE AI

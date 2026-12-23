@@ -1,0 +1,41 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Anthropic Launches Resumable Messages Beta for Claude API",
+  "source_url": "https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api",
+  "official_sources": [
+    "https://www.unite.ai/anthropic-launches-resumable-messages-beta-for-long-api-responses/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Anthropic Launches Resumable Messages Beta for Claude API | Deekoya AI",
+  "description": "Anthropic introduced Resumable Messages beta for Claude API on December 22, 2026. Learn how it lets developers resume interrupted responses.",
+  "caption": "Anthropic has launched Resumable Messages beta for the Claude API, letting developers continue interrupted responses without restarting generation turns! 🚀\n\n✅ Feature launched on December 22, 2026, for Claude API\n✅ Supported on Claude Opus 4.8, Claude 5, AWS, GCP, and Microsoft Foundry\n✅ Generates opaque resumption tokens upon token limits, timeouts, or tool pauses\n✅ Requires manual JSON parsing as official SDKs currently lack typed field support\n\nSave and share this post with your dev friends! Follow @deekoya_ai for daily AI updates.\n\nRead more: https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api\nCheck out our shop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api",
+  "hashtags": [
+    "#Anthropic",
+    "#ClaudeAI",
+    "#AIAPI",
+    "#DeekoyaAI",
+    "#AIBeta",
+    "#MachineLearning",
+    "#TechNews",
+    "#AIDevelopers",
+    "#CloudComputing",
+    "#ArtificialIntelligence",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-resumable-messages-beta-for-long-api-responses.webp",
+    "https://deekoyaai.in/posts/anthropic-launches-resumable-messages-beta-for-claude-api/opengraph-image",
+    "https://www.unite.ai/anthropic-launches-resumable-messages-beta-for-long-api-responses/"
+  ],
+  "qa_issues": {
+    "s1": [
+      "content still overflows footer",
+      "hits footer: DIV.chips",
+      "hits footer: DIV.chip",
+      "hits footer: SPAN.",
+      "hits footer: DIV.chip",
+      "hits footer: SPAN."
+    ]
+  }
+}

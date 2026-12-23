@@ -1,0 +1,176 @@
+{
+  "category": "INDIA AI",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Can India win the global AI race?",
+      "subtitle": "Peak XV Partners ke Rajan Anandan ne breakdown kiya India ka AI future!",
+      "stats": [
+        {
+          "value": "100K",
+          "label": "Current GPU capacity"
+        },
+        {
+          "value": "1M",
+          "label": "Target GPU capacity"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "India ne miss nahi ki AI wave",
+      "lead": "Peak XV Partners ke Rajan Anandan ke mutabiq, India ka startup aur AI boom abhi early stages mein hai aur opportunities bahut hain.",
+      "points": [
+        {
+          "title": "Early Stage Boom",
+          "desc": "Entrepreneurs ke liye computing infrastructure aur indigenous models banane ke huge mauke hain."
+        },
+        {
+          "title": "Wave Miss Nahi Hui",
+          "desc": "Anandan ne un sabhi views ko reject kiya jo kehte hain ki India ne global AI opportunity miss kar di hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "India ka AI market kyun hai buzz mein?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Fast Catch Up",
+          "desc": "India ne race late shuru ki, par baaki cheezon ki tarah country bahut tezi se catch up kar rahi hai."
+        },
+        {
+          "title": "Consumer AI Startups",
+          "desc": "India mein US se bhi zyada consumer AI startups hain, jo large domestic user base ke liye apps bana rahe hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "COMPUTING POWER",
+      "title": "GPU capacity mein massive growth",
+      "stats": [
+        {
+          "value": "10,000 se kam",
+          "label": "End of 2025 mein GPUs"
+        },
+        {
+          "value": "100,000",
+          "label": "Active GPUs abhi"
+        },
+        {
+          "value": "1 Million",
+          "label": "2 saal mein target"
+        }
+      ],
+      "points": [
+        {
+          "title": "Major Investments",
+          "desc": "Reliance, Tata, Adani, AWS, Google Cloud aur domestic neocloud companies se multi-year investments aa rahe hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DATA CENTRE CAPITAL",
+      "title": "Kyun ban sakta hai India data centre hub?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Low-Cost Energy",
+          "desc": "India ke paas bahut low-cost energy available hai jo data centres ke liye ideal hai."
+        },
+        {
+          "title": "Welcoming States",
+          "desc": "Indian states data centres ko le kar concerned hone ke bajaye unhe welcome kar rahe hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FOUNDATIONAL MODELS",
+      "title": "India ke apne AI models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sarvam & Others",
+          "desc": "End of 2025 ke baad se 6 ya 7 Indian companies ne foundational models launch kiye hain jisme Sarvam early entrant hai."
+        },
+        {
+          "title": "30B to 100B Parameters",
+          "desc": "Ye models 90-95% enterprise requirements ko easily address kar sakte hain aur low cost par ban rahe hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA STRATEGY",
+      "title": "Domestic needs par focus",
+      "lead": "",
+      "points": [
+        {
+          "title": "Affordable & Fast",
+          "desc": "India ko aise models chahiye jo work karein, extremely affordable hon, aur super-fast hon."
+        },
+        {
+          "title": "Not Just Scale",
+          "desc": "US firms ki tarah 15-20 trillion parameter AGI models banane ke bajaye India practical 100B models bana raha hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Market caps aur jobs ka future",
+      "lead": "",
+      "points": [
+        {
+          "title": "Billion Dollar Startups",
+          "desc": "40 se zyada venture-backed listed startups ki market cap $1 billion se zyada hai."
+        },
+        {
+          "title": "AI Fluent Coders",
+          "desc": "Jo coders AI tools use karna nahi jaante, Rajan Anandan ke mutabiq unhein job milne mein mushkil hogi."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "GPU capacity 100K tak pahunchi",
+        "Low-cost energy aur welcoming states",
+        "6-7 foundational models launched"
+      ],
+      "limits": [
+        "Late entry in the global AI race",
+        "Need for constant infrastructure scaling"
+      ],
+      "verdict": "India ka AI ecosystem early stage mein zaroor hai, par low-cost GPUs, strong enterprise focus aur massive data centre plans ke sath India global level par compete karne ke liye tayar ho raha hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Rajan Anandan on India AI Opportunity GPU Growth & Startups",
+  "description": "Peak XV Partners' Rajan Anandan breaks down India's AI opportunity, GPU growth from 10k to 100k, foundational models, and the future of Indian tech companies.",
+  "caption": "India's AI wave is moving faster than you think! 🚀 Peak XV Partners MD Rajan Anandan shares major insights on India's booming AI ecosystem.\n\n✅ Active GPU capacity grew from under 10k to nearly 100k!\n✅ 6 to 7 Indian foundational models launched since late 2025.\n✅ India building affordable 30B-100B parameter models for domestic needs.\n✅ AI-fluent developers will secure jobs extremely quickly.\n\nSave this post and share with your tech network! Follow @deekoya_ai for more AI updates.\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmxzpf82m00023qvqbgqvtfah",
+  "hashtags": [
+    "#IndiaAI",
+    "#RajanAnandan",
+    "#PeakXV",
+    "#ArtificialIntelligence",
+    "#AITrends",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#IndianStartups",
+    "#MachineLearning",
+    "#GPU"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

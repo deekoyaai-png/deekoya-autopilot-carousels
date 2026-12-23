@@ -1,0 +1,177 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude’s Quantum Cryptography Notes",
+      "subtitle": "Anthropic releases working cryptography notes on Bitcoin and Zcash post-quantum ledgers.",
+      "stats": [
+        {
+          "value": "17",
+          "label": "Chapters in Bitcoin analysis"
+        },
+        {
+          "value": "300+",
+          "label": "Block capacity with backups"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Claude's Cryptography Repository",
+      "lead": "Anthropic published a repository of working cryptography notes pairing Claude's review of a proposed Bitcoin output type with prototype experiments on post-quantum ledgers modeled on Zcash.",
+      "points": [
+        {
+          "title": "December 22, 2026 Release",
+          "desc": "The material was released as research rather than a deployable upgrade, examining proposed backups and component replacements."
+        },
+        {
+          "title": "Initial Commit by Claude",
+          "desc": "Anthropic presents the unpolished working ideas without warranty to advance cryptography discussion without accepting pull requests."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why This Crypto Research Matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Concrete Wallet Rules",
+          "desc": "The study supplies executable checks, prototype implementations, and formal statements of their security assumptions."
+        },
+        {
+          "title": "Post-Quantum Ledgers",
+          "desc": "Explores whether hash and lattice-based components can replace vulnerable elliptic-curve machinery."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS & BENCHMARKS",
+      "title": "Block Capacity & Signature Sizes",
+      "stats": [
+        {
+          "value": "4,700",
+          "label": "Normal Taproot payments"
+        },
+        {
+          "value": "300+",
+          "label": "Payments with backups"
+        }
+      ],
+      "points": [
+        {
+          "title": "Stateless SHRINCS Backups",
+          "desc": "Stateless SHRINCS signature offers 5,777 bytes, creating a substantial capacity cost for blocks."
+        },
+        {
+          "title": "Lattice Commitments",
+          "desc": "Prototype lattice commitment occupies 594 bytes and permits sums of seven terms."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BITCOIN ANALYSIS",
+      "title": "Reviewing Proposed Output Types",
+      "lead": "",
+      "points": [
+        {
+          "title": "17-Chapter Bitcoin Study",
+          "desc": "Claude reviews a design first posted on December 7, 2026, featuring everyday ECC leaves and SHRINCS permanent backups."
+        },
+        {
+          "title": "Shared Payment Channels Gap",
+          "desc": "Analysis identifies that if a backup signature covers just a disabled ECC leaf, either party can freeze the other's funds."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ZCASH EXPERIMENTS",
+      "title": "Exploring Post-Quantum Ledgers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Tachyon Setting",
+          "desc": "Uses Tachyon to build twelve experimental ledgers from hashes and lattices starting from an empty chain."
+        },
+        {
+          "title": "Curve Algebra Limits",
+          "desc": "Zcash's curve algebra cannot survive quantum attacks, requiring constrained replacements using lattices and hashes."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & DETAILS",
+      "title": "What Is Included in the Research",
+      "lead": "",
+      "points": [
+        {
+          "title": "Test Vectors & Proofs",
+          "desc": "Includes 156 SHRINCS verifier test vectors, executable checks, and selected machine-checked Lean proofs."
+        },
+        {
+          "title": "Migration Complexity",
+          "desc": "Shows that replacing signature algorithms is only one part of migration; privacy and proof size depend on design."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Accessing The Research Repository",
+      "lead": "",
+      "points": [
+        {
+          "title": "Published Repository",
+          "desc": "Available publicly as working cryptography notes and experimental ledger prototypes."
+        },
+        {
+          "title": "Actionable Test Bench",
+          "desc": "Provides developers with concrete wallet and channel rules and experimental ledger prototypes."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Supplies concrete wallet rules and executable checks",
+        "Includes 156 SHRINCS verifier test vectors and Lean proofs",
+        "Advances vital post-quantum cryptography discussion"
+      ],
+      "limits": [
+        "Supplied without warranty as unpolished working ideas",
+        "Stateless backups create a substantial block capacity cost",
+        "Signers are experimental and not constant-time"
+      ],
+      "verdict": "Anthropic's release featuring Claude's cryptography notes offers valuable research and prototypes for post-quantum Bitcoin and Zcash ledgers, serving as a test bench rather than a deployable upgrade."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Releases Claude Post-Quantum Notes on Bitcoin and Zcash",
+  "description": "Anthropic has published working cryptography notes featuring Claude's review of Bitcoin output types and post-quantum Zcash ledgers.",
+  "caption": "🤖 Anthropic has published a repository of working cryptography notes featuring Claude's review of Bitcoin and post-quantum Zcash ledgers!\n\n✅ Claude's 17-chapter Bitcoin analysis reviews proposed output types and backup schemes.\n✅ Stateless SHRINCS backups reduce block capacity from ~4,700 to just over 300 payments.\n✅ Zcash study explores twelve experimental ledgers using hashes and lattices.\n✅ Includes 156 SHRINCS verifier test vectors and executable checks.\n\nSave this post if you found it useful, share it with fellow developers, and follow @deekoya_ai for more AI updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmxzfpk0z00013qjfl30hcko8",
+  "hashtags": [
+    "#ClaudeAI",
+    "#Anthropic",
+    "#Bitcoin",
+    "#Zcash",
+    "#PostQuantum",
+    "#Cryptography",
+    "#AIResearch",
+    "#Blockchain",
+    "#DeekoyaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,31 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Meta Launches Muse Network to Coordinate Plans Between AI Agents",
+  "source_url": "https://deekoyaai.in/posts/meta-launches-muse-network-to-coordinate-plans-between-ai-agents",
+  "official_sources": [
+    "https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Meta Launches Muse Network for AI Agent Collaboration",
+  "description": "Meta announced Muse Network on Dec 21, 2026, allowing AI agents to coordinate plans securely using post-quantum encryption and virtual machine isolation.",
+  "caption": "Meta has launched Muse Network to coordinate plans between AI agents securely! 🚀\n\n✅ Agents can check calendars and coordinate shared projects across trusted contacts.\n✅ Uses ML-KEM-768 post-quantum encryption and dedicated virtual machine isolation.\n✅ Requires Facebook friendship or Instagram mutual follow to prevent impostors.\n✅ Coming to WhatsApp and the Muse app globally.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more: https://deekoyaai.in/posts/meta-launches-muse-network-to-coordinate-plans-between-ai-agents\nShop AI merch: https://shop.deekoyaai.in\n\nSource: Unite.AI",
+  "hashtags": [
+    "#MetaAI",
+    "#MuseNetwork",
+    "#AIAgents",
+    "#ArtificialIntelligence",
+    "#AIUpdate",
+    "#TechNews",
+    "#WhatsAppAI",
+    "#CyberSecurity",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://deekoyaai.in/posts/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/opengraph-image",
+    "https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/",
+    "https://deekoyaai.in/posts/meta-launches-muse-network-to-coordinate-plans-between-ai-agents"
+  ],
+  "qa_issues": {}
+}

@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Mistral AI Unveils Discovery Research Team",
+      "subtitle": "New 12-scientist group launched for open AI science and physical simulation.",
+      "stats": [
+        {
+          "value": "12",
+          "label": "Scientists in team"
+        },
+        {
+          "value": "$1",
+          "label": "Flash IMO cost"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Mistral Discovery Launched",
+      "lead": "Mistral AI announced Mistral Discovery on December 22, 2026, creating a dedicated 12-scientist research group for open scientific reasoning.",
+      "points": [
+        {
+          "title": "Domain Experts + AI",
+          "desc": "Pairs domain specialists with AI researchers to build open models for physical simulation, math, and scientific reasoning."
+        },
+        {
+          "title": "Academic Hardware",
+          "desc": "Designed to run affordably on standard academic computing setups and single laptops."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Open Science Breakthrough",
+      "lead": "",
+      "points": [
+        {
+          "title": "Beating Benchmarks",
+          "desc": "Mistral 5 Flash and Nano lead open-weight models on CritPt physics and RiemannBench, beating Claude Fable 5.1."
+        },
+        {
+          "title": "Low-Cost Execution",
+          "desc": "Achieved top math competition scores and solved complex problems for under $3 in compute costs."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "Top Scores in Math & Physics",
+      "stats": [
+        {
+          "value": "42/42",
+          "label": "Flash IMO score"
+        },
+        {
+          "value": "11/12",
+          "label": "Putnam solved"
+        }
+      ],
+      "points": [
+        {
+          "title": "IMO Gold Standard",
+          "desc": "Flash scored a perfect 42 out of 42 on 2026 IMO problems for under $1, while Nano exceeded the 29-point gold threshold."
+        },
+        {
+          "title": "Putnam Competition",
+          "desc": "Flash and Nano each correctly solved 11 out of 12 problems from the Putnam Competition held on December 5, 2026."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "RESEARCH & PREPRINTS",
+      "title": "Quantum Physics Studies",
+      "lead": "",
+      "points": [
+        {
+          "title": "Spectroscopy Preprint",
+          "desc": "December 12, 2026 preprint with École Polytechnique builds Neural Quantum States combining Vision Transformers."
+        },
+        {
+          "title": "Ising Chain Study",
+          "desc": "December 9, 2026 preprint trains a single conditioned transformer across variable parameters in long-range chains."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "INSTITUTIONAL PARTNERS",
+      "title": "CERN, CNRS & Inria",
+      "lead": "",
+      "points": [
+        {
+          "title": "CERN Physics Model",
+          "desc": "Statement of intent on October 15, 2026, to build a Large Physics Model trained on LHC proton-proton collisions."
+        },
+        {
+          "title": "Open Math Dataset",
+          "desc": "Collaborating with CNRS, Inria, and global mathematicians to build an open community math dataset."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BHARAT IMPACT",
+      "title": "Meaning For India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Academic Access",
+          "desc": "Indian universities and researchers with restricted hardware budgets can run complex scientific workflows."
+        },
+        {
+          "title": "Standard Laptops",
+          "desc": "Democratizes advanced scientific computing by running efficiently on standard student laptops."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Cost & Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Affordable Compute",
+          "desc": "Nano generated four solutions to Erdős math problems on a student laptop for under $3."
+        },
+        {
+          "title": "Open Methodology",
+          "desc": "Mistral plans to release methodologies, datasets, and thinking traces for outside research."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Top open-weight physics and math results",
+        "Runs affordably on standard academic hardware",
+        "Strong institutional partnerships with CERN and CNRS"
+      ],
+      "limits": [
+        "Single-localized-excitation ansatz infers decay kinematically",
+        "Code and weights deferred in early spectroscopy paper"
+      ],
+      "verdict": "Mistral Discovery brings much-needed open-weight rigor to physical simulation and math, making advanced science accessible on standard hardware."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Mistral AI Unveils Discovery Research Team for Open AI Science",
+  "description": "Mistral AI announced Mistral Discovery, a 12-scientist research team focused on open physical simulation, mathematics, and academic hardware execution.",
+  "caption": "Mistral AI has launched Mistral Discovery, a dedicated 12-scientist research team focused on open physical simulation, mathematics, and scientific reasoning!\n\n✅ Mistral 5 Flash and Nano lead open-weight models on CritPt physics and RiemannBench.\n✅ Flash scored a perfect 42/42 on 2026 IMO problems for under $1 compute cost.\n✅ Partnering with CERN to build a Large Physics Model on LHC particle collisions.\n✅ Democratizes scientific compute for academic hardware and student laptops.\n\nSave and share this post with your tech friends! Follow @deekoya_ai for daily AI updates.\n\nRead more: https://deekoyaai.in/posts/mistral-ai-unveils-discovery-research-team-for-open-ai-science\nStore: https://shop.deekoyaai.in\nSource: unite.ai",
+  "hashtags": [
+    "#MistralAI",
+    "#MistralDiscovery",
+    "#OpenSourceAI",
+    "#AIResearch",
+    "#Physics",
+    "#Mathematics",
+    "#MachineLearning",
+    "#CERN",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini"
+}

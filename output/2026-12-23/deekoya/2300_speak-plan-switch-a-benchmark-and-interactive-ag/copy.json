@@ -1,0 +1,193 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Speak, Plan, Switch: Robotic AI Interaction",
+      "subtitle": "New benchmark and agent harness for acting on evolving user intent in real-world robot manipulation.",
+      "stats": [
+        {
+          "value": "63.83%",
+          "label": "Instr SR boost on LIBERO"
+        },
+        {
+          "value": "41.19%",
+          "label": "Inter SR boost on Audio-Switch"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Talk2Switch Benchmark & SHINE Agent",
+      "lead": "Researchers introduced Talk2Switch, a benchmark for non-reset task switching and spoken interaction, alongside SHINE, an interactive agent harness.",
+      "points": [
+        {
+          "title": "Talk2Switch Benchmark",
+          "desc": "Comprises LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction."
+        },
+        {
+          "title": "SHINE Harness",
+          "desc": "Scene-memory Harness for Interaction and Non-reset Execution using role-specific prompts and shared time-indexed memory."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Fixing Limitations in Robotic Control",
+      "lead": "",
+      "points": [
+        {
+          "title": "Spoken Interaction Gap",
+          "desc": "Existing VLA task-switching methods typically lack spoken interaction capabilities."
+        },
+        {
+          "title": "Physical Constraints",
+          "desc": "Audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints."
+        },
+        {
+          "title": "Dynamic Revisions",
+          "desc": "Robots must plan from the state left by prior actions and switch tasks without resetting the environment."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "Massive Success Rate Improvements",
+      "stats": [
+        {
+          "value": "63.83%",
+          "label": "Absolute Instr SR increase"
+        },
+        {
+          "value": "41.19%",
+          "label": "Absolute Inter SR increase"
+        }
+      ],
+      "points": [
+        {
+          "title": "LIBERO-Goal-Switch",
+          "desc": "With a fine-tuned pi0.5 executor, SHINE improves Instr. SR by 63.83% absolute over original pi0.5."
+        },
+        {
+          "title": "Audio-Switch",
+          "desc": "SHINE improves Inter. SR by 41.19% absolute over the ASR+Agent baseline for spoken interaction."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Core Capabilities: Talk2Act, Talk2Switch, Talk2Answer",
+      "lead": "",
+      "points": [
+        {
+          "title": "Talk2Act",
+          "desc": "Direct spoken action execution for real-world robot manipulation tasks."
+        },
+        {
+          "title": "Talk2Switch",
+          "desc": "Non-reset task switching where the robot handles revised goals mid-execution."
+        },
+        {
+          "title": "Talk2Answer",
+          "desc": "Answering questions about ongoing execution and the current scene."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SHINE ARCHITECTURE",
+      "title": "Role-Specific Agents & Scene Memory",
+      "lead": "",
+      "points": [
+        {
+          "title": "Role-Specific Prompts",
+          "desc": "Wording, planning, verification, and recovery agents use dedicated prompts to guide a VLA executor."
+        },
+        {
+          "title": "Time-Indexed Scene Memory",
+          "desc": "Shared context helps track interaction history, utterances, references, and scene updates."
+        },
+        {
+          "title": "Recursive Self-Improvement",
+          "desc": "An RSI pipeline refines demonstration collection through failure feedback to adapt the VLA executor."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Handling Evolving User Intent",
+      "lead": "",
+      "points": [
+        {
+          "title": "User Intent Dimensions",
+          "desc": "Revisions can pause current tasks, cancel pending ones, or specify execution order dynamically."
+        },
+        {
+          "title": "Interaction History",
+          "desc": "Requests can refer back to earlier utterances or moments, handling contextual changes seamlessly."
+        },
+        {
+          "title": "Physical Constraints",
+          "desc": "Success requires restoring moved objects, closing drawers, or preserving previous states correctly."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Research Access & Project Details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Authors & Institution",
+          "desc": "Authored by Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma, Mu Lin, Peilang Zou, and Yansong Tang from Tsinghua University."
+        },
+        {
+          "title": "Project Page & Paper",
+          "desc": "Published on arXiv on 22 Dec 2026. Project page is available on GitHub via the official research links."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Integrates spoken interaction with non-reset task switching.",
+        "Significant success rate gains over baseline models.",
+        "Advanced multi-agent harness with time-indexed memory."
+      ],
+      "limits": [
+        "Depends on complex VLA executor fine-tuning.",
+        "Evaluated primarily on benchmark environments like LIBERO."
+      ],
+      "verdict": "Talk2Switch and SHINE represent a major step forward in robotic manipulation, enabling robust spoken interaction, task-switching without environment resets, and impressive benchmark performance."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Speak, Plan, Switch: New Robotic AI Benchmark and SHINE Agent Harness",
+  "description": "Explore Talk2Switch and SHINE, a new robotic benchmark and multi-agent harness enabling spoken interaction and non-reset task switching with massive success rate gains.",
+  "caption": "🤖 Big breakthrough in robotic AI manipulation! Researchers introduced Talk2Switch and SHINE.\n\n✅ Talk2Switch benchmark includes LIBERO-Goal-Switch and Audio-Switch for spoken interaction.\n✅ SHINE harness uses role-specific prompts and time-indexed scene memory to guide VLA executors.\n✅ Achieves a 63.83% absolute Instr. SR boost on LIBERO-Goal-Switch over original pi0.5.\n✅ Improves Inter. SR by 41.19% absolute on Audio-Switch over baseline systems.\n\nSave & share this post to stay updated with cutting-edge AI research! Follow @deekoya_ai for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmxzp3dm3000o3q45n1urkbqj",
+  "hashtags": [
+    "#AIResearch",
+    "#Robotics",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#TechNews",
+    "#Tsinghua",
+    "#VLA",
+    "#Automation",
+    "#DeekoyaAI",
+    "#DeepLearning",
+    "#FutureTech"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

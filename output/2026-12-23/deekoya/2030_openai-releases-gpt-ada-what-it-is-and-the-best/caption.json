@@ -1,0 +1,33 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "OpenAI Releases GPT-Ada: What It Is and the Best Use Cases So Far",
+  "source_url": "https://deekoyaai.in/news/cmxz31ygf00063qxpnmp4pq1b",
+  "official_sources": [
+    "https://www.meshy.ai/blog/gpt-ada-release",
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "OpenAI Releases GPT-Ada Model in Voyager Program: What You Need To Know",
+  "description": "OpenAI announced GPT-Ada inside the Voyager invite-only program on Dec 21, 2026. Discover features, robotics breakthroughs, and access details.",
+  "caption": "OpenAI ne launch kar diya hai naya GPT-Ada model apne invite-only Voyager program ke andar! 🚀\n\n✅ Dec 21, 2026 ko announce kiya gaya pehla Voyager model\n✅ 3D worlds aur 2 hafte me banaye gaye playable games\n✅ Robotics me feedback se sikhne ki breakthrough capability\n✅ Advanced AMD, Epic Games, Shopify aur doosri companies kar rahi hain testing\n\nSave karo is post ko aur share karo tech friends ke sath! Follow @deekoya_ai for more AI updates.\n\nSource: https://deekoyaai.in/news/cmxz31ygf00063qxpnmp4pq1b\n\nVisit https://deekoyaai.in and shop at https://shop.deekoyaai.in",
+  "hashtags": [
+    "#OpenAI",
+    "#GPTAda",
+    "#VoyagerProgram",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#Robotics",
+    "#MachineLearning",
+    "#DeekoyaAI",
+    "#AITrends",
+    "#FutureTech"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg",
+    "https://deekoyaai.in/news/cmxz31ygf00063qxpnmp4pq1b"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

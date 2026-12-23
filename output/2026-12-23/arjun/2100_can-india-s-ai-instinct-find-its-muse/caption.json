@@ -1,0 +1,33 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Can India’s AI Instinct Find Its Muse?",
+  "source_url": "https://deekoyaai.in/news/cmxzpeorr00013qvqeh5j4aoj",
+  "official_sources": [
+    "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Can India's AI Instinct Find Its Muse? Personal AI Agents Battle",
+  "description": "Explore how global personal AI agents like Meta's Muse and Instinct compete in India, and how Indian startups find opportunities in local complexities.",
+  "caption": "Can India’s AI Instinct find its muse amidst global tech giants entering the market? 🇮🇳🤖\n\n✅ Meta has launched Muse in India via iOS and WhatsApp with local integrations like Zomato, Swiggy and Blinkit.\n✅ Indian startups are finding opportunities in trust-intensive sectors, regional languages, and local service infrastructure.\n✅ Hulp tests subscription plans at ₹1,000 and ₹3,000 per month while exploring transaction-linked monetisation.\n✅ Success for homegrown startups depends on keeping task execution costs low while maintaining reliability.\n\nSave and share this post with fellow tech enthusiasts! Follow @ai_by_arjun_dayaveer for more updates.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\nhttps://deekoyaai.in/news/cmxzpeorr00013qvqeh5j4aoj",
+  "hashtags": [
+    "#AIAgents",
+    "#ArtificialIntelligence",
+    "#IndiaAI",
+    "#MetaMuse",
+    "#TechNews",
+    "#AIStartups",
+    "#OpenAI",
+    "#Hulp",
+    "#ConsumerInternet",
+    "#TechTrends",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Personal-AI-Agents-social.jpg",
+    "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Personal-AI-Agents-ftr.jpg",
+    "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

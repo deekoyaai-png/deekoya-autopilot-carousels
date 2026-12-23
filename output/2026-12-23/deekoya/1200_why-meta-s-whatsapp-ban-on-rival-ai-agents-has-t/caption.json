@@ -1,0 +1,35 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian st",
+  "source_url": "https://deekoyaai.in/news/cmxzpf82v00033qvqmlwyq87b",
+  "official_sources": [
+    "https://timesofindia.indiatimes.com/technology/aiq/whatsapp-faces-cci-scrutiny-over-rival-ai-agent-ban-as-indian-startups-flag-market-access-concerns/articleshow/136967590.cms"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns…",
+  "description": "The Times of India · 23 Dec 2026 The Times of India reported on 23 Dec 2026: “Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian st”. This page links to the original article and to related Indian AI stories tracked by Deekoya AI.",
+  "caption": "🔥 Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian st\n\nThe Times of India · 23 Dec 2026 The Times of India reported on 23 Dec 2026: “Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian st”. This page links to the original article and to related Indian AI stories tracked by Deekoya AI.\n\n✅ DEEKOYA links the headline and a short excerpt only; we do not republish the full article.\n✅ Their growing use within messaging platforms has made access to established user networks increasingly valuable for companies developing these…\n✅ The company blocked rival general-purpose AI assistants in most countries as it began enforcing its policies.\n✅ Rival agents, including Instinct, were blocked from WhatsApp on December 14.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmxzpf82v00033qvqmlwyq87b\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ],
+  "writer": "extractive",
+  "images_used": [
+    "https://static.toiimg.com/thumb/msid-136967691,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "https://timesofindia.indiatimes.com/technology/aiq/whatsapp-faces-cci-scrutiny-over-rival-ai-agent-ban-as-indian-startups-flag-market-access-concerns/articleshow/136967590.cms",
+    "https://deekoyaai.in/news/cmxzpf82v00033qvqmlwyq87b"
+  ],
+  "qa_issues": {
+    "s9": [
+      "content still overflows footer",
+      "outside: DIV.note",
+      "hits footer: DIV.note",
+      "hits footer: SPAN.lab"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic Launches Claude Opus & Sonnet 5.6",
+      "subtitle": "New models launch amid severe developer backlash over pretraining safety blocks.",
+      "stats": [
+        {
+          "value": "57.6%",
+          "label": "FrontierCode 2.0 Score"
+        },
+        {
+          "value": "$2",
+          "label": "Sonnet Input Token Rate"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Claude Opus 5.6 & Sonnet 5.6 Drop",
+      "lead": "Anthropic PBC has officially released updated high-end and midsized large language models tailored for coding, analysis, and design.",
+      "points": [
+        {
+          "title": "Opus 5.6 Release",
+          "desc": "General release was delayed until safety safeguards could be properly strengthened."
+        },
+        {
+          "title": "Sonnet 5.6 Update",
+          "desc": "Now designated as the default model for users on Claude's free plan."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Pretraining Research Block Controversy",
+      "lead": "",
+      "points": [
+        {
+          "title": "Controversial Safeguard",
+          "desc": "A new classifier restricts external research on pretraining large language models."
+        },
+        {
+          "title": "Developer Backlash",
+          "desc": "Critics call the move anticompetitive and dangerous as internal researchers escape limits."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK NUMBERS",
+      "title": "Beating OpenAI & Google in Coding",
+      "stats": [
+        {
+          "value": "57.6%",
+          "label": "Opus 5.6 FrontierCode 2.0"
+        },
+        {
+          "value": "73%",
+          "label": "Terminal-Bench 4.1 Score"
+        }
+      ],
+      "points": [
+        {
+          "title": "Outperforming Rivals",
+          "desc": "Scored ahead of GPT-6.3 Astra (44.1%) and Gemini 4 Neon (46.2%)."
+        },
+        {
+          "title": "Midsized Leap",
+          "desc": "Sonnet 5.6 reached 47% on FrontierCode 2.0, up from Sonnet 5.5's 15%."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "NATURE OF FEATURES",
+      "title": "Vision, Spatial & 3D Builds",
+      "lead": "",
+      "points": [
+        {
+          "title": "Enhanced Capabilities",
+          "desc": "Better vision, spatial awareness, and front-end web development with accurate chart reading."
+        },
+        {
+          "title": "Claude 3D Builds",
+          "desc": "New artifact type enabling users to design 3D models for manufacturing or 3D printing."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "AGENT INTEGRATION",
+      "title": "Claude Duet Integration",
+      "lead": "",
+      "points": [
+        {
+          "title": "Proactive AI Agent",
+          "desc": "Both models are rolling out within Claude Duet after its research preview phase."
+        },
+        {
+          "title": "Code to Media",
+          "desc": "Opus 5.6 can generate image and video assets directly by writing code."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Safety vs Open Research Tension",
+      "lead": "",
+      "points": [
+        {
+          "title": "Safety Classifiers",
+          "desc": "Biology requests and crypto/quantum research are strictly routed to older models."
+        },
+        {
+          "title": "Industry Impact",
+          "desc": "Highlights growing global concerns over centralizing foundational AI capabilities."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Cloud Availability & Pricing",
+      "lead": "",
+      "points": [
+        {
+          "title": "Token Pricing",
+          "desc": "Opus 5.6 is $4 input / $20 output; Sonnet 5.6 is $2 input / $10 output per million tokens."
+        },
+        {
+          "title": "Access in India",
+          "desc": "Available via AWS, Google Cloud, Microsoft Foundry, and Claude apps."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Outstanding coding and spatial awareness benchmarks",
+        "Lower operational costs for high-effort tasks",
+        "Native 3D build and Duet integration"
+      ],
+      "limits": [
+        "Strict safety classifications block pretraining research",
+        "Criticized as an anticompetitive gatekeeping move"
+      ],
+      "verdict": "Claude 5.6 delivers massive coding and cost-efficiency upgrades, but its controversial pretraining research block sparks major industry debate."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Amid Safeguards Backlash",
+  "description": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with strong coding benchmarks, alongside a controversial pretraining research ban.",
+  "caption": "✅ Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with massive coding and spatial upgrades.\n✅ Opus 5.6 scores 57.6% on FrontierCode 2.0, beating rival models at a fraction of the cost.\n✅ New safety classifiers block external pretraining research, sparking developer backlash.\n✅ Available now on AWS, Google Cloud, Microsoft Foundry, and Claude platforms.\n\nSave this post and share with your tech circle! Follow @deekoya_ai for daily AI updates.\n\n🔗 Read full story: https://deekoyaai.in/posts/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-amid-safeguards-backlash\n🌐 Visit: https://deekoyaai.in | 🛍️ Shop: https://shop.deekoyaai.in\nSource: SiliconANGLE AI",
+  "hashtags": [
+    "#Claude56",
+    "#Anthropic",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#MachineLearning",
+    "#CodingAI",
+    "#DeekoyaAI",
+    "#OpenAI",
+    "#GoogleCloud",
+    "#CloudComputing",
+    "#TechUpdates"
+  ],
+  "writer": "gemini"
+}

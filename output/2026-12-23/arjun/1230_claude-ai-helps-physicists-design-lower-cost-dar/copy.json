@@ -1,0 +1,179 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude AI Helps Design Dark Matter Detector",
+      "subtitle": "UC Berkeley physicists use Claude AI to build open-source simulator cutting costs in half.",
+      "stats": [
+        {
+          "value": "120M",
+          "label": "Swiss francs magnet cost"
+        },
+        {
+          "value": "71/72",
+          "label": "Planted bugs caught by AI"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Open-source axionMultiPhysics simulator",
+      "lead": "UC Berkeley physicist Ben Safdi and team used Anthropic's Claude AI to build axionMultiPhysics, optimizing dark matter detector designs.",
+      "points": [
+        {
+          "title": "Claude Opus 5.5",
+          "desc": "Model used to construct 2D and 3D finite-element magnetic solvers via Claude Code."
+        },
+        {
+          "title": "BSD 3-Clause",
+          "desc": "Open-source license under which the custom simulation tool was released publicly."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Half the cost of rival designs",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cost breakthrough",
+          "desc": "Optimized layout produced a design estimated at roughly half the cost of leading existing literature."
+        },
+        {
+          "title": "120 million francs",
+          "desc": "Projected magnet and cryostat costs for the shielded, donut-shaped detector configuration."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS & STATS",
+      "title": "Supercomputer verification and benchmarks",
+      "stats": [
+        {
+          "value": "100k",
+          "label": "CPU-hours on supercomputers"
+        },
+        {
+          "value": "2027",
+          "label": "CAL-Pathfinder launch year"
+        }
+      ],
+      "points": [
+        {
+          "title": "Adversarial testing",
+          "desc": "Verification protocol consumed an estimated 100,000 CPU-hours on Berkeley supercomputers."
+        },
+        {
+          "title": "CAL-Pathfinder",
+          "desc": "Smaller prototype experiment under construction, scheduled to operate in 2027."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TECHNICAL BREAKDOWN",
+      "title": "C++ core and Python interface",
+      "lead": "",
+      "points": [
+        {
+          "title": "MFEM library",
+          "desc": "C++ computational core built upon the MFEM finite-element library for field calculations."
+        },
+        {
+          "title": "MCP server",
+          "desc": "Model Context Protocol server allowing researchers to inspect and modify designs using AI chat."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BUGS & VERIFICATION",
+      "title": "Adversarial AI reviews catch errors",
+      "lead": "",
+      "points": [
+        {
+          "title": "Finding code failures",
+          "desc": "Adversarial Claude instance identified roughly 20 code failures and edge-case errors."
+        },
+        {
+          "title": "Hidden assumptions",
+          "desc": "Claude added unprompted physical assumptions like a multi-ton steel support frame."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "AI as engineering assistant",
+      "lead": "",
+      "points": [
+        {
+          "title": "Complex physics",
+          "desc": "Demonstrates generative AI assisting in complex physical engineering and high-energy physics."
+        },
+        {
+          "title": "Rigorous pipeline",
+          "desc": "Proves AI tools work when paired with rigorous verification pipelines and human checks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Available publicly as alpha",
+      "lead": "",
+      "points": [
+        {
+          "title": "Version 0.3.0 alpha",
+          "desc": "The axionMultiPhysics software is currently available publicly under a BSD 3-Clause license."
+        },
+        {
+          "title": "No COMSOL needed",
+          "desc": "Developed without access to commercial COMSOL source code, built from physical principles."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Drafted 2D/3D solvers within hours",
+        "Optimized detector layout cutting costs in half",
+        "Caught 71/72 planted bugs via adversarial review"
+      ],
+      "limits": [
+        "Claude introduced unprompted physical constraints",
+        "Required a full week to clear obscured AI assumptions",
+        "Full-scale CAL experiment remains unfunded"
+      ],
+      "verdict": "Claude AI successfully accelerated dark matter detector design and cut costs, but rigorous human verification remains essential to catch hidden AI modeling assumptions."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Claude AI Helps Physicists Design Lower-Cost Dark Matter Detector",
+  "description": "UC Berkeley physicists used Anthropic's Claude AI to build axionMultiPhysics, an open-source simulator optimizing dark matter detector designs at half the cost.",
+  "caption": "✅ UC Berkeley physicists used Claude AI to build axionMultiPhysics simulator\n✅ Optimized dark matter detector layout costs roughly half of rival designs\n✅ Adversarial AI reviews caught 71 of 72 planted software bugs\n✅ Software is calculating coil placements for CAL-Pathfinder operating in 2027\n\nSave this post and share with your tech friends!\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\nWebsite: https://deekoyaai.in\nMerch: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/claude-ai-helps-physicists-design-lower-cost-dark-matter-detector",
+  "hashtags": [
+    "#ClaudeAI",
+    "#DarkMatter",
+    "#UCBerkeley",
+    "#Anthropic",
+    "#PhysicsAI",
+    "#AIResearch",
+    "#OpenSourceAI",
+    "#MachineLearning",
+    "#ScienceNews",
+    "#AIBot",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

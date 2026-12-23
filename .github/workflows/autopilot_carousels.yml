@@ -1,0 +1,174 @@
+# Zero-Grok-credit dual-brand carousel autopilot.
+# GitHub cron is UTC. IST = UTC + 5:30.
+# 01:00 UTC (06:30 IST): build today's plan (20 topics: 10 DEEKOYA + 10 Arjun) and render all carousels.
+# Then 10 slots per brand (see schedule_config.json).
+name: Autopilot Carousels
+
+on:
+  schedule:
+    - cron: "0 1 * * *"     # 06:30 IST daily plan + render
+    # DEEKOYA AI Official (IST 08:00, 10:00, 12:00, 14:00, 16:00, 17:30, 19:00, 20:30, 21:30, 23:00)
+    - cron: "30 2 * * *"
+    - cron: "30 4 * * *"
+    - cron: "30 6 * * *"
+    - cron: "30 8 * * *"
+    - cron: "30 10 * * *"
+    - cron: "0 12 * * *"
+    - cron: "30 13 * * *"
+    - cron: "0 15 * * *"
+    - cron: "0 16 * * *"
+    - cron: "30 17 * * *"
+    # AI by Arjun Dayaveer (IST 08:30, 10:30, 12:30, 14:30, 16:30, 18:30, 19:30, 21:00, 22:00, 23:30)
+    - cron: "0 3 * * *"
+    - cron: "0 5 * * *"
+    - cron: "0 7 * * *"
+    - cron: "0 9 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 14 * * *"
+    - cron: "30 15 * * *"
+    - cron: "30 16 * * *"
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "plan | publish | dry-run"
+        default: "dry-run"
+      brand:
+        description: "deekoya | arjun | both"
+        default: "both"
+      slot:
+        description: "slot index 1-10 (optional)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot-carousels
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SCHEDULE_CRON: ${{ github.event.schedule }}
+      GOOGLE_AI_STUDIO_API_KEY: ${{ secrets.GOOGLE_AI_STUDIO_API_KEY }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      PUBLIC_BASE_URL: ${{ secrets.PUBLIC_BASE_URL }}
+      FB_PAGE_ID_DEEKOYA: ${{ secrets.FB_PAGE_ID_DEEKOYA }}
+      FB_PAGE_TOKEN_DEEKOYA: ${{ secrets.FB_PAGE_TOKEN_DEEKOYA }}
+      FB_PAGE_ID_ARJUN: ${{ secrets.FB_PAGE_ID_ARJUN }}
+      FB_PAGE_TOKEN_ARJUN: ${{ secrets.FB_PAGE_TOKEN_ARJUN }}
+      IG_USER_ID_DEEKOYA: ${{ secrets.IG_USER_ID_DEEKOYA }}
+      IG_ACCESS_TOKEN_DEEKOYA: ${{ secrets.IG_ACCESS_TOKEN_DEEKOYA }}
+      IG_USER_ID_ARJUN: ${{ secrets.IG_USER_ID_ARJUN }}
+      IG_ACCESS_TOKEN_ARJUN: ${{ secrets.IG_ACCESS_TOKEN_ARJUN }}
+      THREADS_USER_ID_DEEKOYA: ${{ secrets.THREADS_USER_ID_DEEKOYA }}
+      THREADS_ACCESS_TOKEN_DEEKOYA: ${{ secrets.THREADS_ACCESS_TOKEN_DEEKOYA }}
+      THREADS_USER_ID_ARJUN: ${{ secrets.THREADS_USER_ID_ARJUN }}
+      THREADS_ACCESS_TOKEN_ARJUN: ${{ secrets.THREADS_ACCESS_TOKEN_ARJUN }}
+      PINTEREST_TOKEN_DEEKOYA: ${{ secrets.PINTEREST_TOKEN_DEEKOYA }}
+      PINTEREST_BOARD_ID_DEEKOYA: ${{ secrets.PINTEREST_BOARD_ID_DEEKOYA }}
+      PINTEREST_TOKEN_ARJUN: ${{ secrets.PINTEREST_TOKEN_ARJUN }}
+      PINTEREST_BOARD_ID_ARJUN: ${{ secrets.PINTEREST_BOARD_ID_ARJUN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID_DEEKOYA: ${{ secrets.TELEGRAM_CHAT_ID_DEEKOYA }}
+      TELEGRAM_CHAT_ID_ARJUN: ${{ secrets.TELEGRAM_CHAT_ID_ARJUN }}
+      X_API_KEY_DEEKOYA: ${{ secrets.X_API_KEY_DEEKOYA }}
+      X_API_SECRET_DEEKOYA: ${{ secrets.X_API_SECRET_DEEKOYA }}
+      X_ACCESS_TOKEN_DEEKOYA: ${{ secrets.X_ACCESS_TOKEN_DEEKOYA }}
+      X_ACCESS_SECRET_DEEKOYA: ${{ secrets.X_ACCESS_SECRET_DEEKOYA }}
+      X_API_KEY_ARJUN: ${{ secrets.X_API_KEY_ARJUN }}
+      X_API_SECRET_ARJUN: ${{ secrets.X_API_SECRET_ARJUN }}
+      X_ACCESS_TOKEN_ARJUN: ${{ secrets.X_ACCESS_TOKEN_ARJUN }}
+      X_ACCESS_SECRET_ARJUN: ${{ secrets.X_ACCESS_SECRET_ARJUN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils fonts-noto-color-emoji
+
+      - name: Decide what to do
+        id: what
+        run: |
+          CRON="${{ github.event.schedule }}"
+          MODE="${{ github.event.inputs.mode }}"
+          if [ "$CRON" = "0 1 * * *" ] || [ "$MODE" = "plan" ]; then
+            echo "action=plan" >> "$GITHUB_OUTPUT"
+          elif [ "$MODE" = "dry-run" ]; then
+            echo "action=dry" >> "$GITHUB_OUTPUT"
+          else
+            echo "action=publish" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Daily plan (20 topics) + render all carousels
+        if: steps.what.outputs.action == 'plan'
+        run: |
+          python fetch_deekoya.py
+          python generate_carousel.py
+
+      - name: Make sure today's plan exists (if the 06:30 IST run was missed)
+        if: steps.what.outputs.action != 'plan'
+        run: |
+          TODAY=$(TZ=Asia/Kolkata date +%F)
+          if [ ! -f "state/daily_plan_${TODAY}.json" ]; then
+            python fetch_deekoya.py
+            cp "state/daily_plan_${TODAY}.json" state/daily_plan_latest.json
+          else
+            cp "state/daily_plan_${TODAY}.json" state/daily_plan_latest.json
+          fi
+
+      - name: Publish due slot (live)
+        if: steps.what.outputs.action == 'publish'
+        run: |
+          BRAND="${{ github.event.inputs.brand }}"
+          SLOT="${{ github.event.inputs.slot }}"
+          if [ -n "$SLOT" ] && [ "$BRAND" != "both" ] && [ -n "$BRAND" ]; then
+            python publish_social.py --brand "$BRAND" --slot "$SLOT" --live
+          elif [ "$BRAND" = "deekoya" ] || [ "$BRAND" = "arjun" ]; then
+            python publish_social.py --due --brand "$BRAND" --live
+          else
+            python publish_social.py --due --live
+          fi
+
+      - name: Dry run (no posting)
+        if: steps.what.outputs.action == 'dry'
+        run: |
+          BRAND="${{ github.event.inputs.brand }}"
+          SLOT="${{ github.event.inputs.slot }}"
+          if [ -n "$SLOT" ] && [ "$BRAND" != "both" ] && [ -n "$BRAND" ]; then
+            python publish_social.py --brand "$BRAND" --slot "$SLOT"
+          else
+            python publish_social.py --due
+          fi
+
+      - name: Commit state + outputs back to the repo
+        run: |
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+          git add state output || true
+          git commit -m "autopilot: $(TZ=Asia/Kolkata date '+%F %H:%M IST')" || echo "nothing to commit"
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push || echo "push failed"
+
+      - name: Upload rendered carousels as artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: carousels-${{ github.run_id }}
+          path: output/
+          retention-days: 7

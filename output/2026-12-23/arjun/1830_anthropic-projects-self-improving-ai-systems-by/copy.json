@@ -1,0 +1,171 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic Projects Self-Improving AI By 2027",
+      "subtitle": "AI models could soon build their own successors, as per internal targets.",
+      "stats": [
+        {
+          "value": "2027",
+          "label": "Mid-2027 RSI Target"
+        },
+        {
+          "value": "26%",
+          "label": "Claude leading R&D"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Self-Improving AI By Mid-2027",
+      "lead": "Anthropic expects AI systems to begin developing and improving their own successor models as early as mid-2027.",
+      "points": [
+        {
+          "title": "Financial Times Report",
+          "desc": "Internal targets at the San Francisco-based firm indicate recursive self-improvement."
+        },
+        {
+          "title": "White-Collar Work",
+          "desc": "Models may execute tasks equivalent to white-collar employment within that timeframe."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Recursive Self-Improvement Matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Rapid Progress",
+          "desc": "AI systems use their own capabilities to design, build, and enhance newer AI models."
+        },
+        {
+          "title": "Safety Concerns",
+          "desc": "Advocates worry human researchers may struggle to monitor or control rapid progress."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS",
+      "title": "Claude's Growing Role in R&D",
+      "stats": [
+        {
+          "value": "26%",
+          "label": "Claude leading R&D tasks"
+        },
+        {
+          "value": "90%+",
+          "label": "Collaborates in R&D workflows"
+        }
+      ],
+      "points": [
+        {
+          "title": "Massive Jump",
+          "desc": "Claude's leadership in R&D rose from 1% in March and 14% in June to 26% now."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SAFETY MEASURES",
+      "title": "Anthropic's 14-Day Trial Delay",
+      "lead": "To address safety risks, Anthropic tested a temporary pause on using new models in R&D.",
+      "points": [
+        {
+          "title": "14-Day Pause",
+          "desc": "Completed trial proving a lab can hold back new models without stopping safety work."
+        },
+        {
+          "title": "60-90 Days Proposal",
+          "desc": "CEO Dario Amodei advocates for industry-wide waiting periods."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "INDUSTRY LANDSCAPE",
+      "title": "OpenAI and Google DeepMind",
+      "lead": "Other major AI labs are also exploring self-improvement technologies.",
+      "points": [
+        {
+          "title": "Google DeepMind",
+          "desc": "Used RSI techniques to improve Gemini capabilities and speed up release schedules."
+        },
+        {
+          "title": "OpenAI",
+          "desc": "Set a goal to build an automated researcher by March 2028 with human oversight."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "SAFETY DEBATE",
+      "title": "Concerns and Governance",
+      "lead": "",
+      "points": [
+        {
+          "title": "AI Futures Project",
+          "desc": "Former OpenAI researcher Daniel Kokotajlo called RSI a serious concern needing a pause."
+        },
+        {
+          "title": "Societal Unpreparedness",
+          "desc": "Critics argue society is not prepared for the risks involved in autonomous progress."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact For Indian Tech Ecosystem",
+      "lead": "",
+      "points": [
+        {
+          "title": "Faster Capability Cycles",
+          "desc": "Indian enterprises should prepare for faster AI capability cycles and shifts in jobs."
+        },
+        {
+          "title": "Enterprise Adoption",
+          "desc": "Understanding security protocols and safety delays will be vital for compliance."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Accelerated model development schedules",
+        "Automated execution of complex workflows"
+      ],
+      "limits": [
+        "Difficulty for humans to monitor structural changes",
+        "Safety concerns regarding control loss"
+      ],
+      "verdict": "Anthropic projects self-improving AI by mid-2027, bringing massive efficiency gains alongside critical safety and governance challenges across the tech industry."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Projects Self-Improving AI Systems By Mid-2027",
+  "description": "Anthropic expects AI systems to begin developing successor models by mid-2027. Learn about RSI, safety waiting periods, and industry impact.",
+  "caption": "Anthropic has projected that AI systems could begin developing their own successor models as early as mid-2027!\n\n✅ Claude currently leads 26% of Anthropic's R&D work and collaborates in over 90% of internal research.\n✅ Anthropic completed a 14-day trial delay and proposed industry waiting periods of 60 to 90 days.\n✅ Google DeepMind and OpenAI are also exploring self-improvement technologies.\n✅ Indian enterprises should prepare for faster AI capability cycles and shifts in white-collar jobs.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more: https://deekoyaai.in/posts/anthropic-projects-self-improving-ai-systems-by-2027\nShop AI gear: https://shop.deekoyaai.in\nSource: Livemint AI\n\n#AI #Anthropic #Claude #ArtificialIntelligence #TechNews #MachineLearning #DeepMind #OpenAI #FutureOfWork #AIUpdate #DeekoyaAI",
+  "hashtags": [
+    "#AI",
+    "#Anthropic",
+    "#Claude",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#MachineLearning",
+    "#DeepMind",
+    "#OpenAI",
+    "#FutureOfWork",
+    "#AIUpdate",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini"
+}

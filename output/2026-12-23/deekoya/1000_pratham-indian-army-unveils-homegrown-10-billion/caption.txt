@@ -1,0 +1,15 @@
+President Droupadi Murmu ne Indian Army ke liye homegrown AI model PRATHAM launch kiya! 🇮🇳🤖
+
+✅ 10-Billion parameter domain-specific LLM trained from scratch.
+✅ 2 Trillion tokens internal military data par training hui.
+✅ 40 NVIDIA H200 GPUs aur 5 DGX nodes in air-gapped network.
+✅ Integrated in EKAM AI platform with 3,000+ active users.
+✅ ₹50 Crore project under iDEX ADITI 2.0 initiative.
+
+Defense technology aur Indian AI updates ke liye post save & share karein!
+Follow @deekoya_ai for more AI updates.
+
+Read full article: https://deekoyaai.in/posts/pratham-indian-army-unveils-homegrown-10-billion-parameter-llm
+Explore tech store: https://shop.deekoyaai.in
+
+#IndiaAI #IndianArmy #PRATHAM #NeuralixAI #DefenseTech #SovereignAI #DeekoyaAI #TechNewsIndia #ArtificialIntelligence #MilitaryAI #NVIDIAH200 #iDEX

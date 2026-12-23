@@ -1,0 +1,33 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "India entered the AI race late, but can it still build companies that compete globally? Peak XV Partners's Rajan Anandan breaks down India's AI opportunity, explaining how GPU availability has grown from under 10,000 to nearly 100,000 and why Indian AI star",
+  "source_url": "https://deekoyaai.in/news/cmxzpf82m00023qvqbgqvtfah",
+  "official_sources": [
+    "https://www.linkedin.com/posts/analytics-india-magazine_rajananandan-peakxv-indianai-activity-7541374549003575296-sj3Z",
+    "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Rajan Anandan on India AI Opportunity GPU Growth & Startups",
+  "description": "Peak XV Partners' Rajan Anandan breaks down India's AI opportunity, GPU growth from 10k to 100k, foundational models, and the future of Indian tech companies.",
+  "caption": "India's AI wave is moving faster than you think! 🚀 Peak XV Partners MD Rajan Anandan shares major insights on India's booming AI ecosystem.\n\n✅ Active GPU capacity grew from under 10k to nearly 100k!\n✅ 6 to 7 Indian foundational models launched since late 2025.\n✅ India building affordable 30B-100B parameter models for domestic needs.\n✅ AI-fluent developers will secure jobs extremely quickly.\n\nSave this post and share with your tech network! Follow @deekoya_ai for more AI updates.\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmxzpf82m00023qvqbgqvtfah",
+  "hashtags": [
+    "#IndiaAI",
+    "#RajanAnandan",
+    "#PeakXV",
+    "#ArtificialIntelligence",
+    "#AITrends",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#IndianStartups",
+    "#MachineLearning",
+    "#GPU"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/28/full/1795856059-8725.jpg",
+    "https://etimg.etb2bimg.com/photo/136277919.cms",
+    "https://deekoyaai.in/news/cmxzpf82m00023qvqbgqvtfah"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

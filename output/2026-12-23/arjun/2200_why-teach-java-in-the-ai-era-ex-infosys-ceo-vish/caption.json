@@ -1,0 +1,33 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Why teach Java in the AI era? Ex-Infosys CEO Vishal Sikka questions university courses",
+  "source_url": "https://deekoyaai.in/news/cmxzp360z00093qoqw9i3po87",
+  "official_sources": [
+    "https://www.indiatoday.in/amp/education-today/news/story/ai-in-education-ex-infosys-ceo-vishal-sikka-flags-outdated-university-curricula-3067177-2026-12-23"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Why teach Java in AI era? Ex-Infosys CEO Vishal Sikka questions university courses",
+  "description": "Ex-Infosys CEO Vishal Sikka questioned traditional university courses like Java and Power BI at IIT Delhi, urging institutions to integrate AI into their curriculums.",
+  "caption": "Ex-Infosys CEO Vishal Sikka recently questioned why universities continue teaching conventional programming like Java and Power BI in the age of AI. Speaking at IIT Delhi, he emphasized that AI literacy must become core to education.\n\n✅ Vishal Sikka questions relevance of Java and Power BI courses\n✅ Says Claude can build superior dashboards at zero cost\n✅ Outlines a new skill pyramid starting with basic AI usage\n✅ Urges Indian universities to integrate AI into curriculums\n\nSave this post and share with engineering students!\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmxzp360z00093qoqw9i3po87",
+  "hashtags": [
+    "#AI",
+    "#VishalSikka",
+    "#Infosys",
+    "#Java",
+    "#IITDelhi",
+    "#IndiaAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#Coding",
+    "#FutureOfWork",
+    "#Education"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/why-teach-java-in-the-ai-era-ex-infosys-ceo-vishal-sikka-questions-university-courses-gettyimages-235843185-16x9_0.jpg?VersionId=XI.FtqMn1tCtRUxBAFdeWUbw1mgxSBbv",
+    "https://www.indiatoday.in/amp/education-today/news/story/ai-in-education-ex-infosys-ceo-vishal-sikka-flags-outdated-university-curricula-3067177-2026-12-23",
+    "https://deekoyaai.in/news/cmxzp360z00093qoqw9i3po87"
+  ],
+  "qa_issues": {},
+  "model": "gemini-flash-lite-latest"
+}

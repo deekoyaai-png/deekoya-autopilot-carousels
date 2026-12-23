@@ -1,0 +1,108 @@
+{
+  "timezone": "Asia/Kolkata",
+  "note": "10 peak-view slots per brand across 24h IST. Brands are staggered 15-30 min so they never post at the same minute. GitHub cron uses UTC (IST = UTC+5:30). GitHub scheduled runs can start 5-30 min late; exact minute is not guaranteed.",
+  "brands": {
+    "deekoya": {
+      "name": "DEEKOYA AI Official",
+      "template": "templates/deekoya_black_lime.html",
+      "handle": "@deekoya_ai",
+      "slots_ist": [
+        "08:00",
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "17:30",
+        "19:00",
+        "20:30",
+        "21:30",
+        "23:00"
+      ],
+      "slots_utc": [
+        "02:30",
+        "04:30",
+        "06:30",
+        "08:30",
+        "10:30",
+        "12:00",
+        "13:30",
+        "15:00",
+        "16:00",
+        "17:30"
+      ],
+      "handles": {
+        "instagram": "@deekoya_ai",
+        "threads": "@deekoya_ai",
+        "instagram_note": "DEEKOYA AI main Instagram & Threads account: @deekoya_ai",
+        "youtube": "@deekoyaai.official",
+        "facebook": "Deekoya AI Academy",
+        "x": "@deekoyaai"
+      },
+      "primary_instagram": "@deekoya_ai",
+      "primary_threads": "@deekoya_ai"
+    },
+    "arjun": {
+      "name": "AI by Arjun Dayaveer",
+      "template": "templates/arjun_blue_gold.html",
+      "handle": "@ai_by_arjun_dayaveer",
+      "slots_ist": [
+        "08:30",
+        "10:30",
+        "12:30",
+        "14:30",
+        "16:30",
+        "18:30",
+        "19:30",
+        "21:00",
+        "22:00",
+        "23:30"
+      ],
+      "slots_utc": [
+        "03:00",
+        "05:00",
+        "07:00",
+        "09:00",
+        "11:00",
+        "13:00",
+        "14:00",
+        "15:30",
+        "16:30",
+        "18:00"
+      ],
+      "handles": {
+        "instagram": "@ai_by_arjun_dayaveer",
+        "threads": "@ai_by_arjun_dayaveer",
+        "youtube": "@AI_by_Arjun_Dayaveer",
+        "facebook": "AI by Arjun Dayaveer",
+        "x": "@AI_Arjun_D",
+        "medium": "@ai_by_arjun_dayaveer"
+      }
+    }
+  },
+  "daily_plan_time_ist": "06:30",
+  "daily_plan_time_utc": "01:00",
+  "platforms": {
+    "facebook": true,
+    "instagram": true,
+    "threads": true,
+    "pinterest": true,
+    "telegram": true,
+    "x": true,
+    "manual_export": true
+  },
+  "slides": {
+    "width": 1080,
+    "height": 1440,
+    "min": 7,
+    "max": 10
+  },
+  "llm": {
+    "provider_order": [
+      "gemini",
+      "openai_compatible",
+      "extractive"
+    ],
+    "gemini_model": "gemini-flash-latest",
+    "note": "Gemini free tier via GOOGLE_AI_STUDIO_API_KEY. If no key, the built-in extractive writer uses only sentences from deekoyaai.in / official sources."
+  }
+}

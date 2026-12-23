@@ -1,0 +1,167 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "LG Uplus Launches ixi Driving AI",
+      "subtitle": "LLM-powered in-car voice control agent coming to vehicles",
+      "stats": [
+        {
+          "value": "Jan 2027",
+          "label": "Commercial Debut"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New In-Car AI Agent",
+      "lead": "LG Uplus has officially announced ixi Driving, an in-vehicle artificial intelligence agent built on its self-developed platform and powered by a large language model.",
+      "points": [
+        {
+          "title": "Natural Language Processing",
+          "desc": "Converts spoken commands into multiple coordinated actions across vehicle hardware and infotainment."
+        },
+        {
+          "title": "Commercial Debut",
+          "desc": "Scheduled to launch in KG Mobility's upcoming Rexton PHEV in January 2027."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Beyond Rigid Voice Commands",
+      "lead": "",
+      "points": [
+        {
+          "title": "Intent-Based Execution",
+          "desc": "System infers user intent without needing exact command keywords or rigid phrases."
+        },
+        {
+          "title": "Multi-Step Commands",
+          "desc": "Processes complex routines automatically from a single spoken sentence."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Smart Cabin Integration",
+      "stats": [
+        {
+          "value": "Multi",
+          "label": "Seat Recognition"
+        }
+      ],
+      "points": [
+        {
+          "title": "Seat-Specific Recognition",
+          "desc": "Identifies voice source location so any passenger can independently control vehicle features."
+        },
+        {
+          "title": "Context Retention",
+          "desc": "Maintains conversational memory even when interrupted by unrelated actions."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Personalized Profiles & Briefings",
+      "lead": "",
+      "points": [
+        {
+          "title": "Driver Profiles",
+          "desc": "Stores individual schedules, driving history, and musical preferences."
+        },
+        {
+          "title": "Today's AI Briefing",
+          "desc": "Aggregates weather updates, major appointments, and personal interests like sports scores."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Adaptive Presentation Modes",
+      "lead": "",
+      "points": [
+        {
+          "title": "While Driving",
+          "desc": "Prioritizes brief, spoken audio responses to reduce driver distraction."
+        },
+        {
+          "title": "When Stationary",
+          "desc": "Displays richer, more detailed visual information directly on the cabin screen."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Transforming In-Car UI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Global Industry Push",
+          "desc": "Reflects a broader shift to deploy localized LLM agents directly into edge hardware."
+        },
+        {
+          "title": "Relevance for India",
+          "desc": "Architectural principles serve as benchmarks for India's evolving connected vehicle market."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Availability & Roadmap",
+      "lead": "",
+      "points": [
+        {
+          "title": "First Vehicle Release",
+          "desc": "Debuting in KG Mobility's Rexton PHEV in January 2027."
+        },
+        {
+          "title": "Future Expansion",
+          "desc": "Plans to deploy sequentially across later KGM models and pursue other automakers."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Multi-step command execution from single sentences",
+        "Seat-specific voice recognition for all passengers",
+        "Adaptive presentation modes for driving safety"
+      ],
+      "limits": [
+        "Voice recognition for specialized proper nouns needs training",
+        "Initial availability is restricted to a single vehicle model"
+      ],
+      "verdict": "LG Uplus ixi Driving turns car voice control into a smart conversational assistant, setting a strong benchmark for future connected vehicle cabins."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "LG Uplus Launches ixi Driving AI Agent for In-Car Voice Control",
+  "description": "Discover LG Uplus ixi Driving, an LLM-powered in-vehicle AI agent featuring multi-step command execution and seat-specific voice recognition debuting in January 2027.",
+  "caption": "LG Uplus has launched ixi Driving, an advanced LLM-powered in-vehicle AI agent! 🚗🤖\n\n✅ Converts single spoken requests into multiple coordinated vehicle and infotainment actions\n✅ Recognizes seat locations so passengers can control features independently\n✅ Adapts presentation modes based on whether the vehicle is moving or stationary\n✅ Scheduled to make its commercial debut in KG Mobility's Rexton PHEV in January 2027\n\nSave and share this post with tech enthusiasts! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more: https://deekoyaai.in/posts/lg-uplus-launches-ixi-driving-ai-agent-for-in-car-voice-control\nShop AI gear: https://shop.deekoyaai.in\nSource: Unite.ai",
+  "hashtags": [
+    "#IxiDriving",
+    "#LGUplus",
+    "#InCarAI",
+    "#AutomotiveAI",
+    "#SmartCar",
+    "#VoiceControl",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#ConnectedCars",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini"
+}
