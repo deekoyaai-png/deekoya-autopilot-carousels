@@ -814,7 +814,38 @@
           "reporting",
           "token"
         ],
-        "status": "planned"
+        "status": "published",
+        "output_dir": "output/2026-12-24/deekoya/1900_fortytwo-launches-laser-blue-reporting-gains-in",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-24/deekoya/1900"
+          },
+          "facebook": {
+            "status": "skipped",
+            "reason": "FB_PAGE_ID_DEEKOYA/FB_PAGE_TOKEN_DEEKOYA not set"
+          },
+          "instagram": {
+            "status": "skipped",
+            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "skipped",
+            "reason": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_DEEKOYA not set"
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 8,
@@ -1521,38 +1552,7 @@
           "refusing",
           "ton"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-24/arjun/1830_claude-is-refusing-to-do-a-ton-of-math-now",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/arjun/1830"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_ARJUN/FB_PAGE_TOKEN_ARJUN not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_ARJUN (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_ARJUN/THREADS_ACCESS_TOKEN_ARJUN not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "skipped",
-            "reason": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_ARJUN not set"
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "planned"
       },
       {
         "slot_index": 7,
