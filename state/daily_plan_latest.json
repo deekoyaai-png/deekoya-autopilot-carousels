@@ -578,38 +578,8 @@
           "team",
           "unveils"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-23/deekoya/1600_mistral-ai-unveils-discovery-research-team-for-o",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-23/deekoya/1600"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_DEEKOYA/FB_PAGE_TOKEN_DEEKOYA not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "skipped",
-            "reason": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_DEEKOYA not set"
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-23/deekoya/1600_mistral-ai-unveils-discovery-research-team-for-o"
       },
       {
         "slot_index": 6,
@@ -1398,8 +1368,38 @@
           "lab",
           "model"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-23/arjun/1630_model-lab-design"
+        "status": "published",
+        "output_dir": "output/2026-12-23/arjun/1630_model-lab-design",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-23/arjun/1630"
+          },
+          "facebook": {
+            "status": "skipped",
+            "reason": "FB_PAGE_ID_ARJUN/FB_PAGE_TOKEN_ARJUN not set"
+          },
+          "instagram": {
+            "status": "skipped",
+            "reason": "IG_USER_ID_ARJUN (+token) not set"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_ARJUN/THREADS_ACCESS_TOKEN_ARJUN not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "skipped",
+            "reason": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_ARJUN not set"
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 6,

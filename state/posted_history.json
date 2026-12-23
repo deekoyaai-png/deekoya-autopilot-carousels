@@ -24,6 +24,26 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-23T17:42:20.330991+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/model-lab",
+      "title": "Model Lab: Design AI tool & alternatives",
+      "tokens": [
+        "lab",
+        "model"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
     }
   ]
 }
