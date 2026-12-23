@@ -255,6 +255,27 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-23T22:02:55.177580+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/claude-code-freellmapi",
+      "title": "Claude Code Freellmapi: Coding AI tool & alternatives",
+      "tokens": [
+        "claude",
+        "code",
+        "freellmapi"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
     }
   ]
 }
