@@ -36,7 +36,7 @@ DEFAULT_LINKS = {
         ("shop", "🛒 AI Store", SHOP),
         ("instagram", "📸 Instagram", "https://www.instagram.com/ai_by_arjun_dayaveer/"),
         ("youtube", "▶️ YouTube", "https://www.youtube.com/@AI_by_Arjun_Dayaveer"),
-        ("facebook", "📘 Facebook", "https://www.facebook.com/profile.php?id=1461453170386275"),
+        ("facebook", "📘 Facebook", "https://www.facebook.com/profile.php?id=61596976897099"),
         ("pinterest", "📌 Pinterest", "https://www.pinterest.com/aibyarjundayaveer/"),
         ("quora", "❓ Quora", "https://www.quora.com/profile/AI-by-Arjun-Dayaveer"),
         ("telegram", "✈️ Telegram", "https://t.me/aibyarjundayaveer"),
