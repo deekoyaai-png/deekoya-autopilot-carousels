@@ -1,0 +1,177 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "ECC Coding Agent Toolkit Review",
+      "subtitle": "Performance-optimization layer for Claude Code, Cursor & more!",
+      "stats": [
+        {
+          "value": "$0",
+          "label": "Free Tier Available"
+        },
+        {
+          "value": "$19",
+          "label": "Pro Tier Monthly Price"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Agentic Engineering Toolkit",
+      "lead": "ECC ek performance-optimization layer hai jo coding agents ke liye bani hai, jaise Claude Code, Codex, Opencode, aur Cursor.",
+      "points": [
+        {
+          "title": "Open-Source Skills",
+          "desc": "Ye open-source skills, hooks, unified memory, aur compute workflows offer karta hai repository-based development ke liye."
+        },
+        {
+          "title": "AgentShield Security",
+          "desc": "Development secure rakhne ke liye AgentShield security scanning bhi milti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Coding Agents Ke Liye Best",
+      "lead": "",
+      "points": [
+        {
+          "title": "Multiple Agents Support",
+          "desc": "Multiple coding agents ko ek hi workflow mein integrate karne ke liye perfect hai."
+        },
+        {
+          "title": "Public & Private Repos",
+          "desc": "Public repository code analysis aur small teams ke liye private repository analysis dono support karta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "LIMITS & NUMBERS",
+      "title": "Analysis Limits & Quotas",
+      "stats": [
+        {
+          "value": "10",
+          "label": "Free analyses per month"
+        },
+        {
+          "value": "200",
+          "label": "Commits per run on free"
+        }
+      ],
+      "points": [
+        {
+          "title": "Free Plan Limits",
+          "desc": "Free plan mein 10 analyses per month aur 200 commits per run milte hain."
+        },
+        {
+          "title": "Pro Plan Limit",
+          "desc": "Private-repo analysis ke liye 50 analyses per active developer seat milti hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Main Features Kya Hain?",
+      "lead": "",
+      "points": [
+        {
+          "title": "GitHub Integration",
+          "desc": "GitHub repository workflow integration seedhe milti hai."
+        },
+        {
+          "title": "Security Scanning",
+          "desc": "AgentShield-backed security scanning se code safe rehta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW TO USE",
+      "title": "ECC Ko Use Kaise Karein?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Step 1 & 2",
+          "desc": "Official repository se ECC GitHub App install karein aur apna GitHub repo connect karein."
+        },
+        {
+          "title": "Step 3",
+          "desc": "Analysis type select karke triggers configure karein, fir manual run karein ya auto-trigger hone dein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Developers Ke Liye Impact",
+      "lead": "",
+      "points": [
+        {
+          "title": "Workflow Optimization",
+          "desc": "Coding agents ke performance ko optimize karke development fast banata hai."
+        },
+        {
+          "title": "Iterate Easily",
+          "desc": "Changes apply karke next agent ko easily thread pick karne de sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Pricing Plans & Tiers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free Tier ($0 /month)",
+          "desc": "Open-source use ke liye best, community support aur no billing setup ke sath."
+        },
+        {
+          "title": "Pro Tier ($19 /seat /month)",
+          "desc": "Ya $190 per year mein private-repo coverage aur higher analysis limits milti hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source toolkit is always free",
+        "Supports Codex, Cursor, and OpenCode adapters",
+        "AgentShield security scanning included"
+      ],
+      "limits": [
+        "Free plan limited to public-repo analysis only",
+        "Free plan limited to 10 analyses per month and 200 commits per run",
+        "Private-repo analysis requires paid plan"
+      ],
+      "verdict": "ECC coding agents ke liye ek solid performance-optimization layer hai. Agar aap open-source use kar rahe hain toh free tier best hai, aur private repos ke liye Pro tier useful hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "ECC Review: Features, Pricing & Limits for Coding Agents",
+  "description": "ECC coding agent toolkit ka complete review. Jaanein iske features, pricing, free tier limits, aur kaise use karein Claude Code aur Cursor ke sath.",
+  "caption": "✅ ECC hai ek agentic engineering toolkit jo coding agents jaise Claude Code, Codex, Opencode, aur Cursor ko optimize karta hai!\n✅ Free tier milta hai $0/month mein open-source use ke liye, aur Pro tier hai $19/seat/month private repos ke liye.\n✅ AgentShield security scanning aur GitHub workflow integration ke sath aata hai.\n✅ Save karein agar yeh useful laga, aur follow karein @ai_by_arjun_dayaveer aisi AI tools updates ke liye!\n\nDetails check karein: https://deekoyaai.in/tools/ecc\nStore visit karein: https://shop.deekoyaai.in\nSource: Official homepage & pricing page\n\n#ECC #CodingAgents #AICoding #DeveloperTools #AIbyArjunDayaveer #Cursor #ClaudeCode #OpenSourceAI #TechNewsHinglish #AIIndia",
+  "hashtags": [
+    "#ECC",
+    "#CodingAgents",
+    "#AICoding",
+    "#DeveloperTools",
+    "#AIbyArjunDayaveer",
+    "#CursorAI",
+    "#ClaudeCode",
+    "#OpenSourceAI",
+    "#TechNewsHinglish",
+    "#AIIndia"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

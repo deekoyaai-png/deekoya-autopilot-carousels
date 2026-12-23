@@ -1,0 +1,62 @@
+{
+  "title": "ECC Review",
+  "url": "https://deekoyaai.in/tools/ecc",
+  "section": "tools",
+  "description": "ECC: ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and…",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development.\nWhat is ECC ?: ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development.\nBest for: Public repository code analysis with limited monthly runs Private repository analysis for small teams Integrating multiple coding agents (Claude Code, Codex, Opencode, Cursor) into a workflow Security scanning using AgentShield.\nECC features: GitHub repository workflow integration AgentShield-backed security scanning Unified memory and compute workflows Public-repo analysis: 10 analyses/month, 200 commits/run Private-repo analysis: 50 analyses per active developer seat.\nECC pricing: The official site lists a free tier at $0 /month for open-source use. The paid Pro tier is $19 per active developer seat per month (or $190 per year) and adds private-repo coverage and higher analysis limits. These prices were read from the official site. Monthly Yearly Save ~17% Free $0 /month Best for trying ECC and staying OSS-first ECC OSS in po history Community support and no billing setup Install Free Most Popular Pro $19 /seat /month Best for private repos and small-team rollout It is priced at $19 per active developer seat monthly or $190 yearly on the connected installation, with pooled usage and $0 Open-source skills, agents, and commands for your local wor $19 / active seat / month Private repository coverage and deepe Sources: official homepage · official pricing page · last checked 2026-10-26. Prices can change; confirm on the official site.\nHow to use ECC: Install the ECC GitHub App from the official repository. Connect your GitHub repository (public or private) to the app. Select the desired analysis type (public-repo or private-repo) and configure triggers. Run an analysis manually or let ECC auto-trigger on pushes and PRs. Review the security scan and agent suggestions in the ECC dashboard. Iterate by applying changes and letting the next agent pick up the thread.\nPros (from the official site): Open-source toolkit is always free Supports Codex, Cursor, and OpenCode adapters AgentShield security scanning included Community support with no billing setup required.\nLimits stated on the site: Free plan limited to public-repo analysis only Free plan limited to 10 analyses per month and 200 commits per run Private-repo analysis requires the paid $19/seat/month plan.\nWhat is ECC? ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development.\nIs ECC free? Yes. ECC's official website mentions a free plan, free tier or trial (checked 2026-10-26)\nHow much does ECC cost? The official site lists a free tier at $0 /month for open-source use. The paid Pro tier is $19 per active developer seat per month (or $190 per year) and adds private-repo coverage and higher analysis limits.\nHow do I use ECC? 1. Install the ECC GitHub App from the official repository. 2. Connect your GitHub repository (public or private) to the app. 3. Select the desired analysis type (public-repo or private-repo) and configure triggers."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is ECC?",
+      "a": "ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development."
+    },
+    {
+      "q": "Is ECC free?",
+      "a": "Yes. ECC's official website mentions a free plan, free tier or trial (checked 2026-10-26)"
+    },
+    {
+      "q": "How much does ECC cost?",
+      "a": "The official site lists a free tier at $0 /month for open-source use. The paid Pro tier is $19 per active developer seat per month (or $190 per year) and adds private-repo coverage and higher analysis limits."
+    },
+    {
+      "q": "How do I use ECC?",
+      "a": "1. Install the ECC GitHub App from the official repository. 2. Connect your GitHub repository (public or private) to the app. 3. Select the desired analysis type (public-repo or private-repo) and configure triggers."
+    },
+    {
+      "q": "What are the best alternatives to ECC?",
+      "a": "Alternatives in Coding include Cursor, Rea, AutoGPT, Ponytail, Cc Switch."
+    }
+  ],
+  "sources": [
+    "https://ecc.tools",
+    "https://ecc.tools/",
+    "https://ecc.tools/pricing"
+  ],
+  "text": "ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development.\nWhat is ECC ?: ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development.\nBest for: Public repository code analysis with limited monthly runs Private repository analysis for small teams Integrating multiple coding agents (Claude Code, Codex, Opencode, Cursor) into a workflow Security scanning using AgentShield.\nECC features: GitHub repository workflow integration AgentShield-backed security scanning Unified memory and compute workflows Public-repo analysis: 10 analyses/month, 200 commits/run Private-repo analysis: 50 analyses per active developer seat.\nECC pricing: The official site lists a free tier at $0 /month for open-source use. The paid Pro tier is $19 per active developer seat per month (or $190 per year) and adds private-repo coverage and higher analysis limits. These prices were read from the official site. Monthly Yearly Save ~17% Free $0 /month Best for trying ECC and staying OSS-first ECC OSS in po history Community support and no billing setup Install Free Most Popular Pro $19 /seat /month Best for private repos and small-team rollout It is priced at $19 per active developer seat monthly or $190 yearly on the connected installation, with pooled usage and $0 Open-source skills, agents, and commands for your local wor $19 / active seat / month Private repository coverage and deepe Sources: official homepage · official pricing page · last checked 2026-10-26. Prices can change; confirm on the official site.\nHow to use ECC: Install the ECC GitHub App from the official repository. Connect your GitHub repository (public or private) to the app. Select the desired analysis type (public-repo or private-repo) and configure triggers. Run an analysis manually or let ECC auto-trigger on pushes and PRs. Review the security scan and agent suggestions in the ECC dashboard. Iterate by applying changes and letting the next agent pick up the thread.\nPros (from the official site): Open-source toolkit is always free Supports Codex, Cursor, and OpenCode adapters AgentShield security scanning included Community support with no billing setup required.\nLimits stated on the site: Free plan limited to public-repo analysis only Free plan limited to 10 analyses per month and 200 commits per run Private-repo analysis requires the paid $19/seat/month plan.\nWhat is ECC? ECC is an agentic engineering toolkit that provides a performance-optimization layer for coding agents such as Claude Code, Codex, Opencode, and Cursor. It offers open-source skills, hooks, unified memory, compute workflows and AgentShield security for repository-based development.\nIs ECC free? Yes. ECC's official website mentions a free plan, free tier or trial (checked 2026-10-26)\nHow much does ECC cost? The official site lists a free tier at $0 /month for open-source use. The paid Pro tier is $19 per active developer seat per month (or $190 per year) and adds private-repo coverage and higher analysis limits.\nHow do I use ECC? 1. Install the ECC GitHub App from the official repository. 2. Connect your GitHub repository (public or private) to the app. 3. Select the desired analysis type (public-repo or private-repo) and configure triggers.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "ecc.tools",
+      "kind": "photo",
+      "source": "https://ecc.tools/og.png?v=3f55054986bd"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "ecc.tools",
+      "kind": "screenshot",
+      "source": "https://ecc.tools"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/tools/ecc"
+    }
+  ]
+}
