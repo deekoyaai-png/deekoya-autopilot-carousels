@@ -146,6 +146,31 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-23T20:28:10.205026+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy08d3x900053qvqxc7ihq7u",
+      "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
+      "tokens": [
+        "4.5",
+        "higgsfield",
+        "kling",
+        "kuaishou",
+        "model",
+        "preview",
+        "video"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
     }
   ]
 }

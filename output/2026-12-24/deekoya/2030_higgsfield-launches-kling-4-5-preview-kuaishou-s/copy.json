@@ -1,0 +1,178 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Higgsfield Launches Kling 4.5 Preview!",
+      "subtitle": "Kuaishou's new AI video model turns a single prompt into multi-shot videos with native sound.",
+      "stats": [
+        {
+          "value": "45s",
+          "label": "Max Video Length"
+        },
+        {
+          "value": "480p",
+          "label": "Draft Mode Support"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Kling 4.5 Preview Is Here",
+      "lead": "Higgsfield ne Kling 4.5 Preview launch kar diya hai. Yeh model ek single prompt se continuous multi-shot video generate karta hai woh bhi native sound ke sath.",
+      "points": [
+        {
+          "title": "Kuaishou Model",
+          "desc": "Kuaishou ki video team ka newest AI video model ab creators ke liye available hai."
+        },
+        {
+          "title": "No Stitching Needed",
+          "desc": "Pehle ke models ki tarah alag-alag clips jodney ki zaroorat nahi padti."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Ek Prompt, Pura Scene Ready",
+      "lead": "",
+      "points": [
+        {
+          "title": "Story Outline Prompting",
+          "desc": "Apni story ko outline ki tarah describe karo—kaun hai, kya hota hai, aur end kaise hota hai."
+        },
+        {
+          "title": "Automatic Cuts & Angles",
+          "desc": "Model khud-ba-khud shots, camera angles aur cuts ek hi video mein bana deta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY SPECS & SPEEDS",
+      "title": "Powerful Video Generation",
+      "stats": [
+        {
+          "value": "45s",
+          "label": "Max Single Generation"
+        },
+        {
+          "value": "15s",
+          "label": "Longer Than Kling 4.0"
+        }
+      ],
+      "points": [
+        {
+          "title": "Multi-Shot AI Video",
+          "desc": "Several shots aur camera movements ek hi video mein milte hain."
+        },
+        {
+          "title": "Native Sound Included",
+          "desc": "Dialogue, music aur sound effects video ke sath hi generate hote hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "NEW FEATURES",
+      "title": "Draft Mode & Aspect Ratios",
+      "lead": "",
+      "points": [
+        {
+          "title": "480p Draft Mode",
+          "desc": "Action, framing aur cuts ko pehle 480p draft mein check karo, fir 1080p render karo."
+        },
+        {
+          "title": "Flexible Formats",
+          "desc": "Vertical 9:16 se lekar ultra-wide 21:9 tak ke formats supported hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Text & Image To Video",
+      "lead": "",
+      "points": [
+        {
+          "title": "Text To Video",
+          "desc": "Written prompt ko story outline ki tarah likho aur 3 se 45 seconds ka clip pao."
+        },
+        {
+          "title": "Image To Video",
+          "desc": "Start frame, end frame ya dono ka use karke moving scene banao."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Cinematic Action & Animation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Great For Anime & Animation",
+          "desc": "Creators ke anusar animation aur anime styles is model mein bahut acche aate hain."
+        },
+        {
+          "title": "Precise Motion",
+          "desc": "Model pata hai ki kab pose hold karna hai aur kab motion mein aana hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Kahan Use Karein aur Cost?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Higgsfield & Claude",
+          "desc": "Web app par aur Claude ke through Higgsfield MCP mein available hai."
+        },
+        {
+          "title": "Paid Plans Only",
+          "desc": "Kling 4.5 Preview Higgsfield ke paid plans par available hai. Cost Generate button par dikhti hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Up to 45 seconds continuous generation without stitching",
+        "Native sound generation with clean dialogue and effects",
+        "Handy 480p Draft Mode before final 1080p render"
+      ],
+      "limits": [
+        "Available only on Higgsfield's paid plans",
+        "Sound might need attention if custom music is involved"
+      ],
+      "verdict": "Kling 4.5 Preview ek powerful upgrade hai jo multi-shot AI video generation, native sound aur Draft Mode ke sath video creation ko asaan banata hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Higgsfield Launches Kling 4.5 Preview: Multi-Shot AI Video Model With 45s Limit",
+  "description": "Discover Kling 4.5 Preview on Higgsfield, featuring 45-second multi-shot AI videos, native sound, 480p Draft Mode, and text-to-video capabilities.",
+  "caption": "✅ Higgsfield ne launch kar diya hai naya Kling 4.5 Preview AI video model!\n✅ Ek hi prompt se 45 seconds tak ka multi-shot video generate karo bina stitching ke.\n✅ Native sound, dialogue aur 480p Draft Mode ka maza lo testing ke liye.\n✅ Claude ke through bhi Higgsfield MCP par kar sakte ho access.\n\nSave karo yeh post agar info useful lagi, aur share karo apne creator friends ke sath!\nFollow @deekoya_ai for daily AI updates.\n\nRead more: https://deekoyaai.in/news/cmy08d3x900053qvqxc7ihq7u\nShop AI merch: https://shop.deekoyaai.in\nSource: https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html",
+  "hashtags": [
+    "#KlingAI",
+    "#Higgsfield",
+    "#AIVideo",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AIModel",
+    "#ContentCreators",
+    "#VideoGeneration",
+    "#Kuaishou",
+    "#DeekoyaAI",
+    "#AIUpdate",
+    "#Innovation"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
