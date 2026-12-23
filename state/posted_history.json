@@ -224,6 +224,37 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-23T21:30:37.355417+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/research/cmxzp3dma000r3q456vxt6ja2",
+      "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+      "tokens": [
+        "2026",
+        "analysis",
+        "arxiv",
+        "dec",
+        "flow",
+        "geometry",
+        "hamaguchi",
+        "jet",
+        "networks",
+        "neural",
+        "ratchet",
+        "scale-native",
+        "takuo"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "skipped",
+        "x": "skipped"
+      }
     }
   ]
 }

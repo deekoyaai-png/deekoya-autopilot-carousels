@@ -1,0 +1,50 @@
+{
+  "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+  "url": "https://deekoyaai.in/research/cmxzp3dma000r3q456vxt6ja2",
+  "section": "research",
+  "description": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning int.",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Takuo Hamaguchi · 22 Dec 2026 · arXiv."
+    },
+    {
+      "heading": "Abstract",
+      "text": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning. This monograph develops a finite-scale theory without continuum limits across two books. Book I (Jet Geometry and Ratchet Flow) works directly at finite width, depth, step size, and sample size: discrete Jet Geometry shows how activation kinks and redundant neurons act as localized wavelets resolving multiscale data geometry, while Ratchet Flow shows how finite-step updates across layers and mini-batches lock signal subspaces irreversibly and self-quench once margins open. Coupling both proves that networks trained from data-blind random initialization extract shared structure and fold disconnected pockets befor."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://arxiv.org/abs/2612.37603v1",
+    "https://arxiv.org/pdf/2612.37603v1"
+  ],
+  "text": "Takuo Hamaguchi · 22 Dec 2026 · arXiv.\nAbstract: What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning. This monograph develops a finite-scale theory without continuum limits across two books. Book I (Jet Geometry and Ratchet Flow) works directly at finite width, depth, step size, and sample size: discrete Jet Geometry shows how activation kinks and redundant neurons act as localized wavelets resolving multiscale data geometry, while Ratchet Flow shows how finite-step updates across layers and mini-batches lock signal subspaces irreversibly and self-quench once margins open. Coupling both proves that networks trained from data-blind random initialization extract shared structure and fold disconnected pockets befor.\nPAPER: arXiv:2612.37603v1 [cs.LG] 22 Dec 2026.\nJet Geometry and Ratchet Flow.\nA Scale-Native Analysis of Neural Networks.\nT AKUO H AMAGUCHI.\n2026.\n© 2026 Takuo Hamaguchi.\nCorrespondence.\ntakuo-hamaguchi@proof-mining.ai.\nRepository.\nhttps://github.com/grad13/jet-geometry-and-ratchet-flow.\nLicense.\nPDFs under CC BY 4.0 · Lean 4 code under Apache-2.0.\nAppendix A.\nComplete natural-language mathematical proofs for human readers.\nAppendix B.\n1:1 Lean 4 correspondence ledger (reverse index in the code archive)\nTheorems.\nEvery theorem in this monograph is machine-verified in Lean 4 (0 sorry)\nPreface.\nWhat geometry do neural networks natively inhabit? Such a geometry should describe them.\nexactly, without stumbling at singularities, and bear rich fruit in applications. Yet classical.\nsmooth manifolds break down at the outset across activation kinks and unit symmetries. How,.\nthen, do discrete training steps extract and propagate features across deep layers from blind.\nrandomness? Why do networks with far more parameters than data generalize rather than.\noverfit? And why does the very same network memorize random labels effortlessly, yet generalize.\non structured data? Answering these questions as one phenomenon—where neural networks live,.\nhow they act, and why they generalize—is the aim of this monograph.\nIn this monograph we provide a unified language for the answers behind these questions—for.\nseen from the other side of the door, they were never separate at all. They appeared as distinct.\nmysteries only for lack of a common description on the singular regions where neural networks.\nnatively live, across activation kinks and parameter redundancies where smooth manifold calculus.\nand continuum limits lose sight of how training moves. To build that unified description, we.\nfirst introduce Jet Geometry, which captures these singular regions accurately through finite.\ndifferences; because it handles neuron redundancy directly rather than dividing by a degenerate.\nmetric, duplicate units cease to be an analytic nuisance and become localized wavelets that.\nresolve structure in the data. On this foundation we define Ratchet Flow: the finite-step.\ndynamics by which propagation across layers and updates across mini-batches filter out noise,.\naccumulate coherent task signals irreversibly without slipping back into symmetry, and quiet.\ndown automatically once class margins open.\nBook I (Jet Geometry and Ratchet Flow, Chapters 1–14) develops this picture in full precision. By constructing the required mathematical tools one by one at finite width, depth, step.\nsize, and sample size, it explains where, how, and why in turn: where networks live is the discrete jet space of redundant fibers coupled to the multiscale geometry of the data (Chapters 1–2.\nand Parts I–II); how they act is through irreversible finite-step Ratchet Flow across depth and.\nmini-batches (Part III); and why they generalize is that this flow extracts shared structure and.\nfolds disconnected data pockets before noise is memorized, yielding direct test-error bounds along.\nthe learned trajectory, escaping the curse of dimensionality on structured tasks, and reverting.\nto memorization when structure is absent (Part IV). The mathematical tools built step by step.\nalong this path are then examined in their own right in Book II.\nBook II (Scale-Native Analysis, Chapters 15–17) organizes and establishes those tools as a.\nstandalone discipline over commutative rings, log-tropical spaces, and arbitrary linear ordered.\nfields. Rather than bounding finite-step and kink effects away as discretization errors around a.\nsmooth limit, it captures them as exact algebraic laws—discrete cochain groups for kink-crossing.\nand batch ordering, linear-inequality polytopes for valid operating windows of width, depth,.\nand learning rate, and rational triangular matrix invariants for irreversible cone compression—.\nshowing that the mechanisms driving deep learning live natively in discrete algebra and vanish.\nonly when continuum limits erase them, before Chapter 18 synthesizes the volume as a whole.\niii.",
+  "images": [
+    {
+      "path": "paper-001.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.37603v1"
+    },
+    {
+      "path": "paper-002.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.37603v1"
+    },
+    {
+      "path": "paper-003.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.37603v1"
+    },
+    {
+      "path": "paper-004.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.37603v1"
+    }
+  ]
+}
