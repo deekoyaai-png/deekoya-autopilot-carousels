@@ -39,7 +39,54 @@
         "x": "@deekoyaai"
       },
       "primary_instagram": "@deekoya_ai",
-      "primary_threads": "@deekoya_ai"
+      "primary_threads": "@deekoya_ai",
+      "links": [
+        {
+          "platform": "website",
+          "label": "🌐 Website",
+          "url": "https://deekoyaai.in"
+        },
+        {
+          "platform": "shop",
+          "label": "🛒 AI Store",
+          "url": "https://shop.deekoyaai.in"
+        },
+        {
+          "platform": "instagram",
+          "label": "📸 Instagram",
+          "url": "https://www.instagram.com/deekoya_ai/"
+        },
+        {
+          "platform": "youtube",
+          "label": "▶️ YouTube",
+          "url": "https://www.youtube.com/@deekoyaai.official"
+        },
+        {
+          "platform": "facebook",
+          "label": "📘 Facebook",
+          "url": "https://www.facebook.com/profile.php?id=61580031655858"
+        },
+        {
+          "platform": "threads",
+          "label": "🧵 Threads",
+          "url": "https://www.threads.net/@deekoya_ai"
+        },
+        {
+          "platform": "pinterest",
+          "label": "📌 Pinterest",
+          "url": "https://www.pinterest.com/deekoyaai/"
+        },
+        {
+          "platform": "quora",
+          "label": "❓ Quora",
+          "url": "https://www.quora.com/profile/DEEKOYA-AI"
+        },
+        {
+          "platform": "telegram",
+          "label": "✈️ Telegram",
+          "url": "https://t.me/deekoyaai"
+        }
+      ]
     },
     "arjun": {
       "name": "AI by Arjun Dayaveer",
@@ -76,7 +123,49 @@
         "facebook": "AI by Arjun Dayaveer",
         "x": "@AI_Arjun_D",
         "medium": "@ai_by_arjun_dayaveer"
-      }
+      },
+      "links": [
+        {
+          "platform": "website",
+          "label": "🌐 Website",
+          "url": "https://deekoyaai.in"
+        },
+        {
+          "platform": "shop",
+          "label": "🛒 AI Store",
+          "url": "https://shop.deekoyaai.in"
+        },
+        {
+          "platform": "instagram",
+          "label": "📸 Instagram",
+          "url": "https://www.instagram.com/ai_by_arjun_dayaveer/"
+        },
+        {
+          "platform": "youtube",
+          "label": "▶️ YouTube",
+          "url": "https://www.youtube.com/@AI_by_Arjun_Dayaveer"
+        },
+        {
+          "platform": "facebook",
+          "label": "📘 Facebook",
+          "url": "https://www.facebook.com/profile.php?id=1461453170386275"
+        },
+        {
+          "platform": "pinterest",
+          "label": "📌 Pinterest",
+          "url": "https://www.pinterest.com/aibyarjundayaveer/"
+        },
+        {
+          "platform": "quora",
+          "label": "❓ Quora",
+          "url": "https://www.quora.com/profile/AI-by-Arjun-Dayaveer"
+        },
+        {
+          "platform": "telegram",
+          "label": "✈️ Telegram",
+          "url": "https://t.me/aibyarjundayaveer"
+        }
+      ]
     }
   },
   "daily_plan_time_ist": "06:30",
@@ -104,5 +193,20 @@
     ],
     "gemini_model": "gemini-flash-latest",
     "note": "Gemini free tier via GOOGLE_AI_STUDIO_API_KEY. If no key, the built-in extractive writer uses only sentences from deekoyaai.in / official sources."
+  },
+  "cta_rule": {
+    "note": "Standing rule (23 Dec 2026): short captions/titles/descriptions (X, Threads) must include https://deekoyaai.in and https://shop.deekoyaai.in. Long captions/descriptions (Instagram, Facebook, YouTube, Quora, Telegram, manual caption.txt) must include both website links plus the brand's other active social links from brands.<brand>.links (current platform's own link omitted). Links already present are not repeated. Pinterest keeps existing caption logic (deekoyaai.in spam-block safety). Implemented in cta_links.py.",
+    "short_platforms": [
+      "x",
+      "threads"
+    ],
+    "long_platforms": [
+      "instagram",
+      "facebook",
+      "youtube",
+      "quora",
+      "telegram",
+      "manual"
+    ]
   }
 }

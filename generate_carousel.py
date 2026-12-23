@@ -992,7 +992,18 @@ def generate_one(topic: dict, brand_key: str, date: str, writer: str = "auto") -
         "images_used": [i["source"] for i in bundle["images"]],
         "qa_issues": {k: v for k, v in (qa or {}).items() if v},
     }
+    # Standing CTA rule: long caption (Instagram/Facebook/YouTube/Quora/Telegram/manual) gets both
+    # website links + the brand's other social links; short caption (X/Threads) gets both website links.
+    import cta_links
+    base_caption = caption["caption"] or caption["title"] or ""
+    tags = caption.get("hashtags") or []
+    if tags and not any(t in base_caption for t in tags[:1]):
+        base_caption = base_caption.rstrip() + "\n\n" + " ".join(tags)
+    caption["caption_long"] = cta_links.apply_cta(base_caption, brand_key, None, "long")
+    caption["caption_short"] = cta_links.fit_short(caption["title"] or bundle["title"], tags, brand_key)
     (out_dir / "caption.json").write_text(json.dumps(caption, ensure_ascii=False, indent=2), encoding="utf-8")
+    (out_dir / "caption.txt").write_text(caption["caption_long"], encoding="utf-8")
+    (out_dir / "caption_short.txt").write_text(caption["caption_short"], encoding="utf-8")
     log("   -> " + str(out_dir.relative_to(ROOT)) + " | writer=" + str(copy.get("writer")) + " | images=" + str(len(bundle["images"])) +
         " | qa=" + (json.dumps(caption["qa_issues"]) if caption["qa_issues"] else "ok"))
     return {"dir": str(out_dir.relative_to(ROOT)), "brand": brand_key, "slot_ist": topic.get("slot_ist"),

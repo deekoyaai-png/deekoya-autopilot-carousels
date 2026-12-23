@@ -78,6 +78,45 @@ def caption_text(d: Path) -> str:
     return cap
 
 
+def platform_caption(d: Path, brand: str, platform: str | None = None, limit: int | None = None) -> str:
+    """Caption with the standing CTA rule applied for this platform.
+    long platforms: both websites + brand's other social links; short (x/threads): both websites.
+    Pinterest keeps the existing caption logic unchanged (deekoyaai.in spam-block safety on @deekoyaai).
+    Idempotent: links already in the caption are not repeated."""
+    import cta_links
+    base = caption_text(d)
+    if platform == "pinterest":
+        return base[:limit] if limit else base
+    mode = "short" if (platform or "").lower() in cta_links.SHORT_PLATFORMS else "long"
+    if limit is None:
+        return cta_links.apply_cta(base, brand, platform, mode)
+    # keep the CTA even when the platform truncates: trim the body, not the CTA.
+    # The CTA is computed from the text that is actually kept, so a required link that was
+    # cut out of the body is added back.
+    full = cta_links.apply_cta(base, brand, platform, mode)
+    if len(full) <= limit:
+        return full
+    body, tags = cta_links._split_hashtags(base)
+
+    def assemble(bd: str, tg: str) -> str:
+        kept = bd + (("\n\n" + tg) if tg else "")
+        block = cta_links.build_cta_block(brand, platform, mode, existing=kept)
+        return kept.rstrip() + (("\n\n" + block) if block else "")
+
+    for tg in (tags, ""):
+        out = assemble(body, tg)
+        if len(out) <= limit:
+            return out
+        # shrink body until it fits together with its CTA
+        room = len(body)
+        while room > 0:
+            room = max(room - max(len(out) - limit, 1), 0)
+            out = assemble(body[:room].rstrip() + ("…" if room < len(body) else ""), tg)
+            if len(out) <= limit:
+                return out
+    return cta_links.build_cta_block(brand, platform, mode)[:limit]
+
+
 def public_url(p: Path) -> str | None:
     """Public HTTPS URL for a generated slide (Instagram/Threads need public image URLs).
     PUBLIC_BASE_URL wins; otherwise, in GitHub Actions on a PUBLIC repo, use raw.githubusercontent.com."""
@@ -99,7 +138,11 @@ def export_manual(d: Path, brand: str, date: str, slot: str) -> Path:
     for f in ("caption.json", "grid.jpg"):
         if (d / f).exists():
             shutil.copy2(d / f, dest / f)
-    (dest / "caption.txt").write_text(caption_text(d), encoding="utf-8")
+    (dest / "caption.txt").write_text(platform_caption(d, brand, None, None), encoding="utf-8")
+    import cta_links
+    c = load_json(d / "caption.json", {})
+    (dest / "caption_short.txt").write_text(
+        cta_links.fit_short(c.get("title") or "", c.get("hashtags") or [], brand), encoding="utf-8")
     return dest
 
 
@@ -119,7 +162,7 @@ def post_facebook(d: Path, brand: str, live: bool) -> dict:
         if r.status_code != 200:
             return {"status": "error", "step": "upload", "detail": r.text[:300]}
         media_ids.append(r.json()["id"])
-    data = {"message": caption_text(d), "access_token": token}
+    data = {"message": platform_caption(d, brand, "facebook"), "access_token": token}
     for i, m in enumerate(media_ids):
         data[f"attached_media[{i}]"] = json.dumps({"media_fbid": m})
     r = requests.post(f"{GRAPH}/{page_id}/feed", data=data, timeout=120)
@@ -160,7 +203,7 @@ def post_instagram(d: Path, brand: str, live: bool) -> dict:
     for c in children:
         _wait_container(GRAPH, c, token)
     r = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "CAROUSEL", "children": ",".join(children),
-                                                   "caption": caption_text(d)[:2200], "access_token": token}, timeout=120)
+                                                   "caption": platform_caption(d, brand, "instagram", 2200), "access_token": token}, timeout=120)
     if r.status_code != 200:
         return {"status": "error", "step": "carousel", "detail": r.text[:300]}
     cid = r.json()["id"]
@@ -191,7 +234,7 @@ def post_threads(d: Path, brand: str, live: bool) -> dict:
         children.append(r.json()["id"])
     time.sleep(20)
     r = requests.post(f"{THREADS}/{uid}/threads", data={"media_type": "CAROUSEL", "children": ",".join(children),
-                                                      "text": caption_text(d)[:500], "access_token": token}, timeout=120)
+                                                      "text": platform_caption(d, brand, "threads", 500), "access_token": token}, timeout=120)
     if r.status_code != 200:
         return {"status": "error", "step": "carousel", "detail": r.text[:300]}
     cid = r.json()["id"]
@@ -242,7 +285,7 @@ def post_telegram(d: Path, brand: str, live: bool) -> dict:
         files[f"p{i}"] = (s.name, open(s, "rb"), "image/png")
         item = {"type": "photo", "media": f"attach://p{i}"}
         if i == 0:
-            item["caption"] = caption_text(d)[:1024]
+            item["caption"] = platform_caption(d, brand, "telegram", 1024)
         media.append(item)
     try:
         r = requests.post(f"https://api.telegram.org/bot{token}/sendMediaGroup",
@@ -287,7 +330,8 @@ def post_x(d: Path, brand: str, live: bool) -> dict:
             return {"status": "error", "step": "upload", "detail": r.text[:300]}
         ids.append(r.json()["media_id_string"])
     c = load_json(d / "caption.json", {})
-    text = (c.get("title") or "")[:180] + "\n\n" + " ".join((c.get("hashtags") or [])[:3]) + "\nhttps://deekoyaai.in"
+    import cta_links
+    text = cta_links.fit_short(c.get("title") or "", c.get("hashtags") or [], brand)
     url = "https://api.x.com/2/tweets"
     r = requests.post(url, headers={"Authorization": _oauth1_header("POST", url, ck, cs, tk, ts),
                                     "Content-Type": "application/json"},
