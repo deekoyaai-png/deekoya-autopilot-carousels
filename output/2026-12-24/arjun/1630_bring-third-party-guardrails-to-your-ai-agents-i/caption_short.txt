@@ -1,4 +1,4 @@
-Amazon Bedrock AgentCore Now Supports Third-Party Guardrails
+Amazon Bedrock AgentCore Adds Third-Party Guardrails Support
 
 #AmazonBedrock #AgentCore #AIGuardrails
 https://deekoyaai.in

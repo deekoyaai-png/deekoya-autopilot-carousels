@@ -3,59 +3,55 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Fortytwo ne launch kiya Laser Blue model",
-      "subtitle": "GPU kernel optimization mein claims higher performance than Google, Anthropic, aur DeepSeek.",
+      "title": "Fortytwo launches Laser Blue AI model",
+      "subtitle": "New general-purpose model reports high GPU kernel optimization and token efficiency.",
       "stats": [
         {
           "value": "90%",
-          "label": "Fewer tokens per task"
+          "label": "Fewer tokens used"
         },
         {
           "value": "$5",
-          "label": "Estimated API cost per task"
+          "label": "Estimated cost per task"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Laser Blue: First general-purpose AI model",
-      "lead": "Fortytwo ne apna pehla general-purpose AI model Laser Blue launch kar diya hai jo GPU kernel optimization tasks par test kiya gaya hai.",
+      "title": "Fortytwo introduces Laser Blue",
+      "lead": "Fortytwo has launched Laser Blue, marking its first general-purpose AI model built on DeepSeek V4.1 Flash.",
       "points": [
         {
-          "title": "DeepSeek V4.1 Flash base",
-          "desc": "Ye model DeepSeek V4.1 Flash par built hai aur complex problems par reasoning evaluate karta hai."
+          "title": "General-purpose model",
+          "desc": "Designed to evaluate its own reasoning as it works through complex problems."
         },
         {
-          "title": "Swarm inference adapter",
-          "desc": "Mid-generation reasoning evaluate karke software development tasks mein wasted tokens cut karta hai."
+          "title": "GPU kernel optimization",
+          "desc": "Built to report higher performance in GPU kernel tests than competing models."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "GPU kernel benchmarks mein top scores",
+      "title": "GPU kernel benchmark gains",
       "lead": "",
       "points": [
         {
-          "title": "KernelBench CUDA and Mega",
-          "desc": "December 21 evaluation mein Laser Blue ne comparison models mein leading scores achieve kiye."
+          "title": "Leading scores",
+          "desc": "Achieved leading scores on KernelBench CUDA and KernelBench Mega in company tests."
         },
         {
-          "title": "Low estimated cost",
-          "desc": "Donon tests mein estimated API cost $5 per task se kam report ki gayi hai."
-        },
-        {
-          "title": "Self-reported test data",
-          "desc": "Ye Fortytwo ke apne tests hain, jo refined results par based hain aur published frontier scores ko compare karte hain."
+          "title": "Cost efficiency",
+          "desc": "Reported estimated API costs below $5 per task in both evaluations."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "BENCHMARK NUMBERS",
-      "title": "CUDA aur Mega workload performance",
+      "kicker": "BENCHMARK PERFORMANCE",
+      "title": "How Laser Blue compares",
       "stats": [
         {
           "value": "1.00",
@@ -63,81 +59,81 @@
         },
         {
           "value": "36.83x",
-          "label": "Mega workload speedup"
+          "label": "Mega speedup factor"
         }
       ],
       "points": [
         {
-          "title": "Goal mode results",
-          "desc": "CUDA comparison mein goal mode score 1.00 raha $4.61 cost par, jabki standard Laser Blue 0.649 score kiya $0.67 mein."
+          "title": "CUDA comparison",
+          "desc": "Laser Blue in goal mode scored 1.00 at $4.61 per task compared to competitors."
         },
         {
-          "title": "Kimi-Linear Decode",
-          "desc": "KernelBench Mega par goal mode ne 36.83-fold speedup achieve kiya $4.79 per task par."
+          "title": "Mega workload speedup",
+          "desc": "Reached a 36.83-fold speedup on Kimi-Linear Decode at an estimated $4.79 per task."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "KAAM KAISE KARTA HAI?",
-      "title": "Swarm inference architecture",
-      "lead": "Model weights ko change kiye bina, Fortytwo ne DeepSeek V4.1 Flash mein swarm inference adapter incorporate kiya hai.",
+      "kicker": "HOW IT WORKS",
+      "title": "Swarm inference adapter",
+      "lead": "",
       "points": [
         {
-          "title": "Multiple reasoning paths",
-          "desc": "Generation ke dauran multiple paths sample karke model ko solution ki taraf guide karta hai."
+          "title": "Reasoning paths",
+          "desc": "Samples multiple possible reasoning paths during generation to guide the model."
         },
         {
           "title": "Mid-generation checks",
-          "desc": "Answer generate hone ke baad check karne ki jagah, progress ko beech mein hi assess karta hai."
+          "desc": "Evaluates reasoning mid-generation to cut wasted tokens on software tasks."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "TOKEN EFFICIENCY",
-      "title": "Wasted tokens ko reduce karna",
-      "lead": "Co-founder aur CTO Vlad Larin ke mutabiq, ye approach errors ko pursue aur correct karne mein tokens spend hone se bachati hai.",
+      "title": "Saving tokens during tasks",
+      "lead": "",
       "points": [
         {
-          "title": "Software dev tests",
-          "desc": "100 se zyada end-to-end software development tests mein successful changes measure kiye gaye."
+          "title": "Fewer errors",
+          "desc": "Helps models avoid spending large numbers of tokens pursuing and correcting errors."
         },
         {
           "title": "Up to 90% fewer tokens",
-          "desc": "Base model ke mukable successful task par up to tenfold token efficiency report ki gayi hai."
+          "desc": "Reported using up to 90% fewer tokens per successful task than base model."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "KAHAN USE HOGA?",
-      "title": "Applications aur research use cases",
+      "kicker": "WHY IT MATTERS",
+      "title": "Applications and use cases",
       "lead": "",
       "points": [
         {
           "title": "Software development",
-          "desc": "Feature additions aur bug fixes jaise coding tasks mein inference optimization ke liye."
+          "desc": "Tested across end-to-end software development exercises for bug fixes."
         },
         {
-          "title": "Automation aur research",
-          "desc": "Research teams ke liye new model architectures explore karne aur training experiments design karne mein helpful."
+          "title": "Research and automation",
+          "desc": "Spans software development, automation, and AI research applications."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS",
-      "title": "Developers aur enterprises ke liye availability",
+      "title": "How to access Laser Blue",
       "lead": "",
       "points": [
         {
           "title": "OpenAI-compatible API",
-          "desc": "Developers ke liye Fortytwo ke OpenAI-compatible interface ke zariye available hai."
+          "desc": "Available to developers through an OpenAI-compatible API interface."
         },
         {
           "title": "On-premises deployment",
-          "desc": "Jin enterprises ko infrastructure control chahiye, unke liye on-premises option bhi hai."
+          "desc": "Offered for enterprises needing infrastructure control."
         }
       ]
     },
@@ -146,35 +142,35 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "High token efficiency and low API cost in tests",
-        "OpenAI-compatible API and on-premises deployment",
-        "Advanced swarm inference adapter for reasoning"
+        "High performance in GPU kernel optimization tests",
+        "Up to 90% fewer tokens per successful task",
+        "OpenAI-compatible API and on-premises deployment"
       ],
       "limits": [
-        "Results are based on company's own tests and code refinement",
-        "Findings relate specifically to GPU optimization tasks tested"
+        "Results are company's own comparison, not independent test",
+        "Methodology selected best results following code refinement"
       ],
-      "verdict": "Laser Blue brings impressive token efficiency and GPU kernel optimization gains through its swarm inference adapter, though comparisons rely on internal tests."
+      "verdict": "Laser Blue brings notable GPU optimization and token efficiency gains via swarm inference, though results reflect company tests."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Fortytwo Launches Laser Blue AI Model With GPU Optimization Gains",
+  "seo_title": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains",
   "description": "Fortytwo has launched Laser Blue, its first general-purpose AI model built on DeepSeek V4.1 Flash, reporting high GPU kernel optimization and token efficiency.",
-  "caption": "Fortytwo ne launch kiya hai apna naya general-purpose AI model — Laser Blue! 🚀\n\n✅ Built on DeepSeek V4.1 Flash with a swarm inference adapter\n✅ Achieved leading scores in GPU kernel optimization benchmarks\n✅ Reported up to 90% fewer tokens per successful task\n✅ Available via OpenAI-compatible API and on-premises deployment\n\nSave aur share karo is useful AI update ko! Follow @deekoya_ai for more AI news.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf",
+  "caption": "🚀 Fortytwo has officially launched Laser Blue, its first general-purpose AI model built on DeepSeek V4.1 Flash!\n\n✅ Laser Blue features a swarm inference adapter that evaluates reasoning mid-generation to cut wasted tokens.\n✅ Achieved leading scores on KernelBench CUDA and KernelBench Mega in company tests.\n✅ Reported up to 90% fewer tokens used per successful task compared to the base model.\n✅ Available now through an OpenAI-compatible API and for on-premises enterprise deployment.\n\nSave this post and share with your tech friends! Follow @deekoya_ai for more AI news.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf",
   "hashtags": [
+    "#Fortytwo",
     "#LaserBlue",
-    "#FortytwoAI",
+    "#AIModel",
     "#DeepSeek",
-    "#AIModelLaunch",
     "#GPUOptimization",
-    "#ArtificialIntelligence",
     "#AITokens",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
     "#TechNews",
     "#DeekoyaAI",
-    "#MachineLearning",
-    "#AIEngineering"
+    "#AIAssistant"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

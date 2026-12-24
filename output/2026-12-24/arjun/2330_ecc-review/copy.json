@@ -4,7 +4,7 @@
     {
       "type": "cover",
       "title": "ECC Coding Toolkit Review",
-      "subtitle": "Performance optimization layer for coding agents like Claude Code & Cursor.",
+      "subtitle": "Performance optimization layer for Claude Code, Cursor & more!",
       "stats": [
         {
           "value": "$0",
@@ -12,22 +12,22 @@
         },
         {
           "value": "$19",
-          "label": "Pro plan per seat monthly"
+          "label": "Pro plan per seat"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Agentic engineering toolkit",
+      "title": "Agentic Engineering Toolkit",
       "lead": "ECC ek performance-optimization layer hai jo coding agents ke liye bani hai.",
       "points": [
         {
-          "title": "Coding agents support",
-          "desc": "Claude Code, Codex, Opencode, aur Cursor ke sath kaam karta hai."
+          "title": "Coding Agents Support",
+          "desc": "Claude Code, Codex, Opencode, aur Cursor ke saath kaam karta hai."
         },
         {
-          "title": "Core features",
+          "title": "Core Features",
           "desc": "Open-source skills, hooks, unified memory, aur compute workflows milte hain."
         }
       ]
@@ -35,23 +35,23 @@
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Repo-based development",
+      "title": "Repo-Based Development",
       "lead": "",
       "points": [
         {
-          "title": "Multiple agents integration",
-          "desc": "Apne workflow mein multiple coding agents ko easily integrate karein."
+          "title": "AgentShield Security",
+          "desc": "Repository-based development ke liye built-in security scanning milti hai."
         },
         {
-          "title": "AgentShield security",
-          "desc": "Repository-based development ke liye security scanning milti hai."
+          "title": "Multi-Agent Workflow",
+          "desc": "Multiple coding agents ko ek seamless workflow mein integrate karta hai."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY DETAILS & LIMITS",
-      "title": "Analysis limits aur features",
+      "kicker": "LIMITS & NUMBERS",
+      "title": "Analysis Limits Breakdown",
       "stats": [
         {
           "value": "10",
@@ -64,76 +64,75 @@
       ],
       "points": [
         {
-          "title": "Public-repo analysis",
+          "title": "Public Repo Usage",
           "desc": "Free tier mein 10 analyses per month aur 200 commits per run milte hain."
         },
         {
-          "title": "Private-repo analysis",
-          "desc": "Pro tier mein 50 analyses per active developer seat milti hain."
+          "title": "Private Repo Usage",
+          "desc": "Pro plan mein 50 analyses per active developer seat milti hain."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "FEATURES",
-      "title": "GitHub aur Security",
+      "title": "GitHub Integration",
       "lead": "",
       "points": [
         {
-          "title": "GitHub integration",
-          "desc": "GitHub repository workflow ke sath seamlessly integrate hota hai."
+          "title": "Workflow Integration",
+          "desc": "GitHub repository workflow ke saath aasani se integrate ho jata hai."
         },
         {
-          "title": "Security scanning",
-          "desc": "AgentShield-backed security scanning milti hai code safety ke liye."
+          "title": "Security Scanning",
+          "desc": "AgentShield-backed security scanning code ko safe rakhti hai."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "HOW IT WORKS",
-      "title": "Aise use karein ECC",
+      "title": "Aise Karein Use",
       "lead": "",
       "points": [
         {
-          "title": "1. Install GitHub App",
+          "title": "Step 1: Install App",
           "desc": "Official repository se ECC GitHub App install karein."
         },
         {
-          "title": "2. Connect & configure",
-          "desc": "Apni public ya private repo connect karke analysis type select karein."
+          "title": "Step Apne Repo Connect Karein",
+          "desc": "GitHub repository (public ya private) ko app se connect karein."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "Developers ke liye fayda",
+      "title": "Developers Ke Liye Impact",
       "lead": "",
       "points": [
         {
-          "title": "Public repo analysis",
-          "desc": "Small teams aur open-source projects ke liye best hai."
+          "title": "Better Code Analysis",
+          "desc": "Public repository code analysis aur small teams ke liye private repo analysis."
         },
         {
-          "title": "Automated triggers",
-          "desc": "Pushes aur PRs par ECC auto-trigger hota hai dashboard review ke liye."
+          "title": "Iterate & Fix",
+          "desc": "Changes apply karke next agent ko thread pick karne dein."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Plans aur pricing details",
-      "lead": "",
+      "title": "Plans aur Pricing Details",
       "points": [
         {
-          "title": "Free tier ($0 /month)",
-          "desc": "Open-source use aur community support ke liye, no billing setup required."
+          "title": "Free Tier ($0/month)",
+          "desc": "Open-source use ke liye best, community support ke saath."
         },
         {
-          "title": "Pro tier ($19 /seat)",
-          "desc": "Private-repo coverage aur higher analysis limits ke liye $19/month ya $190/year."
+          "title": "Pro Tier ($19/seat)",
+          "desc": "Private repo coverage ke liye $19 per active developer seat monthly ya $190 yearly."
         }
       ]
     },
@@ -147,29 +146,30 @@
         "AgentShield security scanning included"
       ],
       "limits": [
-        "Free plan sirf public-repo analysis tak limited hai",
-        "Free plan mein 10 analyses/month aur 200 commits/run hain"
+        "Free plan sirf public-repo analysis ke liye hai",
+        "Free plan 10 analyses per month tak limited hai",
+        "Private-repo analysis ke liye paid Pro plan chahiye"
       ],
-      "verdict": "ECC coding agents ke liye ek solid performance-optimization layer hai, jo free open-source options ke sath private teams ke liye paid pro tier bhi deti hai."
+      "verdict": "Agar aap coding agents jaise Claude Code ya Cursor use karte hain, toh ECC ka performance-optimization layer aapke workflow ko next level par le ja sakta hai."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "ECC Coding Toolkit Review: Features, Pricing & Limits",
-  "description": "ECC ek agentic engineering toolkit hai jo coding agents jaise Claude Code aur Cursor ke liye performance optimization layer deta hai. Janein pricing aur limits.",
-  "caption": "ECC coding agents ke liye ek zabardast performance-optimization layer hai jo Claude Code, Codex, Opencode, aur Cursor ko support karti hai! \n\n✅ Open-source toolkit free tier ke sath available hai\n✅ AgentShield security scanning aur GitHub workflow integration milti hai\n✅ Free plan mein 10 analyses per month aur public-repo coverage milti hai\n✅ Pro plan $19/seat/month mein private-repo analysis deta hai\n\nSave karein is post ko aur share karein apne developer dosto ke sath!\n\nWebsite: https://deekoyaai.in/tools/ecc\nShop: https://shop.deekoyaai.in\nSource: Official homepage & pricing page\n\nFollow @ai_by_arjun_dayaveer for more AI tool reviews!",
+  "seo_title": "ECC Coding Toolkit Review: Pricing, Features & Setup Guide",
+  "description": "Jaaniye ECC agentic engineering toolkit ke baare mein. Features, pricing, limits, aur Claude Code, Cursor integration ki poori jaankari.",
+  "caption": "✅ ECC ek powerful agentic engineering toolkit hai jo coding agents ke liye bani hai!\n✅ Claude Code, Codex, Opencode, aur Cursor ko support karta hai.\n✅ Free tier available hai open-source use ke liye, Pro tier $19/seat se start hota hai.\n✅ AgentShield security scanning aur unified memory ke saath aata hai.\n\nSave this post agar aapko yeh review useful laga!\nShare karo apne developer dosto ke saath.\nFollow @ai_by_arjun_dayaveer for more AI tools!\n\nRead more: https://deekoyaai.in/tools/ecc\nExplore shop: https://shop.deekoyaai.in\nSource: official homepage and official pricing page",
   "hashtags": [
     "#ECC",
     "#CodingAgents",
-    "#AItools",
     "#ClaudeCode",
     "#CursorAI",
+    "#AITools",
     "#DeveloperTools",
     "#OpenSource",
-    "#GitHub",
+    "#TechNews",
     "#AIbyArjunDayaveer",
-    "#TechNewsHindi"
+    "#CodingLife"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

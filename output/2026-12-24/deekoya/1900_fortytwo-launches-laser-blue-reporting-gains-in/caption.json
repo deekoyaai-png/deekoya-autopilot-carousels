@@ -6,21 +6,21 @@
     "https://www.unite.ai/fortytwo-launches-laser-blue-gpu-optimization-token-efficiency/"
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
-  "title": "Fortytwo Launches Laser Blue AI Model With GPU Optimization Gains",
+  "title": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains",
   "description": "Fortytwo has launched Laser Blue, its first general-purpose AI model built on DeepSeek V4.1 Flash, reporting high GPU kernel optimization and token efficiency.",
-  "caption": "Fortytwo ne launch kiya hai apna naya general-purpose AI model — Laser Blue! 🚀\n\n✅ Built on DeepSeek V4.1 Flash with a swarm inference adapter\n✅ Achieved leading scores in GPU kernel optimization benchmarks\n✅ Reported up to 90% fewer tokens per successful task\n✅ Available via OpenAI-compatible API and on-premises deployment\n\nSave aur share karo is useful AI update ko! Follow @deekoya_ai for more AI news.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf",
+  "caption": "🚀 Fortytwo has officially launched Laser Blue, its first general-purpose AI model built on DeepSeek V4.1 Flash!\n\n✅ Laser Blue features a swarm inference adapter that evaluates reasoning mid-generation to cut wasted tokens.\n✅ Achieved leading scores on KernelBench CUDA and KernelBench Mega in company tests.\n✅ Reported up to 90% fewer tokens used per successful task compared to the base model.\n✅ Available now through an OpenAI-compatible API and for on-premises enterprise deployment.\n\nSave this post and share with your tech friends! Follow @deekoya_ai for more AI news.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf",
   "hashtags": [
+    "#Fortytwo",
     "#LaserBlue",
-    "#FortytwoAI",
+    "#AIModel",
     "#DeepSeek",
-    "#AIModelLaunch",
     "#GPUOptimization",
-    "#ArtificialIntelligence",
     "#AITokens",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
     "#TechNews",
     "#DeekoyaAI",
-    "#MachineLearning",
-    "#AIEngineering"
+    "#AIAssistant"
   ],
   "writer": "gemini",
   "images_used": [
@@ -29,6 +29,6 @@
     "https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf"
   ],
   "qa_issues": {},
-  "caption_long": "Fortytwo ne launch kiya hai apna naya general-purpose AI model — Laser Blue! 🚀\n\n✅ Built on DeepSeek V4.1 Flash with a swarm inference adapter\n✅ Achieved leading scores in GPU kernel optimization benchmarks\n✅ Reported up to 90% fewer tokens per successful task\n✅ Available via OpenAI-compatible API and on-premises deployment\n\nSave aur share karo is useful AI update ko! Follow @deekoya_ai for more AI news.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#LaserBlue #FortytwoAI #DeepSeek #AIModelLaunch #GPUOptimization #ArtificialIntelligence #AITokens #TechNews #DeekoyaAI #MachineLearning #AIEngineering",
-  "caption_short": "Fortytwo Launches Laser Blue AI Model With GPU Optimization Gains\n\n#LaserBlue #FortytwoAI #DeepSeek\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+  "caption_long": "🚀 Fortytwo has officially launched Laser Blue, its first general-purpose AI model built on DeepSeek V4.1 Flash!\n\n✅ Laser Blue features a swarm inference adapter that evaluates reasoning mid-generation to cut wasted tokens.\n✅ Achieved leading scores on KernelBench CUDA and KernelBench Mega in company tests.\n✅ Reported up to 90% fewer tokens used per successful task compared to the base model.\n✅ Available now through an OpenAI-compatible API and for on-premises enterprise deployment.\n\nSave this post and share with your tech friends! Follow @deekoya_ai for more AI news.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#Fortytwo #LaserBlue #AIModel #DeepSeek #GPUOptimization #AITokens #MachineLearning #ArtificialIntelligence #TechNews #DeekoyaAI #AIAssistant",
+  "caption_short": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains\n\n#Fortytwo #LaserBlue #AIModel\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
 }

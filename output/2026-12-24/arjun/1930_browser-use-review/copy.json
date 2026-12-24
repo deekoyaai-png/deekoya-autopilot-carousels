@@ -3,8 +3,8 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Browser Use Kya Hai?",
-      "subtitle": "Cloud browser platform for AI agents with pay-as-you-go pricing.",
+      "title": "Browser Use AI Tool Review",
+      "subtitle": "Cloud browser platform aur web agents ke liye complete guide.",
       "stats": [
         {
           "value": "$0.02",
@@ -12,54 +12,54 @@
         },
         {
           "value": "$1",
-          "label": "Free credit on sign-up"
+          "label": "Free credit on sign up"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Browser Use Tool Overview",
-      "lead": "Browser Use ek cloud browser platform provide karta hai AI agents ke liye, jisse web agents tasks complete karte hain ya aap apna agent stealth browsers se connect kar sakte hain.",
+      "title": "Browser Use kya hai?",
+      "lead": "Browser Use AI agents ke liye ek cloud browser platform provide karta hai, jisse web agents tasks complete karte hain.",
       "points": [
         {
-          "title": "Cloud Browsers for AI",
-          "desc": "AI agents ke liye dedicated cloud browser platform milta hai tasks complete karne ke liye."
+          "title": "Cloud Browsers",
+          "desc": "AI agents ke liye dedicated cloud browser platform."
         },
         {
           "title": "Stealth Browsers",
-          "desc": "Apne agent ko stealth browsers se connect karke web security walls bypass ki ja sakti hain."
+          "desc": "Apne agent ko stealth browsers se connect karein."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Main Features & Capabilities",
+      "title": "Top Features & Capabilities",
       "lead": "",
       "points": [
         {
           "title": "Bot Walls Bypass",
-          "desc": "Bot detection aur other web security walls ko aasani se bypass karta hai."
-        },
-        {
-          "title": "Model Integration",
-          "desc": "Claude, Codex, aur Cursor jaise AI models ko Browser Harness ke zariye integrate karta hai."
+          "desc": "Stealth browsers ke zariye bot detection aur web security walls ko bypass karein."
         },
         {
           "title": "Open-Source Agent",
           "desc": "MIT licensed open-source browser agent available hai."
+        },
+        {
+          "title": "Model Integrations",
+          "desc": "Claude, Codex, aur Cursor ke sath Browser Harness ke through integrate hota hai."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "BENCHMARKS",
-      "title": "BU_Bench_v2 Benchmark Results",
+      "kicker": "PERFORMANCE & BENCHMARK",
+      "title": "BU_Bench_v2 Results",
       "stats": [
         {
-          "value": "5/100",
-          "label": "Claude Opus Quality Score"
+          "value": "5",
+          "label": "Claude Opus quality score"
         },
         {
           "value": "$50",
@@ -69,46 +69,46 @@
       "points": [
         {
           "title": "Benchmark Data",
-          "desc": "Historical BU_Bench_v2 result ke anusar Claude Opus model ne comparable runs mein perform kiya."
+          "desc": "Historical BU_Bench_v2 result mein Claude Opus ne comparable runs diye hain."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "SECURITY & PROXIES",
-      "title": "Compliance & Proxy Details",
-      "lead": "Compliance-sensitive workloads aur secure web automation ke liye advanced features.",
+      "title": "Compliance aur Residential Proxies",
+      "lead": "",
       "points": [
         {
-          "title": "SOC 2 & HIPAA",
-          "desc": "Compliance-sensitive workloads ke liye SOC 2 Type II aur HIPAA certifications available hain."
+          "title": "Compliance Ready",
+          "desc": "Compliance-sensitive workloads ke liye SOC 2 Type II aur HIPAA compliance available hai."
         },
         {
           "title": "Residential Proxy",
-          "desc": "Residential proxy $5 per GB ki pricing par available hai."
+          "desc": "Residential proxy ka charge $5 per GB hai."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "HOW TO USE",
-      "title": "Steps to Start Using",
-      "lead": "Aap kuch simple steps follow karke Browser Use platform par tasks run kar sakte hain.",
+      "title": "Aise shuru karein Browser Use",
+      "lead": "",
       "points": [
         {
-          "title": "1. Sign Up",
-          "desc": "Browser Use website par free account banayein aur $1 ka free credit prapt karein."
+          "title": "Sign Up",
+          "desc": "Browser Use website par free account banayein aur $1 free credit paayein."
         },
         {
-          "title": "2. Deploy & Run",
-          "desc": "Cloud browser select karein, proxy configure karein, aur apna web agent deploy karein."
+          "title": "Configure & Deploy",
+          "desc": "Cloud browser select karein, proxy configure karein aur apna AI agent deploy karein."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "USE CASES",
-      "title": "Best For What Tasks?",
+      "title": "Kiske liye hai best?",
       "lead": "",
       "points": [
         {
@@ -117,23 +117,23 @@
         },
         {
           "title": "Secure Workloads",
-          "desc": "Compliance-sensitive workloads ke liye ideal jo SOC 2 ya HIPAA maangte hain."
+          "desc": "Jahan SOC 2 ya HIPAA compliance ki zarurat ho."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Pricing & Cost Breakdown",
+      "title": "Pricing aur Cost Details",
       "lead": "",
       "points": [
         {
           "title": "Pay-As-You-Go",
-          "desc": "Cloud browsers ke liye $0.02 per hour aur residential proxy ke liye $5 per GB charge hota hai."
+          "desc": "Cloud browsers ke liye $0.02 per hour aur residential proxy ke liye $5 per GB."
         },
         {
-          "title": "Free Credit",
-          "desc": "Official site par $1 ka free credit sign-up par milta hai."
+          "title": "Free Start",
+          "desc": "Sign-up par $1 free credit milta hai."
         }
       ]
     },
@@ -143,36 +143,35 @@
       "title": "Quick verdict",
       "pros": [
         "Lowest hourly cost among comparable cloud browsers",
-        "High accuracy on difficult web tasks",
-        "Stealth browsing capability & open-source MIT licensed agent",
+        "Stealth browsing capability to get past bot walls",
+        "Open-source MIT-licensed browser agent",
         "SOC 2 Type II and HIPAA certifications"
       ],
       "limits": [
-        "$0.02 per hour usage cost can add up for long sessions",
-        "Residential proxy incurs an additional $5 per GB",
-        "Free credit is limited to $1"
+        "Long-running sessions mein $0.02 per hour cost add up ho sakti hai",
+        "Residential proxy par additional $5 per GB charge hai",
+        "Free credit sirf $1 tak limited hai"
       ],
-      "verdict": "Browser Use ek powerful cloud browser platform hai AI agents ke liye jisme pay-as-you-go pricing aur robust stealth browsing features milte hain."
+      "verdict": "Browser Use AI agents aur web automation ke liye ek powerful aur cost-effective cloud browser platform hai, jisme stealth browsing aur strong compliance milti hai."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Browser Use Review: Cloud Browsers for AI Agents, Pricing & Features",
-  "description": "Browser Use cloud browser platform for AI agents ka complete review. Jaanein pricing ($0.02/hr), features, SOC 2 compliance aur benchmarks.",
-  "caption": "Browser Use ek aisa cloud browser platform hai jo AI agents ko web tasks complete karne mein madad karta hai!\n\n✅ Cloud browsers billed pay-as-you-go at $0.02 per hour\n✅ Stealth browsers bypass bot detection and security walls\n✅ Integrates with Claude, Codex, and Cursor via Browser Harness\n✅ SOC 2 Type II and HIPAA compliance available\n✅ $1 free credit provided at sign-up on official website\n\nSave this post agar aapko AI web automation tools pasand hain!\nShare karein apne developer doston ke saath.\nFollow @ai_by_arjun_dayaveer for more AI tool updates!\n\nExplore tools: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: Official browser use platform website and pricing page.",
+  "seo_title": "Browser Use Review: Pricing, Features & AI Web Automation Guide",
+  "description": "Browser Use AI tool ka complete review. Jaanein features, pricing ($0.02/hr), security, SOC 2 compliance aur kaise use karein.",
+  "caption": "Browser Use AI tool ka complete review abhi check karein!\n\n✅ Cloud browser platform AI agents ke liye\n✅ Bot detection bypass karne ke liye stealth browsers\n✅ Pay-as-you-go pricing sirf $0.02 per hour se\n✅ $1 free credit sign-up par available\n\nSave karein is post ko aur share karein apne AI developer doston ke sath! Follow @ai_by_arjun_dayaveer for more.\n\nWebsite: https://deekoyaai.in/tools/browser-use\nStore: https://shop.deekoyaai.in\nSource: Official Browser Use website & pricing page",
   "hashtags": [
     "#BrowserUse",
-    "#AIAgents",
+    "#AIagents",
     "#WebAutomation",
     "#CloudBrowser",
     "#AITools",
-    "#TechNews",
     "#ArtificialIntelligence",
-    "#Claude",
-    "#DeveloperTools",
-    "#DeekoyaAI",
-    "#AIbyArjunDayaveer"
+    "#TechNewsIndia",
+    "#AIbyArjunDayaveer",
+    "#OpenSourceAI",
+    "#DeveloperTools"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

@@ -7,19 +7,20 @@
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
   "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4",
-  "description": "Discover Anthropic and David Jordan's public Lean 4 library for quantum topology authored by Claude AI agents with 1,819 proved results.",
-  "caption": "✅ Anthropic and quantum topologist David Jordan released a public Lean 4 quantum topology library on Dec 23, 2026.\n✅ Claude AI agents authored 77M lines across 356,343 Lean files, generating 1,819 proved results.\n✅ Built using multi-agent roles like Cataloger, Author, Referee, Auditor, and Conductor.\n✅ Note that none of the proofs have been refereed by human mathematicians.\n\nSave & share this post! Follow @deekoya_ai for more updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: Unite.AI",
+  "description": "Anthropic and David Jordan released a public Lean 4 quantum topology library written by Claude AI agents with 1,819 proved results.",
+  "caption": "✅ Anthropic and David Jordan released a public Lean 4 library for quantum topology on December 23, 2026.\n✅ Claude AI agents authored 77 million lines across 356,343 Lean files, generating 1,819 proved results.\n✅ The multi-agent workflow divides tasks across Cataloger, Author, Referee, Auditor, and Conductor roles.\n✅ None of the proofs have been refereed by human mathematicians, and most audits were performed by AI.\n\nSave this post and share with tech friends!\nFollow @deekoya_ai for daily AI updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-releases-ai-built-quantum-topology-library-in-lean",
   "hashtags": [
     "#Anthropic",
     "#ClaudeAI",
-    "#Lean4",
     "#QuantumTopology",
-    "#ArtificialIntelligence",
+    "#Lean4",
     "#AIResearch",
-    "#MachineLearning",
+    "#FormalVerification",
+    "#ArtificialIntelligence",
     "#TechNews",
     "#DeekoyaAI",
-    "#AIUpdates"
+    "#MachineLearning",
+    "#AICommunity"
   ],
   "writer": "gemini",
   "images_used": [
@@ -28,6 +29,6 @@
     "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/"
   ],
   "qa_issues": {},
-  "caption_long": "✅ Anthropic and quantum topologist David Jordan released a public Lean 4 quantum topology library on Dec 23, 2026.\n✅ Claude AI agents authored 77M lines across 356,343 Lean files, generating 1,819 proved results.\n✅ Built using multi-agent roles like Cataloger, Author, Referee, Auditor, and Conductor.\n✅ Note that none of the proofs have been refereed by human mathematicians.\n\nSave & share this post! Follow @deekoya_ai for more updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: Unite.AI\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#Anthropic #ClaudeAI #Lean4 #QuantumTopology #ArtificialIntelligence #AIResearch #MachineLearning #TechNews #DeekoyaAI #AIUpdates",
-  "caption_short": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4\n\n#Anthropic #ClaudeAI #Lean4\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+  "caption_long": "✅ Anthropic and David Jordan released a public Lean 4 library for quantum topology on December 23, 2026.\n✅ Claude AI agents authored 77 million lines across 356,343 Lean files, generating 1,819 proved results.\n✅ The multi-agent workflow divides tasks across Cataloger, Author, Referee, Auditor, and Conductor roles.\n✅ None of the proofs have been refereed by human mathematicians, and most audits were performed by AI.\n\nSave this post and share with tech friends!\nFollow @deekoya_ai for daily AI updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-releases-ai-built-quantum-topology-library-in-lean\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#Anthropic #ClaudeAI #QuantumTopology #Lean4 #AIResearch #FormalVerification #ArtificialIntelligence #TechNews #DeekoyaAI #MachineLearning #AICommunity",
+  "caption_short": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4\n\n#Anthropic #ClaudeAI #QuantumTopology\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
 }

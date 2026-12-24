@@ -3,8 +3,8 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Third-Party Guardrails in Amazon Bedrock AgentCore",
-      "subtitle": "Bring security checks from providers you already use to your AI agents.",
+      "title": "Amazon Bedrock AgentCore par Third-Party Guardrails",
+      "subtitle": "Ab apne AI agents mein use karo trusted security checks outside code!",
       "stats": [
         {
           "value": "5",
@@ -12,22 +12,22 @@
         },
         {
           "value": "Dec 2026",
-          "label": "General availability launch date"
+          "label": "AWS launch date"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "AgentCore ab third-party guardrails support karta hai",
-      "lead": "AWS Machine Learning Blog ke anusar, Amazon Bedrock AgentCore ab third-party guardrails ko support karta hai taaki aap security checks apply kar sakein.",
+      "title": "AgentCore ab Third-Party Guardrails support karta hai",
+      "lead": "AWS Machine Learning Blog ke anusar, Amazon Bedrock AgentCore mein ab third-party guardrails general availability mein hain.",
       "points": [
         {
-          "title": "Security Checks",
-          "desc": "Agent prompts, model responses, aur tool interactions par security checks apply karein."
+          "title": "Security checks",
+          "desc": "Apne existing security providers se prompts, model responses aur tool interactions par checks apply karo."
         },
         {
-          "title": "Allow or Deny Decision",
+          "title": "Allow or deny decision",
           "desc": "AgentCore policy agent ke code ke bahar final allow ya deny decision leti hai."
         }
       ]
@@ -35,100 +35,105 @@
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Integration work aur repetition hoti hai kam",
-      "lead": "",
+      "title": "Integration pain ko khatam karta hai",
+      "lead": "Har agent ke liye alag integration code likhne ki zarurat nahi padti.",
       "points": [
         {
-          "title": "No Repeated Work",
-          "desc": "Pehle har agent ke liye alag integration karni padti thi, jisse repeat work hota tha."
+          "title": "No repeated work",
+          "desc": "Pehle har agent alag API call karta tha, ab central policy mil gayi hai."
         },
         {
-          "title": "Single Place",
-          "desc": "Ab policy apply karne aur action check karne ke liye ek single jagah milti hai."
+          "title": "Central visibility",
+          "desc": "Ek hi jagah se dekho ki koi action kyun allow ya deny hua."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "LAUNCH PROVIDERS",
-      "title": "Launch ke waqt 5 providers available hain",
+      "kicker": "LAUNCH PARTNERS",
+      "title": "Yeh 5 providers milte hain launch par",
       "stats": [
         {
           "value": "5",
-          "label": "Initial supported security providers"
+          "label": "Initial launch providers"
         }
       ],
       "points": [
         {
-          "title": "Supported Names",
-          "desc": "Check Point, Netskope, Rubrik, SentinelOne, aur Zscaler launch par available hain."
+          "title": "Check Point & Netskope",
+          "desc": "Check Point AI Guardrails aur Netskope AI Guardrails available hain."
         },
         {
-          "title": "Planned Support",
-          "desc": "CrowdStrike ke liye bhi planned support pre-announce kiya gaya hai."
+          "title": "Rubrik & SentinelOne",
+          "desc": "Rubrik Agent Cloud aur SentinelOne Prompt Security bhi shamil hain."
+        },
+        {
+          "title": "Zscaler & CrowdStrike",
+          "desc": "Zscaler AI Guard live hai, aur CrowdStrike ka support pre-announced hai."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT WORKS",
-      "title": "Gateway aur Policy Engine ka request flow",
-      "lead": "",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Gateway aur Policy Engine ka flow",
+      "lead": "Requests AgentCore gateway ke through policy engine tak jaati hain.",
       "points": [
         {
-          "title": "Gateway Routing",
-          "desc": "Requests AgentCore gateway ke through policy engine par route hoti hain."
+          "title": "Cedar policies",
+          "desc": "AgentCore policy configured guardrails invoke karti hai aur Cedar policies se evaluate karti hai."
         },
         {
-          "title": "Cedar Policies",
-          "desc": "AgentCore policy results ko Cedar policies ke against evaluate karti hai."
+          "title": "Identity & Observability",
+          "desc": "API keys AgentCore Identity mein store hoti hain, aur decisions CloudWatch mein record hote hain."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "FEATURES",
-      "title": "Deterministic enforcement aur observability",
-      "lead": "",
+      "kicker": "SECURITY FLOW",
+      "title": "Deterministic enforcement",
+      "lead": "Detection probabilistic ho sakti hai, par enforcement poori tarah deterministic hai.",
       "points": [
         {
-          "title": "Deterministic Enforcement",
-          "desc": "Detection probabilistic ho sakti hai, par enforcement deterministic hoti hai."
+          "title": "Automatic block",
+          "desc": "Agar provider reach na ho, timeout ho, ya error aaye, toh request deny ho jaati hai."
         },
         {
-          "title": "CloudWatch Logs",
-          "desc": "Policy decisions AgentCore Observability aur Amazon CloudWatch mein record hoti hain."
+          "title": "Redaction support",
+          "desc": "Policy ke basis par output suppress ya redact kiya ja sakta hai."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "WHY IT MATTERS",
-      "title": "Prompt injection aur regulated data se bachav",
-      "lead": "",
+      "kicker": "FAYDE",
+      "title": "Teams aur businesses ke liye impact",
+      "lead": "Security teams apne existing profiles ko bina badle use kar sakti hain.",
       "points": [
         {
-          "title": "Stop Prompt Injection",
-          "desc": "Likely prompt injection, jailbreaks, ya harmful content ko agent tools tak pahunchne se rokein."
+          "title": "Stop prompt injection",
+          "desc": "Jailbreak attempts aur harmful content ko agent tools tak pahunchne se roko."
         },
         {
-          "title": "Regulated Data",
-          "desc": "Financial services aur healthcare jaise industries mein personal data responses ko withhold karein."
+          "title": "Protect regulated data",
+          "desc": "Financial aur healthcare workloads mein personal data responses mein jaane se roko."
         }
       ]
     },
     {
-      "type": "PRICING · ACCESS · INDIA",
-      "title": "Requirements aur walkthrough steps",
-      "lead": "",
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur setup requirements",
+      "lead": "AWS account jiske paas AgentCore gateway create karne ki permission ho.",
       "points": [
         {
-          "title": "AWS Account",
-          "desc": "Gateway, policy engines, aur API key credential providers create karne ki permission chahiye."
+          "title": "Prerequisites",
+          "desc": "Active license, API credentials, aur supported AWS Region mein gateway hona zaroori hai."
         },
         {
-          "title": "Three Steps",
-          "desc": "Provider register karein, policy likhein, aur enforce karne se pehle test karein."
+          "title": "Logging mode",
+          "desc": "Gateway ko 'Emits logs only' mode mein test karke metrics check kar sakte ho."
         }
       ]
     },
@@ -137,36 +142,34 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Existing security providers aur profiles ko reuse kar sakte hain",
-        "Agent code se alag ek deterministic enforcement point milta hai",
-        "Centralized visibility aur CloudWatch metrics available hain"
+        "Existing security providers ko seedhe agents par use karo",
+        "Agent code mein integration code ki zarurat nahi",
+        "Centralized visibility Amazon CloudWatch ke through"
       ],
       "limits": [
-        "Provider unreachable hone ya time out hone par request deny ho jati hai",
-        "Gateway ko supported AWS Region mein hona zaroori hai"
+        "Provider unreachable hone par request deny ho jaati hai",
+        "Supported AWS regions tak limited hai"
       ],
-      "verdict": "Amazon Bedrock AgentCore mein third-party guardrails security teams ko bina extra agent code likhe consistent aur centralized AI safety policies lagane ki suvidha dete hain."
+      "verdict": "Agar aap Amazon Bedrock AgentCore par AI agents bana rahe hain aur third-party guardrails integrate karna chahte hain, toh yeh update aapke liye security management ko aasan banata hai."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Amazon Bedrock AgentCore Now Supports Third-Party Guardrails",
-  "description": "Learn how Amazon Bedrock AgentCore now supports third-party guardrails from providers like Check Point, Netskope, Rubrik, SentinelOne, and Zscaler.",
-  "caption": "Amazon Bedrock AgentCore ab third-party guardrails ko support karta hai! 🚀\n\n✅ Security checks apply karein prompts aur model responses par\n✅ Check Point, Netskope, Rubrik, SentinelOne, aur Zscaler ka use karein\n✅ Prompt injection aur harmful content ko rokein\n✅ Centralized visibility aur CloudWatch integration paayein\n\nSave and share this post with your AI team! Follow @ai_by_arjun_dayaveer for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0wbxn200013qhr3voc2yui",
+  "seo_title": "Amazon Bedrock AgentCore Adds Third-Party Guardrails Support",
+  "description": "Amazon Bedrock AgentCore now supports third-party guardrails from providers like Check Point, Netskope, Rubrik, SentinelOne, and Zscaler for AI agents.",
+  "caption": "Amazon Bedrock AgentCore mein ab third-party guardrails ka support aa gaya hai! 🚀\n\n✅ Check Point, Netskope, Rubrik, SentinelOne aur Zscaler ke guardrails use karo\n✅ Agent code se bahar rakhho security enforcement\n✅ Prompt injection aur harmful content ko block karo\n✅ Amazon CloudWatch par central visibility pao\n\nSave and share this post with your tech team! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n\nSource: AWS Machine Learning Blog",
   "hashtags": [
     "#AmazonBedrock",
     "#AgentCore",
     "#AIGuardrails",
     "#AWS",
-    "#AI101",
+    "#Aisecurity",
     "#ArtificialIntelligence",
-    "#AISafety",
-    "#MachineLearning",
     "#TechNews",
-    "#HinglishTech",
     "#CloudComputing",
-    "#AIbyArjunDayaveer"
+    "#MachineLearning",
+    "#DeekoyaAI"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

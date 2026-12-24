@@ -4,50 +4,50 @@
     {
       "type": "cover",
       "title": "Sam Altman wants US federal AI agency",
-      "subtitle": "OpenAI CEO ne US government se ek nayi agency banane ko bola hai jo AI safety handle kare.",
+      "subtitle": "OpenAI CEO calls for new government agency to lead AI safety efforts.",
       "stats": [
         {
-          "value": "2026",
-          "label": "Latest AI regulatory proposal"
+          "value": "US",
+          "label": "Federal agency proposed"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "New US Federal Agency Proposal",
-      "lead": "OpenAI co-founder aur CEO Sam Altman ne X par ek naye US federal agency ko create karne ki demand ki hai.",
+      "title": "New US Federal Agency Proposed",
+      "lead": "OpenAI co-founder and CEO Sam Altman called for creating a new U.S. federal agency to handle AI safety and accessibility.",
       "points": [
         {
-          "title": "AI Safety Lead",
-          "desc": "Yeh agency government ke artificial intelligence safety efforts ko lead karegi."
+          "title": "Urgent moment for AI",
+          "desc": "Altman wrote on X that models are now smarter than people in some important ways."
         },
         {
-          "title": "Accessible Tech",
-          "desc": "Yeh ensure karegi ki AI technology sabhi citizens ke liye accessible aur beneficial rahe."
+          "title": "Qualitative shift",
+          "desc": "This shift requires the direct attention of the federal government."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "AI Models Are Smarter Than People",
-      "lead": "Altman ke mutabiq, yeh ek urgent moment hai kyunki models kuch important ways me humans se smarter ho gaye hain.",
+      "title": "Why Altman wants regulation",
+      "lead": "",
       "points": [
         {
-          "title": "Qualitative Shift",
-          "desc": "Yeh ek bada badlaav hai jiske liye federal government ke attention ki zarurat hai."
+          "title": "Clear leadership",
+          "desc": "Both industry and the American people benefit from government leadership as superintelligence arrives."
         },
         {
-          "title": "Shared Safety Standards",
-          "desc": "Industry aur public dono ko clear government leadership se benefit milega."
+          "title": "Shared safety standards",
+          "desc": "Standards will help guide decision-making and risk management at the frontier."
         }
       ]
     },
     {
       "type": "stats_image",
       "kicker": "KEY DETAILS",
-      "title": "Dual Mandate Agency",
+      "title": "Dual mandate for the agency",
       "stats": [
         {
           "value": "2",
@@ -56,76 +56,76 @@
       ],
       "points": [
         {
-          "title": "Protect People",
-          "desc": "Serious harms se logo ko bachana jo AI cause kar sakta hai."
+          "title": "Protect people",
+          "desc": "Protect people from serious harms AI could cause."
         },
         {
-          "title": "Abundant Access",
-          "desc": "Logon ko technology aur uske benefits ka abundant access dena."
+          "title": "Ensure access",
+          "desc": "Ensure people everywhere have abundant access to the technology and its benefits."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT WORKS",
-      "title": "Focus On Frontier Models",
-      "lead": "Altman ka sochna hai ki yeh agency sirf most capable AI model labs par focus karegi.",
+      "kicker": "TARGET LABS",
+      "title": "Focus on capable AI labs",
+      "lead": "",
       "points": [
         {
-          "title": "Catastrophic Harm",
-          "desc": "Yeh sabse advanced systems par focus karegi jo catastrophic harm kar sakte hain."
+          "title": "Advanced systems",
+          "desc": "Agency would focus on the most capable AI model labs and systems reasonably capable of causing catastrophic harm."
         },
         {
-          "title": "Common Limits",
-          "desc": "In systems ko common capability limits aur safety requirements maanni hongi."
+          "title": "Capability limits",
+          "desc": "Systems must abide by common capability limits and meet safety case requirements."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "FUTURE LIMITS",
-      "title": "Keeping Humans In Control",
-      "lead": "Superintelligence ke aane par control rakhne ke liye agency future me limits set karegi.",
+      "title": "Keeping humans in control",
+      "lead": "",
       "points": [
         {
-          "title": "Smartness Limits",
-          "desc": "AI kitna smart ho sakta hai relative to people, ispar limits lagani hongi."
+          "title": "Limits on smartness",
+          "desc": "Agency may eventually place limits on how smart AI can be relative to people to ensure human control."
         },
         {
-          "title": "Human Capability",
-          "desc": "Jaise human capability badhegi, yeh limits bhi upar ja sakti hain."
+          "title": "Growing over time",
+          "desc": "These limits can go up over time as human capability increases."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "National Framework vs States",
-      "lead": "Fast-evolving technology ke liye fixed legislation practical nahi hai, isliye national framework better hai.",
+      "title": "National vs state rules",
+      "lead": "",
       "points": [
         {
-          "title": "National Framework",
-          "desc": "Individual states ke alag-alag regulation ke bajaye ek national framework better approach hai."
+          "title": "National framework",
+          "desc": "Better to have a national framework rather than individual states trying to regulate AI systems."
         },
         {
-          "title": "Global Table",
-          "desc": "Yeh agency US ko global level par represent kar sakti hai international standards ke liye."
+          "title": "Global standards",
+          "desc": "Agency could represent the US globally to create international standards promoting safety and security."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Industry Agreement & Debate",
-      "lead": "Slowing down AI development par pehle hi baat ho chuki hai.",
+      "title": "Industry response and pacing",
+      "lead": "",
       "points": [
         {
-          "title": "Pacing Development",
-          "desc": "Anthropic ke Dario Amodei aur Elon Musk bhi safety ke liye AI pacing par agree kar chuke hain."
+          "title": "Slowing down development",
+          "desc": "Altman, Dario Amodei, and Elon Musk agreed on slowing down AI development so safety mechanisms can catch up."
         },
         {
-          "title": "New Debate",
-          "desc": "Altman ke is proposal se ek nayi debate shuru hone ki umeed hai."
+          "title": "Global involvement",
+          "desc": "Any pacing effort requires the involvement of global governments."
         }
       ]
     },
@@ -134,34 +134,33 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Shared safety standards aur clear government leadership.",
-        "Catastrophic harms se protection aur tech ka abundant access.",
-        "Global international standards banane me madad."
+        "Shared safety standards for industry",
+        "National framework avoids messy state rules"
       ],
       "limits": [
-        "Industry me abhi coordinated manner me isko implement karne ka plan nahi hai.",
-        "Dusre leaders jaise Musk aur Amodei ne abhi is proposal par comment nahi kiya hai."
+        "Industry has not worked out coordination yet",
+        "Will spark debate on government involvement"
       ],
-      "verdict": "Sam Altman ka US federal agency ka proposal AI safety aur superintelligence ke daur me government oversight ke liye ek bada kadam ho sakta hai."
+      "verdict": "Sam Altman's proposal for a US federal agency aims to ensure safety and human control as superintelligence approaches, though industry-wide agreement is still pending."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "OpenAI CEO Sam Altman Proposes US Federal Agency For AI Safety Regulation",
-  "description": "Sam Altman calls for a new US federal agency to lead AI safety, set capability limits, and ensure broad citizen access to superintelligence.",
-  "caption": "OpenAI CEO Sam Altman ne US government se ek nayi federal agency banane ki maang ki hai jo AI safety ko lead karegi!\n\n✅ Sam Altman ne X par AI ke liye urgent moment bataya\n✅ Agency ka dual mandate hoga: protect people & ensure access\n✅ Most capable AI model labs par common capability limits lagenge\n✅ Global level par international standards create karne me help milegi\n\nSave karo yeh post aur share karo tech friends ke sath!\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0t4cr900013q8ryrd3hf7m",
+  "seo_title": "Sam Altman Proposes US Federal Agency for AI Safety and Regulation",
+  "description": "OpenAI CEO Sam Altman calls for a new US federal agency to oversee AI safety, manage frontier risks, and ensure global access to superintelligence benefits.",
+  "caption": "OpenAI CEO Sam Altman wants the US government to create a brand new federal agency dedicated to AI safety.\n\nHere is what you need to know:\n\n✅ Altman proposed an agency with a dual mandate to protect people from serious harms and ensure abundant access to AI benefits.\n✅ The agency would focus on advanced labs and systems capable of causing catastrophic harm.\n✅ Altman suggests placing future limits on how smart AI can be relative to humans to maintain control.\n✅ A national framework is preferred over patchwork regulations by individual states.\n\nSave this post to stay updated on AI regulations. Share with fellow tech enthusiasts and follow @ai_by_arjun_dayaveer for more.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: SiliconANGLE\nhttps://deekoyaai.in/news/cmy0t4cr900013q8ryrd3hf7m",
   "hashtags": [
     "#SamAltman",
     "#OpenAI",
+    "#AIRegulation",
     "#AISafety",
     "#ArtificialIntelligence",
-    "#AINews",
     "#TechNews",
     "#USGovernment",
     "#AIGovernance",
-    "#Superintelligence",
-    "#DeekoyaAI"
+    "#DeekoyaAI",
+    "#FutureOfAI"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

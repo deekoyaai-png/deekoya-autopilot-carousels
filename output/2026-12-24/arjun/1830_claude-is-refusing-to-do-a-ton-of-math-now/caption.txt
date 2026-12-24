@@ -1,12 +1,17 @@
-✅ Anthropic released Claude Opus 5.6 and Sonnet 5.6 with extreme math restrictions
-✅ Mathematicians report the new flagship model refuses standard number theory questions
-✅ Safeguards target cryptography, complexity theory, and algebraic geometry
-✅ Older models like Opus 5.5 remain available with old classifiers
+Claude 5.6 math restrictions are here! 
 
-Save this post and follow @ai_by_arjun_dayaveer for more AI updates!
+✅ Anthropic released Claude Opus 5.6 and Sonnet 5.6 with strict math safeguards
+✅ Models are blocking number theory, cryptography, and geometry questions
+✅ Leading mathematicians call the sweeping restrictions research censorship
+✅ Older models like Opus 5.5 remain available for users
 
-Visit https://deekoyaai.in and https://shop.deekoyaai.in
-Source: https://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb
+Save and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.
+
+https://deekoyaai.in
+https://shop.deekoyaai.in
+
+Source: The Verge
+https://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb
 
 🔗 Follow / visit us everywhere:
 📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
@@ -16,4 +21,4 @@ Source: https://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb
 ❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
 ✈️ Telegram: https://t.me/aibyarjundayaveer
 
-#ClaudeOpus56 #Anthropic #AIMews #ArtificialIntelligence #MathResearch #MachineLearning #TechNews #Cryptanalysis #AIUpdates #DeekoyaAI
+#Claude56 #Anthropic #AINews #ArtificialIntelligence #TechNews #MathNews #AIModels #MachineLearning #CyberSecurity #AIUpdates #OpenAI #TechHinglish

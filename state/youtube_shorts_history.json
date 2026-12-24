@@ -40,28 +40,68 @@
       "title": "OpenAI CEO Sam Altman Proposes US Federal Agency For AI Safety Regul… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-24T10:45:41.210186+05:30"
+    },
+    "2026-12-24|deekoya|12:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "GoOExbQj5oM",
+      "url": "https://www.youtube.com/shorts/GoOExbQj5oM",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+    },
+    "2026-12-24|deekoya|12:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "vSxHKzZE9pg",
+      "url": "https://www.youtube.com/shorts/vSxHKzZE9pg",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+    },
+    "2026-12-24|arjun|12:30|arjun": {
+      "status": "posted",
+      "video_id": "jcw-SUC1KuU",
+      "url": "https://www.youtube.com/shorts/jcw-SUC1KuU",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Say… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
     }
   },
   "telegram_reel": {
     "2026-12-24|deekoya|08:00": {
       "status": "error",
       "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T11:28:13.772906+05:30"
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
     },
     "2026-12-24|deekoya|10:00": {
       "status": "error",
       "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T11:28:13.772906+05:30"
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
     },
     "2026-12-24|arjun|08:30": {
       "status": "error",
       "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T11:28:13.772906+05:30"
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
     },
     "2026-12-24|arjun|10:30": {
       "status": "error",
       "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T11:28:13.772906+05:30"
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+    },
+    "2026-12-24|deekoya|12:00": {
+      "status": "error",
+      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+    },
+    "2026-12-24|arjun|12:30": {
+      "status": "error",
+      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
+      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
     }
   }
 }

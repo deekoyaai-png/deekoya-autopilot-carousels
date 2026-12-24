@@ -1,15 +1,15 @@
-Google Research ne ek scientist-guided AI system develop kiya hai jo NMR data se molecular structures infer karta hai! 🧪✨
+Google Research ne ek naya scientist-liya hua AI system banaya hai jo NMR data se molecular structures infer karta hai! 🧪🤖
 
-✅ Gemini 4 Argon agents aur chemistry rules ka use karke 3D structures propose karta hai.
-✅ 20 curated compounds par 95% top-1 exact-match accuracy report ki gayi hai.
-✅ Local verifier RDKit chemistry gates aur NMRNet models se spectra predict karta hai.
-✅ Chemists ke liye Gemini-built workbench jo predicted aur experimental spectra overlay karta hai.
+✅ Gemini 4 Argon agents aur RDKit chemistry gates ka use
+✅ 95% top-1 exact-match accuracy on 20 challenging compounds
+✅ Chemist workbench for comparing candidates and inspecting spectra
+✅ ArXiv ancillary materials ke sath reconstruction guide available
 
-Save this post agar aapko AI in chemistry aur research update pasand aaye! Share karo apne scientist doston ke sath.
+Save this post if you find AI research fascinating, share with fellow science enthusiasts, and follow @deekoya_ai for daily AI updates!
 
-🔗 Website: https://deekoyaai.in
-🛒 Shop: https://shop.deekoyaai.in
-📄 Source: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v
+Website: https://deekoyaai.in
+Shop: https://shop.deekoyaai.in
+Source: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v
 
 🔗 Follow / visit us everywhere:
 📸 Instagram: https://www.instagram.com/deekoya_ai/
@@ -20,4 +20,4 @@ Save this post agar aapko AI in chemistry aur research update pasand aaye! Share
 ❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
 ✈️ Telegram: https://t.me/deekoyaai
 
-#GoogleResearch #AIinChemistry #GeminiAI #NMR #MolecularStructure #ArtificialIntelligence #MachineLearning #ScientificResearch #TechNews #DeekoyaAI
+#GoogleAI #AIResearch #MachineLearning #Chemistry #NMRData #GeminiAI #AIDevelopments #ScientificAI #DeekoyaAI #TechNewsIndia

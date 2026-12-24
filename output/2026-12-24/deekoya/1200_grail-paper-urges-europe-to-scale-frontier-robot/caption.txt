@@ -1,17 +1,19 @@
-🤖 Europe is pushing to scale frontier robotics beyond fragmented pilot projects!
+🤖 European AI Office and GRAIL propose six expert priorities to scale frontier robotics beyond fragmented pilot projects!
 
-✅ The European AI Office presented six expert priorities based on a GRAIL-authored paper.
-✅ Focuses on shared modular platforms, reusable skills, and overcoming the limits of language-model scaling for physical robots.
-✅ Proposes a European Physical AI Frontier Programme, federated infrastructure, and secure access for SMEs and startups.
-✅ GRAIL plans to validate technology across 10+ robot embodiments and provide over €10M to support third-party projects.
+✅ GRAIL is a €40M Horizon Europe project developing foundation models for adaptable robots.
+✅ The paper highlights that language-model scaling fails for robots due to costly contact and force data.
+✅ Proposes common modular platforms so organizations can reuse robotics capabilities across suppliers.
+✅ Plans to provide more than €10M to support over 40 third-party projects across testing hubs.
 
-Save this post for later, share it with tech enthusiasts, and follow @deekoya_ai for daily AI updates!
+Save this post and share with tech enthusiasts! Follow @deekoya_ai for daily updates.
 
-Visit https://deekoyaai.in and check out our shop at https://shop.deekoyaai.in
+🔗 Read more: https://deekoyaai.in/news/cmy0wzvze00023q1ckdinsumi
+🛒 Shop AI gear: https://shop.deekoyaai.in
 
-Source: https://deekoyaai.in/news/cmy0wzvze00023q1ckdinsumi
+Source: Unite.AI
 
 🔗 Follow / visit us everywhere:
+🌐 Website: https://deekoyaai.in
 📸 Instagram: https://www.instagram.com/deekoya_ai/
 ▶️ YouTube: https://www.youtube.com/@deekoyaai.official
 📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
@@ -20,4 +22,4 @@ Source: https://deekoyaai.in/news/cmy0wzvze00023q1ckdinsumi
 ❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
 ✈️ Telegram: https://t.me/deekoyaai
 
-#AI #Robotics #EuropeAI #FrontierRobotics #TechNews #AIPolicy #Automation #ArtificialIntelligence #GRAIL #DeekoyaAI
+#AI #Robotics #EuropeanAIOffice #GRAIL #TechNews #ArtificialIntelligence #DeepTech #Automation #Innovation #DeekoyaAI

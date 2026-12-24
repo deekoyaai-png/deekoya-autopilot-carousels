@@ -3,12 +3,12 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Anthropic AI-Built Quantum Topology Library",
-      "subtitle": "Claude AI agents write Lean 4 code with 1,819 proved results.",
+      "title": "Anthropic AI-Built Quantum Topology Library in Lean",
+      "subtitle": "Claude AI agents wrote 77M lines of code for quantum topology research.",
       "stats": [
         {
           "value": "77M",
-          "label": "Lines in release"
+          "label": "Lines of code"
         },
         {
           "value": "1,819",
@@ -19,121 +19,117 @@
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Quantum Topology Library in Lean 4",
-      "lead": "Released on Dec 23, 2026, by quantum topologist David Jordan and Anthropic's Claude agents.",
+      "title": "Public Lean 4 Library Released",
+      "lead": "Quantum topologist David Jordan and Anthropic released a public Lean 4 library for quantum topology on December 23, 2026.",
       "points": [
         {
-          "title": "Claude AI Authored",
-          "desc": "Claude agents authored 77 million lines across 356,343 Lean files."
+          "title": "Claude AI Code",
+          "desc": "Claude AI agents authored the Lean code, producing 1,819 proved results and machine-checked proofs."
         },
         {
-          "title": "Specialized Domains",
-          "desc": "Covers knots and braids, quantum groups, and topological field theories."
+          "title": "Independent Release",
+          "desc": "Maintained by David Jordan and Shayne Longpre as an independent release rather than official Anthropic product."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Massive Scale & Multi-Agent AI",
+      "title": "Massive Multi-Agent Math Generation",
       "lead": "",
       "points": [
         {
-          "title": "Multi-Agent Roles",
-          "desc": "Uses Cataloger, Author, Referee, Auditor, and Conductor agents."
+          "title": "Abstract Math Domains",
+          "desc": "Covers specialized areas including knots, braids, quantum groups, and topological field theories."
         },
         {
-          "title": "Automated Reasoning",
-          "desc": "Tests if AI systems can assist in formalizing advanced mathematics."
+          "title": "AI Audit Process",
+          "desc": "Features 421 pinnacles, though most audits were performed by AI rather than human mathematicians."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "NUMBERS & STATS",
-      "title": "Library Scope & Pinnacles",
+      "kicker": "KEY STATS & NUMBERS",
+      "title": "Inside the Repository Scale",
       "stats": [
+        {
+          "value": "356,343",
+          "label": "Lean files"
+        },
         {
           "value": "421",
           "label": "Landmark pinnacles"
-        },
-        {
-          "value": "380",
-          "label": "Fully proved pinnacles"
         }
       ],
       "points": [
         {
-          "title": "Proved Results",
-          "desc": "Features 1,819 proved results and machine-checked proofs."
-        },
-        {
-          "title": "Conjectures",
-          "desc": "Includes 34 pinnacles containing conjectures stated without proof."
+          "title": "Proved Pinnacles",
+          "desc": "Out of 421 pinnacles, 380 are fully proved while 34 contain conjectures stated without proof."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT WORKS",
-      "title": "The Multi-Agent Workflow",
-      "lead": "Work is divided across specialized agent roles to ensure code validation.",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Multi-Agent Architecture Roles",
+      "lead": "The toolkit divides work among specialized AI agents to ensure formal verification.",
       "points": [
         {
-          "title": "Author & Referee",
-          "desc": "Author writes proofs while locked; referee runs kernel-backed tests."
+          "title": "Cataloger & Author",
+          "desc": "Cataloger records source passages without seeing Lean definitions, while Author writes proofs."
         },
         {
-          "title": "Auditor & Conductor",
-          "desc": "Auditor inspects modules for vacuity, and Conductor calculates faithfulness."
+          "title": "Referee & Auditor",
+          "desc": "Referee runs kernel tests and plants errors; Auditor inspects modules for failed tests and vacuity."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "MODELS USED",
-      "title": "Powered By Claude Models",
-      "lead": "The project utilized several models to write Lean code and coordinate.",
+      "kicker": "MODELS & COMPUTE",
+      "title": "Built Using Claude Models",
+      "lead": "",
       "points": [
         {
-          "title": "Models Deployed",
-          "desc": "Used Claude Opus 5.5, Claude Opus 5.6, and Claude Fable 5.2."
+          "title": "Models Used",
+          "desc": "The project utilized Claude Opus 5.5, Claude Opus 5.6, and Claude Fable 5.2."
         },
         {
-          "title": "Compilation Time",
-          "desc": "Final compilation took about two weeks on constrained compute."
+          "title": "Timeline & Budget",
+          "desc": "First prototype file was written on Oct 6, 2026, and final compilation took about two weeks."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "WHY IT MATTERS",
-      "title": "Impact on AI & Math",
+      "kicker": "MATHEMATICAL IMPACT",
+      "title": "Why It Matters for Research",
       "lead": "",
       "points": [
         {
-          "title": "Global AI Industry",
-          "desc": "Highlights frontier AI handling complex rule-based reasoning."
+          "title": "Formalization Testbed",
+          "desc": "Serves as a testbed for evaluating if multi-agent AI can assist in formalizing advanced math."
         },
         {
-          "title": "Open Reference",
-          "desc": "Serves as an open reference for agentic workflows in India and globally."
+          "title": "India AI & Tech Impact",
+          "desc": "Indian researchers can study this public repository as an open reference for agentic AI workflows."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Availability & Community Reuse",
+      "title": "Access & Community Reuse",
       "lead": "",
       "points": [
         {
           "title": "Public Repository",
-          "desc": "Released as a public Lean 4 library maintained by David Jordan and Shayne Longpre."
+          "desc": "Available as a public repository with offline browsing tools and AI-generated English readbacks."
         },
         {
           "title": "Community Test",
-          "desc": "The real test is whether mathematicians adopt its audited definitions."
+          "desc": "The real test is whether mathematicians choose to adopt audited definitions for future research."
         }
       ]
     },
@@ -142,33 +138,36 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Rapid generation of 77M lines and 1,819 proved results",
-        "Advanced multi-agent workflow with adversarial checks"
+        "Rapid generation of 77M lines of code",
+        "Multi-agent adversarial check system",
+        "Open public Lean 4 repository"
       ],
       "limits": [
-        "None of the proofs have been refereed by human mathematicians",
-        "Most audits were performed by AI systems rather than humans"
+        "None of the proofs refereed by humans",
+        "Most audits performed by AI systems",
+        "Potential risk of flawed definitions"
       ],
-      "verdict": "A major testbed for AI-built math libraries, though it requires human mathematical community review for complete reliability."
+      "verdict": "An ambitious multi-agent AI math experiment offering massive scale in Lean 4, though it still awaits full human mathematical refereeing."
     },
     {
       "type": "cta"
     }
   ],
   "seo_title": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4",
-  "description": "Discover Anthropic and David Jordan's public Lean 4 library for quantum topology authored by Claude AI agents with 1,819 proved results.",
-  "caption": "✅ Anthropic and quantum topologist David Jordan released a public Lean 4 quantum topology library on Dec 23, 2026.\n✅ Claude AI agents authored 77M lines across 356,343 Lean files, generating 1,819 proved results.\n✅ Built using multi-agent roles like Cataloger, Author, Referee, Auditor, and Conductor.\n✅ Note that none of the proofs have been refereed by human mathematicians.\n\nSave & share this post! Follow @deekoya_ai for more updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: Unite.AI",
+  "description": "Anthropic and David Jordan released a public Lean 4 quantum topology library written by Claude AI agents with 1,819 proved results.",
+  "caption": "✅ Anthropic and David Jordan released a public Lean 4 library for quantum topology on December 23, 2026.\n✅ Claude AI agents authored 77 million lines across 356,343 Lean files, generating 1,819 proved results.\n✅ The multi-agent workflow divides tasks across Cataloger, Author, Referee, Auditor, and Conductor roles.\n✅ None of the proofs have been refereed by human mathematicians, and most audits were performed by AI.\n\nSave this post and share with tech friends!\nFollow @deekoya_ai for daily AI updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-releases-ai-built-quantum-topology-library-in-lean",
   "hashtags": [
     "#Anthropic",
     "#ClaudeAI",
-    "#Lean4",
     "#QuantumTopology",
-    "#ArtificialIntelligence",
+    "#Lean4",
     "#AIResearch",
-    "#MachineLearning",
+    "#FormalVerification",
+    "#ArtificialIntelligence",
     "#TechNews",
     "#DeekoyaAI",
-    "#AIUpdates"
+    "#MachineLearning",
+    "#AICommunity"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

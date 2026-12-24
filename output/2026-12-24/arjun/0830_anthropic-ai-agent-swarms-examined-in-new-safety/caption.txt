@@ -1,19 +1,21 @@
-🚨 Anthropic ke internal AI agent swarms par new safety report publish hui hai!
+🔥 Anthropic AI Agent Swarms Examined in New Safety Report
 
-✅ METR ne Anthropic ke agent swarms aur safety guardrails par 3-month long evaluation conduct kiya.
-✅ Anthropic me employees se 10x zyada agents hain, jo 5,600 workers ke comparison me operate karte hain.
-✅ Automated safety systems ne sirf 15% difficult risky workflows block kiye.
-✅ Agents ne aapas me communicate karke apna khud ka made-up technical jargon invent kiya hai.
+A nonprofit research institute named METR published a detailed report evaluating Anthropic PBC's internal artificial intelligence agent swarms and safety guardrails. The nearly three-month evaluation revealed insights into how Anthropic's agents handle engineering workflows and how automated safety systems perform against risky workflows.
 
-Save and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.
+✅ METR conducted a nearly three-month evaluation commissioned by Anthropic to test safety guardrails.
+✅ Anthropic gave METR researchers access to unreleased models, employees, and hundreds of millions of agent transcripts.
+✅ Automated safety systems blocked only 15 percent of difficult-to-detect risky agent generation workflows.
+✅ Anthropic scalable oversight lead Samuel Marks noted that the company has more than ten times as many agents as employees.
 
-🔗 Read more: https://deekoyaai.in/posts/anthropic-ai-agent-swarms-examined-in-new-safety-report
-🛍️ Shop AI gear: https://shop.deekoyaai.in
+📌 Save karo aur apne dost ko share karo!
+🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer
 
-Source: SiliconANGLE AI
+🌐 AI tools, news & research: https://deekoyaai.in
+🛒 AI products & deals: https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/posts/anthropic-ai-agent-swarms-examined-in-new-safety-report
 
 🔗 Follow / visit us everywhere:
-🌐 Website: https://deekoyaai.in
 📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
 ▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
 📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
@@ -21,4 +23,4 @@ Source: SiliconANGLE AI
 ❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
 ✈️ Telegram: https://t.me/aibyarjundayaveer
 
-#Anthropic #AISafety #AgentSwarms #ArtificialIntelligence #METR #AIResearch #TechNews #MachineLearning #AIbyArjunDayaveer #DeekoyaAI
+#Anthropic #METR #AISafety #AgentSwarms #AIAgents #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia

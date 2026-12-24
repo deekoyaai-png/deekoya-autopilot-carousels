@@ -1,14 +1,17 @@
-Freedom Holding Corp ne Kazakhstan ke Sovereign AI Hub ke liye 432 NVIDIA B300 servers ka $400 million ka bada plan announce kiya hai! 
+🔥 Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub
 
-✅ Almaty aur Astana mein multi-MW data centers aur 2027 public GPU cloud ki tayari.
-✅ AI model training aur large-scale data processing ke liye massive compute power.
-✅ U.S. export approval aur escrow fund verification par dependent hai delivery.
-✅ Developers aur businesses bina hardware kharide compute capacity rent kar payenge.
+Freedom Holding Corp. is planning its first order of NVIDIA computing equipment for Kazakhstan, covering 432 servers powered by B300 accelerators. The December 23, 2026 update values the proposed purchase at approximately $400 million and says delivery remains subject to U.S. exp AI.
 
-Save this post aur share karo tech friends ke sath! Follow @deekoya_ai for daily AI updates.
+✅ Freedom's hub financing depends on escrowed bond proceeds that require fund consent and independent verification.
+✅ Early customer interest in five-year leases is not yet binding and leaves the commercial case unproven.
+✅ The December 23, 2026 update values the proposed purchase at approximately $400 million and says delivery remains subject to U.S. export approval.
+✅ The servers’ B300 accelerators use NVIDIA’s Blackwell architecture and would require a combined 6.5 megawatts (MW) in the first phase.
 
-🌐 https://deekoyaai.in
-🛍️ https://shop.deekoyaai.in
+📌 Save karo aur apne dost ko share karo!
+🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai
+
+🌐 AI tools, news & research: https://deekoyaai.in
+🛒 AI products & deals: https://shop.deekoyaai.in
 
 Source: https://deekoyaai.in/news/cmy0nrbyn00013qouuporqeu6
 
@@ -21,4 +24,4 @@ Source: https://deekoyaai.in/news/cmy0nrbyn00013qouuporqeu6
 ❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
 ✈️ Telegram: https://t.me/deekoyaai
 
-#AIInfrastructure #NVIDIA #B300 #ArtificialIntelligence #Kazakhstan #CloudComputing #TechNews #AITraining #DeepLearning #DeekoyaAI
+#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia

@@ -1,5 +1,5 @@
-LLM Use Distorts Scientific Record With Hallucinated Citations
+LLM Hallucinations Distort Scientific Record With 100k+ Fake Citations
 
-#AI #ArtificialIntelligence #MachineLearning
+#ArtificialIntelligence #MachineLearning #LLM
 https://deekoyaai.in
 https://shop.deekoyaai.in

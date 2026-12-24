@@ -1,167 +1,178 @@
 {
+  "writer": "extractive",
   "category": "AI NEWS",
   "slides": [
     {
       "type": "cover",
-      "title": "Hillary Clinton calls Trump's AI stance maddening",
-      "subtitle": "Former US official warns Trump's lack of regulation could lead to dangers for humanity.",
-      "stats": [
-        {
-          "value": "50/50",
-          "label": "Survival odds"
-        }
-      ]
+      "kicker": "",
+      "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China",
+      "subtitle": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China”",
+      "stats": []
     },
     {
       "type": "image_points",
-      "kicker": "KYA LAUNCH HUA?",
-      "title": "Clinton on Trump's AI leniency",
-      "lead": "Hillary Clinton recently criticized President Donald Trump's approach to AI regulation during his second term on a podcast.",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China”",
       "points": [
         {
-          "title": "Trump is shrugging",
-          "desc": "Clinton said Trump is just shrugging, not interested, and doesn't want to do anything about AI regulation."
-        },
-        {
-          "title": "Listening to experts",
-          "desc": "She stated she plans to listen to researchers rather than tech guys who want to get a big IPO and make money."
+          "title": "Hillary Clinton Calls Trump's Lack",
+          "desc": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China” SOURCE ARTICLE: Hillary Clinton criticized President Donald Trump’s leniency toward artificial…"
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why AI regulation is urgent",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
       "lead": "",
       "points": [
         {
-          "title": "Consequences bigger than social media",
-          "desc": "Clinton warned that mistakes with AI will be much more consequential than the ones made with social media."
+          "title": "Clinton suggested she would collaborate",
+          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around the tech."
         },
         {
-          "title": "Front line warnings",
-          "desc": "Researchers on the front lines have been persistent in saying clearly to stop and regulate the technology."
+          "title": "“I think China, under",
+          "desc": "“I think China, under the right kind of American leadership, could not say no."
+        },
+        {
+          "title": "They are already regulating within",
+          "desc": "They are already regulating within China in order to maintain control by the Communist Party over what happens with this technology,” she said."
+        },
+        {
+          "title": "“They’re behind us in computing",
+          "desc": "“They’re behind us in computing power, they’re behind us in modeling, but they are ahead of us in regulating.” The podcast host also brought up how the AI agents are learning from humans and even…"
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "GLOBAL PERSPECTIVE",
-      "title": "US vs China in AI",
-      "stats": [
-        {
-          "value": "50/50",
-          "label": "Odds to get through"
-        }
-      ],
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
       "points": [
         {
-          "title": "China is ahead in regulation",
-          "desc": "Clinton noted that China is behind the US in computing power and modeling, but ahead in regulating."
+          "title": "On the “High Stakes” podcast",
+          "desc": "On the “High Stakes” podcast with Kara Swisher, the former secretary of state shared that she sides with AI researchers and experts, as they’ve have pointed out just how powerful the technology is…"
         },
         {
-          "title": "Control by Communist Party",
-          "desc": "China is already regulating within their country to maintain control by the Communist Party over the tech."
+          "title": "“The people who did",
+          "desc": "“The people who did the underlying research, the people who are truly on the front lines, they are the ones whose voices have been persistent in saying clearly, stop us, regulate us, do something,”…"
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "ACTIONABLE STEPS",
-      "title": "Collaborating with China",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
       "lead": "",
       "points": [
         {
-          "title": "Global conversation",
-          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around AI technology."
+          "title": "“I get the feeling they’ve",
+          "desc": "“I get the feeling they’ve kind of like given up because Trump is just shrugging, not interested, doesn’t want to do anything,” she added."
         },
         {
-          "title": "American leadership",
-          "desc": "She believes China could not say no under the right kind of American leadership."
+          "title": "“And it’s so maddening",
+          "desc": "“And it’s so maddening to me, Kara, because this is the opportunity."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Clinton suggested she would collaborate",
+          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around the tech."
+        },
+        {
+          "title": "“I think China, under",
+          "desc": "“I think China, under the right kind of American leadership, could not say no."
+        },
+        {
+          "title": "Clinton suggested she would collaborate",
+          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around the tech."
+        },
+        {
+          "title": "“I think China, under",
+          "desc": "“I think China, under the right kind of American leadership, could not say no."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "AI CAPABILITIES",
-      "title": "Bots learning from humans",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
       "lead": "",
       "points": [
         {
-          "title": "Emulating human ambitions",
-          "desc": "AI agents are learning from humans and even emulating ambitions like making families, getting married, and creating art."
+          "title": "Clinton suggested she would collaborate",
+          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around the tech."
         },
         {
-          "title": "Science fiction foreseen",
-          "desc": "Much of this was foreseen by science fiction and fantasy regarding higher intelligence subduing humans."
+          "title": "“I think China, under",
+          "desc": "“I think China, under the right kind of American leadership, could not say no."
+        },
+        {
+          "title": "They are already regulating within",
+          "desc": "They are already regulating within China in order to maintain control by the Communist Party over what happens with this technology,” she said."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "FUTURE OUTLOOK",
-      "title": "What people will look back and say",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
       "lead": "",
       "points": [
         {
-          "title": "What were they thinking",
-          "desc": "Assuming humanity gets through this, people are going to look back and ask what leaders were thinking."
+          "title": "Clinton suggested she would collaborate",
+          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around the tech."
         },
         {
-          "title": "Democratic Congress role",
-          "desc": "Clinton stated that some of these regulation matters will be more possible with a Democratic Congress."
-        }
-      ]
-    },
-    {
-      "type": "points",
-      "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Podcast discussion details",
-      "lead": "",
-      "points": [
-        {
-          "title": "High Stakes podcast",
-          "desc": "The discussion took place on the High Stakes podcast hosted by Kara Swisher."
+          "title": "“I think China, under",
+          "desc": "“I think China, under the right kind of American leadership, could not say no."
         },
         {
-          "title": "More experts in new year",
-          "desc": "Clinton and Swisher noted they plan to interview more AI experts in the new year."
+          "title": "They are already regulating within",
+          "desc": "They are already regulating within China in order to maintain control by the Communist Party over what happens with this technology,” she said."
         }
       ]
     },
     {
       "type": "verdict",
-      "kicker": "PROS · LIMITS · VERDICT",
+      "kicker": "QUICK VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Highlights urgent need for AI safety",
-        "Proposes international collaboration with China"
+        "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With…",
+        "On the “High Stakes” podcast with Kara Swisher, the former secretary of state shared that…",
+        "“The people who did the underlying research, the people who are truly on the front lines…",
+        "“I get the feeling they’ve kind of like given up because Trump is just shrugging, not…"
       ],
       "limits": [
-        "Current US administration showing leniency",
-        "Survival odds estimated at 50/50 at best"
+        "“So much of this was foreseen by science fiction, fantasy,” Clinton added.",
+        "“It may not have been exactly a bot in a machine, but it was a creature from outer space…",
+        "“People are going to look back and say, ‘What were they thinking?’” The pair also noted…"
       ],
-      "verdict": "Hillary Clinton calls Trump's lack of AI regulation maddening, warning that mistakes with AI will be far more consequential than social media."
+      "verdict": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China”"
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Hillary Clinton Slams Trump's Lack of AI Regulation on Podcast",
-  "description": "Hillary Clinton criticizes Donald Trump's leniency toward AI regulation, warns of dangers, and suggests US-China collaboration.",
-  "caption": "✅ Hillary Clinton ne Trump ke AI regulation par leniency ko 'maddening' bataya hai.\n✅ Unhone warning di hai ki AI ki mistakes social media se zyada consequential hongi.\n✅ US aur China ko sath milkar global conversation lead karni chahiye.\n✅ AI agents ab human ambitions jaise family aur art emulate kar rahe hain.\n\nSave this post aur share karo tech community ke sath! Follow @ai_by_arjun_dayaveer for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0gxsv600013qz66j1pdve2",
+  "seo_title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China",
+  "description": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China”",
+  "caption": "🔥 Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China\n\nHillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China”\n\n✅ On the “High Stakes” podcast with Kara Swisher, the former secretary of state shared that she sides with AI researchers and experts, as they’ve have pointed…\n✅ “The people who did the underlying research, the people who are truly on the front lines, they are the ones whose voices have been persistent in saying…\n✅ “I get the feeling they’ve kind of like given up because Trump is just shrugging, not interested, doesn’t want to do anything,” she added.\n✅ “And it’s so maddening to me, Kara, because this is the opportunity.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0gxsv600013qz66j1pdve2\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
   "hashtags": [
+    "#AIbyArjunDayaveer",
     "#AINews",
-    "#HillaryClinton",
-    "#AIRegulation",
+    "#AITools",
     "#ArtificialIntelligence",
+    "#GenerativeAI",
     "#TechNews",
-    "#USPolitics",
-    "#ChinaAI",
-    "#KaraSwisher",
-    "#TechPolicy",
-    "#DeekoyaAI"
-  ],
-  "writer": "gemini",
-  "model": "gemini-flash-lite-latest"
+    "#AIIndia"
+  ]
 }

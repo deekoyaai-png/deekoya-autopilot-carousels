@@ -3,137 +3,137 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Google AI Infers Molecular Structures From NMR Data",
-      "subtitle": "Scientist-guided AI system proposes 3D structures from experimental data with an evidence trail.",
-      "stats": [
-        {
-          "value": "95%",
-          "label": "Top-1 exact-match accuracy"
-        },
-        {
-          "value": "20",
-          "label": "Curated compounds tested"
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "KYA LAUNCH HUA?",
-      "title": "Google Research Ka Scientist-Guided AI System",
-      "lead": "Introduced on December 23, 2026, yeh system experimental nuclear magnetic resonance (NMR) data se molecular connectivity infer karta hai.",
-      "points": [
-        {
-          "title": "Gemini 4 Argon Agents",
-          "desc": "System pairs Gemini 4 Argon agents with chemistry rules and spectral simulations."
-        },
-        {
-          "title": "No External Database Access",
-          "desc": "Generates candidates without web, chemical-registry, or spectral-database access during inference."
-        }
-      ]
-    },
-    {
-      "type": "points",
-      "kicker": "YE ITNA TREND KYUN?",
-      "title": "Kyun Hai Yeh Breakthrough Research?",
-      "lead": "",
-      "points": [
-        {
-          "title": "Complex Structure Challenge",
-          "desc": "Reconstructing structures from spectra is hard when formulas permit vast candidates and overlapping peaks."
-        },
-        {
-          "title": "Auditable Evidence Trail",
-          "desc": "Returns ranked candidates with an evidence trail for chemists to inspect instead of black-box guesses."
-        }
-      ]
-    },
-    {
-      "type": "stats_image",
-      "kicker": "BENCHMARK NUMBERS",
-      "title": "Accuracy & Ablation Results",
+      "title": "Google AI infers molecular structures from NMR data",
+      "subtitle": "Scientist-guided AI system proposes 3D structures from experimental nuclear magnetic resonance data with evidence trails.",
       "stats": [
         {
           "value": "95%",
           "label": "Top-1 accuracy on 20 compounds"
         },
         {
-          "value": "3",
-          "label": "True connectivity in top 3"
-        }
-      ],
-      "points": [
-        {
-          "title": "Ablation Performance",
-          "desc": "Standalone Gemini 4 Argon scored 50%, adding NMR verifier reached 65%, and agent team without verifier scored 35%."
-        },
-        {
-          "title": "Standalone Neon",
-          "desc": "Standalone Gemini 4 Neon scored 80% as a standalone reference in the report."
+          "value": "25",
+          "label": "RDKit chemistry gates checked"
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT WORKS",
-      "title": "Multi-Agent Reasoning & Verification",
-      "lead": "",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google Research ka naya scientist-guided AI system",
+      "lead": "Introduced on December 23, 2026, Google Research ne ek naya AI system develop kiya hai jo experimental NMR data se molecular connectivity infer karta hai.",
       "points": [
         {
-          "title": "Adversarial Critics",
-          "desc": "Specialist teams propose 2D connectivity candidates and 3D stereoisomers while critics inspect spectral mismatches."
+          "title": "Ranked Candidates",
+          "desc": "Chemists ke liye evidence trail ke sath ranked candidates return karta hai taaki wo inspect kar sakein."
         },
         {
-          "title": "Chemical Reasoning Judges",
-          "desc": "Judges account for symmetry, overlapping signals, and laboratory conditions with up to four repair cycles."
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "DEEP DIVE",
-      "title": "Local Verification & 2D Predictions",
-      "lead": "",
-      "points": [
-        {
-          "title": "RDKit Chemistry Gates",
-          "desc": "A separate local verifier rejects candidates failing any of 25 RDKit chemistry and stereochemistry gates."
-        },
-        {
-          "title": "Predicting Spectra",
-          "desc": "Uses 3D molecular shapes and public NMRNet models built on Uni-Mol to predict each survivor's spectrum."
+          "title": "Gemini 4 Argon Agents",
+          "desc": "Yeh system Gemini 4 Argon agents ko chemistry rules aur spectral simulations ke sath pair karta hai."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "IMPACT & WORKBENCH",
-      "title": "Gemini-Built Workbench for Chemists",
-      "lead": "",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "NMR data se structure reconstruct karna hai mushkil",
+      "lead": "Compounds ka formula aur mass same ho sakta hai par atomic connectivity alag hoti hai, jo biological activity badal sakti hai.",
       "points": [
         {
-          "title": "Compare Candidates",
-          "desc": "Chemists can compare candidates, overlay predicted and experimental spectra, and enter custom structures."
+          "title": "Overlapping Peaks",
+          "desc": "Jab formula vast candidates permit kare aur overlapping peaks signals obscure karein, toh reconstruction difficult ho jata hai."
         },
         {
+          "title": "No Database Access",
+          "desc": "Yeh system bina web, chemical-registry ya spectral-database access ke candidates generate karta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK RESULTS",
+      "title": "95% top-1 exact-match accuracy",
+      "stats": [
+        {
+          "value": "20",
+          "label": "Compounds in experimental study"
+        },
+        {
+          "value": "Top 3",
+          "label": "True connectivity in every case"
+        }
+      ],
+      "points": [
+        {
+          "title": "Challenging Problems",
+          "desc": "Problems NMRBank dataset ke published open-access sources se liye gaye the, jismein 10 compounds Gemini ke liye difficult the."
+        },
+        {
+          "title": "Ablation Insights",
+          "desc": "Standalone Gemini 4 Argon ne 50% score kiya, verifier add karne par 65% hua, aur team bina verifier ke 35% par rahi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Multi-agent reasoning aur local verifier ka mel",
+      "lead": "Specialist teams 2D connectivity candidates aur 3D stereoisomers propose karti hain, jabki adversarial critics mismatches inspect karte hain.",
+      "points": [
+        {
+          "title": "Chemical Reasoning Judges",
+          "desc": "Judges symmetry, overlapping signals aur laboratory conditions ko account karte hain."
+        },
+        {
+          "title": "Repair Cycles",
+          "desc": "Flagged defects ke baad targeted bond ya geometry repairs hote hain, closed loop mein max 4 repair cycles chalte hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "VERIFICATION PIPELINE",
+      "title": "RDKit chemistry gates aur spectral prediction",
+      "lead": "Ek separate local verifier un candidates ko reject karta hai jo 25 RDKit chemistry aur stereochemistry gates fail karte hain.",
+      "points": [
+        {
+          "title": "NMRNet Models",
+          "desc": "3D molecular shapes aur public NMRNet models (Uni-Mol par built) ka use karke survivor ka spectrum predict kiya jata hai."
+        },
+        {
+          "title": "2D Correlations",
+          "desc": "Jab 1D evidence se close candidates tie ho jayein, system 2D correlations predict karke discriminating cross-peaks suggest kar sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "CHEMIST WORKBENCH",
+      "title": "Gemini-built workbench for researchers",
+      "lead": "Chemists is workbench ke zariye candidates compare kar sakte hain aur predicted vs experimental spectra overlay kar sakte hain.",
+      "points": [
+        {
           "title": "Inspect Atom-to-Peak",
-          "desc": "Review atom-to-peak relationships and judges' rationale to understand why one candidate outranks another."
+          "desc": "Researchers custom structures enter kar sakte hain, atom-to-peak relationships inspect kar sakte hain aur judges ka rationale review kar sakte hain."
+        },
+        {
+          "title": "Auditable Research",
+          "desc": "Yeh workflow candidates ko narrow karta hai aur targeted confirmation experiments identify karne mein madad karta hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Code, Reconstruction & Limitations",
-      "lead": "",
+      "title": "Reconstruction guide aur availability",
+      "lead": "Google ke mutabiq, researchers report aur Antigravity’s Teamwork ka use karke workflow ko apne computers par reconstruct kar sakte hain.",
       "points": [
         {
-          "title": "Open arXiv Materials",
-          "desc": "arXiv ancillary materials include the complete benchmark, reference schemas, tests, and a reconstruction guide."
+          "title": "arXiv Materials",
+          "desc": "Ancillary materials mein complete benchmark, reference schemas, tests aur reconstruction guide shamil hain."
         },
         {
-          "title": "Teamwork Integration",
-          "desc": "Teamwork documentation lists support for Antigravity's app, command-line tool, and IDE interfaces for paid plans."
+          "title": "Teamwork Limits",
+          "desc": "Teamwork documentation ke mutabiq support Antigravity app, command-line tool aur IDE interfaces par hai, aur feature paid plans tak limited hai."
         }
       ]
     },
@@ -142,35 +142,35 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Auditable research workflow narrowing candidates",
-        "High exact-match accuracy on benchmark",
-        "Detailed evidence trail for chemists"
+        "95% top-1 accuracy on a challenging set of 20 compounds",
+        "Auditable research workflow with evidence trails for chemists",
+        "Multi-agent reasoning combined with local RDKit verification"
       ],
       "limits": [
+        "Exact match ignores stereochemistry so 3D proposals remain unscored",
         "Enantiomers remain indistinguishable in achiral solvents",
-        "Dynamic shape changes fall outside static model",
-        "Stereochemistry proposals remain unscored"
+        "Evaluation did not cover raw spectrometer output or impurities"
       ],
-      "verdict": "Google Research ka yeh scientist-guided AI system NMR data se molecular structures infer karne me madad karta hai, jisse chemists ko auditable evidence trail aur ranked candidates milte hain."
+      "verdict": "Google ka yeh AI system chemists ke liye ek powerful auditable research tool hai jo complex NMR data analysis ko streamline karta hai, halanki larger laboratory evaluations abhi baaki hain."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Google Research AI Infers Molecular Structures From NMR Data",
-  "description": "Google Research has developed a scientist-guided AI system using Gemini 4 Argon agents that infers molecular connectivity and 3D structures from NMR data.",
-  "caption": "Google Research ne ek scientist-guided AI system develop kiya hai jo NMR data se molecular structures infer karta hai! 🧪✨\n\n✅ Gemini 4 Argon agents aur chemistry rules ka use karke 3D structures propose karta hai.\n✅ 20 curated compounds par 95% top-1 exact-match accuracy report ki gayi hai.\n✅ Local verifier RDKit chemistry gates aur NMRNet models se spectra predict karta hai.\n✅ Chemists ke liye Gemini-built workbench jo predicted aur experimental spectra overlay karta hai.\n\nSave this post agar aapko AI in chemistry aur research update pasand aaye! Share karo apne scientist doston ke sath.\n\n🔗 Website: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v",
+  "seo_title": "Google AI Infers Molecular Structures From NMR Data With 95% Accuracy",
+  "description": "Google Research has developed a scientist-guided AI system using Gemini 4 Argon agents that infers molecular connectivity from NMR data with 95% top-1 accuracy.",
+  "caption": "Google Research ne ek naya scientist-liya hua AI system banaya hai jo NMR data se molecular structures infer karta hai! 🧪🤖\n\n✅ Gemini 4 Argon agents aur RDKit chemistry gates ka use\n✅ 95% top-1 exact-match accuracy on 20 challenging compounds\n✅ Chemist workbench for comparing candidates and inspecting spectra\n✅ ArXiv ancillary materials ke sath reconstruction guide available\n\nSave this post if you find AI research fascinating, share with fellow science enthusiasts, and follow @deekoya_ai for daily AI updates!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v",
   "hashtags": [
-    "#GoogleResearch",
-    "#AIinChemistry",
-    "#GeminiAI",
-    "#NMR",
-    "#MolecularStructure",
-    "#ArtificialIntelligence",
+    "#GoogleAI",
+    "#AIResearch",
     "#MachineLearning",
-    "#ScientificResearch",
-    "#TechNews",
-    "#DeekoyaAI"
+    "#Chemistry",
+    "#NMRData",
+    "#GeminiAI",
+    "#AIDevelopments",
+    "#ScientificAI",
+    "#DeekoyaAI",
+    "#TechNewsIndia"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

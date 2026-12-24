@@ -1,5 +1,5 @@
-PurpAgent: Integrating Security Reasoning Into AI Coding Agents
+PurpAgent: Integrating Security Reasoning into Coding Agents
 
-#PurpAgent #AICoding #SecureCoding
+#PurpAgent #SecureCoding #AIAgents
 https://deekoyaai.in
 https://shop.deekoyaai.in

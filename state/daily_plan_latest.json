@@ -268,39 +268,9 @@
           "scale",
           "urges"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
-        "output_dir": "output/2026-12-24/deekoya/1200_grail-paper-urges-europe-to-scale-frontier-robot",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/deekoya/1200"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_DEEKOYA/FB_PAGE_TOKEN_DEEKOYA not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "error",
-            "detail": "{\"ok\":false,\"error_code\":403,\"description\":\"Forbidden: bot is not a member of the channel chat\"}"
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/deekoya/1200_grail-paper-urges-europe-to-scale-frontier-robot"
       },
       {
         "slot_index": 4,
@@ -933,39 +903,9 @@
           "systems",
           "wants"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
-        "output_dir": "output/2026-12-24/arjun/1030_openai-ceo-sam-altman-wants-us-government-to-cre",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/arjun/1030"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_ARJUN/FB_PAGE_TOKEN_ARJUN not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_ARJUN (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_ARJUN/THREADS_ACCESS_TOKEN_ARJUN not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "error",
-            "detail": "{\"ok\":false,\"error_code\":403,\"description\":\"Forbidden: bot is not a member of the channel chat\"}"
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/arjun/1030_openai-ceo-sam-altman-wants-us-government-to-cre"
       },
       {
         "slot_index": 3,

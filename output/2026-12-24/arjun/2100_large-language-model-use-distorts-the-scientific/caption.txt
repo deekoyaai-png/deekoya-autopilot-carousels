@@ -1,18 +1,15 @@
-🚨 AI hallucinations are now distorting the scientific record!
+AI models are secretly breaking science! 📉 A massive new study analyzing 5.5 million scientific papers reveals that LLMs generated over 100,000 hallucinated citations in 2025 alone.
 
-A major study analyzing 5.5 million papers across arXiv, bioRxiv, SSRN, and PubMed Central shows a sharp rise in fake citations.
+✅ Tracked across arXiv, bioRxiv, SSRN, and PubMed Central databases
+✅ Smaller teams and AI-heavy fields show highest hallucination rates
+✅ Hallucinated refs disproportionately credit prominent male scholars
+✅ Peer review and journal editorial processes screen out only a fraction
 
-✅ Over 100,000 estimated hallucinated citations occurred in 2025 alone.
-✅ Errors are most common in fields with rapid AI adoption and smaller teams.
-✅ Hallucinated references often credit prominent male scholars, reinforcing inequities.
-✅ Existing peer review and editorial processes catch only a fraction of these errors.
-
-Save this post to stay updated on AI news! Share with your researcher friends and follow @ai_by_arjun_dayaveer for more.
+Save this post to stay updated on AI research! Share with fellow researchers and techies, and follow @ai_by_arjun_dayaveer for daily AI updates.
 
 🔗 Read more: https://deekoyaai.in/news/cmy0cn4ar00053qlc06pfk06i
-🛒 Shop AI tools: https://shop.deekoyaai.in
-
-Source: Nature Research
+🛒 Check out: https://shop.deekoyaai.in
+Source: Nature research data
 
 🔗 Follow / visit us everywhere:
 🌐 Website: https://deekoyaai.in
@@ -23,4 +20,4 @@ Source: Nature Research
 ❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
 ✈️ Telegram: https://t.me/aibyarjundayaveer
 
-#AI #ArtificialIntelligence #MachineLearning #LLM #AIHallucinations #ScienceNews #Research #AcademicTwitter #TechNews #AIbyArjunDayaveer #DeekoyaAI
+#ArtificialIntelligence #MachineLearning #LLM #AIResearch #ScienceNews #AcademicTwitter #TechNews #AIHallucinations #ResearchPaper #DataScience #FutureOfTech #ArjunDayaveer

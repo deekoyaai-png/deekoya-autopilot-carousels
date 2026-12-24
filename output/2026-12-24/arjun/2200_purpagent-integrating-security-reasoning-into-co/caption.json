@@ -7,22 +7,20 @@
     "https://arxiv.org/pdf/2612.37651v1"
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
-  "title": "PurpAgent: Integrating Security Reasoning Into AI Coding Agents",
-  "description": "Discover PurpAgent Harness and PurpAgent 27B, a new open-source approach to integrate security reasoning into coding agents and improve secure pass rates.",
-  "caption": "Coding AI agents are getting smarter, but do they write secure code? Meet PurpAgent!\n\n✅ PurpAgent Harness integrates security review directly into coding agents.\n✅ PurpAgent 27B is fine-tuned on 16k trajectories across 192 CWE categories.\n✅ Improves joint functional and security pass rate (SecPass) significantly.\n✅ Boosts the proportion of Secure Apps from 35.0% to 55.0% against red-teaming.\n\nSave this post if you track AI research! Share with developer friends.\n\nCheck out https://deekoyaai.in and our shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq\n\nFollow @ai_by_arjun_dayaveer for daily AI updates!",
+  "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+  "description": "Discover PurpAgent Harness and PurpAgent 27B, the new open-source framework and model that integrate security reasoning directly into AI coding agents.",
+  "caption": "✅ PurpAgent introduces the first scaffold to integrate security reasoning into coding agents.\n✅ PurpAgent 27B handles both coding and security reviews natively via mutual fine-tuning.\n✅ Improves joint functional and security pass rate (SecPass) across seven LLM backends.\n✅ Increases the proportion of Secure Apps from 35.0% to 55.0% against exploitation.\n\nSave this post and follow @ai_by_arjun_dayaveer for more AI research updates!\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq",
   "hashtags": [
     "#PurpAgent",
-    "#AICoding",
     "#SecureCoding",
-    "#OpenSourceAI",
-    "#LLMAgents",
-    "#ArtificialIntelligence",
+    "#AIAgents",
     "#MachineLearning",
+    "#OpenSourceAI",
+    "#SoftwareSecurity",
+    "#LLM",
+    "#CodingAssistant",
     "#TechNews",
-    "#DeveloperTools",
-    "#AINews",
-    "#SoftwareEngineering",
-    "#CyberSecurity"
+    "#AIResearch"
   ],
   "writer": "gemini",
   "images_used": [
@@ -32,6 +30,6 @@
     "https://arxiv.org/pdf/2612.37651v1"
   ],
   "qa_issues": {},
-  "caption_long": "Coding AI agents are getting smarter, but do they write secure code? Meet PurpAgent!\n\n✅ PurpAgent Harness integrates security review directly into coding agents.\n✅ PurpAgent 27B is fine-tuned on 16k trajectories across 192 CWE categories.\n✅ Improves joint functional and security pass rate (SecPass) significantly.\n✅ Boosts the proportion of Secure Apps from 35.0% to 55.0% against red-teaming.\n\nSave this post if you track AI research! Share with developer friends.\n\nCheck out https://deekoyaai.in and our shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq\n\nFollow @ai_by_arjun_dayaveer for daily AI updates!\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#PurpAgent #AICoding #SecureCoding #OpenSourceAI #LLMAgents #ArtificialIntelligence #MachineLearning #TechNews #DeveloperTools #AINews #SoftwareEngineering #CyberSecurity",
-  "caption_short": "PurpAgent: Integrating Security Reasoning Into AI Coding Agents\n\n#PurpAgent #AICoding #SecureCoding\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+  "caption_long": "✅ PurpAgent introduces the first scaffold to integrate security reasoning into coding agents.\n✅ PurpAgent 27B handles both coding and security reviews natively via mutual fine-tuning.\n✅ Improves joint functional and security pass rate (SecPass) across seven LLM backends.\n✅ Increases the proportion of Secure Apps from 35.0% to 55.0% against exploitation.\n\nSave this post and follow @ai_by_arjun_dayaveer for more AI research updates!\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#PurpAgent #SecureCoding #AIAgents #MachineLearning #OpenSourceAI #SoftwareSecurity #LLM #CodingAssistant #TechNews #AIResearch",
+  "caption_short": "PurpAgent: Integrating Security Reasoning into Coding Agents\n\n#PurpAgent #SecureCoding #AIAgents\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
 }

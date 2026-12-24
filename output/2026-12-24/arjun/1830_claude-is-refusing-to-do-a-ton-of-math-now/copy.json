@@ -3,8 +3,8 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Claude is refusing to do math now!",
-      "subtitle": "Anthropic's new models come with heavy-handed safeguards.",
+      "title": "Claude is refusing to do math now",
+      "subtitle": "Anthropic's new models come with heavy-handed math safeguards.",
       "stats": [
         {
           "value": "5.6",
@@ -12,124 +12,124 @@
         },
         {
           "value": "23 Dec",
-          "label": "Release date in 2026"
+          "label": "Launch date in 2026"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Anthropic releases Claude Opus 5.6",
-      "lead": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, two of its most intelligent models, but immediately throttled them with strict safeguards.",
+      "title": "Anthropic released Claude 5.6 models",
+      "lead": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of its most capable AI models ever made publicly available.",
       "points": [
         {
-          "title": "Powerful models",
-          "desc": "Released on Monday as the most capable AI models Anthropic has ever made publicly available."
+          "title": "Model Throttling",
+          "desc": "Anthropic felt compelled to throttle the new capable models due to potential risks."
         },
         {
-          "title": "Strict blocking",
-          "desc": "Anthropic has blocked Claude from helping pretrain new AI models and added conservative safeguards."
+          "title": "Pretraining Block",
+          "desc": "Anthropic has blocked Claude from helping pretrain new AI models."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Fear of breaking encryption",
+      "title": "Fears over internet encryption security",
       "lead": "",
       "points": [
         {
-          "title": "Cryptography concerns",
-          "desc": "Anthropic fears models could discover mathematical shortcuts to break RSA and elliptic curve cryptography."
+          "title": "Conservative Safeguards",
+          "desc": "Conservative safeguards were implemented in potentially risky fields like biology and mathematics."
         },
         {
-          "title": "Internet security",
-          "desc": "Modern cryptography secures financial transactions and private messages across the internet."
+          "title": "Cryptography Concerns",
+          "desc": "Fears that AI models could be used to break encryption that keeps the internet secure."
         }
       ]
     },
     {
       "type": "stats_image",
       "kicker": "KEY DETAILS",
-      "title": "Mathematicians face sudden blocks",
+      "title": "What math fields are restricted?",
       "stats": [
         {
-          "value": "20+",
-          "label": "Old chats tested by MIT professor"
+          "value": "Half",
+          "label": "Refused benchmark questions"
         }
       ],
       "points": [
         {
-          "title": "Arithmetic geometry",
-          "desc": "University of Toronto professor Daniel Litt was bumped down to Opus 5.5 after asking an arithmetic geometry question."
+          "title": "Targeted Branches",
+          "desc": "Safeguards trigger for cryptography, number theory, complexity theory, and quantum algorithms."
         },
         {
-          "title": "Refusing questions",
-          "desc": "Researchers found Opus 5.6 refusing math problems and citing new cryptanalysis safeguards."
+          "title": "Adjacent Fields",
+          "desc": "Restrictions also hit algebraic geometry and combinatorics."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT WORKS",
-      "title": "Targeted math fields",
+      "kicker": "MATHEMATICIANS' TAKE",
+      "title": "Researchers call it research censorship",
       "lead": "",
       "points": [
         {
-          "title": "Trigger fields",
-          "desc": "Safeguards trigger for cryptography, number theory, complexity theory, and quantum algorithms."
+          "title": "University of Toronto",
+          "desc": "Daniel Litt was immediately bumped down to Opus 5.5 after asking an arithmetic geometry question."
         },
         {
-          "title": "Adjacent fields",
-          "desc": "Restrictions also hit algebraic geometry and combinatorics, frustrating everyday researchers."
+          "title": "MIT Professor",
+          "desc": "Ryan Williams tried over twenty old chats and found nothing related to his work gets through Opus 5.6."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "BENCHMARK IMPACT",
-      "title": "Failing standard math tests",
+      "title": "Useless for most math work",
       "lead": "",
       "points": [
         {
-          "title": "MathArena benchmark",
-          "desc": "ETH Zurich student Jasper Dekoninck tested the model on MathArena, covering competition problems."
+          "title": "MathArena Benchmark",
+          "desc": "Jasper Dekoninck struggled to run MathArena, with Opus 5.6 outright refusing to answer half of the questions."
         },
         {
-          "title": "Outright refusal",
-          "desc": "Opus 5.6 outright refused to answer half of the questions in preliminary tests."
+          "title": "Inaccurate Classifier",
+          "desc": "Refusals were unwarranted, suggesting an overly broad and inaccurate classifier is being used."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "Called research censorship",
+      "title": "Anthropic defends strict stance",
       "lead": "",
       "points": [
         {
-          "title": "Useless for work",
-          "desc": "Mathematicians report the flagship model is practically useless for their legitimate research."
+          "title": "Better Safe Than Sorry",
+          "desc": "Anthropic prefers to start too strict and narrow safeguards later to avoid misuse."
         },
         {
-          "title": "Conservative stance",
-          "desc": "Anthropic prefers starting too strict rather than risking harm from model misuse."
+          "title": "Single Jailbreak Risk",
+          "desc": "A single successful jailbreak could compromise privacy across the entire internet."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Older models still available",
+      "title": "Previous versions remain available",
       "lead": "",
       "points": [
         {
-          "title": "Opus 5.5 and Sonnet 5.5",
-          "desc": "Previous versions remain available with their previous safeguard classifiers unchanged."
+          "title": "Opus 5.5 & Sonnet 5.5",
+          "desc": "Users can still use older versions with their previous safeguard classifiers unchanged."
         },
         {
-          "title": "Future narrowing",
-          "desc": "Anthropic expects to quickly reduce false positives and narrow safeguard scope over time."
+          "title": "Internal Exceptions",
+          "desc": "A select group of company researchers will continue defensive work."
         }
       ]
     },
@@ -138,33 +138,35 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Most intelligent public models by Anthropic",
-        "Protects against breaking internet cryptography"
+        "Protects internet encryption and data security",
+        "Opus 5.5 and Sonnet 5.5 remain accessible"
       ],
       "limits": [
-        "Refuses legitimate mathematical research",
-        "Triggers on topics unrelated to crypto"
+        "Opus 5.6 is practically useless for legitimate mathematicians",
+        "Overly broad classifier blocks safe math research"
       ],
-      "verdict": "Anthropic's new Opus 5.6 is so capable at math that strict safeguards now block legitimate mathematical research, rendering it practically useless for experts."
+      "verdict": "Anthropic's conservative math safeguards on Claude Opus 5.6 successfully protect cryptography, but overly broad restrictions are hindering legitimate mathematical research."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Claude 5.6 Math Restrictions: Why Anthropic Blocked Math Research",
-  "description": "Anthropic's new Claude Opus 5.6 is refusing math problems due to strict cryptanalysis safeguards, frustrating mathematicians worldwide.",
-  "caption": "✅ Anthropic released Claude Opus 5.6 and Sonnet 5.6 with extreme math restrictions\n✅ Mathematicians report the new flagship model refuses standard number theory questions\n✅ Safeguards target cryptography, complexity theory, and algebraic geometry\n✅ Older models like Opus 5.5 remain available with old classifiers\n\nSave this post and follow @ai_by_arjun_dayaveer for more AI updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb",
+  "seo_title": "Claude 5.6 Math Restrictions: Why Anthropic Blocked Mathematical Research",
+  "description": "Anthropic's new Claude Opus 5.6 and Sonnet 5.6 models are refusing math questions due to strict cryptography safeguards, sparking backlash from mathematicians.",
+  "caption": "Claude 5.6 math restrictions are here! \n\n✅ Anthropic released Claude Opus 5.6 and Sonnet 5.6 with strict math safeguards\n✅ Models are blocking number theory, cryptography, and geometry questions\n✅ Leading mathematicians call the sweeping restrictions research censorship\n✅ Older models like Opus 5.5 remain available for users\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\n\nSource: The Verge\nhttps://deekoyaai.in/news/cmy0ah6p100013q2ak2m3tfwb",
   "hashtags": [
-    "#ClaudeOpus56",
+    "#Claude56",
     "#Anthropic",
-    "#AIMews",
+    "#AINews",
     "#ArtificialIntelligence",
-    "#MathResearch",
-    "#MachineLearning",
     "#TechNews",
-    "#Cryptanalysis",
+    "#MathNews",
+    "#AIModels",
+    "#MachineLearning",
+    "#CyberSecurity",
     "#AIUpdates",
-    "#DeekoyaAI"
+    "#OpenAI",
+    "#TechHinglish"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

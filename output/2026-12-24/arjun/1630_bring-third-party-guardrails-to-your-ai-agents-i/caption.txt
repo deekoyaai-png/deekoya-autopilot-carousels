@@ -1,15 +1,16 @@
-Amazon Bedrock AgentCore ab third-party guardrails ko support karta hai! 🚀
+Amazon Bedrock AgentCore mein ab third-party guardrails ka support aa gaya hai! 🚀
 
-✅ Security checks apply karein prompts aur model responses par
-✅ Check Point, Netskope, Rubrik, SentinelOne, aur Zscaler ka use karein
-✅ Prompt injection aur harmful content ko rokein
-✅ Centralized visibility aur CloudWatch integration paayein
+✅ Check Point, Netskope, Rubrik, SentinelOne aur Zscaler ke guardrails use karo
+✅ Agent code se bahar rakhho security enforcement
+✅ Prompt injection aur harmful content ko block karo
+✅ Amazon CloudWatch par central visibility pao
 
-Save and share this post with your AI team! Follow @ai_by_arjun_dayaveer for more updates.
+Save and share this post with your tech team! Follow @ai_by_arjun_dayaveer for daily AI updates.
 
-Website: https://deekoyaai.in
-Shop: https://shop.deekoyaai.in
-Source: https://deekoyaai.in/news/cmy0wbxn200013qhr3voc2yui
+🌐 https://deekoyaai.in
+🛒 https://shop.deekoyaai.in
+
+Source: AWS Machine Learning Blog
 
 🔗 Follow / visit us everywhere:
 📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
@@ -19,4 +20,4 @@ Source: https://deekoyaai.in/news/cmy0wbxn200013qhr3voc2yui
 ❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
 ✈️ Telegram: https://t.me/aibyarjundayaveer
 
-#AmazonBedrock #AgentCore #AIGuardrails #AWS #AI101 #ArtificialIntelligence #AISafety #MachineLearning #TechNews #HinglishTech #CloudComputing #AIbyArjunDayaveer
+#AmazonBedrock #AgentCore #AIGuardrails #AWS #Aisecurity #ArtificialIntelligence #TechNews #CloudComputing #MachineLearning #DeekoyaAI

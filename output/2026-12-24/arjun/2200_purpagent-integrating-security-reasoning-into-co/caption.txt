@@ -1,17 +1,13 @@
-Coding AI agents are getting smarter, but do they write secure code? Meet PurpAgent!
+✅ PurpAgent introduces the first scaffold to integrate security reasoning into coding agents.
+✅ PurpAgent 27B handles both coding and security reviews natively via mutual fine-tuning.
+✅ Improves joint functional and security pass rate (SecPass) across seven LLM backends.
+✅ Increases the proportion of Secure Apps from 35.0% to 55.0% against exploitation.
 
-✅ PurpAgent Harness integrates security review directly into coding agents.
-✅ PurpAgent 27B is fine-tuned on 16k trajectories across 192 CWE categories.
-✅ Improves joint functional and security pass rate (SecPass) significantly.
-✅ Boosts the proportion of Secure Apps from 35.0% to 55.0% against red-teaming.
+Save this post and follow @ai_by_arjun_dayaveer for more AI research updates!
 
-Save this post if you track AI research! Share with developer friends.
-
-Check out https://deekoyaai.in and our shop at https://shop.deekoyaai.in
-
+Website: https://deekoyaai.in
+Store: https://shop.deekoyaai.in
 Source: https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq
-
-Follow @ai_by_arjun_dayaveer for daily AI updates!
 
 🔗 Follow / visit us everywhere:
 📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
@@ -21,4 +17,4 @@ Follow @ai_by_arjun_dayaveer for daily AI updates!
 ❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
 ✈️ Telegram: https://t.me/aibyarjundayaveer
 
-#PurpAgent #AICoding #SecureCoding #OpenSourceAI #LLMAgents #ArtificialIntelligence #MachineLearning #TechNews #DeveloperTools #AINews #SoftwareEngineering #CyberSecurity
+#PurpAgent #SecureCoding #AIAgents #MachineLearning #OpenSourceAI #SoftwareSecurity #LLM #CodingAssistant #TechNews #AIResearch

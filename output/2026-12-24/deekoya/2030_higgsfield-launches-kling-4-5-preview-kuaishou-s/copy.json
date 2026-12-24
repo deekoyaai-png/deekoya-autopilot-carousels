@@ -4,7 +4,7 @@
     {
       "type": "cover",
       "title": "Higgsfield Launches Kling 4.5 Preview!",
-      "subtitle": "Kuaishou's new AI video model turns a single prompt into multi-shot videos up to 45 seconds.",
+      "subtitle": "Kuaishou's new AI video model is here with multi-shot generation & native sound.",
       "stats": [
         {
           "value": "45s",
@@ -12,7 +12,7 @@
         },
         {
           "value": "480p",
-          "label": "Draft mode render"
+          "label": "New Draft Mode"
         }
       ]
     },
@@ -20,52 +20,56 @@
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
       "title": "Kling 4.5 Preview is live on Higgsfield",
-      "lead": "Higgsfield has made Kling 4.5 Preview available for creators and teams, offering massive upgrades over Kling 4.0 in video generation length and multi-shot capabilities.",
+      "lead": "Higgsfield ne Kuaishou ka naya AI video model Kling 4.5 Preview launch kar diya hai, jo creators aur teams ke liye available hai.",
       "points": [
         {
-          "title": "Single Prompt to Multi-Shot",
-          "desc": "Describe the story as an outline and the model turns it into shots, camera angles and cuts in a single video."
+          "title": "Single Prompt Multi-Shot",
+          "desc": "Ek hi prompt se multiple shots, camera movements aur cuts milte hain."
         },
         {
-          "title": "Up to 45 Seconds",
-          "desc": "Generates one continuous video from 3 to 45 seconds long with no manual stitching required."
+          "title": "15 Seconds Longer",
+          "desc": "Kling 4.0 ke mukable ye model 15 seconds zyaada lamba video banata hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why creators are talking about it",
+      "title": "No more stitching multiple clips",
       "lead": "",
       "points": [
         {
-          "title": "No More Stitching",
-          "desc": "Most AI models produce clips of a few seconds, but Kling 4.5 builds the whole multi-shot scene in one generation."
+          "title": "Whole Scene in One Take",
+          "desc": "Zyadatar AI models bas kuch seconds ka clip dete hain. Kling 4.5 pura scene ek hi generation mein banata hai."
         },
         {
-          "title": "Native Sound Included",
-          "desc": "Dialogue, music and sound effects are generated together right along with the video."
+          "title": "Story Outline Prompting",
+          "desc": "Bas story outline describe karo - kaun hai scene mein, kya hota hai, aur kaise khatam hota hai."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY SPECS & SPECS",
-      "title": "Draft Mode & 1080p Renders",
+      "kicker": "KEY SPECS & SPEEDS",
+      "title": "Powerful features for creators",
       "stats": [
-        {
-          "value": "15s",
-          "label": "More than Kling 4.0"
-        },
         {
           "value": "1080p",
           "label": "Final render quality"
+        },
+        {
+          "value": "40M+",
+          "label": "Higgsfield platform users"
         }
       ],
       "points": [
         {
-          "title": "480p Draft Mode",
-          "desc": "Check the action, framing and cuts in a draft first, then render the exact same shot in 1080p."
+          "title": "Native Sound Included",
+          "desc": "Dialogue, music aur sound effects video ke sath hi generate hote hain."
+        },
+        {
+          "title": "Draft Mode Testing",
+          "desc": "480p draft mein action aur framing check karo, phir 1080p mein render karo."
         }
       ]
     },
@@ -76,60 +80,60 @@
       "lead": "",
       "points": [
         {
-          "title": "Text to Video",
-          "desc": "Start from a written prompt described as a story outline with camera moves and sound."
+          "title": "Multiple Input Options",
+          "desc": "Text prompt, start frame, end frame ya dono se start kar sakte ho."
         },
         {
-          "title": "Image to Video",
-          "desc": "Use a start frame, an end frame or both to turn still images into a smooth moving scene."
+          "title": "Various Aspect Ratios",
+          "desc": "Vertical 9:16 se lekar ultra-wide 21:9 tak ke formats supported hain."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "FLEXIBLE FORMATS",
-      "title": "Aspect Ratios & Styles",
+      "kicker": "SPECIAL CAPABILITIES",
+      "title": "Cinematic motion & animation",
       "lead": "",
       "points": [
         {
-          "title": "9:16 to 21:9 Ratios",
-          "desc": "Create in formats ranging from vertical 9:16 all the way to ultra-wide 21:9."
+          "title": "Anime & Animation",
+          "desc": "Animation aur anime styles is model mein bahut acche aate hain."
         },
         {
-          "title": "Animation & Anime",
-          "desc": "Animation and anime styles come out especially well, featuring large dynamic motion and good acting."
+          "title": "Strong Prompt Adherence",
+          "desc": "Model prompt ko closely follow karta hai aur sound bhi clean rehta hai."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "WHERE TO USE",
-      "title": "Access via Web and Claude",
+      "kicker": "INTEGRATION & USAGE",
+      "title": "Use Kling 4.5 inside Claude",
       "lead": "",
       "points": [
         {
-          "title": "Higgsfield Web App",
-          "desc": "Kling 4.5 Preview is available today directly on the Higgsfield platform alongside Kling 4.0 and 3.0."
+          "title": "Higgsfield MCP",
+          "desc": "Ab aap Claude ke through bhi Higgsfield MCP ka use karke Kling 4.5 videos generate kar sakte hain."
         },
         {
-          "title": "Integration with Claude",
-          "desc": "Generate Kling 4.5 videos straight from Claude through Higgsfield MCP."
+          "title": "Web App Access",
+          "desc": "Har option final video 1080p mein render karta hai aur Higgsfield video generator mein khulta hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Plans and Cost Transparency",
+      "title": "How to access Kling 4.5",
       "lead": "",
       "points": [
         {
-          "title": "Included in Paid Plans",
-          "desc": "Kling 4.5 Preview is available today on Higgsfield's paid plans."
+          "title": "Paid Plans Available",
+          "desc": "Kling 4.5 Preview Higgsfield ke paid plans par available hai."
         },
         {
-          "title": "Cost Display",
-          "desc": "The exact cost of each generation is clearly shown on the Generate button before you start."
+          "title": "Generation Cost",
+          "desc": "Har generation ka cost start hone se pehle Generate button par dikhta hai."
         }
       ]
     },
@@ -138,35 +142,35 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Generates up to 45 seconds in one continuous take",
+        "Up to 45 seconds continuous video without stitching",
         "Built-in native sound for dialogue and effects",
-        "Handy 480p Draft Mode to save credits"
+        "Helpful 480p draft mode before final render",
+        "Works inside Claude via Higgsfield MCP"
       ],
       "limits": [
-        "Requires Higgsfield paid plans",
-        "Sound stays clean only unless extra music requests conflict"
+        "Available only on Higgsfield paid plans",
+        "Requires proper story outline prompting for best results"
       ],
-      "verdict": "Kling 4.5 Preview by Kuaishou on Higgsfield is a major leap for AI video creation, offering multi-shot generation, native audio, and draft mode to streamline video production workflows."
+      "verdict": "Kling 4.5 Preview is a powerful upgrade for creators looking to generate multi-shot AI videos with native sound and cinematic motion in a single take."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Higgsfield Launches Kling 4.5 Preview AI Video Model with 45s Multi-Shot Support",
-  "description": "Discover Higgsfield's launch of Kling 4.5 Preview by Kuaishou. Generate up to 45-second multi-shot AI videos with native sound, Draft Mode, and Claude integration.",
-  "caption": "🚀 Higgsfield has officially launched Kling 4.5 Preview, Kuaishou's brand new AI video model!\n\n✅ Generate up to 45 seconds of continuous video in a single take without manual stitching.\n✅ Built-in native sound including dialogue, music, and sound effects.\n✅ Test ideas quickly using 480p Draft Mode before doing a full 1080p render.\n✅ Use text-to-video or image-to-video in formats ranging from 9:16 to ultra-wide 21:9.\n\n💾 Save this post & share with your creator friends!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 Read full article: https://deekoyaai.in/news/cmy08d3x900053qvqxc7ihq7u\n🛒 Shop AI gear: https://shop.deekoyaai.in\n\nSource: https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html",
+  "seo_title": "Higgsfield Launches Kling 4.5 Preview AI Video Model with 45s Generation",
+  "description": "Discover Higgsfield's Kling 4.5 Preview, Kuaishou's new AI video model featuring multi-shot generation, 45-second continuous videos, native sound, and Draft Mode.",
+  "caption": "🚀 Higgsfield has launched Kling 4.5 Preview, Kuaishou's powerful new AI video model designed for creators and teams!\n\n✅ Generate up to 45 seconds of continuous multi-shot video from a single prompt with no stitching.\n✅ Built-in native sound including dialogue, music, and sound effects generated together.\n✅ Use the new 480p Draft Mode to check action and framing before doing a 1080p render.\n✅ Access Kling 4.5 on Higgsfield web app or directly inside Claude through Higgsfield MCP.\n\nSave this post if you found it useful, share it with your creator friends, and follow @deekoya_ai for more AI updates!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html",
   "hashtags": [
-    "#KlingAI",
     "#Higgsfield",
+    "#KlingAI",
     "#AIVideo",
     "#Kling45",
-    "#Kuaishou",
-    "#AIAnimation",
-    "#TextToVideo",
-    "#AIContent",
+    "#ArtificialIntelligence",
     "#AITools",
+    "#VideoGeneration",
     "#TechNews",
-    "#DeekoyaAI"
+    "#DeekoyaAI",
+    "#AIInnovation"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

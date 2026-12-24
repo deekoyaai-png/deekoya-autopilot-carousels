@@ -1,175 +1,174 @@
 {
-  "category": "AI RESEARCH PAPER",
+  "category": "AI TOOL",
   "slides": [
     {
       "type": "cover",
-      "title": "Google Creative Lab ka naya GemJam release!",
-      "subtitle": "AI agents ko music theory sikhane wale 8 open-source skills ab GitHub par available hain.",
+      "title": "Google Creative Lab ka naya open-source package",
+      "subtitle": "GemJam package AI agents ko music theory aur browser audio sikhata hai.",
       "stats": [
         {
-          "value": "8",
-          "label": "Music skills"
+          "value": "8 skills",
+          "label": "Music skills package"
         },
         {
-          "value": "GitHub",
-          "label": "Open source"
+          "value": "5 apps",
+          "label": "Sample apps included"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "GemJam package hua release",
-      "lead": "Google Creative Lab ne ek free open-source package release kiya hai jo developers ko browser-based music apps banane mein madad karega.",
+      "title": "GemJam hua release",
+      "lead": "Google Creative Lab ne GitHub par GemJam release kiya hai, jo developers ke liye ek free open-source package hai.",
       "points": [
         {
-          "title": "Open-source package",
-          "desc": "GemJam GitHub par developers ke liye available hai taaki woh AI agents ke sath music apps bana sakein."
+          "title": "GitHub par available",
+          "desc": "Developers browser-based music apps banane ke liye ise use kar sakte hain."
         },
         {
-          "title": "Mix and match skills",
-          "desc": "Developers in eight skills ko combine karke alag-alag music apps build kar sakte hain."
+          "title": "AI agents ke liye",
+          "desc": "Ye package end users ke liye nahi balki developers aur AI agent environments ke liye design kiya gaya hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "AI ko sikhaya music",
-      "lead": "",
+      "title": "AI agents ab seekhenge music",
+      "lead": "Ye package AI models ko musical tasks tackle karne ke liye structured instructions aur reference materials deta hai.",
       "points": [
         {
-          "title": "Music theory aur notation",
-          "desc": "Yeh skills AI agents ko music theory aur notation sikhate hain."
+          "title": "Music skills mix and match",
+          "desc": "Developers eight skills ko combine karke alag-alag apps bana sakte hain."
         },
         {
-          "title": "Web Audio aur MIDI control",
-          "desc": "Agents ko Web Audio se audio play karna, harmony analyze karna aur MIDI control use karna sikhata hai."
+          "title": "Language models support",
+          "desc": "Helper scripts aur reference materials ki madad se AI musical tasks asani se kar pata hai."
         }
       ]
     },
     {
       "type": "stats_image",
       "kicker": "KEY DETAILS",
-      "title": "Kya kya include hai package mein?",
+      "title": "Kya-kya sikhata hai GemJam?",
       "stats": [
+        {
+          "value": "8",
+          "label": "Music skills"
+        },
         {
           "value": "5",
           "label": "Sample apps"
-        },
-        {
-          "value": "Next.js",
-          "label": "Framework"
         }
       ],
       "points": [
         {
-          "title": "Sample apps",
-          "desc": "Project mein Next.js se bane hue five sample apps bhi included hain."
+          "title": "Music Theory aur Notation",
+          "desc": "Agents ko music theory, notation aur harmony analyze karna sikhata hai."
         },
         {
-          "title": "Local setup",
-          "desc": "Developers ise Node.js aur npm ke zariye locally run kar sakte hain."
+          "title": "Web Audio aur MIDI",
+          "desc": "Web Audio ke sath audio play karna aur MIDI ko control aur evaluation ke liye use karna."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Digital music teacher banao",
+      "lead": "Developers iska use karke apne khud ke digital music teachers bana sakte hain.",
+      "points": [
+        {
+          "title": "Real-time exercises",
+          "desc": "Aisa teacher jo exercises create kare aur aapke keyboard play karne ko real time me evaluate kare."
+        },
+        {
+          "title": "Next.js sample apps",
+          "desc": "GitHub project me Next.js ke sath paanch sample apps bhi included hain."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "HOW IT WORKS",
-      "title": "Developers ke liye design",
-      "lead": "",
+      "title": "Local setup aur demos",
+      "lead": "Developers inko locally Node.js aur npm ke zariye run kar sakte hain.",
       "points": [
         {
-          "title": "Not for end users",
-          "desc": "GemJam end users ke liye nahi balki developers aur AI agent environments ke liye design kiya gaya hai."
+          "title": "Local features work",
+          "desc": "Local features aur templates box ke bahar hi kaam karte hain."
         },
         {
-          "title": "Structured instructions",
-          "desc": "Yeh skills AI agents ko structured instructions, reference materials aur helper scripts dete hain."
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "COOL DEMOS",
-      "title": "Aise apps bana sakte hain",
-      "lead": "",
-      "points": [
-        {
-          "title": "Digital music teacher",
-          "desc": "Aisa app bana sakte hain jo exercises banaye aur real time mein keyboard play karna evaluate kare."
-        },
-        {
-          "title": "Exciting demos",
-          "desc": "Team ne 3D choir, music chat app, synthesizer playground aur interactive jazz trio demo dikhaye."
+          "title": "Gemini API key",
+          "desc": "Gemini ke requests ke liye sufficient quota ya billing wali API key chahiye."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "AI aur music ka fusion",
-      "lead": "",
+      "title": "Shandar demos ki showcase",
+      "lead": "Team ne kai saare interesting demos dikhaye hain jo developers build kar sakte hain.",
       "points": [
         {
-          "title": "Language models ki madad",
-          "desc": "AI agents language models ki help se musical tasks ko easily tackle kar sakte hain."
+          "title": "3D choir aur Jazz trio",
+          "desc": "Aisa 3D choir jise aap conduct kar sakte hain aur ek interactive jazz trio."
         },
         {
-          "title": "Browser audio",
-          "desc": "Browser-based music apps banane ke liye yeh ek powerful toolkit hai."
+          "title": "Music chat aur synth",
+          "desc": "Ek music chat app aur synthesizer playground bhi demo me shamil hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Access aur requirements",
-      "lead": "",
+      "title": "License aur access details",
+      "lead": "GemJam ek official Google product nahi hai.",
       "points": [
         {
-          "title": "Gemini API key",
-          "desc": "Gemini ke requests ke liye sufficient quota ya billing enabled wali API key chahiye."
+          "title": "Apache 2.0 license",
+          "desc": "Iska license sirf code aur documentation ko cover karta hai."
         },
         {
-          "title": "License details",
-          "desc": "Yeh official Google product nahi hai aur Apache 2.0 license sirf code aur documentation ko cover karta hai."
+          "title": "Rights responsibility",
+          "desc": "Kisi bhi music ko use, generate ya distribute karne ke rights ke liye user khud zimmedar hai."
         }
       ]
     },
     {
       "type": "verdict",
-      "kicker": "PROS · LIMITS · VERdict",
+      "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Free aur open-source 8 music skills",
-        "Next.js ke sath 5 sample apps included",
-        "Real-time keyboard evaluation jaise use cases"
+        "Free aur open-source package",
+        "Eight useful music skills for AI",
+        " पंच sample apps included"
       ],
       "limits": [
         "Official Google product nahi hai",
-        "Gemini API key aur quota zaroori hai",
-        "Music rights ki responsibility user ki hogi"
+        "Gemini API key aur quota zaroori hai"
       ],
-      "verdict": "GemJam developers ke liye ek shandar open-source toolkit hai jo AI agents ko music theory aur audio skills sikhane mein madad karta hai."
+      "verdict": "GemJam developers ke liye ek zabardast open-source tool hai jo AI agents ko music theory aur browser audio sikhane me madad karta hai."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Google Creative Lab releases GemJam open-source music skills for AI agents",
-  "description": "Google Creative Lab has released GemJam, an open-source package on GitHub giving AI agents eight music skills like music theory, Web Audio, and MIDI control.",
-  "caption": "Google Creative Lab ne release kiya hai GemJam, ek naya open-source package jo AI agents ko sikhata hai music theory aur audio skills! 🎵🤖\n\n✅ GitHub par available 8 music skills\n✅ Digital music teacher aur interactive jazz trio jaise apps\n✅ Next.js ke sath 5 sample apps included\n✅ Developers ke liye browser audio aur MIDI control\n\nSave karo is post ko aur share karo apne developer friends ke sath!\n\nVisit karo https://deekoyaai.in aur shopping ke liye https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0bkdh900013qqbne0x94r0\n\nFollow @ai_by_arjun_dayaveer for daily AI updates!",
+  "seo_title": "Google Creative Lab Releases GemJam: Open-Source AI Music Skills for Developers",
+  "description": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills like theory, notation, and MIDI control.",
+  "caption": "Google Creative Lab ne open-source package GemJam release kiya hai jo AI agents ko music sikhata hai!\n\n✅ GitHub par free aur open-source package available\n✅ Agents ko music theory aur notation sikhata hai\n✅ Web Audio aur MIDI control support\n✅ Next.js ke 5 sample apps bhi included\n\nSave karo is post ko aur share karo tech friends ke sath! Follow @ai_by_arjun_dayaveer for more.\n\nRead more: https://deekoyaai.in/news/cmy0bkdh900013qqbne0x94r0\nShop AI gear: https://shop.deekoyaai.in\n\nSource: Google Creative Lab",
   "hashtags": [
     "#GemJam",
     "#GoogleCreativeLab",
     "#AIAgents",
     "#MusicTheory",
     "#OpenSource",
-    "#WebAudio",
-    "#NextJS",
     "#AINAews",
-    "#TechNews",
+    "#DeveloperTools",
+    "#WebAudio",
+    "#TechNewsHindi",
     "#ArtificialIntelligence",
     "#AIbyArjunDayaveer"
   ],
