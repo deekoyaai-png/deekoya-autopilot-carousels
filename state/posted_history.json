@@ -295,6 +295,55 @@
         "telegram": "skipped",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T05:15:39.272369+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/claude-mem",
+      "title": "Claude Mem: Coding AI tool & alternatives",
+      "tokens": [
+        "claude",
+        "mem"
+      ],
+      "slot_ist": "10:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "error",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-24T05:15:41.071721+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0t4cr900013q8ryrd3hf7m",
+      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+      "tokens": [
+        "agency",
+        "altman",
+        "ceo",
+        "create",
+        "federal",
+        "government",
+        "openai",
+        "regulate",
+        "sam",
+        "systems",
+        "wants"
+      ],
+      "slot_ist": "10:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "error",
+        "x": "skipped"
+      }
     }
   ]
 }

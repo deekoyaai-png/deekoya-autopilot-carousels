@@ -217,7 +217,7 @@
           "claude",
           "mem"
         ],
-        "status": "dry-run",
+        "status": "published",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
         "output_dir": "output/2026-12-24/deekoya/1000_claude-mem",
         "publish_results": {
@@ -242,7 +242,8 @@
             "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
           },
           "telegram": {
-            "status": "dry-run"
+            "status": "error",
+            "detail": "{\"ok\":false,\"error_code\":403,\"description\":\"Forbidden: bot is not a member of the channel chat\"}"
           },
           "x": {
             "status": "skipped",
@@ -932,7 +933,7 @@
           "systems",
           "wants"
         ],
-        "status": "dry-run",
+        "status": "published",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
         "output_dir": "output/2026-12-24/arjun/1030_openai-ceo-sam-altman-wants-us-government-to-cre",
         "publish_results": {
@@ -957,7 +958,8 @@
             "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
           },
           "telegram": {
-            "status": "dry-run"
+            "status": "error",
+            "detail": "{\"ok\":false,\"error_code\":403,\"description\":\"Forbidden: bot is not a member of the channel chat\"}"
           },
           "x": {
             "status": "skipped",

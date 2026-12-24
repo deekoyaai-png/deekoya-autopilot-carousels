@@ -30,6 +30,16 @@
       "video_id": "zavrG7ojv4w",
       "url": "https://www.youtube.com/shorts/zavrG7ojv4w",
       "source": "manual_upload_before_autopilot"
+    },
+    "2026-12-24|arjun|10:30|arjun": {
+      "status": "posted",
+      "video_id": "xRv5rRrzYLw",
+      "url": "https://www.youtube.com/shorts/xRv5rRrzYLw",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "OpenAI CEO Sam Altman Proposes US Federal Agency For AI Safety Regul… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T10:45:41.210186+05:30"
     }
   },
   "telegram_reel": {}
