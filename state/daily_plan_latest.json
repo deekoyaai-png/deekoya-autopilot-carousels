@@ -453,39 +453,9 @@
           "weird",
           "work"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
-        "output_dir": "output/2026-12-24/deekoya/1600_anthropic-s-shadow-company-of-ai-agents-shows-ju",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/deekoya/1600"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_DEEKOYA/FB_PAGE_TOKEN_DEEKOYA not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/deekoya/1600_anthropic-s-shadow-company-of-ai-agents-shows-ju"
       },
       {
         "slot_index": 6,
@@ -1089,39 +1059,9 @@
           "third-party",
           "your"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
-        "output_dir": "output/2026-12-24/arjun/1630_bring-third-party-guardrails-to-your-ai-agents-i",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/arjun/1630"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_ARJUN/FB_PAGE_TOKEN_ARJUN not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_ARJUN (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_ARJUN/THREADS_ACCESS_TOKEN_ARJUN not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/arjun/1630_bring-third-party-guardrails-to-your-ai-agents-i"
       },
       {
         "slot_index": 6,
