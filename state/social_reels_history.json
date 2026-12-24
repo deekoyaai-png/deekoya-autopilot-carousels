@@ -103,6 +103,14 @@
       "url": "https://www.facebook.com/reel/1580875153863552",
       "video_status": "ready",
       "recorded_at": "2026-12-24T22:58:40.580757+05:30"
+    },
+    "2026-12-24|arjun|22:00|instagram_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-24T22:58:07.336405+05:30",
+      "id": "18126522808953198",
+      "url": "https://www.instagram.com/reel/DhVvYl1o6nW/",
+      "recorded_at": "2026-12-24T22:59:31.732543+05:30"
     }
   }
 }
