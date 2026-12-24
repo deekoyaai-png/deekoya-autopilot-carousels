@@ -665,6 +665,58 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T15:51:32.000459+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy08d3x900053qvqxc7ihq7u",
+      "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
+      "tokens": [
+        "4.5",
+        "higgsfield",
+        "kling",
+        "kuaishou",
+        "model",
+        "preview",
+        "video"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-24T15:53:50.887196+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0cn4ar00053qlc06pfk06i",
+      "title": "Large language model use distorts the scientific record with hallucinated citations",
+      "tokens": [
+        "citations",
+        "distorts",
+        "hallucinated",
+        "language",
+        "large",
+        "model",
+        "record",
+        "scientific",
+        "use"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "posted",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

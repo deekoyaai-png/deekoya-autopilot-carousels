@@ -190,6 +190,36 @@
       "title": "Browser Use Review: Pricing, Features & AI Web Automation Guide | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+    },
+    "2026-12-24|deekoya|20:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "c8nSZ05p5iM",
+      "url": "https://www.youtube.com/shorts/c8nSZ05p5iM",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Higgsfield Launches Kling 4.5 Preview AI Video Model with 45s Generation | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
+    },
+    "2026-12-24|deekoya|20:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "2CXqjFl8-oc",
+      "url": "https://www.youtube.com/shorts/2CXqjFl8-oc",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Higgsfield Launches Kling 4.5 Preview AI Video Model with 45s Generation | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
+    },
+    "2026-12-24|arjun|21:00|arjun": {
+      "status": "posted",
+      "video_id": "i1u_46D7xRI",
+      "url": "https://www.youtube.com/shorts/i1u_46D7xRI",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "LLM Hallucinations Distort Scientific Record With 100k+ Fake Citatio… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
     }
   },
   "telegram_reel": {
@@ -257,6 +287,16 @@
       "status": "posted",
       "message_id": 157,
       "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+    },
+    "2026-12-24|deekoya|20:30": {
+      "status": "posted",
+      "message_id": 172,
+      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
+    },
+    "2026-12-24|arjun|21:00": {
+      "status": "posted",
+      "message_id": 168,
+      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
     }
   }
 }
