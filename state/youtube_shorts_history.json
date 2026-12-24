@@ -1,378 +1,256 @@
 {
-  "note": "Per-slot, per-channel YouTube Shorts history. status=posted means never upload again.",
   "youtube": {
     "2026-12-24|deekoya|08:00|deekoya_official": {
       "status": "posted",
-      "video_id": "2Pcvczn9CxY",
-      "url": "https://www.youtube.com/shorts/2Pcvczn9CxY",
-      "source": "manual_upload_before_autopilot"
-    },
-    "2026-12-24|deekoya|10:00|deekoya_official": {
-      "status": "posted",
-      "video_id": "mcfywsXadEg",
-      "url": "https://www.youtube.com/shorts/mcfywsXadEg",
-      "source": "manual_upload_before_autopilot"
+      "video_id": "D_1MyGTk968",
+      "url": "https://www.youtube.com/shorts/D_1MyGTk968",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4 | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|08:00|deekoya_main": {
-      "status": "posted",
-      "video_id": "9Lj3CngT3OA",
-      "url": "https://www.youtube.com/shorts/9Lj3CngT3OA",
-      "source": "manual_upload_before_autopilot"
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4 | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|deekoya|10:00|deekoya_official": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Claude Mem | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|10:00|deekoya_main": {
-      "status": "posted",
-      "video_id": "9O77-d8K8JY",
-      "url": "https://www.youtube.com/shorts/9O77-d8K8JY",
-      "source": "manual_upload_before_autopilot"
-    },
-    "2026-12-24|arjun|08:30|arjun": {
-      "status": "posted",
-      "video_id": "zavrG7ojv4w",
-      "url": "https://www.youtube.com/shorts/zavrG7ojv4w",
-      "source": "manual_upload_before_autopilot"
-    },
-    "2026-12-24|arjun|10:30|arjun": {
-      "status": "posted",
-      "video_id": "xRv5rRrzYLw",
-      "url": "https://www.youtube.com/shorts/xRv5rRrzYLw",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "OpenAI CEO Sam Altman Proposes US Federal Agency For AI Safety Regul… | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T10:45:41.210186+05:30"
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Claude Mem | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|12:00|deekoya_official": {
       "status": "posted",
       "video_id": "GoOExbQj5oM",
       "url": "https://www.youtube.com/shorts/GoOExbQj5oM",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|12:00|deekoya_main": {
       "status": "posted",
       "video_id": "vSxHKzZE9pg",
       "url": "https://www.youtube.com/shorts/vSxHKzZE9pg",
-      "privacy": "public",
-      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "source": "found_existing_on_channel",
       "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|arjun|12:30|arjun": {
-      "status": "posted",
-      "video_id": "jcw-SUC1KuU",
-      "url": "https://www.youtube.com/shorts/jcw-SUC1KuU",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Say… | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|14:00|deekoya_official": {
       "status": "posted",
       "video_id": "8MZToEOJGYc",
       "url": "https://www.youtube.com/shorts/8MZToEOJGYc",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "US Senators Urge DOJ Antitrust Review of NVIDIA Hugging Face Deal | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|14:00|deekoya_main": {
       "status": "posted",
       "video_id": "2JtdhfuLsXQ",
       "url": "https://www.youtube.com/shorts/2JtdhfuLsXQ",
-      "privacy": "public",
-      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "source": "found_existing_on_channel",
       "title": "US Senators Urge DOJ Antitrust Review of NVIDIA Hugging Face Deal | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
-    },
-    "2026-12-24|arjun|14:30|arjun": {
-      "status": "posted",
-      "video_id": "enNosMC8SME",
-      "url": "https://www.youtube.com/shorts/enNosMC8SME",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "Google Creative Lab Releases GemJam: Open-Source AI Music Skills for… | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|16:00|deekoya_official": {
       "status": "posted",
       "video_id": "VAEV-IJ1vow",
       "url": "https://www.youtube.com/shorts/VAEV-IJ1vow",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "Anthropic's AI Agents Shadow Company & Code Automation News | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T16:43:17.353675+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|16:00|deekoya_main": {
       "status": "posted",
       "video_id": "XCJ9Xt5I-uc",
       "url": "https://www.youtube.com/shorts/XCJ9Xt5I-uc",
-      "privacy": "public",
-      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "source": "found_existing_on_channel",
       "title": "Anthropic's AI Agents Shadow Company & Code Automation News | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T16:43:17.353675+05:30"
-    },
-    "2026-12-24|arjun|16:30|arjun": {
-      "status": "posted",
-      "video_id": "MtG-oSxFO2s",
-      "url": "https://www.youtube.com/shorts/MtG-oSxFO2s",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "Amazon Bedrock AgentCore Adds Third-Party Guardrails Support | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T16:43:17.353675+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|17:30|deekoya_official": {
       "status": "posted",
       "video_id": "PhYohjpc8Zs",
       "url": "https://www.youtube.com/shorts/PhYohjpc8Zs",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T17:36:58.360256+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|17:30|deekoya_main": {
       "status": "posted",
       "video_id": "HPVUDFMulO4",
       "url": "https://www.youtube.com/shorts/HPVUDFMulO4",
-      "privacy": "public",
-      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "source": "found_existing_on_channel",
       "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T17:36:58.360256+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|19:00|deekoya_official": {
       "status": "posted",
       "video_id": "lOPHy8l1nsk",
       "url": "https://www.youtube.com/shorts/lOPHy8l1nsk",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|19:00|deekoya_main": {
       "status": "posted",
       "video_id": "ci1iX_0yqTc",
       "url": "https://www.youtube.com/shorts/ci1iX_0yqTc",
-      "privacy": "public",
-      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "source": "found_existing_on_channel",
       "title": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
-    },
-    "2026-12-24|arjun|18:30|arjun": {
-      "status": "posted",
-      "video_id": "pknPO-soEYI",
-      "url": "https://www.youtube.com/shorts/pknPO-soEYI",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "Claude 5.6 Math Restrictions: Why Anthropic Blocked Mathematical Res… | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
-    },
-    "2026-12-24|arjun|19:30|arjun": {
-      "status": "posted",
-      "video_id": "9GgvHIojYkQ",
-      "url": "https://www.youtube.com/shorts/9GgvHIojYkQ",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "Browser Use Review: Pricing, Features & AI Web Automation Guide | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|20:30|deekoya_official": {
       "status": "posted",
       "video_id": "c8nSZ05p5iM",
       "url": "https://www.youtube.com/shorts/c8nSZ05p5iM",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "Higgsfield Launches Kling 4.5 Preview AI Video Model with 45s Generation | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|20:30|deekoya_main": {
       "status": "posted",
       "video_id": "2CXqjFl8-oc",
       "url": "https://www.youtube.com/shorts/2CXqjFl8-oc",
-      "privacy": "public",
-      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "source": "found_existing_on_channel",
       "title": "Higgsfield Launches Kling 4.5 Preview AI Video Model with 45s Generation | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
-    },
-    "2026-12-24|arjun|21:00|arjun": {
-      "status": "posted",
-      "video_id": "i1u_46D7xRI",
-      "url": "https://www.youtube.com/shorts/i1u_46D7xRI",
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "LLM Hallucinations Distort Scientific Record With 100k+ Fake Citatio… | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|21:30|deekoya_official": {
       "status": "posted",
       "video_id": "IcB4wmW8VnE",
       "url": "https://www.youtube.com/shorts/IcB4wmW8VnE",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "Google AI Infers Molecular Structures From NMR Data With 95% Accuracy | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T21:31:44.022896+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|21:30|deekoya_main": {
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Google AI Infers Molecular Structures From NMR Data With 95% Accuracy | DEEKOYA AI #Shorts",
-<<<<<<< Updated upstream
-      "recorded_at": "2026-12-24T22:57:33.235111+05:30"
-=======
-      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|23:00|deekoya_official": {
       "status": "posted",
       "video_id": "juZXEWbhH1k",
       "url": "https://www.youtube.com/shorts/juZXEWbhH1k",
-      "privacy": "public",
-      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "source": "found_existing_on_channel",
       "title": "Claude Code Freellmapi: Run Claude Code on Free LLMs | DEEKOYA AI #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|deekoya|23:00|deekoya_main": {
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Claude Code Freellmapi: Run Claude Code on Free LLMs | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
->>>>>>> Stashed changes
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|08:30|arjun": {
+      "status": "posted",
+      "video_id": "XktA82ZXSL4",
+      "url": "https://www.youtube.com/shorts/XktA82ZXSL4",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Anthropic AI Agent Swarms Examined in New Safety Report | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|10:30|arjun": {
+      "status": "posted",
+      "video_id": "ypDYsQRltTk",
+      "url": "https://www.youtube.com/shorts/ypDYsQRltTk",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Sam Altman Proposes US Federal Agency for AI Safety and Regulation | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|12:30|arjun": {
+      "status": "posted",
+      "video_id": "jcw-SUC1KuU",
+      "url": "https://www.youtube.com/shorts/jcw-SUC1KuU",
+      "source": "found_existing_on_channel",
+      "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Say… | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "enNosMC8SME",
+      "url": "https://www.youtube.com/shorts/enNosMC8SME",
+      "source": "found_existing_on_channel",
+      "title": "Google Creative Lab Releases GemJam: Open-Source AI Music Skills for… | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "MtG-oSxFO2s",
+      "url": "https://www.youtube.com/shorts/MtG-oSxFO2s",
+      "source": "found_existing_on_channel",
+      "title": "Amazon Bedrock AgentCore Adds Third-Party Guardrails Support | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|18:30|arjun": {
+      "status": "posted",
+      "video_id": "pknPO-soEYI",
+      "url": "https://www.youtube.com/shorts/pknPO-soEYI",
+      "source": "found_existing_on_channel",
+      "title": "Claude 5.6 Math Restrictions: Why Anthropic Blocked Mathematical Res… | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|19:30|arjun": {
+      "status": "posted",
+      "video_id": "9GgvHIojYkQ",
+      "url": "https://www.youtube.com/shorts/9GgvHIojYkQ",
+      "source": "found_existing_on_channel",
+      "title": "Browser Use Review: Pricing, Features & AI Web Automation Guide | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|21:00|arjun": {
+      "status": "posted",
+      "video_id": "i1u_46D7xRI",
+      "url": "https://www.youtube.com/shorts/i1u_46D7xRI",
+      "source": "found_existing_on_channel",
+      "title": "LLM Hallucinations Distort Scientific Record With 100k+ Fake Citatio… | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
     "2026-12-24|arjun|22:00|arjun": {
       "status": "posted",
       "video_id": "1dJEILhlVwk",
       "url": "https://www.youtube.com/shorts/1dJEILhlVwk",
-<<<<<<< Updated upstream
-      "privacy": "public",
-      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
-      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents | AI by Arjun Dayaveer #Shorts",
-      "source": "autopilot",
-      "recorded_at": "2026-12-24T22:57:33.235111+05:30"
-=======
       "source": "found_existing_on_channel",
       "title": "PurpAgent: Integrating Security Reasoning into Coding Agents | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
->>>>>>> Stashed changes
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-24|arjun|23:30|arjun": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "ECC Coding Toolkit Review: Pricing, Features & Setup Guide | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     }
   },
   "telegram_reel": {
-    "2026-12-24|deekoya|08:00": {
-      "status": "error",
-      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|deekoya|10:00": {
-      "status": "error",
-      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|arjun|08:30": {
-      "status": "error",
-      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|arjun|10:30": {
-      "status": "error",
-      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|deekoya|12:00": {
-      "status": "error",
-      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|arjun|12:30": {
-      "status": "error",
-      "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
-      "recorded_at": "2026-12-24T12:45:14.860742+05:30"
-    },
-    "2026-12-24|deekoya|14:00": {
-      "status": "posted",
-      "message_id": 118,
-      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
-    },
-    "2026-12-24|arjun|14:30": {
-      "status": "posted",
-      "message_id": 135,
-      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
-    },
-    "2026-12-24|deekoya|16:00": {
-      "status": "posted",
-      "message_id": 139,
-      "recorded_at": "2026-12-24T16:43:17.353675+05:30"
-    },
-    "2026-12-24|arjun|16:30": {
-      "status": "posted",
-      "message_id": 146,
-      "recorded_at": "2026-12-24T16:43:17.353675+05:30"
-    },
-    "2026-12-24|deekoya|17:30": {
-      "status": "posted",
-      "message_id": 150,
-      "recorded_at": "2026-12-24T17:36:58.360256+05:30"
-    },
-    "2026-12-24|deekoya|19:00": {
-      "status": "posted",
-      "message_id": 161,
-      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
-    },
-    "2026-12-24|arjun|19:30": {
-      "status": "posted",
-      "message_id": 157,
-      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
-    },
-    "2026-12-24|deekoya|20:30": {
-      "status": "posted",
-      "message_id": 172,
-      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
-    },
-    "2026-12-24|arjun|21:00": {
-      "status": "posted",
-      "message_id": 168,
-      "recorded_at": "2026-12-24T21:23:51.033019+05:30"
-    },
-    "2026-12-24|deekoya|21:30": {
-      "status": "posted",
-      "message_id": 183,
-      "recorded_at": "2026-12-24T21:31:44.022896+05:30"
-    },
-<<<<<<< Updated upstream
-    "2026-12-24|arjun|22:00": {
-      "status": "posted",
-      "message_id": 179,
-      "recorded_at": "2026-12-24T22:57:33.235111+05:30"
-=======
     "2026-12-24|deekoya|23:00": {
       "status": "posted",
-      "message_id": 194,
-      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+      "message_id": 205,
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     },
-    "2026-12-24|arjun|22:00": {
+    "2026-12-24|arjun|23:30": {
       "status": "posted",
-      "message_id": 190,
-      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
->>>>>>> Stashed changes
+      "message_id": 201,
+      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
     }
   }
 }
