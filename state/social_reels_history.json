@@ -134,6 +134,15 @@
       "id": "17919282081481773",
       "source": "found_existing_on_platform",
       "recorded_at": "2026-12-24T23:05:06.250619+05:30"
+    },
+    "2026-12-24|arjun|23:30|facebook_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-24T23:55:56.372084+05:30",
+      "id": "1174013505497934",
+      "url": "https://www.facebook.com/reel/1174013505497934",
+      "video_status": "ready",
+      "recorded_at": "2026-12-24T23:56:34.588429+05:30"
     }
   }
 }
