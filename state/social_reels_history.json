@@ -94,6 +94,15 @@
       "id": "18122230772621894",
       "source": "found_existing_on_platform",
       "recorded_at": "2026-12-24T21:32:19.758499+05:30"
+    },
+    "2026-12-24|arjun|22:00|facebook_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-24T22:58:07.336405+05:30",
+      "id": "1580875153863552",
+      "url": "https://www.facebook.com/reel/1580875153863552",
+      "video_status": "ready",
+      "recorded_at": "2026-12-24T22:58:40.580757+05:30"
     }
   }
 }
