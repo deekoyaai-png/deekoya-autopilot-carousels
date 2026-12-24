@@ -400,6 +400,62 @@
         "telegram": "error",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T05:58:11.763393+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy0wzvze00023q1ckdinsumi",
+      "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots",
+      "tokens": [
+        "beyond",
+        "europe",
+        "frontier",
+        "grail",
+        "paper",
+        "pilots",
+        "robotics",
+        "scale",
+        "urges"
+      ],
+      "slot_ist": "12:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "error",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-24T05:58:13.625082+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0t4cr900013q8ryrd3hf7m",
+      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+      "tokens": [
+        "agency",
+        "altman",
+        "ceo",
+        "create",
+        "federal",
+        "government",
+        "openai",
+        "regulate",
+        "sam",
+        "systems",
+        "wants"
+      ],
+      "slot_ist": "10:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "error",
+        "x": "skipped"
+      }
     }
   ]
 }
