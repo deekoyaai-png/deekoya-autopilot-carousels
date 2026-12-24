@@ -353,17 +353,39 @@ PUBLISHERS = {"facebook": post_facebook, "instagram": post_instagram, "threads":
 
 
 # ---------------------------------------------------------------- slot selection
+def slot_time(now: dt.datetime, slot_ist: str) -> dt.datetime:
+    hh, mm = map(int, slot_ist.split(":"))
+    return now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+
+
 def pick_due(plan: dict, brand: str, now: dt.datetime) -> dict | None:
-    best, best_diff = None, 10 ** 9
+    """Latest slot whose IST time has already arrived. Never pick a future slot."""
+    best, best_t = None, None
     for it in plan["brands"].get(brand, []):
         if not it.get("slot_ist"):
             continue
-        hh, mm = map(int, it["slot_ist"].split(":"))
-        slot_t = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
-        diff = abs((now - slot_t).total_seconds()) / 60
-        if diff < best_diff:
-            best, best_diff = it, diff
-    return best if best_diff <= 75 else None
+        slot_t = slot_time(now, it["slot_ist"])
+        if slot_t > now:
+            continue
+        if best_t is None or slot_t > best_t:
+            best, best_t = it, slot_t
+    return best
+
+
+def telegram_already_posted(brand: str, slot_ist: str, plan_date: str) -> bool:
+    hist = load_json(ROOT / "state" / "posted_history.json", {"items": []})
+    for v in hist.get("items", []):
+        if v.get("brand") != brand or v.get("slot_ist") != slot_ist:
+            continue
+        if (v.get("results") or {}).get("telegram") != "posted":
+            continue
+        try:
+            recorded = dt.datetime.fromisoformat(v["date"]).astimezone(IST).date().isoformat()
+        except Exception:
+            continue
+        if recorded == plan_date:
+            return True
+    return False
 
 
 def mark_history(item: dict, brand: str, results: dict):
@@ -405,13 +427,27 @@ def main():
                 cron_utc = f"{int(parts[1]):02d}:{int(parts[0]):02d}"
         for b in brands:
             it = None
+            cron_stale = False
             if cron_utc:
                 slots_utc = cfg["brands"][b]["slots_utc"]
                 if cron_utc in slots_utc:
                     idx = slots_utc.index(cron_utc) + 1
                     it = next((x for x in plan["brands"][b] if x.get("slot_index") == idx), None)
-            if it is None and (not cron_utc or args.brand):
+                    if it and it.get("slot_ist"):
+                        late_min = (now - slot_time(now, it["slot_ist"])).total_seconds() / 60
+                        # GitHub cron is often hours late. Do not publish that old slot again.
+                        if late_min < -2 or late_min > 90:
+                            log(f"{b} cron {cron_utc} maps to {it.get('slot_ist')}, {late_min:.0f} min off; using current slot")
+                            it = None
+                            cron_stale = True
+            if it is None and (not cron_utc or args.brand or cron_stale or cron_utc not in cfg["brands"][b].get("slots_utc", [])):
                 it = pick_due(plan, b, now)
+            if it and it.get("slot_ist") and slot_time(now, it["slot_ist"]) > now:
+                log(f"{b} slot {it.get('slot_ist')} is still in the future; not posting early")
+                it = None
+            if it and telegram_already_posted(b, it.get("slot_ist"), plan.get("date") or now.date().isoformat()):
+                log(f"{b} slot {it.get('slot_ist')} already posted on Telegram today; skipping duplicate")
+                it = None
             if it:
                 jobs.append((b, it))
     else:
