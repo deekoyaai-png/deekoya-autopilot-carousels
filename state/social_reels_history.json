@@ -41,6 +41,15 @@
       "last_attempt": "2026-12-24T19:38:47.174635+05:30",
       "id": "17982755781159258",
       "recorded_at": "2026-12-24T19:42:15.971999+05:30"
+    },
+    "2026-12-24|deekoya|20:30|facebook_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-24T21:24:57.211272+05:30",
+      "id": "4630118370598849",
+      "url": "https://www.facebook.com/reel/4630118370598849",
+      "video_status": "ready",
+      "recorded_at": "2026-12-24T21:25:34.804980+05:30"
     }
   }
 }
