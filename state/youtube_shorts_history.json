@@ -236,17 +236,44 @@
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Google AI Infers Molecular Structures From NMR Data With 95% Accuracy | DEEKOYA AI #Shorts",
+<<<<<<< Updated upstream
       "recorded_at": "2026-12-24T22:57:33.235111+05:30"
+=======
+      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+    },
+    "2026-12-24|deekoya|23:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "juZXEWbhH1k",
+      "url": "https://www.youtube.com/shorts/juZXEWbhH1k",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Claude Code Freellmapi: Run Claude Code on Free LLMs | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+    },
+    "2026-12-24|deekoya|23:00|deekoya_main": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Claude Code Freellmapi: Run Claude Code on Free LLMs | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+>>>>>>> Stashed changes
     },
     "2026-12-24|arjun|22:00|arjun": {
       "status": "posted",
       "video_id": "1dJEILhlVwk",
       "url": "https://www.youtube.com/shorts/1dJEILhlVwk",
+<<<<<<< Updated upstream
       "privacy": "public",
       "channel_id": "UCx97mnHtbnlshsinHXNorLg",
       "title": "PurpAgent: Integrating Security Reasoning into Coding Agents | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-24T22:57:33.235111+05:30"
+=======
+      "source": "found_existing_on_channel",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+>>>>>>> Stashed changes
     }
   },
   "telegram_reel": {
@@ -330,10 +357,22 @@
       "message_id": 183,
       "recorded_at": "2026-12-24T21:31:44.022896+05:30"
     },
+<<<<<<< Updated upstream
     "2026-12-24|arjun|22:00": {
       "status": "posted",
       "message_id": 179,
       "recorded_at": "2026-12-24T22:57:33.235111+05:30"
+=======
+    "2026-12-24|deekoya|23:00": {
+      "status": "posted",
+      "message_id": 194,
+      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+    },
+    "2026-12-24|arjun|22:00": {
+      "status": "posted",
+      "message_id": 190,
+      "recorded_at": "2026-12-24T23:04:38.959286+05:30"
+>>>>>>> Stashed changes
     }
   }
 }
