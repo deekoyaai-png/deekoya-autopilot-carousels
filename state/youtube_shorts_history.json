@@ -15,21 +15,21 @@
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean 4 | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+      "recorded_at": "2026-12-25T00:46:09.421819+05:30"
     },
     "2026-12-24|deekoya|10:00|deekoya_official": {
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Claude Mem | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+      "recorded_at": "2026-12-25T00:46:09.421819+05:30"
     },
     "2026-12-24|deekoya|10:00|deekoya_main": {
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Claude Mem | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+      "recorded_at": "2026-12-25T00:46:09.421819+05:30"
     },
     "2026-12-24|deekoya|12:00|deekoya_official": {
       "status": "posted",
@@ -140,7 +140,7 @@
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Google AI Infers Molecular Structures From NMR Data With 95% Accuracy | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+      "recorded_at": "2026-12-25T00:46:09.421819+05:30"
     },
     "2026-12-24|deekoya|23:00|deekoya_official": {
       "status": "posted",
@@ -155,7 +155,7 @@
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Claude Code Freellmapi: Run Claude Code on Free LLMs | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+      "recorded_at": "2026-12-25T00:46:09.421819+05:30"
     },
     "2026-12-24|arjun|08:30|arjun": {
       "status": "posted",
@@ -238,7 +238,7 @@
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "ECC Coding Toolkit Review: Pricing, Features & Setup Guide | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+      "recorded_at": "2026-12-25T00:46:09.421819+05:30"
     }
   },
   "telegram_reel": {
