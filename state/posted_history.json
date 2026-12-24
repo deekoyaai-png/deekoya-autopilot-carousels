@@ -537,6 +537,60 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T11:13:14.720276+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy0l7gqj00013qd8koq62jus",
+      "title": "Anthropic s \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "tokens": [
+        "agents",
+        "anthropic",
+        "company",
+        "future",
+        "get",
+        "just",
+        "shadow",
+        "shows",
+        "weird",
+        "work"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-24T11:13:17.255764+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0wbxn200013qhr3voc2yui",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "tokens": [
+        "agentcore",
+        "agents",
+        "amazon",
+        "bedrock",
+        "bring",
+        "guardrails",
+        "third-party",
+        "your"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
