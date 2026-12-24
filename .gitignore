@@ -19,5 +19,8 @@ output/*/*/*/media/
 # Manual-upload copies (duplicates of the rendered slides)
 output/ready_to_upload/
 *.mp4
-output/reels/
+# silent intermediates are not committed; music reels are (public URL for Instagram/Threads)
+output/reels/**/*_reel.mp4
+output/reels/**/*_silent.mp4
+!output/reels/**/*_reel_music.mp4
 reel_tools/beds/

@@ -176,6 +176,15 @@ jobs:
         if: steps.what.outputs.action == 'dry'
         run: python publish_youtube_reels.py
 
+      - name: Social reels (Facebook Reels, Instagram Reels, Threads video) - latest due slot per brand - live
+        continue-on-error: true
+        if: steps.what.outputs.action != 'dry'
+        run: python publish_social_reels.py --live
+
+      - name: Social reels - dry run (no posting)
+        if: steps.what.outputs.action == 'dry'
+        run: python publish_social_reels.py --render-check
+
       - name: Commit state + outputs back to the repo
         if: always()
         run: |
