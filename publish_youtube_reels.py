@@ -344,13 +344,21 @@ def main():
                         a.max_uploads = 0
             except Exception as ex:
                 log(f"ERROR {k}: {repr(ex)[:300]}")
+        # don't hammer Telegram: retry a failed slot at most once an hour
+        last = hist["telegram_reel"].get(tgk, {})
+        if tg_pending and last.get("status") == "error" and last.get("recorded_at"):
+            try:
+                if now - dt.datetime.fromisoformat(last["recorded_at"]) < dt.timedelta(minutes=55):
+                    tg_pending = False
+            except Exception:
+                pass
         if tg_pending and a.live and not a.render_only:
             try:
                 if video is None:
                     video = render_reel(folder, date, brand, slot)
                 res = telegram_reel(brand, video, desc, True)
                 log(f"TELEGRAM {tgk}: {json.dumps(res, ensure_ascii=False)}")
-                if res.get("status") == "posted":
+                if res.get("status") in ("posted", "error"):
                     hist["telegram_reel"][tgk] = {**res, "recorded_at": now.isoformat()}
                     save_hist(hist)
             except Exception as ex:
