@@ -82,6 +82,18 @@
       "last_attempt": "2026-12-24T21:24:57.211272+05:30",
       "id": "18120922067023345",
       "recorded_at": "2026-12-24T21:29:08.423486+05:30"
+    },
+    "2026-12-24|deekoya|21:30|facebook_reel": {
+      "status": "posted",
+      "id": "4630118370598849",
+      "source": "found_existing_on_platform",
+      "recorded_at": "2026-12-24T21:32:19.758499+05:30"
+    },
+    "2026-12-24|deekoya|21:30|instagram_reel": {
+      "status": "posted",
+      "id": "18122230772621894",
+      "source": "found_existing_on_platform",
+      "recorded_at": "2026-12-24T21:32:19.758499+05:30"
     }
   }
 }

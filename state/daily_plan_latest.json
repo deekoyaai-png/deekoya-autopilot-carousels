@@ -602,39 +602,9 @@
           "preview",
           "video"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "kept topic, re-rendered without cropping slide-1 image",
-        "output_dir": "output/2026-12-24/deekoya/2030_higgsfield-launches-kling-4-5-preview-kuaishou-s",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/deekoya/2030"
-          },
-          "facebook": {
-            "status": "posted",
-            "id": "1458980980637093_122114791269566417"
-          },
-          "instagram": {
-            "status": "posted",
-            "id": "18139245101492682"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/deekoya/2030_higgsfield-launches-kling-4-5-preview-kuaishou-s"
       },
       {
         "slot_index": 9,
@@ -682,9 +652,39 @@
           "research",
           "structures"
         ],
-        "status": "generated",
+        "status": "published",
         "selection_note": "kept rendered carousel",
-        "output_dir": "output/2026-12-24/deekoya/2130_google-research-s-ai-agents-infer-molecular-stru"
+        "output_dir": "output/2026-12-24/deekoya/2130_google-research-s-ai-agents-infer-molecular-stru",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-24/deekoya/2130"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1458980980637093_122114796153566417"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18004332249046685"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 10,
@@ -1296,39 +1296,9 @@
           "scientific",
           "use"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "kept rendered carousel",
-        "output_dir": "output/2026-12-24/arjun/2100_large-language-model-use-distorts-the-scientific",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/arjun/2100"
-          },
-          "facebook": {
-            "status": "posted",
-            "id": "1461453170386275_122114889849565896"
-          },
-          "instagram": {
-            "status": "posted",
-            "id": "17980393449173780"
-          },
-          "threads": {
-            "status": "posted",
-            "id": "18113171945261436"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/arjun/2100_large-language-model-use-distorts-the-scientific"
       },
       {
         "slot_index": 9,

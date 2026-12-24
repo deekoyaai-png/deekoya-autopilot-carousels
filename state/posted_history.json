@@ -717,6 +717,32 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T16:01:43.861614+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v",
+      "title": "Google Research’s AI Agents Infer Molecular Structures From NMR Data",
+      "tokens": [
+        "agents",
+        "data",
+        "google",
+        "infer",
+        "molecular",
+        "nmr",
+        "research",
+        "structures"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
