@@ -618,6 +618,53 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T14:04:47.203525+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy0d092m00013qcdidp9tvlf",
+      "title": "Fortytwo Launches Laser Blue, Reporting Gains in GPU Optimization and Token Efficiency",
+      "tokens": [
+        "blue",
+        "efficiency",
+        "fortytwo",
+        "gains",
+        "gpu",
+        "laser",
+        "optimization",
+        "reporting",
+        "token"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-24T14:07:09.774204+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/browser-use",
+      "title": "Browser Use Review: Pricing, Features & Alternatives",
+      "tokens": [
+        "browser",
+        "use"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "posted",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

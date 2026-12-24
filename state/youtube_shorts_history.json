@@ -150,6 +150,46 @@
       "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-24T17:36:58.360256+05:30"
+    },
+    "2026-12-24|deekoya|19:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "lOPHy8l1nsk",
+      "url": "https://www.youtube.com/shorts/lOPHy8l1nsk",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+    },
+    "2026-12-24|deekoya|19:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "ci1iX_0yqTc",
+      "url": "https://www.youtube.com/shorts/ci1iX_0yqTc",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Fortytwo Launches Laser Blue AI Model with GPU Optimization Gains | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+    },
+    "2026-12-24|arjun|18:30|arjun": {
+      "status": "posted",
+      "video_id": "pknPO-soEYI",
+      "url": "https://www.youtube.com/shorts/pknPO-soEYI",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Claude 5.6 Math Restrictions: Why Anthropic Blocked Mathematical Res… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+    },
+    "2026-12-24|arjun|19:30|arjun": {
+      "status": "posted",
+      "video_id": "9GgvHIojYkQ",
+      "url": "https://www.youtube.com/shorts/9GgvHIojYkQ",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Browser Use Review: Pricing, Features & AI Web Automation Guide | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
     }
   },
   "telegram_reel": {
@@ -207,6 +247,16 @@
       "status": "posted",
       "message_id": 150,
       "recorded_at": "2026-12-24T17:36:58.360256+05:30"
+    },
+    "2026-12-24|deekoya|19:00": {
+      "status": "posted",
+      "message_id": 161,
+      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
+    },
+    "2026-12-24|arjun|19:30": {
+      "status": "posted",
+      "message_id": 157,
+      "recorded_at": "2026-12-24T19:37:09.925453+05:30"
     }
   }
 }

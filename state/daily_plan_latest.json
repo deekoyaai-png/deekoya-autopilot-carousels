@@ -555,9 +555,39 @@
           "reporting",
           "token"
         ],
-        "status": "generated",
+        "status": "published",
         "selection_note": "kept rendered carousel",
-        "output_dir": "output/2026-12-24/deekoya/1900_fortytwo-launches-laser-blue-reporting-gains-in"
+        "output_dir": "output/2026-12-24/deekoya/1900_fortytwo-launches-laser-blue-reporting-gains-in",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-24/deekoya/1900"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1458980980637093_122114759643566417"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18172033162424767"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 8,
@@ -1217,9 +1247,39 @@
           "browser",
           "use"
         ],
-        "status": "generated",
+        "status": "published",
         "selection_note": "replacement (rendered topic Fortytwo Laser Blue duplicated DEEKOYA 19:00)",
-        "output_dir": "output/2026-12-24/arjun/1930_browser-use-review"
+        "output_dir": "output/2026-12-24/arjun/1930_browser-use-review",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-24/arjun/1930"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1461453170386275_122114859087565896"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18118562846173785"
+          },
+          "threads": {
+            "status": "posted",
+            "id": "18038899424675782"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 8,
