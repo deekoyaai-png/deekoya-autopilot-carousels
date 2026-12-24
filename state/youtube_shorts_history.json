@@ -236,7 +236,17 @@
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Google AI Infers Molecular Structures From NMR Data With 95% Accuracy | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-24T21:31:44.022896+05:30"
+      "recorded_at": "2026-12-24T22:57:33.235111+05:30"
+    },
+    "2026-12-24|arjun|22:00|arjun": {
+      "status": "posted",
+      "video_id": "1dJEILhlVwk",
+      "url": "https://www.youtube.com/shorts/1dJEILhlVwk",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T22:57:33.235111+05:30"
     }
   },
   "telegram_reel": {
@@ -319,6 +329,11 @@
       "status": "posted",
       "message_id": 183,
       "recorded_at": "2026-12-24T21:31:44.022896+05:30"
+    },
+    "2026-12-24|arjun|22:00": {
+      "status": "posted",
+      "message_id": 179,
+      "recorded_at": "2026-12-24T22:57:33.235111+05:30"
     }
   }
 }

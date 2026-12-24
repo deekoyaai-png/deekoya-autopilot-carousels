@@ -743,6 +743,47 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T17:27:33.081374+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "tokens": [
+        "2026",
+        "agents",
+        "arxiv",
+        "coding",
+        "dec",
+        "ding",
+        "gang",
+        "haoyu",
+        "integrating",
+        "ismini",
+        "lingming",
+        "lourentzou",
+        "purpagent",
+        "reasoning",
+        "security",
+        "wang",
+        "xiaona",
+        "xinzhuo",
+        "yifeng",
+        "zhai",
+        "zhang",
+        "zhe",
+        "zhou"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "posted",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
