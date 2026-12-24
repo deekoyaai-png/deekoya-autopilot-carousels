@@ -512,6 +512,31 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T09:07:52.643809+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/anthropic-releases-ai-built-quantum-topology-library-in-lean",
+      "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean",
+      "tokens": [
+        "ai-built",
+        "anthropic",
+        "lean",
+        "library",
+        "quantum",
+        "releases",
+        "topology"
+      ],
+      "slot_ist": "08:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

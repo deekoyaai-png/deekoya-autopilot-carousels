@@ -133,9 +133,39 @@
           "releases",
           "topology"
         ],
-        "status": "generated",
+        "status": "published",
         "selection_note": "new (morning slot was not rendered; old topic repeated 23 Dec)",
-        "output_dir": "output/2026-12-24/deekoya/0800_anthropic-releases-ai-built-quantum-topology-lib"
+        "output_dir": "output/2026-12-24/deekoya/0800_anthropic-releases-ai-built-quantum-topology-lib",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-24/deekoya/0800"
+          },
+          "facebook": {
+            "status": "skipped",
+            "reason": "FB_PAGE_ID_DEEKOYA/FB_PAGE_TOKEN_DEEKOYA not set"
+          },
+          "instagram": {
+            "status": "skipped",
+            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 2,
@@ -399,39 +429,9 @@
           "senators",
           "urge"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "kept topic from 24 Dec plan (fresh); morning slot was not rendered",
-        "output_dir": "output/2026-12-24/deekoya/1400_senators-urge-doj-to-scrutinize-nvidia-s-hugging",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/deekoya/1400"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_DEEKOYA/FB_PAGE_TOKEN_DEEKOYA not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/deekoya/1400_senators-urge-doj-to-scrutinize-nvidia-s-hugging"
       },
       {
         "slot_index": 5,
@@ -1035,39 +1035,9 @@
           "teach",
           "theory"
         ],
-        "status": "published",
+        "status": "generated",
         "selection_note": "kept topic from 24 Dec plan (fresh); morning slot was not rendered",
-        "output_dir": "output/2026-12-24/arjun/1430_google-creative-lab-open-sources-eight-skills-th",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-24/arjun/1430"
-          },
-          "facebook": {
-            "status": "skipped",
-            "reason": "FB_PAGE_ID_ARJUN/FB_PAGE_TOKEN_ARJUN not set"
-          },
-          "instagram": {
-            "status": "skipped",
-            "reason": "IG_USER_ID_ARJUN (+token) not set"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_ARJUN/THREADS_ACCESS_TOKEN_ARJUN not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "output_dir": "output/2026-12-24/arjun/1430_google-creative-lab-open-sources-eight-skills-th"
       },
       {
         "slot_index": 5,
