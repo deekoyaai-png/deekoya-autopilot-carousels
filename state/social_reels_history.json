@@ -120,6 +120,14 @@
       "url": "https://www.facebook.com/reel/1483333727279679",
       "video_status": "ready",
       "recorded_at": "2026-12-24T23:05:40.578517+05:30"
+    },
+    "2026-12-24|deekoya|23:00|instagram_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-24T23:05:06.250619+05:30",
+      "id": "18121249919041214",
+      "url": "https://www.instagram.com/reel/DhVwLprv6gO/",
+      "recorded_at": "2026-12-24T23:06:41.070890+05:30"
     }
   }
 }
