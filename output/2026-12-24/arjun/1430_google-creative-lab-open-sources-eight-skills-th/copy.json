@@ -1,0 +1,178 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Creative Lab ka naya GemJam release!",
+      "subtitle": "AI agents ko music theory sikhane wale 8 open-source skills ab GitHub par available hain.",
+      "stats": [
+        {
+          "value": "8",
+          "label": "Music skills"
+        },
+        {
+          "value": "GitHub",
+          "label": "Open source"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "GemJam package hua release",
+      "lead": "Google Creative Lab ne ek free open-source package release kiya hai jo developers ko browser-based music apps banane mein madad karega.",
+      "points": [
+        {
+          "title": "Open-source package",
+          "desc": "GemJam GitHub par developers ke liye available hai taaki woh AI agents ke sath music apps bana sakein."
+        },
+        {
+          "title": "Mix and match skills",
+          "desc": "Developers in eight skills ko combine karke alag-alag music apps build kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "AI ko sikhaya music",
+      "lead": "",
+      "points": [
+        {
+          "title": "Music theory aur notation",
+          "desc": "Yeh skills AI agents ko music theory aur notation sikhate hain."
+        },
+        {
+          "title": "Web Audio aur MIDI control",
+          "desc": "Agents ko Web Audio se audio play karna, harmony analyze karna aur MIDI control use karna sikhata hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Kya kya include hai package mein?",
+      "stats": [
+        {
+          "value": "5",
+          "label": "Sample apps"
+        },
+        {
+          "value": "Next.js",
+          "label": "Framework"
+        }
+      ],
+      "points": [
+        {
+          "title": "Sample apps",
+          "desc": "Project mein Next.js se bane hue five sample apps bhi included hain."
+        },
+        {
+          "title": "Local setup",
+          "desc": "Developers ise Node.js aur npm ke zariye locally run kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Developers ke liye design",
+      "lead": "",
+      "points": [
+        {
+          "title": "Not for end users",
+          "desc": "GemJam end users ke liye nahi balki developers aur AI agent environments ke liye design kiya gaya hai."
+        },
+        {
+          "title": "Structured instructions",
+          "desc": "Yeh skills AI agents ko structured instructions, reference materials aur helper scripts dete hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "COOL DEMOS",
+      "title": "Aise apps bana sakte hain",
+      "lead": "",
+      "points": [
+        {
+          "title": "Digital music teacher",
+          "desc": "Aisa app bana sakte hain jo exercises banaye aur real time mein keyboard play karna evaluate kare."
+        },
+        {
+          "title": "Exciting demos",
+          "desc": "Team ne 3D choir, music chat app, synthesizer playground aur interactive jazz trio demo dikhaye."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "AI aur music ka fusion",
+      "lead": "",
+      "points": [
+        {
+          "title": "Language models ki madad",
+          "desc": "AI agents language models ki help se musical tasks ko easily tackle kar sakte hain."
+        },
+        {
+          "title": "Browser audio",
+          "desc": "Browser-based music apps banane ke liye yeh ek powerful toolkit hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur requirements",
+      "lead": "",
+      "points": [
+        {
+          "title": "Gemini API key",
+          "desc": "Gemini ke requests ke liye sufficient quota ya billing enabled wali API key chahiye."
+        },
+        {
+          "title": "License details",
+          "desc": "Yeh official Google product nahi hai aur Apache 2.0 license sirf code aur documentation ko cover karta hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERdict",
+      "title": "Quick verdict",
+      "pros": [
+        "Free aur open-source 8 music skills",
+        "Next.js ke sath 5 sample apps included",
+        "Real-time keyboard evaluation jaise use cases"
+      ],
+      "limits": [
+        "Official Google product nahi hai",
+        "Gemini API key aur quota zaroori hai",
+        "Music rights ki responsibility user ki hogi"
+      ],
+      "verdict": "GemJam developers ke liye ek shandar open-source toolkit hai jo AI agents ko music theory aur audio skills sikhane mein madad karta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Creative Lab releases GemJam open-source music skills for AI agents",
+  "description": "Google Creative Lab has released GemJam, an open-source package on GitHub giving AI agents eight music skills like music theory, Web Audio, and MIDI control.",
+  "caption": "Google Creative Lab ne release kiya hai GemJam, ek naya open-source package jo AI agents ko sikhata hai music theory aur audio skills! 🎵🤖\n\n✅ GitHub par available 8 music skills\n✅ Digital music teacher aur interactive jazz trio jaise apps\n✅ Next.js ke sath 5 sample apps included\n✅ Developers ke liye browser audio aur MIDI control\n\nSave karo is post ko aur share karo apne developer friends ke sath!\n\nVisit karo https://deekoyaai.in aur shopping ke liye https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0bkdh900013qqbne0x94r0\n\nFollow @ai_by_arjun_dayaveer for daily AI updates!",
+  "hashtags": [
+    "#GemJam",
+    "#GoogleCreativeLab",
+    "#AIAgents",
+    "#MusicTheory",
+    "#OpenSource",
+    "#WebAudio",
+    "#NextJS",
+    "#AINAews",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

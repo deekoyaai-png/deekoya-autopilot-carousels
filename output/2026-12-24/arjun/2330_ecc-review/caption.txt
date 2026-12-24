@@ -1,11 +1,17 @@
-✅ ECC hai ek agentic engineering toolkit jo coding agents jaise Claude Code, Codex, Opencode, aur Cursor ko optimize karta hai!
-✅ Free tier milta hai $0/month mein open-source use ke liye, aur Pro tier hai $19/seat/month private repos ke liye.
-✅ AgentShield security scanning aur GitHub workflow integration ke sath aata hai.
-✅ Save karein agar yeh useful laga, aur follow karein @ai_by_arjun_dayaveer aisi AI tools updates ke liye!
+ECC coding agents ke liye ek zabardast performance-optimization layer hai jo Claude Code, Codex, Opencode, aur Cursor ko support karti hai! 
 
-Details check karein: https://deekoyaai.in/tools/ecc
-Store visit karein: https://shop.deekoyaai.in
+✅ Open-source toolkit free tier ke sath available hai
+✅ AgentShield security scanning aur GitHub workflow integration milti hai
+✅ Free plan mein 10 analyses per month aur public-repo coverage milti hai
+✅ Pro plan $19/seat/month mein private-repo analysis deta hai
+
+Save karein is post ko aur share karein apne developer dosto ke sath!
+
+Website: https://deekoyaai.in/tools/ecc
+Shop: https://shop.deekoyaai.in
 Source: Official homepage & pricing page
+
+Follow @ai_by_arjun_dayaveer for more AI tool reviews!
 
 🔗 Follow / visit us everywhere:
 🌐 Website: https://deekoyaai.in
@@ -16,4 +22,4 @@ Source: Official homepage & pricing page
 ❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
 ✈️ Telegram: https://t.me/aibyarjundayaveer
 
-#ECC #CodingAgents #AICoding #DeveloperTools #AIbyArjunDayaveer #Cursor #ClaudeCode #OpenSourceAI #TechNewsHinglish #AIIndia
+#ECC #CodingAgents #AItools #ClaudeCode #CursorAI #DeveloperTools #OpenSource #GitHub #AIbyArjunDayaveer #TechNewsHindi

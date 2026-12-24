@@ -1,0 +1,173 @@
+{
+  "category": "AI UPDATE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Third-Party Guardrails in Amazon Bedrock AgentCore",
+      "subtitle": "Bring security checks from providers you already use to your AI agents.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "Launch providers available"
+        },
+        {
+          "value": "Dec 2026",
+          "label": "General availability launch date"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AgentCore ab third-party guardrails support karta hai",
+      "lead": "AWS Machine Learning Blog ke anusar, Amazon Bedrock AgentCore ab third-party guardrails ko support karta hai taaki aap security checks apply kar sakein.",
+      "points": [
+        {
+          "title": "Security Checks",
+          "desc": "Agent prompts, model responses, aur tool interactions par security checks apply karein."
+        },
+        {
+          "title": "Allow or Deny Decision",
+          "desc": "AgentCore policy agent ke code ke bahar final allow ya deny decision leti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Integration work aur repetition hoti hai kam",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Repeated Work",
+          "desc": "Pehle har agent ke liye alag integration karni padti thi, jisse repeat work hota tha."
+        },
+        {
+          "title": "Single Place",
+          "desc": "Ab policy apply karne aur action check karne ke liye ek single jagah milti hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "LAUNCH PROVIDERS",
+      "title": "Launch ke waqt 5 providers available hain",
+      "stats": [
+        {
+          "value": "5",
+          "label": "Initial supported security providers"
+        }
+      ],
+      "points": [
+        {
+          "title": "Supported Names",
+          "desc": "Check Point, Netskope, Rubrik, SentinelOne, aur Zscaler launch par available hain."
+        },
+        {
+          "title": "Planned Support",
+          "desc": "CrowdStrike ke liye bhi planned support pre-announce kiya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Gateway aur Policy Engine ka request flow",
+      "lead": "",
+      "points": [
+        {
+          "title": "Gateway Routing",
+          "desc": "Requests AgentCore gateway ke through policy engine par route hoti hain."
+        },
+        {
+          "title": "Cedar Policies",
+          "desc": "AgentCore policy results ko Cedar policies ke against evaluate karti hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Deterministic enforcement aur observability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Deterministic Enforcement",
+          "desc": "Detection probabilistic ho sakti hai, par enforcement deterministic hoti hai."
+        },
+        {
+          "title": "CloudWatch Logs",
+          "desc": "Policy decisions AgentCore Observability aur Amazon CloudWatch mein record hoti hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Prompt injection aur regulated data se bachav",
+      "lead": "",
+      "points": [
+        {
+          "title": "Stop Prompt Injection",
+          "desc": "Likely prompt injection, jailbreaks, ya harmful content ko agent tools tak pahunchne se rokein."
+        },
+        {
+          "title": "Regulated Data",
+          "desc": "Financial services aur healthcare jaise industries mein personal data responses ko withhold karein."
+        }
+      ]
+    },
+    {
+      "type": "PRICING · ACCESS · INDIA",
+      "title": "Requirements aur walkthrough steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "AWS Account",
+          "desc": "Gateway, policy engines, aur API key credential providers create karne ki permission chahiye."
+        },
+        {
+          "title": "Three Steps",
+          "desc": "Provider register karein, policy likhein, aur enforce karne se pehle test karein."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Existing security providers aur profiles ko reuse kar sakte hain",
+        "Agent code se alag ek deterministic enforcement point milta hai",
+        "Centralized visibility aur CloudWatch metrics available hain"
+      ],
+      "limits": [
+        "Provider unreachable hone ya time out hone par request deny ho jati hai",
+        "Gateway ko supported AWS Region mein hona zaroori hai"
+      ],
+      "verdict": "Amazon Bedrock AgentCore mein third-party guardrails security teams ko bina extra agent code likhe consistent aur centralized AI safety policies lagane ki suvidha dete hain."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Amazon Bedrock AgentCore Now Supports Third-Party Guardrails",
+  "description": "Learn how Amazon Bedrock AgentCore now supports third-party guardrails from providers like Check Point, Netskope, Rubrik, SentinelOne, and Zscaler.",
+  "caption": "Amazon Bedrock AgentCore ab third-party guardrails ko support karta hai! 🚀\n\n✅ Security checks apply karein prompts aur model responses par\n✅ Check Point, Netskope, Rubrik, SentinelOne, aur Zscaler ka use karein\n✅ Prompt injection aur harmful content ko rokein\n✅ Centralized visibility aur CloudWatch integration paayein\n\nSave and share this post with your AI team! Follow @ai_by_arjun_dayaveer for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0wbxn200013qhr3voc2yui",
+  "hashtags": [
+    "#AmazonBedrock",
+    "#AgentCore",
+    "#AIGuardrails",
+    "#AWS",
+    "#AI101",
+    "#ArtificialIntelligence",
+    "#AISafety",
+    "#MachineLearning",
+    "#TechNews",
+    "#HinglishTech",
+    "#CloudComputing",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

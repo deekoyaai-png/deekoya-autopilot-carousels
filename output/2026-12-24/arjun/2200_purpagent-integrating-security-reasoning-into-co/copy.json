@@ -1,0 +1,186 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "PurpAgent: Secure Coding AI Agents",
+      "subtitle": "Integrating security reasoning directly into coding agents for safer software development.",
+      "stats": [
+        {
+          "value": "27B",
+          "label": "Model size"
+        },
+        {
+          "value": "36.56%",
+          "label": "FuncPass score"
+        },
+        {
+          "value": "17.74%",
+          "label": "SecPass score"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "PurpAgent Harness & PurpAgent 27B",
+      "lead": "Researchers have introduced PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents, alongside PurpAgent 27B.",
+      "points": [
+        {
+          "title": "Security Reasoning",
+          "desc": "Translates repository evidence into explicit security obligations to guide verification and repair."
+        },
+        {
+          "title": "Mutual SFT",
+          "desc": "PurpAgent 27B is trained using mutual supervised fine-tuning on synthesized coding and security trajectories."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Fixing Security Gaps in AI Code",
+      "lead": "",
+      "points": [
+        {
+          "title": "The Vibe Coding Risk",
+          "desc": "LLM agents automate software development, but functionally correct code can still introduce security vulnerabilities."
+        },
+        {
+          "title": "Post-Hoc Flaws",
+          "desc": "Treating security review as a discrete, post-hoc step leaves vulnerabilities undetected until later, costly stages."
+        },
+        {
+          "title": "High Cost of Frontier LLMs",
+          "desc": "Existing automated security workflows rely heavily on expensive, closed-source frontier LLMs."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "How PurpAgent Performs on SusVibes",
+      "stats": [
+        {
+          "value": "+14.52%",
+          "label": "Max SecPass boost over mini-SWE-agent"
+        },
+        {
+          "value": "55.0%",
+          "label": "Secure apps after red-teaming"
+        }
+      ],
+      "points": [
+        {
+          "title": "SecPass Improvement",
+          "desc": "PurpAgent Harness improves joint functional and security pass rate by 2.15 to 14.52 percentage points."
+        },
+        {
+          "title": "Base Model Gains",
+          "desc": "PurpAgent 27B improves over its base model by 11.29 percentage points in FuncPass and 6.99 in SecPass."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Pre and Post-Generation Review",
+      "lead": "",
+      "points": [
+        {
+          "title": "Repository-Grounded",
+          "desc": "Returns security obligations directly to the original coding agent for context-preserving repairs."
+        },
+        {
+          "title": "Native Dual Role",
+          "desc": "Equips a single model to perform both coding and security-review roles natively without breaking functionality."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TRAINING DATA",
+      "title": "Synthesized Coding Trajectories",
+      "lead": "",
+      "points": [
+        {
+          "title": "Two-Stage Synthesis",
+          "desc": "Pairs feature requests with adversarial, vulnerability-inducing variants to train the model."
+        },
+        {
+          "title": "16k Trajectories",
+          "desc": "Jointly fine-tuned on 16k synthesized coding and security-review trajectories across 192 CWE categories."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "ROBUSTNESS",
+      "title": "Standing Up Against Exploits",
+      "lead": "",
+      "points": [
+        {
+          "title": "Third-Party Red-Teaming",
+          "desc": "Shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0%."
+        },
+        {
+          "title": "Adaptive Exploitation",
+          "desc": "Demonstrates improved robustness against adaptive exploitation attempts compared to standard setups."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Open Source Research Access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Open-Source Approach",
+          "desc": "Introduces open attempts to fine-tune small open-source LLMs to support secure coding and review."
+        },
+        {
+          "title": "arXiv Preprint",
+          "desc": "Authored by researchers from the University of Illinois Urbana-Champaign published in December 2026."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Integrates security reasoning into coding agent trajectory",
+        "Improves joint functional and security pass rate",
+        "Open-source 27B model avoids expensive frontier LLMs"
+      ],
+      "limits": [
+        "Requires specialized harness setup for optimal repair",
+        "Evaluation based on SusVibes benchmark framework"
+      ],
+      "verdict": "PurpAgent offers a solid open-source framework to bring security reasoning natively into coding agents, successfully improving secure pass rates without losing functional capability."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "PurpAgent: Integrating Security Reasoning Into AI Coding Agents",
+  "description": "Discover PurpAgent Harness and PurpAgent 27B, a new open-source approach to integrate security reasoning into coding agents and improve secure pass rates.",
+  "caption": "Coding AI agents are getting smarter, but do they write secure code? Meet PurpAgent!\n\n✅ PurpAgent Harness integrates security review directly into coding agents.\n✅ PurpAgent 27B is fine-tuned on 16k trajectories across 192 CWE categories.\n✅ Improves joint functional and security pass rate (SecPass) significantly.\n✅ Boosts the proportion of Secure Apps from 35.0% to 55.0% against red-teaming.\n\nSave this post if you track AI research! Share with developer friends.\n\nCheck out https://deekoyaai.in and our shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmxzp3dlh000e3q458wws6byq\n\nFollow @ai_by_arjun_dayaveer for daily AI updates!",
+  "hashtags": [
+    "#PurpAgent",
+    "#AICoding",
+    "#SecureCoding",
+    "#OpenSourceAI",
+    "#LLMAgents",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#TechNews",
+    "#DeveloperTools",
+    "#AINews",
+    "#SoftwareEngineering",
+    "#CyberSecurity"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

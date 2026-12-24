@@ -1,0 +1,36 @@
+{
+  "note": "Per-slot, per-channel YouTube Shorts history. status=posted means never upload again.",
+  "youtube": {
+    "2026-12-24|deekoya|08:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "2Pcvczn9CxY",
+      "url": "https://www.youtube.com/shorts/2Pcvczn9CxY",
+      "source": "manual_upload_before_autopilot"
+    },
+    "2026-12-24|deekoya|10:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "mcfywsXadEg",
+      "url": "https://www.youtube.com/shorts/mcfywsXadEg",
+      "source": "manual_upload_before_autopilot"
+    },
+    "2026-12-24|deekoya|08:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "9Lj3CngT3OA",
+      "url": "https://www.youtube.com/shorts/9Lj3CngT3OA",
+      "source": "manual_upload_before_autopilot"
+    },
+    "2026-12-24|deekoya|10:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "9O77-d8K8JY",
+      "url": "https://www.youtube.com/shorts/9O77-d8K8JY",
+      "source": "manual_upload_before_autopilot"
+    },
+    "2026-12-24|arjun|08:30|arjun": {
+      "status": "posted",
+      "video_id": "zavrG7ojv4w",
+      "url": "https://www.youtube.com/shorts/zavrG7ojv4w",
+      "source": "manual_upload_before_autopilot"
+    }
+  },
+  "telegram_reel": {}
+}

@@ -272,11 +272,18 @@ def post_pinterest(d: Path, brand: str, live: bool) -> dict:
 
 
 # ---------------------------------------------------------------- Telegram
+TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL", "arjun": "TELEGRAM_BOT_TOKEN_ARJUN"}
+
+
+def telegram_bot_token(brand: str) -> str | None:
+    return env(TG_BOT_ENV[brand]) or env("TELEGRAM_BOT_TOKEN")
+
 def post_telegram(d: Path, brand: str, live: bool) -> dict:
     b = BRAND_ENV[brand]
-    token, chat = env("TELEGRAM_BOT_TOKEN"), env(f"TELEGRAM_CHAT_ID_{b}")
+    # Brand bot first (DEEKOYA: TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL, Arjun: TELEGRAM_BOT_TOKEN_ARJUN), fallback TELEGRAM_BOT_TOKEN
+    token, chat = telegram_bot_token(brand), env(f"TELEGRAM_CHAT_ID_{b}")
     if not (token and chat):
-        return {"status": "skipped", "reason": f"TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_{b} not set"}
+        return {"status": "skipped", "reason": f"{TG_BOT_ENV[brand]}/TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID_{b} not set"}
     if not live:
         return {"status": "dry-run"}
     slides = slides_in(d)[:10]

@@ -3,12 +3,12 @@
   "slides": [
     {
       "type": "cover",
-      "title": "LLM Hallucinations Distort Science",
-      "subtitle": "AI-generated fake citations are spreading rapidly in research papers.",
+      "title": "LLMs distorting science with fake citations!",
+      "subtitle": "New study shows AI hallucinations are creeping into research papers across the globe.",
       "stats": [
         {
           "value": "5.5M",
-          "label": "Papers analyzed across corpora"
+          "label": "Papers analyzed in study"
         },
         {
           "value": "100K+",
@@ -19,117 +19,113 @@
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "New Study on LLM Scientific Distortions",
-      "lead": "Research shows large language models are generating false information and fake scientific citations, risking the credibility of the scientific record.",
+      "title": "New study exposes scientific record distortion",
+      "lead": "Researchers analyzed four major scientific corpora to track the real-world impact and magnitude of LLM hallucinations.",
       "points": [
         {
-          "title": "4 Scientific Corpora",
-          "desc": "Study analyzed arXiv, bioRxiv, SSRN, and PubMed Central covering 5.5 million papers."
+          "title": "Four corpora studied",
+          "desc": "Research examined papers from arXiv, bioRxiv, SSRN, and PubMed Central."
         },
         {
-          "title": "Sharp Increase",
-          "desc": "References to non-existent articles rose sharply following widespread adoption of LLMs."
+          "title": "Massive scale",
+          "desc": "The study encompasses a total of 5.5 million scientific papers."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why AI Citations Are Failing Science",
+      "title": "Why fake citations are surging",
       "lead": "",
       "points": [
         {
-          "title": "Real-World Magnitude",
-          "desc": "Consequences of LLM hallucinations in serious research were previously poorly understood."
+          "title": "Widespread LLM adoption",
+          "desc": "References to non-existent articles rose sharply following the widespread use of language models."
         },
         {
-          "title": "Over 100,000 Errors",
-          "desc": "Estimated more than 100,000 hallucinated citations occurred in 2025 alone."
+          "title": "Safeguards lagging behind",
+          "desc": "Preprint moderation and peer review screen out only a fraction of these AI errors."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY NUMBERS",
-      "title": "The Scale of Hallucinations",
+      "kicker": "DATA & NUMBERS",
+      "title": "The scale of hallucinated references",
       "stats": [
         {
-          "value": "5.5M",
-          "label": "Total papers"
-        },
-        {
-          "value": "100K+",
-          "label": "Fake citations in 2025"
+          "value": "100,000+",
+          "label": "Estimated fake citations in 2025"
         }
       ],
       "points": [
         {
-          "title": "Spanning Four Corpora",
-          "desc": "arXiv, bioRxiv, SSRN, and PubMed Central were used to track ground truth references."
+          "title": "Rapid rise in 2025",
+          "desc": "The estimate points to more than 100,000 hallucinated citations occurring in 2025 alone."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "KAHAN DIKH RAHA HAI?",
-      "title": "Where AI Writing Errors Appear Most",
+      "kicker": "KAUNSI FIELDS MEIN?",
+      "title": "Where do these errors appear most?",
       "lead": "",
       "points": [
         {
-          "title": "AI-Heavy Fields",
-          "desc": "Errors are most pronounced in fields with rapid uptake of artificial intelligence."
+          "title": "High AI uptake fields",
+          "desc": "Errors are most pronounced in academic fields with rapid uptake of artificial intelligence."
         },
         {
-          "title": "Linguistic Signatures",
-          "desc": "Found frequently in manuscripts showing linguistic signatures of AI-assisted writing."
+          "title": "Linguistic signatures",
+          "desc": "Manuscripts showing linguistic signatures of AI-assisted writing carry more errors."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "KAUN KAR RAHA HAI?",
-      "title": "Author Patterns & Credit Skewing",
+      "kicker": "KAUN USE KAR RAHA HAI?",
+      "title": "Patterns among affected authors",
       "lead": "",
       "points": [
         {
-          "title": "Smaller Teams & Fewer Papers",
-          "desc": "Hallucinated references are more common in smaller teams and among authors with fewer past publications."
+          "title": "Smaller teams",
+          "desc": "Hallucinated citations are more frequent in papers written by smaller teams."
         },
         {
-          "title": "Skewed Recognition",
-          "desc": "Fake references often assign credit to already prominent and male scholars, reinforcing inequities."
+          "title": "Fewer past publications",
+          "desc": "Authors with fewer past publications show a higher presence of these AI-generated errors."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "SYSTEM FAIL",
-      "title": "Safeguards Are Not Catching Errors",
+      "kicker": "CREDIT ISSUE",
+      "title": "Skewing attribution and recognition",
       "lead": "",
       "points": [
         {
-          "title": "Peer Review Gaps",
-          "desc": "Preprint moderation, peer review, and journal editorial processes screen out only a fraction of these errors."
+          "title": "Actual scholars named",
+          "desc": "Hallucinated references are often attributed to real scholars, creating false connections."
         },
         {
-          "title": "Outpaced Safeguards",
-          "desc": "The spread of hallucinated content has clearly outpaced existing editorial safeguards."
+          "title": "Reinforcing inequities",
+          "desc": "Credits are disproportionately assigned to already prominent and male scholars."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Data & Research Access",
+      "title": "Access to data and research",
       "lead": "",
       "points": [
         {
-          "title": "Open Data",
-          "desc": "The data and code necessary to reproduce the main plots and statistical analyses are freely available on Zenodo."
+          "title": "Free data availability",
+          "desc": "Data necessary to reproduce statistical analyses are freely available on Zenodo."
         },
         {
-          "title": "Public Repositories",
-          "desc": "Corpora data like arXiv, bioRxiv, SSRN, and PubMed Central are publicly accessible via APIs and open sources."
+          "title": "Public repositories",
+          "desc": "Underlying data from arXiv, bioRxiv, SSRN, and PubMed Central are publicly accessible."
         }
       ]
     },
@@ -138,32 +134,32 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Highlights a critical blind spot in AI-assisted writing",
-        "Uses massive dataset of 5.5M papers for ground truth"
+        "Highlights hidden AI risks in research",
+        "Uses massive dataset of 5.5M papers"
       ],
       "limits": [
-        "AI hallucinated citations are distorting scientific records",
-        "Existing journal safeguards fail to catch most errors"
+        "Spread of AI errors outpaces safeguards",
+        "Skews scientific credit and recognition"
       ],
-      "verdict": "LLM hallucinations pose serious risks to academic credibility and skewed credit attribution, showing that current review safeguards cannot keep up with AI-assisted research."
+      "verdict": "LLM hallucinations pose a growing risk to the scientific record, creating over 100,000 fake citations in 2025 and distorting researcher credibility."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "LLM Hallucinations Distort Scientific Record With Fake Citations",
-  "description": "New study reveals AI large language models generated over 100,000 hallucinated citations in scientific papers in 2025 alone, threatening academic credibility.",
-  "caption": "Science mein AI hallucinations ka bada asar! 🧬🤖\n\n✅ Study analyzed 5.5 million papers across arXiv, bioRxiv, SSRN, and PubMed Central.\n✅ Estimated more than 100,000 hallucinated citations in 2025 alone.\n✅ Errors are most pronounced in AI-heavy fields and smaller author teams.\n✅ Peer review and moderation currently screen out only a fraction of these errors.\n\nSave this post to stay updated on AI news, and share it with fellow researchers!\n\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0cn4ar00053qlc06pfk06i",
+  "seo_title": "LLM Use Distorts Scientific Record With Hallucinated Citations",
+  "description": "Study of 5.5 million papers reveals LLMs generated over 100,000 hallucinated citations in 2025, skewing scientific credit and research credibility.",
+  "caption": "🚨 AI hallucinations are now distorting the scientific record!\n\nA major study analyzing 5.5 million papers across arXiv, bioRxiv, SSRN, and PubMed Central shows a sharp rise in fake citations.\n\n✅ Over 100,000 estimated hallucinated citations occurred in 2025 alone.\n✅ Errors are most common in fields with rapid AI adoption and smaller teams.\n✅ Hallucinated references often credit prominent male scholars, reinforcing inequities.\n✅ Existing peer review and editorial processes catch only a fraction of these errors.\n\nSave this post to stay updated on AI news! Share with your researcher friends and follow @ai_by_arjun_dayaveer for more.\n\n🔗 Read more: https://deekoyaai.in/news/cmy0cn4ar00053qlc06pfk06i\n🛒 Shop AI tools: https://shop.deekoyaai.in\n\nSource: Nature Research",
   "hashtags": [
-    "#AIResearch",
-    "#LLMHallucinations",
+    "#AI",
     "#ArtificialIntelligence",
-    "#ScienceNews",
-    "#AcademicTwitter",
     "#MachineLearning",
+    "#LLM",
+    "#AIHallucinations",
+    "#ScienceNews",
+    "#Research",
+    "#AcademicTwitter",
     "#TechNews",
-    "#ResearchEthics",
-    "#DeepLearning",
     "#AIbyArjunDayaveer",
     "#DeekoyaAI"
   ],

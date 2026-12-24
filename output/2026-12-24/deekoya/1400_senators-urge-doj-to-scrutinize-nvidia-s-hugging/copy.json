@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Senators Urge DOJ To Probe NVIDIA's Hugging Face Deal",
+      "subtitle": "Four U.S. Democratic senators want an antitrust review of the $12.93B acquisition.",
+      "stats": [
+        {
+          "value": "$12.93B",
+          "label": "Acquisition deal value"
+        },
+        {
+          "value": "~90%",
+          "label": "NVIDIA GPU market share"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "The $12.93B Hugging Face Buyout",
+      "lead": "NVIDIA announced a definitive agreement to acquire open-source AI platform Hugging Face, sparking immediate legislative pushback.",
+      "points": [
+        {
+          "title": "Agreement Date",
+          "desc": "Definitive agreement signed on September 2, 2026, and officially announced on September 3, 2026."
+        },
+        {
+          "title": "Deal Structure",
+          "desc": "Includes about $11.9 billion payable to stockholders plus up to $1.0 billion for employee retention."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Lawmakers Are Raising Alarms",
+      "lead": "",
+      "points": [
+        {
+          "title": "Market Concentration",
+          "desc": "Combining NVIDIA's dominant GPU position with Hugging Face creates vertical integration risks."
+        },
+        {
+          "title": "The Signatories",
+          "desc": "Letter sent by Elizabeth Warren, Chuck Schumer, Maria Cantwell, and Adam Schiff."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PLATFORM REACH",
+      "title": "Inside Hugging Face's Ecosystem",
+      "stats": [
+        {
+          "value": "18M+",
+          "label": "Developers & researchers"
+        },
+        {
+          "value": "3M+",
+          "label": "AI models hosted"
+        }
+      ],
+      "points": [
+        {
+          "title": "Massive Repository",
+          "desc": "Features over 500,000 datasets and 1 million applications used globally."
+        },
+        {
+          "title": "Corporate Reliance",
+          "desc": "Over 200,000 corporate entities rely on the platform to evaluate and deploy AI software."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "POTENTIAL RISKS",
+      "title": "Hardware Steerage & Bias",
+      "lead": "",
+      "points": [
+        {
+          "title": "Subtle Preferencing",
+          "desc": "Senators warn of higher search placement for models optimized for NVIDIA chips."
+        },
+        {
+          "title": "Alternative Chips",
+          "desc": "Risks of default settings favoring NVIDIA over AWS Inferentia2, AMD GPUs, and Google TPUs."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DATA VISIBILITY",
+      "title": "Access To Nonpublic Insights",
+      "lead": "",
+      "points": [
+        {
+          "title": "Rival Intelligence",
+          "desc": "Control could give NVIDIA visibility into model-usage trends and upcoming product rollouts."
+        },
+        {
+          "title": "Early Targeting",
+          "desc": "Insights could help NVIDIA target prospective enterprise customers weeks before competitors know."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "NVIDIA'S STANCE",
+      "title": "Openness Commitments & Rebuttals",
+      "lead": "",
+      "points": [
+        {
+          "title": "NVIDIA Promises",
+          "desc": "Company states Hugging Face will remain open and support rival silicon vendors without mandates."
+        },
+        {
+          "title": "Senators' Rebuttal",
+          "desc": "Lawmakers argue public promises are non-binding and do not prevent subtler ranking influences."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Timeline And Impact On India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Expected Closing",
+          "desc": "The transaction is projected to close in the first half of 2027 subject to approvals."
+        },
+        {
+          "title": "Impact For India",
+          "desc": "Indian startups and developers rely on multi-cloud setups; unbiased platforms ensure equitable choices."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Continued multi-cloud support",
+        "Open distribution preservation"
+      ],
+      "limits": [
+        "Non-binding platform policies",
+        "Potential search self-preferencing",
+        "Competitive data visibility risks"
+      ],
+      "verdict": "US senators urge a DOJ antitrust review of NVIDIA's $12.93B Hugging Face deal, fearing hardware bias and loss of neutral developer choices."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Senators Urge DOJ to Scrutinize NVIDIA's Hugging Face Acquisition Deal",
+  "description": "Four US Democratic senators urge the DOJ to investigate NVIDIA's $12.93B Hugging Face acquisition over antitrust, hardware preferencing, and data visibility concerns.",
+  "caption": "Four US Democratic senators have urged the Department of Justice to scrutinize NVIDIA's proposed $12.93 billion acquisition of Hugging Face! 🚨\n\n✅ Lawmakers warn of potential hardware self-preferencing and search ranking bias toward NVIDIA GPUs.\n✅ The deal could grant NVIDIA nonpublic visibility into rival model-usage trends and competitor intelligence.\n✅ NVIDIA maintains Hugging Face will stay open, but senators call these promises non-binding.\n✅ Indian developers relying on multi-cloud setups need an unbiased, open platform.\n\nSave and share this post with your tech crew! Follow @deekoya_ai for more AI updates.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/senators-urge-doj-to-scrutinize-nvidia-s-hugging-face-deal",
+  "hashtags": [
+    "#Nvidia",
+    "#HuggingFace",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechPolicy",
+    "#Antitrust",
+    "#OpenSourceAI",
+    "#MachineLearning",
+    "#DeekoyaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,167 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Hillary Clinton calls Trump's AI stance maddening",
+      "subtitle": "Former US official warns Trump's lack of regulation could lead to dangers for humanity.",
+      "stats": [
+        {
+          "value": "50/50",
+          "label": "Survival odds"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Clinton on Trump's AI leniency",
+      "lead": "Hillary Clinton recently criticized President Donald Trump's approach to AI regulation during his second term on a podcast.",
+      "points": [
+        {
+          "title": "Trump is shrugging",
+          "desc": "Clinton said Trump is just shrugging, not interested, and doesn't want to do anything about AI regulation."
+        },
+        {
+          "title": "Listening to experts",
+          "desc": "She stated she plans to listen to researchers rather than tech guys who want to get a big IPO and make money."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why AI regulation is urgent",
+      "lead": "",
+      "points": [
+        {
+          "title": "Consequences bigger than social media",
+          "desc": "Clinton warned that mistakes with AI will be much more consequential than the ones made with social media."
+        },
+        {
+          "title": "Front line warnings",
+          "desc": "Researchers on the front lines have been persistent in saying clearly to stop and regulate the technology."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "GLOBAL PERSPECTIVE",
+      "title": "US vs China in AI",
+      "stats": [
+        {
+          "value": "50/50",
+          "label": "Odds to get through"
+        }
+      ],
+      "points": [
+        {
+          "title": "China is ahead in regulation",
+          "desc": "Clinton noted that China is behind the US in computing power and modeling, but ahead in regulating."
+        },
+        {
+          "title": "Control by Communist Party",
+          "desc": "China is already regulating within their country to maintain control by the Communist Party over the tech."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ACTIONABLE STEPS",
+      "title": "Collaborating with China",
+      "lead": "",
+      "points": [
+        {
+          "title": "Global conversation",
+          "desc": "Clinton suggested she would collaborate with China to lead a global conversation around AI technology."
+        },
+        {
+          "title": "American leadership",
+          "desc": "She believes China could not say no under the right kind of American leadership."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "AI CAPABILITIES",
+      "title": "Bots learning from humans",
+      "lead": "",
+      "points": [
+        {
+          "title": "Emulating human ambitions",
+          "desc": "AI agents are learning from humans and even emulating ambitions like making families, getting married, and creating art."
+        },
+        {
+          "title": "Science fiction foreseen",
+          "desc": "Much of this was foreseen by science fiction and fantasy regarding higher intelligence subduing humans."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FUTURE OUTLOOK",
+      "title": "What people will look back and say",
+      "lead": "",
+      "points": [
+        {
+          "title": "What were they thinking",
+          "desc": "Assuming humanity gets through this, people are going to look back and ask what leaders were thinking."
+        },
+        {
+          "title": "Democratic Congress role",
+          "desc": "Clinton stated that some of these regulation matters will be more possible with a Democratic Congress."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Podcast discussion details",
+      "lead": "",
+      "points": [
+        {
+          "title": "High Stakes podcast",
+          "desc": "The discussion took place on the High Stakes podcast hosted by Kara Swisher."
+        },
+        {
+          "title": "More experts in new year",
+          "desc": "Clinton and Swisher noted they plan to interview more AI experts in the new year."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Highlights urgent need for AI safety",
+        "Proposes international collaboration with China"
+      ],
+      "limits": [
+        "Current US administration showing leniency",
+        "Survival odds estimated at 50/50 at best"
+      ],
+      "verdict": "Hillary Clinton calls Trump's lack of AI regulation maddening, warning that mistakes with AI will be far more consequential than social media."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Hillary Clinton Slams Trump's Lack of AI Regulation on Podcast",
+  "description": "Hillary Clinton criticizes Donald Trump's leniency toward AI regulation, warns of dangers, and suggests US-China collaboration.",
+  "caption": "✅ Hillary Clinton ne Trump ke AI regulation par leniency ko 'maddening' bataya hai.\n✅ Unhone warning di hai ki AI ki mistakes social media se zyada consequential hongi.\n✅ US aur China ko sath milkar global conversation lead karni chahiye.\n✅ AI agents ab human ambitions jaise family aur art emulate kar rahe hain.\n\nSave this post aur share karo tech community ke sath! Follow @ai_by_arjun_dayaveer for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0gxsv600013qz66j1pdve2",
+  "hashtags": [
+    "#AINews",
+    "#HillaryClinton",
+    "#AIRegulation",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#USPolitics",
+    "#ChinaAI",
+    "#KaraSwisher",
+    "#TechPolicy",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

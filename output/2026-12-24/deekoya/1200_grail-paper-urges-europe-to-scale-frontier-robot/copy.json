@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "GRAIL Paper Urges Europe Frontier Robotics Scaling",
+      "subtitle": "New expert recommendations target moving robotics beyond fragmented pilots into repeatable production.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "Expert priorities"
+        },
+        {
+          "value": "€40M",
+          "label": "Horizon Europe project"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "European AI Office Presents Robotics Priorities",
+      "lead": "The European AI Office presented six expert priorities for frontier robotics, identifying the GRAIL-authored paper as expert recommendations.",
+      "points": [
+        {
+          "title": "Expert Guidance",
+          "desc": "The December 23, 2026 presentation outlines recommendations rather than adopted Commission policy."
+        },
+        {
+          "title": "Core Authors",
+          "desc": "The executive summary dated December 11, 2026 names Magí Dalmau-Moreno and Néstor García as principal authors."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Language-Model Scaling Fails For Robots",
+      "lead": "",
+      "points": [
+        {
+          "title": "Physical Actions",
+          "desc": "Physical actions require costly contact and force data, making language-model-style scaling insufficient."
+        },
+        {
+          "title": "Incomplete Metrics",
+          "desc": "Robots operate with incomplete information, making model size and data hours incomplete measures of progress."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "GRAIL Project Scale & Validation Goals",
+      "stats": [
+        {
+          "value": "10+",
+          "label": "Robot embodiments"
+        },
+        {
+          "value": "€10M+",
+          "label": "Support for third parties"
+        }
+      ],
+      "points": [
+        {
+          "title": "Validation Setups",
+          "desc": "Plans to validate technology in over 25 setups across at least five industries including automotive and aerospace."
+        },
+        {
+          "title": "Third-Party Projects",
+          "desc": "More than €10 million will support over 40 third-party projects using four testing hubs."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KEY PRIORITIES",
+      "title": "Building European Frontier Programmes",
+      "lead": "",
+      "points": [
+        {
+          "title": "Physical AI Programme",
+          "desc": "An ambitious European Physical AI Frontier Programme backed by sustained funding for frontier robot models and reusable skills."
+        },
+        {
+          "title": "Federated Infrastructure",
+          "desc": "Combining federated infrastructure with a dedicated data strategy connecting computing, shared labs, and fleets."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DEPLOYMENT & SAFETY",
+      "title": "Deployment Programs And Regulatory Sandboxes",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mission-Oriented Deployment",
+          "desc": "Deployments for systems operating in real workflows that learn from failures and demonstrate multi-site value."
+        },
+        {
+          "title": "Regulatory Sandboxes",
+          "desc": "Controlled operation in real environments paired with independent evaluation and validation."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & STRATEGY",
+      "title": "Connecting Production With Demand In Europe",
+      "lead": "",
+      "points": [
+        {
+          "title": "Strategic Autonomy",
+          "desc": "Ability to develop, produce, deploy and retain value from critical systems without unacceptable dependencies."
+        },
+        {
+          "title": "Common Pathways",
+          "desc": "Component manufacturers and technology providers align around common production pathways and first markets."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access And Two-To-Five-Year Outcomes",
+      "lead": "",
+      "points": [
+        {
+          "title": "Secure Access",
+          "desc": "Secure access extends to startups, SMEs and research organizations rather than only the largest actors."
+        },
+        {
+          "title": "Proposed Outcomes",
+          "desc": "Includes transferable skills, shared platform access, and multi-site deployments with measurable uptime."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Comprehensive expert strategy for frontier robotics scaling",
+        "Clear focus on shared modular platforms and secure access for SMEs",
+        "Extensive validation plans across multiple industries"
+      ],
+      "limits": [
+        "Currently expert recommendations rather than adopted Commission policy",
+        "Requires securing sustained funding and shared governance"
+      ],
+      "verdict": "The GRAIL-authored paper lays out a solid roadmap for European frontier robotics, but its ultimate success depends on turning fragmented pilots into repeatable products through funding and governance."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots",
+  "description": "Learn how the European AI Office and GRAIL paper outline expert priorities to scale frontier robotics beyond fragmented pilots into repeatable industrial production.",
+  "caption": "🤖 Europe is pushing to scale frontier robotics beyond fragmented pilot projects!\n\n✅ The European AI Office presented six expert priorities based on a GRAIL-authored paper.\n✅ Focuses on shared modular platforms, reusable skills, and overcoming the limits of language-model scaling for physical robots.\n✅ Proposes a European Physical AI Frontier Programme, federated infrastructure, and secure access for SMEs and startups.\n✅ GRAIL plans to validate technology across 10+ robot embodiments and provide over €10M to support third-party projects.\n\nSave this post for later, share it with tech enthusiasts, and follow @deekoya_ai for daily AI updates!\n\nVisit https://deekoyaai.in and check out our shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0wzvze00023q1ckdinsumi",
+  "hashtags": [
+    "#AI",
+    "#Robotics",
+    "#EuropeAI",
+    "#FrontierRobotics",
+    "#TechNews",
+    "#AIPolicy",
+    "#Automation",
+    "#ArtificialIntelligence",
+    "#GRAIL",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

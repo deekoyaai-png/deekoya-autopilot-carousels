@@ -1,0 +1,163 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude Mem Launch",
+      "subtitle": "Persistent context across sessions for every AI agent!",
+      "stats": [
+        {
+          "value": "103,611",
+          "label": "GitHub stars"
+        },
+        {
+          "value": "Free",
+          "label": "Open source"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Claude Mem Kya Hai?",
+      "lead": "Ek open-source AI tool jo agents ke liye sessions ke beech persistent context provide karta hai.",
+      "points": [
+        {
+          "title": "Session Capture",
+          "desc": "Agent jo bhi sessions mein karta hai, usse capture karta hai."
+        },
+        {
+          "title": "AI Compression",
+          "desc": "Captured data ko AI se compress karke future sessions mein inject karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Popularity & GitHub Stats",
+      "lead": "",
+      "points": [
+        {
+          "title": "GitHub par dhoom",
+          "desc": "thedotmack/claude-mem repository par 103,611 stars hain."
+        },
+        {
+          "title": "Tags & Topics",
+          "desc": "Isme ai, ai-agents, ai-memory, anthropic aur artific topics listed hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "GitHub Stars & Status",
+      "stats": [
+        {
+          "value": "103,611",
+          "label": "Stars on GitHub"
+        }
+      ],
+      "points": [
+        {
+          "title": "Online Status",
+          "desc": "Official website link check mein online confirm hui thi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "COMPATIBILITY",
+      "title": "Kis Kis Ke Saath Kaam Karta Hai?",
+      "lead": "Multiple coding tools aur AI agents ke saath easily integrate ho jata hai.",
+      "points": [
+        {
+          "title": "Supported Tools",
+          "desc": "Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot aur OpenCode ke saath compatible hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Memory & Updates",
+      "lead": "AI memory aur controls par naye updates bhi aa rahe hain.",
+      "points": [
+        {
+          "title": "Google Gemini Integration",
+          "desc": "Gemini users ab ChatGPT aur Claude memories aur chat history import kar sakte hain."
+        },
+        {
+          "title": "New Controls",
+          "desc": "Anthropic naye Claude memory controls bana raha hai, jisme Markdown downloads bhi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact for Developers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Seamless Workflow",
+          "desc": "Bar-bar context dene ki zaroorat nahi padti, agents automatically purana context yaad rakhte hain."
+        },
+        {
+          "title": "Open Source Access",
+          "desc": "Developers bina kisi cost ke ise use aur access kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Pricing & Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free Tool",
+          "desc": "Claude Mem ko officially free listed kiya gaya hai."
+        },
+        {
+          "title": "GitHub Repository",
+          "desc": "Code GitHub par available hai aur official website bhi active hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Persistent context across sessions",
+        "Works with major tools like Claude Code, Codex & Gemini",
+        "Open-source and free"
+      ],
+      "limits": [
+        "Detailed official pricing checks pending"
+      ],
+      "verdict": "Claude Mem ek zabardast open-source tool hai jo coding agents ke liye persistent memory provide karta hai aur multiple platforms ko support karta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Claude Mem: Open-Source Persistent AI Memory Tool Features & GitHub Stars",
+  "description": "Janiye Claude Mem ke baare mein jo ki ek free open-source AI tool hai aur agents ko persistent context deta hai. Dekhiye features aur GitHub stats.",
+  "caption": "Claude Mem ek aisa open-source AI tool hai jo coding agents ko persistent context provide karta hai! ✨\n\n✅ Captures and compresses session data with AI\n✅ Compatible with Claude Code, Codex, Gemini, Copilot & more\n✅ Massive popularity with 103,611+ GitHub stars\n✅ Listed as completely free to use\n\nSave this post aur share karo apne developer doston ke saath! 🚀\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/claude-mem",
+  "hashtags": [
+    "#ClaudeMem",
+    "#AItools",
+    "#CodingAI",
+    "#OpenSourceAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AIAgents",
+    "#GitHub",
+    "#DeekoyaAI",
+    "#DeveloperTools"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

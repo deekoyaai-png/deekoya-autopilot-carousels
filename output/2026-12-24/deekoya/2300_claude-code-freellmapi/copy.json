@@ -3,137 +3,129 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Claude Code Free Me Run Karo!",
-      "subtitle": "LiteLLM aur FreeLLMAPI ka use karke free LLMs par run karo Claude Code.",
+      "title": "Run Claude Code on Free LLMs!",
+      "subtitle": "LiteLLM aur FreeLLMAPI ke saath ab coding karo bilkul free.",
       "stats": [
-        {
-          "value": "Free",
-          "label": "Pricing"
-        },
         {
           "value": "41",
           "label": "GitHub Stars"
+        },
+        {
+          "value": "Free",
+          "label": "Pricing"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Claude Code Freellmapi Tool",
-      "lead": "Ek naya open-source AI tool jo coding category me aata hai. Iski madad se aap Claude Code ko free LLMs par run kar sakte ho.",
+      "title": "Claude Code Freellmapi kya hai?",
+      "lead": "Yeh ek open-source AI tool hai jo coding category mein aata hai. Iski madad se aap Claude Code ko free LLMs par run kar sakte hain.",
       "points": [
         {
-          "title": "Open Source Tool",
-          "desc": "Coding category ka yeh tool GitHub par available hai."
+          "title": "LiteLLM + FreeLLMAPI",
+          "desc": "Tool in dono ko use karke free LLMs par Claude Code run karne ki suvidha deta hai."
         },
         {
-          "title": "Free LLM Integration",
-          "desc": "LiteLLM aur FreeLLMAPI ke through free LLMs par chalta hai."
+          "title": "Open Source Project",
+          "desc": "Iska code GitHub par shashankpandya/claude-code-freellmapi par available hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Kyu log ise search kar rahe hain?",
+      "title": "Developers kyun search kar rahe hain?",
       "lead": "",
       "points": [
         {
-          "title": "Free Access",
-          "desc": "Free LLMs par Claude Code run karne ka option milta hai."
+          "title": "Free Coding Setup",
+          "desc": "Free LLMs ke integration ki wajah se developers bina cost ke coding tools try kar pa rahe hain."
         },
         {
-          "title": "Easy Setup Guides",
-          "desc": "Windows, macOS, aur Linux ke liye setup guides available hain."
+          "title": "GitHub Popularity",
+          "desc": "GitHub par ise 41 stars mil chuke hain aur yeh kaafi discuss ho raha hai."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY DETAILS & STATS",
-      "title": "GitHub repository aur stats",
+      "kicker": "KEY DETAILS",
+      "title": "GitHub Repository Stats",
       "stats": [
         {
           "value": "41",
-          "label": "GitHub Stars"
-        },
-        {
-          "value": "Free",
-          "label": "Listed Cost"
+          "label": "GitHub Stars count"
         }
       ],
       "points": [
         {
-          "title": "Repository Source",
-          "desc": "Code shashankpandya/claude-code-freellmapi par hosted hai."
-        },
-        {
           "title": "Repository Topics",
-          "desc": "Isme ai-gateway, anthropic, anthropic-api aur autom jaise topics hain."
+          "desc": "Isme ai-gateway, anthropic, anthropic-api aur autom jaise topics shamil hain."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "FEATURES & SETUP",
-      "title": "Kaise kaam karta hai yeh tool?",
-      "lead": "",
+      "kicker": "FEATURES",
+      "title": "Operating Systems Support",
+      "lead": "Aapko alag-alag platforms ke liye setup guides milti hain.",
+      "points": [
+        {
+          "title": "Windows Support",
+          "desc": "Windows users ke liye dedicated setup guide available hai."
+        },
+        {
+          "title": "macOS & Linux",
+          "desc": "macOS aur Linux ke liye bhi step-by-step guides di gayi hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Advanced Tools & Guides",
+      "lead": "Smooth experience ke liye kai helpful scripts included hain.",
       "points": [
         {
           "title": "Doctor Script",
-          "desc": "Issues check karne ke liye doctor script di gayi hai."
+          "desc": "Issues diagnose karne ke liye doctor script ka use kar sakte hain."
         },
         {
-          "title": "Model Routing",
-          "desc": "Behtar management ke liye model routing ka support milta hai."
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "TROUBLESHOOTING",
-      "title": "Issues aur Guides",
-      "lead": "",
-      "points": [
-        {
-          "title": "Troubleshooting Support",
-          "desc": "Errors aur problems ko solve karne ke liye guides hain."
-        },
-        {
-          "title": "Multi-OS Support",
-          "desc": "Windows, macOS, aur Linux teeno platforms ke liye guides hain."
+          "title": "Model Routing & Fixes",
+          "desc": "Model routing options aur troubleshooting guides bhi milti hain."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "Developers ke liye fayda",
+      "title": "Developers aur Coders ke liye fayda",
       "lead": "",
       "points": [
         {
-          "title": "Coding Assist",
-          "desc": "Developers bina extra cost ke coding workflow improve kar sakte hain."
+          "title": "Cost Saving",
+          "desc": "Free LLMs ke use se developers bina kisi heavy subscription ke coding tools test kar sakte hain."
         },
         {
-          "title": "Open Source Community",
-          "desc": "GitHub par available hone ki wajah se developers ise use aur contribute kar sakte hain."
+          "title": "Easy Integration",
+          "desc": "LiteLLM aur FreeLLMAPI ka combination workflow ko asan banata hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS",
-      "title": "Pricing aur Access Details",
+      "title": "Access aur Pricing Details",
       "lead": "",
       "points": [
         {
           "title": "Listed as Free",
-          "desc": "Tool ko officially free list kiya gaya hai."
+          "desc": "Claude Code Freellmapi ko free list kiya gaya hai."
         },
         {
-          "title": "Detailed Pricing",
-          "desc": "Detailed prices abhi official site se check nahi kiye gaye hain."
+          "title": "Source Code Access",
+          "desc": "Aap GitHub par jaakar iska poora setup aur code access kar sakte hain."
         }
       ]
     },
@@ -142,34 +134,36 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Free LLMs par Claude Code chalane ka option",
-        "Windows, macOS aur Linux ke liye setup guides",
-        "Doctor script aur model routing included"
+        "Bilkul free open-source tool hai",
+        "Windows, macOS aur Linux teeno ke liye guides",
+        "Doctor script aur troubleshooting support"
       ],
       "limits": [
-        "Detailed pricing official site par abhi check nahi ki gayi",
-        "GitHub par abhi sirf 41 stars hain"
+        "Detailed pricing official site se abhi check nahi hui hai",
+        "Setup ke liye thodi technical knowledge chahiye"
       ],
-      "verdict": "Agar aap free me Claude Code run karna chahte ho, toh LiteLLM aur FreeLLMAPI ka yeh open-source setup try kar sakte ho."
+      "verdict": "Agar aap free LLMs par Claude Code run karna chahte hain, toh yeh open-source tool ek accha option hai jise aap GitHub se try kar sakte hain."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Claude Code Freellmapi: Run Claude Code on Free LLMs",
-  "description": "Learn how to run Claude Code on free LLMs via LiteLLM and FreeLLMAPI using this open-source coding tool.",
-  "caption": "Claude Code ab free me run karo LiteLLM aur FreeLLMAPI ke through!\n\n✅ Windows, macOS aur Linux ke liye setup guides\n✅ Doctor script aur model routing ka support\n✅ GitHub par open-source tool available\n✅ Listed as free tool for developers\n\nAise hi AI updates ke liye @deekoya_ai ko follow karo aur post ko save/share karo!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/claude-code-freellmapi",
+  "seo_title": "Claude Code Freellmapi: Run Claude Code on Free LLMs via LiteLLM",
+  "description": "Jaano Claude Code Freellmapi ke baare mein. Yeh ek open-source coding tool hai jo free LLMs par Claude Code run karne deta hai.",
+  "caption": "Claude Code Freellmapi ke saath free mein coding tools try karo! 🔥\n\n✅ LiteLLM aur FreeLLMAPI ka use karke free LLMs par run hota hai\n✅ Windows, macOS aur Linux ke liye setup guides available hain\n✅ Doctor script aur troubleshooting tools shamil hain\n✅ GitHub par 41 stars ke sath open-source hai\n\n👉 Save karo yeh post aur apne developer dosto ke saath share karo!\n👉 Follow @deekoya_ai for more AI tools updates!\n\n🌐 Check tools on: https://deekoyaai.in/tools/claude-code-freellmapi\n🛒 Visit our shop: https://shop.deekoyaai.in\nSource: Deekoya AI Tool Database",
   "hashtags": [
     "#ClaudeCode",
     "#FreeLLM",
-    "#LiteLLM",
     "#OpenSourceAI",
     "#CodingTools",
-    "#AI101",
-    "#AITools",
-    "#TechNews",
+    "#LiteLLM",
+    "#AIHinglish",
     "#DeekoyaAI",
-    "#DeveloperTools"
+    "#Developers",
+    "#TechNews",
+    "#AItools",
+    "#Programming",
+    "#GitHub"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

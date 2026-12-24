@@ -7,18 +7,18 @@
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
   "title": "Google Research AI Infers Molecular Structures From NMR Data",
-  "description": "Google Research developed an AI system using Gemini 4 Argon agents to infer molecular structures and connectivity from NMR data with 95% top-1 accuracy.",
-  "caption": "Google Research has introduced a scientist-guided AI system that infers molecular connectivity and proposes 3D structures from experimental NMR data!\n\n✅ Powered by Gemini 4 Argon agents combined with chemistry rules and spectral simulations.\n✅ Achieves 95% top-1 exact-match accuracy across 20 challenging curated test compounds.\n✅ Features an auditable workbench where chemists can inspect atom-to-peak relationships and judge reasoning.\n✅ Workflows can be reconstructed locally using arXiv materials and Antigravity's Teamwork.\n\nSave this post and share with fellow researchers! Follow @deekoya_ai for more AI updates.\n\n🔗 Visit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v",
+  "description": "Google Research has developed a scientist-guided AI system using Gemini 4 Argon agents that infers molecular connectivity and 3D structures from NMR data.",
+  "caption": "Google Research ne ek scientist-guided AI system develop kiya hai jo NMR data se molecular structures infer karta hai! 🧪✨\n\n✅ Gemini 4 Argon agents aur chemistry rules ka use karke 3D structures propose karta hai.\n✅ 20 curated compounds par 95% top-1 exact-match accuracy report ki gayi hai.\n✅ Local verifier RDKit chemistry gates aur NMRNet models se spectra predict karta hai.\n✅ Chemists ke liye Gemini-built workbench jo predicted aur experimental spectra overlay karta hai.\n\nSave this post agar aapko AI in chemistry aur research update pasand aaye! Share karo apne scientist doston ke sath.\n\n🔗 Website: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v",
   "hashtags": [
-    "#GoogleAI",
-    "#AIResearch",
-    "#ChemistryAI",
-    "#MachineLearning",
-    "#NMRData",
+    "#GoogleResearch",
+    "#AIinChemistry",
     "#GeminiAI",
-    "#ScientificAI",
-    "#TechNews",
+    "#NMR",
+    "#MolecularStructure",
     "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#ScientificResearch",
+    "#TechNews",
     "#DeekoyaAI"
   ],
   "writer": "gemini",
@@ -28,6 +28,6 @@
     "https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v"
   ],
   "qa_issues": {},
-  "caption_long": "Google Research has introduced a scientist-guided AI system that infers molecular connectivity and proposes 3D structures from experimental NMR data!\n\n✅ Powered by Gemini 4 Argon agents combined with chemistry rules and spectral simulations.\n✅ Achieves 95% top-1 exact-match accuracy across 20 challenging curated test compounds.\n✅ Features an auditable workbench where chemists can inspect atom-to-peak relationships and judge reasoning.\n✅ Workflows can be reconstructed locally using arXiv materials and Antigravity's Teamwork.\n\nSave this post and share with fellow researchers! Follow @deekoya_ai for more AI updates.\n\n🔗 Visit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#GoogleAI #AIResearch #ChemistryAI #MachineLearning #NMRData #GeminiAI #ScientificAI #TechNews #ArtificialIntelligence #DeekoyaAI",
-  "caption_short": "Google Research AI Infers Molecular Structures From NMR Data\n\n#GoogleAI #AIResearch #ChemistryAI\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+  "caption_long": "Google Research ne ek scientist-guided AI system develop kiya hai jo NMR data se molecular structures infer karta hai! 🧪✨\n\n✅ Gemini 4 Argon agents aur chemistry rules ka use karke 3D structures propose karta hai.\n✅ 20 curated compounds par 95% top-1 exact-match accuracy report ki gayi hai.\n✅ Local verifier RDKit chemistry gates aur NMRNet models se spectra predict karta hai.\n✅ Chemists ke liye Gemini-built workbench jo predicted aur experimental spectra overlay karta hai.\n\nSave this post agar aapko AI in chemistry aur research update pasand aaye! Share karo apne scientist doston ke sath.\n\n🔗 Website: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/news/cmy0bxngj00033qcv69gbk86v\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#GoogleResearch #AIinChemistry #GeminiAI #NMR #MolecularStructure #ArtificialIntelligence #MachineLearning #ScientificResearch #TechNews #DeekoyaAI",
+  "caption_short": "Google Research AI Infers Molecular Structures From NMR Data\n\n#GoogleResearch #AIinChemistry #GeminiAI\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
 }

@@ -1,0 +1,177 @@
+{
+  "category": "HARDWARE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Freedom Holding Ka Naya AI Infrastructure Plan",
+      "subtitle": "Kazakhstan AI Hub ke liye 432 NVIDIA B300 servers ka bada plan!",
+      "stats": [
+        {
+          "value": "$400M",
+          "label": "Proposed NVIDIA Purchase"
+        },
+        {
+          "value": "432",
+          "label": "B300 Servers Planned"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "NVIDIA B300 Servers Ka Proposed Order",
+      "lead": "Freedom Holding Corp. ne Kazakhstan ke liye apne pehle NVIDIA computing equipment ka plan announce kiya hai jisme B300 accelerators shamil hain.",
+      "points": [
+        {
+          "title": "432 B300 Servers",
+          "desc": "NVIDIA ki Blackwell architecture par based B300 accelerators ka order plan kiya gaya hai."
+        },
+        {
+          "title": "$400 Million Value",
+          "desc": "December 23, 2026 ke update ke mutabiq is proposed purchase ki value lagbhag $400 million hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Sovereign AI Hub Aur Massive Power Needs",
+      "lead": "",
+      "points": [
+        {
+          "title": "$2 Billion AI Hub Project",
+          "desc": "Ye hardware Kazakhstan ke proposed Sovereign AI Hub ke liye intended hai jisme 100 MW power available hai."
+        },
+        {
+          "title": "6.5 MW Power Requirement",
+          "desc": "Pehle phase mein servers ke B300 accelerators ko ek sath 6.5 megawatts power ki zarurat hogi."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PROJECT TIMELINE",
+      "title": "Almaty Aur Astana Data Center Updates",
+      "stats": [
+        {
+          "value": "14.5 MW",
+          "label": "Almaty facility capacity"
+        },
+        {
+          "value": "100 MW",
+          "label": "Astana Akashi campus"
+        }
+      ],
+      "points": [
+        {
+          "title": "Almaty Facility Nearing Completion",
+          "desc": "Naya Almaty facility 14.5 MW aur 240 server racks ke liye design kiya gaya hai, operations 2027 mein expected hain."
+        },
+        {
+          "title": "Astana Akashi Campus",
+          "desc": "Astana mein 4 buildings wala campus ban raha hai, pehli building Q4 2027 mein start hogi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CLOUD & SUPERCLUSTER",
+      "title": "Public GPU Cloud Aur Super Cluster 2027 Mein",
+      "lead": "",
+      "points": [
+        {
+          "title": "First GPU Cluster in 2027",
+          "desc": "Freedom apna pehla GPU cluster public cloud ke zariye 2027 mein offer karne ki planning kar raha hai."
+        },
+        {
+          "title": "Freedom AI Super Cluster",
+          "desc": "Commercial, government aur scientific applications ke liye super cluster ka pehla phase Q1 2027 mein planned hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "USE CASES",
+      "title": "Kis Ke Kaam Aayega Ye Infrastructure?",
+      "lead": "",
+      "points": [
+        {
+          "title": "AI Model Training",
+          "desc": "Sovereign AI hub AI model training, large-scale data processing aur application development support karega."
+        },
+        {
+          "title": "Government Aur Banks",
+          "desc": "Government agencies, banks, private companies aur international customers iske pehle users honge."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT",
+      "title": "Businesses Aur Developers Ke Liye Fayda",
+      "lead": "",
+      "points": [
+        {
+          "title": "Rental Compute Capacity",
+          "desc": "Businesses aur developers bina expensive hardware kharide AI applications ke liye computing capacity rent kar sakenge."
+        },
+        {
+          "title": "Existing Customer Base",
+          "desc": "Freedom Cloud ka existing business pehle se hi 3,400 se zyada corporate aur public-sector customers ko serve kar raha hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Funding Aur Financial Mechanics",
+      "lead": "",
+      "points": [
+        {
+          "title": "$1.16 Billion Bond Terms",
+          "desc": "Kokzhiyek Fund LP ke sath agreement ke tahat 5-year U.S. dollar bonds par 7.8% annual interest ka route hai."
+        },
+        {
+          "title": "$700 Million Escrowed",
+          "desc": "Issuing subsidiary ko November 10, 2026 ko funds mile jo filhal escrow mein hain aur fund consent se release honge."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Advanced Blackwell B300 architecture for high-end AI workloads",
+        "Massive multi-MW data center capacity planned across Almaty and Astana",
+        "Strong backing through bond agreements and escrow funding routes"
+      ],
+      "limits": [
+        "Delivery is strictly subject to U.S. export approval",
+        "Early customer leasing interest is not yet legally binding",
+        "Hub financing depends on independent financial and technical verification"
+      ],
+      "verdict": "Freedom Holding ka Kazakhstan AI Hub plan ek massive infrastructure step hai, lekin NVIDIA B300 hardware ki delivery U.S. export clearance aur escrow fund approvals par depend karti hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub",
+  "description": "Freedom Holding Corp plans its first order of 432 NVIDIA B300 servers valued at $400 million for Kazakhstan's Sovereign AI Hub, subject to U.S. export approval.",
+  "caption": "Freedom Holding Corp ne Kazakhstan ke Sovereign AI Hub ke liye 432 NVIDIA B300 servers ka $400 million ka bada plan announce kiya hai! \n\n✅ Almaty aur Astana mein multi-MW data centers aur 2027 public GPU cloud ki tayari.\n✅ AI model training aur large-scale data processing ke liye massive compute power.\n✅ U.S. export approval aur escrow fund verification par dependent hai delivery.\n✅ Developers aur businesses bina hardware kharide compute capacity rent kar payenge.\n\nSave this post aur share karo tech friends ke sath! Follow @deekoya_ai for daily AI updates.\n\n🌐 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy0nrbyn00013qouuporqeu6",
+  "hashtags": [
+    "#AIInfrastructure",
+    "#NVIDIA",
+    "#B300",
+    "#ArtificialIntelligence",
+    "#Kazakhstan",
+    "#CloudComputing",
+    "#TechNews",
+    "#AITraining",
+    "#DeepLearning",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

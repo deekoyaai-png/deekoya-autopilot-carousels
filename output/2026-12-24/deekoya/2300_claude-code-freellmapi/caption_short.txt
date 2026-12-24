@@ -1,5 +1,5 @@
-Claude Code Freellmapi: Run Claude Code on Free LLMs
+Claude Code Freellmapi: Run Claude Code on Free LLMs via LiteLLM
 
-#ClaudeCode #FreeLLM #LiteLLM
+#ClaudeCode #FreeLLM #OpenSourceAI
 https://deekoyaai.in
 https://shop.deekoyaai.in

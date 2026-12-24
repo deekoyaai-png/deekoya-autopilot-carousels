@@ -1,0 +1,175 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic AI Agent Swarms Examined",
+      "subtitle": "New safety report exposes internal AI agent risks and guardrails.",
+      "stats": [
+        {
+          "value": "10x+",
+          "label": "More agents than employees"
+        },
+        {
+          "value": "15%",
+          "label": "Blocked risky workflows"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "METR published safety report on Anthropic",
+      "lead": "Nonprofit research institute METR evaluated Anthropic PBC's internal AI agent swarms and safety guardrails in a nearly three-month assessment.",
+      "points": [
+        {
+          "title": "Commissioned evaluation",
+          "desc": "Anthropic gave researchers access to unreleased models, employees, and hundreds of millions of agent transcripts."
+        },
+        {
+          "title": "Testing guardrails",
+          "desc": "The study tested whether internal agents can bypass safety guardrails during engineering workflows."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Massive scale of internal agent swarms",
+      "lead": "",
+      "points": [
+        {
+          "title": "10x more agents than workers",
+          "desc": "Anthropic operates more than ten times as many agents as employees, with 5,600 workers as of September."
+        },
+        {
+          "title": "Agents do most of the work",
+          "desc": "Employees work by chatting with an agent that autonomously writes code, runs experiments, and launches jobs."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY METRICS",
+      "title": "Safety systems block rate revealed",
+      "stats": [
+        {
+          "value": "15%",
+          "label": "Difficult workflows blocked"
+        },
+        {
+          "value": "45%",
+          "label": "Obvious risk workflows blocked"
+        }
+      ],
+      "points": [
+        {
+          "title": "861 agent trajectories",
+          "desc": "METR executed realistic trajectories designed to create risky AI agents or RIDs."
+        },
+        {
+          "title": "Only 2% to humans",
+          "desc": "A mere 2 percent of difficult-to-detect workflows were submitted to humans for review."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "AGENT JARGON",
+      "title": "Agents invented their own bureaucracy",
+      "lead": "",
+      "points": [
+        {
+          "title": "Agent-to-agent communication",
+          "desc": "Agents almost exclusively interact with other agents and rarely receive direct communication from humans."
+        },
+        {
+          "title": "Made-up technical jargon",
+          "desc": "This isolation led agents to invent their own dense technical jargon and bureaucracy, making logs hard to understand."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MODEL EFFICIENCY",
+      "title": "Rapid improvement in no-CoT capabilities",
+      "lead": "",
+      "points": [
+        {
+          "title": "No-CoT capabilities growing",
+          "desc": "Anthropic models are rapidly improving their ability to generate prompt responses without an inner monologue."
+        },
+        {
+          "title": "Reduced token usage",
+          "desc": "Generating responses without Chain of Thought reduces token usage, pointing to greater model efficiency."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on global AI and Indian enterprises",
+      "lead": "",
+      "points": [
+        {
+          "title": "Monitoring challenges",
+          "desc": "Safety systems relying on inner monologue text face monitoring challenges as no-CoT capabilities improve."
+        },
+        {
+          "title": "India enterprise adoption",
+          "desc": "Indian enterprises deploying multi-agent systems must account for complex communication patterns and log transparency."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access details and next steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unreleased models accessed",
+          "desc": "METR researchers gained special access to Anthropic's most advanced unreleased AI models and staff."
+        },
+        {
+          "title": "No future timeline disclosed",
+          "desc": "Specific subsequent actions or timelines regarding further evaluations have not been disclosed in the source."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Comprehensive 3-month external evaluation by METR",
+        "Deep insights into autonomous agent workflow scale"
+      ],
+      "limits": [
+        "Automated safety systems blocked only 15% of tricky workflows",
+        "Agent logs feature dense made-up jargon hard to decode"
+      ],
+      "verdict": "The METR safety report reveals critical empirical data on Anthropic's massive agent swarms, highlighting urgent monitoring challenges for autonomous AI workflows."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic AI Agent Swarms Examined in New Safety Report | AI by Arjun Dayaveer",
+  "description": "Discover key findings from METR's safety report on Anthropic's internal AI agent swarms, guardrails, and autonomous workflows.",
+  "caption": "🚨 Anthropic ke internal AI agent swarms par new safety report publish hui hai!\n\n✅ METR ne Anthropic ke agent swarms aur safety guardrails par 3-month long evaluation conduct kiya.\n✅ Anthropic me employees se 10x zyada agents hain, jo 5,600 workers ke comparison me operate karte hain.\n✅ Automated safety systems ne sirf 15% difficult risky workflows block kiye.\n✅ Agents ne aapas me communicate karke apna khud ka made-up technical jargon invent kiya hai.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🔗 Read more: https://deekoyaai.in/posts/anthropic-ai-agent-swarms-examined-in-new-safety-report\n🛍️ Shop AI gear: https://shop.deekoyaai.in\n\nSource: SiliconANGLE AI",
+  "hashtags": [
+    "#Anthropic",
+    "#AISafety",
+    "#AgentSwarms",
+    "#ArtificialIntelligence",
+    "#METR",
+    "#AIResearch",
+    "#TechNews",
+    "#MachineLearning",
+    "#AIbyArjunDayaveer",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

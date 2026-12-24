@@ -582,11 +582,18 @@ def main():
     ap.add_argument("--per-brand", type=int, default=10)
     ap.add_argument("--date", default=None, help="IST date YYYY-MM-DD (default: today IST)")
     ap.add_argument("--dry-run", action="store_true", help="do not write plan files")
+    ap.add_argument("--force", action="store_true", help="rebuild today's plan even if it already exists")
     ap.add_argument("--max-enrich", type=int, default=70)
     args = ap.parse_args()
 
     STATE.mkdir(exist_ok=True)
     today = args.date or dt.datetime.now(IST).strftime("%Y-%m-%d")
+    existing = STATE / f"daily_plan_{today}.json"
+    if existing.exists() and not args.force and not args.dry_run:
+        # Keep an existing plan for the day (a delayed 06:30 IST plan run must not replace it).
+        (STATE / "daily_plan_latest.json").write_text(existing.read_text(encoding="utf-8"), encoding="utf-8")
+        print(f"[fetch] plan for {today} already exists, keeping it (use --force to rebuild)")
+        return 0
     cands, signals = collect_candidates()
     cands = [c for c in cands if c.get("title")]
     # daily digest roundups ("AI News Today (date): ... & more") are not single topics

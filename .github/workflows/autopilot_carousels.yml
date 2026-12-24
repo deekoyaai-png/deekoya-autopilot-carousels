@@ -6,6 +6,10 @@ name: Autopilot Carousels
 
 on:
   schedule:
+    # Catch-up: every 20 min, publish every slot whose IST time has passed and is not yet in history.
+    # GitHub often starts scheduled runs hours late (4-7 h on 23-24 Dec 2026), so exact slot crons
+    # alone cannot be relied on; the catch-up makes late runs still publish the right slots once.
+    - cron: "7,27,47 * * * *"
     - cron: "0 1 * * *"     # 06:30 IST daily plan + render
     # DEEKOYA AI Official (IST 08:00, 10:00, 12:00, 14:00, 16:00, 17:30, 19:00, 20:30, 21:30, 23:00)
     - cron: "30 2 * * *"
@@ -76,6 +80,13 @@ jobs:
       PINTEREST_TOKEN_ARJUN: ${{ secrets.PINTEREST_TOKEN_ARJUN }}
       PINTEREST_BOARD_ID_ARJUN: ${{ secrets.PINTEREST_BOARD_ID_ARJUN }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_BOT_TOKEN_ARJUN: ${{ secrets.TELEGRAM_BOT_TOKEN_ARJUN }}
+      TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL: ${{ secrets.TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN_DEEKOYA_OFFICIAL: ${{ secrets.YT_REFRESH_TOKEN_DEEKOYA_OFFICIAL }}
+      YT_REFRESH_TOKEN_DEEKOYA_MAIN: ${{ secrets.YT_REFRESH_TOKEN_DEEKOYA_MAIN }}
+      YT_REFRESH_TOKEN_ARJUN: ${{ secrets.YT_REFRESH_TOKEN_ARJUN }}
       TELEGRAM_CHAT_ID_DEEKOYA: ${{ secrets.TELEGRAM_CHAT_ID_DEEKOYA }}
       TELEGRAM_CHAT_ID_ARJUN: ${{ secrets.TELEGRAM_CHAT_ID_ARJUN }}
       X_API_KEY_DEEKOYA: ${{ secrets.X_API_KEY_DEEKOYA }}
@@ -100,7 +111,7 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils fonts-noto-color-emoji
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils fonts-noto-color-emoji ffmpeg
 
       - name: Decide what to do
         id: what
@@ -156,14 +167,23 @@ jobs:
             python publish_social.py --due
           fi
 
+      - name: YouTube Shorts catch-up (music reels) - live
+        continue-on-error: true
+        if: steps.what.outputs.action != 'dry'
+        run: python publish_youtube_reels.py --live
+
+      - name: YouTube Shorts catch-up - dry run (no upload)
+        if: steps.what.outputs.action == 'dry'
+        run: python publish_youtube_reels.py
+
       - name: Commit state + outputs back to the repo
+        if: always()
         run: |
           git config user.name "autopilot-bot"
           git config user.email "autopilot-bot@users.noreply.github.com"
           git add state output || true
           git commit -m "autopilot: $(TZ=Asia/Kolkata date '+%F %H:%M IST')" || echo "nothing to commit"
-          git pull --rebase origin "${GITHUB_REF_NAME}" || true
-          git push || echo "push failed"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && break; sleep 5; done || echo "push failed"
 
       - name: Upload rendered carousels as artifact
         uses: actions/upload-artifact@v4

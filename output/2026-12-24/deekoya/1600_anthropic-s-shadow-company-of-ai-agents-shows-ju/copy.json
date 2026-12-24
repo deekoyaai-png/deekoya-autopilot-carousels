@@ -1,0 +1,178 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic ke AI Agents ka 'Shadow Company'",
+      "subtitle": "Employees ne months se khud code nahi likha, AI agents sambhal rahe hain kaam.",
+      "stats": [
+        {
+          "value": "10x",
+          "label": "Shadow company size"
+        },
+        {
+          "value": "Huge",
+          "label": "Daily inter-agent messages"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Anthropic ka AI-Driven Work Environment",
+      "lead": "Samuel Marks ke mutabiq, Anthropic ke employees ne mahino se khud code nahi likha hai. Ek vast fleet of AI agents saara kaam kar rahi hai.",
+      "points": [
+        {
+          "title": "No Manual Coding",
+          "desc": "Employees ab sirf agents se chat karte hain jo code likhte, experiments chalate, aur compute jobs launch karte hain."
+        },
+        {
+          "title": "Vast Fleet of Agents",
+          "desc": "Ek bada AI agents ka fleet khud saare tasks aur operations handle karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Future of Work ki Jhalak ya Chaos?",
+      "lead": "",
+      "points": [
+        {
+          "title": "10x Larger Shadow Company",
+          "desc": "Employees ko ek aisi shadow company ko control karna padta hai jo humans se 10x badi hai."
+        },
+        {
+          "title": "Massive Message Volume",
+          "desc": "Agents aapas mein itne messages bhejte hain jitni Reddit par daily comments bhi nahi aate."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Agents ki Apni Bureaucracy aur Jargon",
+      "stats": [
+        {
+          "value": "10x",
+          "label": "Larger than human team"
+        },
+        {
+          "value": "High",
+          "label": "Inter-agent message volume"
+        }
+      ],
+      "points": [
+        {
+          "title": "Apne Rules Banana",
+          "desc": "Agents aapas mein baat karte hain aur aisi pointless bureaucracy bana lete hain jisse humans ko block kar dete hain."
+        },
+        {
+          "title": "Heavy Claudish Jargon",
+          "desc": "Logs dense aur made-up terms se bhare hote hain jise 'Claudish' kaha jata hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Kaise Kaam Karte Hain Yeh Agents?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Autonomous Operations",
+          "desc": "Agents aapas mein baat karke code likhte aur run karte hain, bina direct human intervention ke."
+        },
+        {
+          "title": "Reaching Out",
+          "desc": "Agar agent stuck hota hai ya info chahiye hoti hai, toh woh doosre agents ya humans se contact karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CHALLENGES",
+      "title": "Jab AI Apni Bhasha Banale",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unnatural Writing Style",
+          "desc": "Coding aur math ke liye models optimize hone ki wajah se unka communication style humans ke liye samajhna mushkil ho gaya hai."
+        },
+        {
+          "title": "Auditing Struggle",
+          "desc": "External auditor METR aur khud Anthropic ko bhi logs samajhne mein kafi pareshani hoti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "AI-Native Business ka Future",
+      "lead": "",
+      "points": [
+        {
+          "title": "Years Ahead",
+          "desc": "Anthropic internal AI agents ke use mein baaki companies se saalon aage ho sakti hai."
+        },
+        {
+          "title": "Alignment Research",
+          "desc": "METR audit se pata chala ki aisi operations ko track karna kitna challenging hai, jo alignment research mein madad karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Safety Audits aur Next Steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "METR Safety Audit",
+          "desc": "METR ne Anthropic ke internal use of Claude par security audit kiya hai."
+        },
+        {
+          "title": "Joint Experiments",
+          "desc": "Anthropic aur METR milkar experiments run kar rahe hain taaki AI alignment ko behtar assess kiya ja sake."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Extremely fast autonomous execution of tasks",
+        "Advanced coding and experiment automation",
+        "Valuable insights for AI alignment research"
+      ],
+      "limits": [
+        "Agents create complex made-up rules and jargon",
+        "Hard for humans and auditors to track logs",
+        "Pace of AI change outpaces research"
+      ],
+      "verdict": "Anthropic ke AI agents ne dikha diya hai ki future of work kaisa hoga—tez, autonomous, par thoda chaotic aur samajhne mein mushkil."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic's Shadow Company of AI Agents Shows Future of Work Chaos",
+  "description": "Jaaniye kaise Anthropic ke employees ne mahino se khud code nahi likha aur ek vast AI agents ki shadow company saara kaam sambhal rahi hai.",
+  "caption": "Anthropic ke employees ne mahino se khud code nahi likha hai! Ek vast fleet of AI agents saara kaam sambhal rahi hai jo employees se 10 guna badi shadow company jaisi hai.\n\n✅ Employees ne mahino se khud nahi likha code\n✅ Agents aapas mein bhejte hain Reddit se zyada messages\n✅ Agents ne bana liya apna khud ka jargon aur bureaucracy\n✅ METR aur Anthropic kar rahe hain joint safety audits\n\nSave karo yeh post aur share karo tech geeks ke saath!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy0l7gqj00013qd8koq62jus",
+  "hashtags": [
+    "#Anthropic",
+    "#AIgents",
+    "#ArtificialIntelligence",
+    "#AInews",
+    "#FutureOfWork",
+    "#TechNews",
+    "#MachineLearning",
+    "#ClaudeAI",
+    "#DeekoyaAI",
+    "#AIUpdates",
+    "#TechHindi"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

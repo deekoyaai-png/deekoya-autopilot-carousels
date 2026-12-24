@@ -107,3 +107,28 @@ python generate_carousel.py --url https://deekoyaai.in/posts/<slug> --brand arju
 * Duplicate protection: post hone ke baad topic `state/posted_history.json` me jaata hai (45 din tak dobara nahi aata). Dono brands ke topics ek din me kabhi same nahi hote.
 * Fact safety: LLM copy me aisa koi number ho jo source text me nahi hai, to wo copy reject hokar extractive copy use hoti hai. Phir bhi pehle kuch din output check kar lena achha hai.
 * X ek post me max 4 images deta hai, isliye X par pehle 4 slides jaati hain.
+
+## YouTube Shorts autopilot (music sliding reels) - added 24 Dec 2026
+
+`publish_youtube_reels.py` renders each due slot's sliding-animation reel with original background music
+(`reel_tools/`, needs `ffmpeg` + `numpy`) and uploads it as a public YouTube Short.
+
+* Fixed routing: DEEKOYA slots (08:00 ... 23:00 IST) go to **both** DEEKOYA AI Official and the main channel Deekoya Ai.
+  Arjun slots (08:30 ... 23:30 IST) go only to AI by Arjun Dayaveer. The channel of each refresh token is checked before upload.
+* Catch-up: the workflow also runs every 20 minutes (`7,27,47 * * * *`). Each run publishes every slot whose IST time
+  has passed today and is not yet recorded in `state/youtube_shorts_history.json` (max 8 uploads per run).
+  Yesterday's slots are also caught up during 00:00-03:00 IST. GitHub scheduled runs were starting 4-7 hours late on
+  23-24 Dec 2026, so exact slot crons alone are not reliable; catch-up makes late runs still post the right slots, once.
+* Duplicate protection: history file per date|brand|slot|channel, plus a check of the channel's recent uploads for the same title.
+  The Shorts uploaded by hand on 24 Dec (DEEKOYA 08:00 and 10:00 on both channels, Arjun 08:30) are pre-recorded there.
+* Title/description come from the carousel `caption.json`; the description always has https://deekoyaai.in,
+  https://shop.deekoyaai.in and #Shorts.
+* Telegram: the slot reel is also sent as a video to the brand Telegram channel when the brand bot can post
+  (DEEKOYA: `TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL`, Arjun: `TELEGRAM_BOT_TOKEN_ARJUN`, fallback `TELEGRAM_BOT_TOKEN`).
+  `publish_social.py` uses the same brand bot choice for carousel albums.
+* `fetch_deekoya.py` no longer replaces a plan that already exists for the day (use `--force` to rebuild).
+* GitHub secrets used: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_DEEKOYA_OFFICIAL`,
+  `YT_REFRESH_TOKEN_DEEKOYA_MAIN`, `YT_REFRESH_TOKEN_ARJUN`.
+* Note: the Google OAuth app is in Testing mode, so its refresh tokens expire 7 days after they were issued.
+  Publishing the app (Audience -> Publish app) is needed for long-term autopilot.
+* Dry run: `python publish_youtube_reels.py` (no upload). Live: `python publish_youtube_reels.py --live`.
