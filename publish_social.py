@@ -272,7 +272,7 @@ def post_pinterest(d: Path, brand: str, live: bool) -> dict:
 
 
 # ---------------------------------------------------------------- Telegram
-TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN", "arjun": "TELEGRAM_BOT_TOKEN_ARJUN"}  # DEEKOYA: Deekoya_AI_bot is channel admin
+TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN", "arjun": "TELEGRAM_BOT_TOKEN"}  # Deekoya_AI_bot is admin of both channels
 
 
 def telegram_bot_token(brand: str) -> str | None:

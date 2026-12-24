@@ -47,7 +47,7 @@ CHANNELS = {
               "label": "AI by Arjun Dayaveer"},
 }
 BRAND_CHANNELS = {"deekoya": ["deekoya_official", "deekoya_main"], "arjun": ["arjun"]}
-TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN", "arjun": "TELEGRAM_BOT_TOKEN_ARJUN"}  # DEEKOYA: Deekoya_AI_bot is channel admin
+TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN", "arjun": "TELEGRAM_BOT_TOKEN"}  # Deekoya_AI_bot is admin of both channels
 TG_CHAT_ENV = {"deekoya": "TELEGRAM_CHAT_ID_DEEKOYA", "arjun": "TELEGRAM_CHAT_ID_ARJUN"}
 
 
