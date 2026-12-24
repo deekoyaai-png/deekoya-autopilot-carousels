@@ -456,6 +456,62 @@
         "telegram": "error",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T09:00:11.183894+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/senators-urge-doj-to-scrutinize-nvidia-s-hugging-face-deal",
+      "title": "Senators Urge DOJ to Scrutinize NVIDIA's Hugging Face Deal",
+      "tokens": [
+        "deal",
+        "doj",
+        "face",
+        "hugging",
+        "nvidia",
+        "scrutinize",
+        "senators",
+        "urge"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-24T09:00:13.689859+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy0bkdh900013qqbne0x94r0",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "tokens": [
+        "agents",
+        "audio",
+        "browser",
+        "creative",
+        "eight",
+        "google",
+        "lab",
+        "music",
+        "open-sources",
+        "skills",
+        "teach",
+        "theory"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

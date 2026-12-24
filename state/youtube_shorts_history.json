@@ -70,6 +70,36 @@
       "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Say… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+    },
+    "2026-12-24|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "8MZToEOJGYc",
+      "url": "https://www.youtube.com/shorts/8MZToEOJGYc",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "US Senators Urge DOJ Antitrust Review of NVIDIA Hugging Face Deal | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
+    },
+    "2026-12-24|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "2JtdhfuLsXQ",
+      "url": "https://www.youtube.com/shorts/2JtdhfuLsXQ",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "US Senators Urge DOJ Antitrust Review of NVIDIA Hugging Face Deal | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
+    },
+    "2026-12-24|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "enNosMC8SME",
+      "url": "https://www.youtube.com/shorts/enNosMC8SME",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Google Creative Lab Releases GemJam: Open-Source AI Music Skills for… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
     }
   },
   "telegram_reel": {
@@ -102,6 +132,16 @@
       "status": "error",
       "detail": "HTTP 403 Forbidden: bot is not a member of the channel chat",
       "recorded_at": "2026-12-24T12:45:14.860742+05:30"
+    },
+    "2026-12-24|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 118,
+      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
+    },
+    "2026-12-24|arjun|14:30": {
+      "status": "posted",
+      "message_id": 135,
+      "recorded_at": "2026-12-24T14:30:13.840196+05:30"
     }
   }
 }
