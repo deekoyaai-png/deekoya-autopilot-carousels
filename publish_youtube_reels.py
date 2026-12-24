@@ -47,7 +47,7 @@ CHANNELS = {
               "label": "AI by Arjun Dayaveer"},
 }
 BRAND_CHANNELS = {"deekoya": ["deekoya_official", "deekoya_main"], "arjun": ["arjun"]}
-TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL", "arjun": "TELEGRAM_BOT_TOKEN_ARJUN"}
+TG_BOT_ENV = {"deekoya": "TELEGRAM_BOT_TOKEN", "arjun": "TELEGRAM_BOT_TOKEN_ARJUN"}  # DEEKOYA: Deekoya_AI_bot is channel admin
 TG_CHAT_ENV = {"deekoya": "TELEGRAM_CHAT_ID_DEEKOYA", "arjun": "TELEGRAM_CHAT_ID_ARJUN"}
 
 
@@ -222,7 +222,7 @@ def upload_short(channel: str, video: Path, title: str, desc: str, tags: list[st
 
 # ------------------------------------------------------------------ Telegram reel
 def telegram_reel(brand: str, video: Path, caption: str, live: bool) -> dict:
-    token = env(TG_BOT_ENV[brand]) or env("TELEGRAM_BOT_TOKEN")
+    token = env(TG_BOT_ENV[brand]) or env("TELEGRAM_BOT_TOKEN") or env("TELEGRAM_BOT_TOKEN_DEEKOYA_OFFICIAL")
     chat = env(TG_CHAT_ENV[brand])
     if not (token and chat):
         return {"status": "skipped", "reason": "telegram token/chat not set"}
@@ -282,11 +282,18 @@ def main():
     verified: dict[str, bool] = {}
     uploads_done = 0
     plans_dirty = {}
-    for date, brand, slot, slot_t, item, plan, plan_p in due_slots(now):
+    due = list(due_slots(now))
+    latest_tg_slot = {}
+    for date, brand, slot, slot_t, item, plan, plan_p in due:
+        latest_tg_slot[(date, brand)] = slot
+    for date, brand, slot, slot_t, item, plan, plan_p in due:
         targets = BRAND_CHANNELS[brand]
         pending = [t for t in targets if hist["youtube"].get(key(date, brand, slot, t), {}).get("status") != "posted"]
         tgk = f"{date}|{brand}|{slot}"
         tg_pending = (not a.no_telegram) and hist["telegram_reel"].get(tgk, {}).get("status") != "posted"
+        # Only the latest due slot goes to Telegram, so missed earlier slots are not dumped together.
+        if tg_pending and latest_tg_slot.get((date, brand)) != slot:
+            tg_pending = False
         if not pending and not tg_pending:
             continue
         try:
