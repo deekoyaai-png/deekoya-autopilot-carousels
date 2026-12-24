@@ -504,9 +504,39 @@
           "plans",
           "servers"
         ],
-        "status": "generated",
+        "status": "published",
         "selection_note": "replacement (rendered topic Meta Muse Network repeated 23 Dec)",
-        "output_dir": "output/2026-12-24/deekoya/1730_freedom-holding-plans-432-nvidia-b300-servers-fo"
+        "output_dir": "output/2026-12-24/deekoya/1730_freedom-holding-plans-432-nvidia-b300-servers-fo",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-24/deekoya/1730"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1458980980637093_122114731377566417"
+          },
+          "instagram": {
+            "status": "skipped",
+            "reason": "IG_USER_ID_DEEKOYA (+token) not set"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 7,

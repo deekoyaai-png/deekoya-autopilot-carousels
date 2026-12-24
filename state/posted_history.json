@@ -591,6 +591,33 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-24T12:06:58.200697+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy0nrbyn00013qouuporqeu6",
+      "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub",
+      "tokens": [
+        "432",
+        "b300",
+        "freedom",
+        "holding",
+        "hub",
+        "kazakhstan",
+        "nvidia",
+        "plans",
+        "servers"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "skipped",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

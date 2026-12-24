@@ -130,6 +130,26 @@
       "title": "Amazon Bedrock AgentCore Adds Third-Party Guardrails Support | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-24T16:43:17.353675+05:30"
+    },
+    "2026-12-24|deekoya|17:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "PhYohjpc8Zs",
+      "url": "https://www.youtube.com/shorts/PhYohjpc8Zs",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T17:36:58.360256+05:30"
+    },
+    "2026-12-24|deekoya|17:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "HPVUDFMulO4",
+      "url": "https://www.youtube.com/shorts/HPVUDFMulO4",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-24T17:36:58.360256+05:30"
     }
   },
   "telegram_reel": {
@@ -182,6 +202,11 @@
       "status": "posted",
       "message_id": 146,
       "recorded_at": "2026-12-24T16:43:17.353675+05:30"
+    },
+    "2026-12-24|deekoya|17:30": {
+      "status": "posted",
+      "message_id": 150,
+      "recorded_at": "2026-12-24T17:36:58.360256+05:30"
     }
   }
 }
