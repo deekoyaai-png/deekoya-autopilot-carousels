@@ -499,6 +499,16 @@
       "title": "Human as Mahogany, AI as Particle Board? The Struggle Premium Explained | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T21:34:41.245631+05:30"
+    },
+    "2026-12-25|arjun|22:00|arjun": {
+      "status": "posted",
+      "video_id": "S4wdnoLBTMs",
+      "url": "https://www.youtube.com/shorts/S4wdnoLBTMs",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Rea AI Tool Review: Reverse Engineer Apps with Coding Agent | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T22:50:02.693870+05:30"
     }
   },
   "telegram_reel": {
@@ -591,6 +601,11 @@
       "status": "posted",
       "message_id": 294,
       "recorded_at": "2026-12-25T21:34:41.245631+05:30"
+    },
+    "2026-12-25|arjun|22:00": {
+      "status": "posted",
+      "message_id": 279,
+      "recorded_at": "2026-12-25T22:50:02.693870+05:30"
     }
   }
 }

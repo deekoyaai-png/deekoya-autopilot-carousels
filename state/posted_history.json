@@ -401,6 +401,25 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T17:20:02.559474+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/rea",
+      "title": "Rea Review: Pricing, Features & Alternatives",
+      "tokens": [
+        "rea"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
