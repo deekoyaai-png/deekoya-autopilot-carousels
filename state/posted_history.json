@@ -379,6 +379,28 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T16:04:41.125713+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy1o9pxf00013q11hab5ea5g",
+      "title": "Human as Mahogany, AI as Particle Board?",
+      "tokens": [
+        "board",
+        "human",
+        "mahogany",
+        "particle"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
