@@ -380,6 +380,14 @@
       "id": "18174616288472973",
       "url": "https://www.instagram.com/reel/DhXu46UNR4i/",
       "recorded_at": "2026-12-25T17:33:26.770604+05:30"
+    },
+    "2026-12-25|deekoya|19:00|facebook_reel": {
+      "status": "error",
+      "attempts": 1,
+      "last_attempt": "2026-12-25T19:44:58.931503+05:30",
+      "step": "start",
+      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AG5DReGjhafx8Okaiy8Bbol\"}}",
+      "recorded_at": "2026-12-25T19:45:02.512437+05:30"
     }
   }
 }
