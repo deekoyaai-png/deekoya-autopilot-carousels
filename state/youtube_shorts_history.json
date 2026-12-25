@@ -509,6 +509,26 @@
       "title": "Rea AI Tool Review: Reverse Engineer Apps with Coding Agent | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T22:50:02.693870+05:30"
+    },
+    "2026-12-25|deekoya|23:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "x6Ey-iACCh0",
+      "url": "https://www.youtube.com/shorts/x6Ey-iACCh0",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "ResearchTree: Measuring Research Horizon of Language Models | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T23:04:21.416006+05:30"
+    },
+    "2026-12-25|deekoya|23:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "hw5NGNPoWhM",
+      "url": "https://www.youtube.com/shorts/hw5NGNPoWhM",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "ResearchTree: Measuring Research Horizon of Language Models | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T23:04:21.416006+05:30"
     }
   },
   "telegram_reel": {
@@ -606,6 +626,11 @@
       "status": "posted",
       "message_id": 279,
       "recorded_at": "2026-12-25T22:50:02.693870+05:30"
+    },
+    "2026-12-25|deekoya|23:00": {
+      "status": "posted",
+      "message_id": 305,
+      "recorded_at": "2026-12-25T23:04:21.416006+05:30"
     }
   }
 }

@@ -420,6 +420,49 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T17:34:21.308978+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmy14jgqv000h3qa2t6pna3kn",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "tokens": [
+        "2026",
+        "akimoto",
+        "apers",
+        "arxiv",
+        "azgor",
+        "dec",
+        "ding",
+        "fien",
+        "hong",
+        "horizon",
+        "jingjia",
+        "junkai",
+        "junyuan",
+        "language",
+        "measuring",
+        "models",
+        "peng",
+        "research",
+        "researchtree",
+        "ruhul",
+        "takuma",
+        "wang",
+        "yikun",
+        "zechen",
+        "zhang"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
