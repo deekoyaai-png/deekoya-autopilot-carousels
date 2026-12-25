@@ -212,6 +212,31 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T11:43:58.437768+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/lg-uplus-launches-ixi-driving-ai-agent-for-in-car-voice-control",
+      "title": "LG Uplus Launches Ixi Driving AI Agent for In-Car Voice Control",
+      "tokens": [
+        "agent",
+        "control",
+        "driving",
+        "in-car",
+        "ixi",
+        "uplus",
+        "voice"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "posted",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

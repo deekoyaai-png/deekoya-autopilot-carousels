@@ -379,6 +379,16 @@
       "title": "Sam Altman Urges US to Create New Federal AI Regulation Agency | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T16:23:31.664813+05:30"
+    },
+    "2026-12-25|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "hiYctE250Sk",
+      "url": "https://www.youtube.com/shorts/hiYctE250Sk",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "LG Uplus Launches ixi Driving AI Agent for In-Car Voice Control | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T17:13:58.570637+05:30"
     }
   },
   "telegram_reel": {
@@ -436,6 +446,11 @@
       "status": "posted",
       "message_id": 250,
       "recorded_at": "2026-12-25T16:23:31.664813+05:30"
+    },
+    "2026-12-25|arjun|16:30": {
+      "status": "posted",
+      "message_id": 246,
+      "recorded_at": "2026-12-25T17:13:58.570637+05:30"
     }
   }
 }
