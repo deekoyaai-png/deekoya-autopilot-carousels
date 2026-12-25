@@ -1,0 +1,178 @@
+{
+  "writer": "extractive",
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Claude Mem",
+      "subtitle": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant…",
+      "stats": []
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode…",
+      "points": [
+        {
+          "title": "What is Claude Mem ?",
+          "desc": "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Detailed prices haven't been checked",
+          "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+        },
+        {
+          "title": "If you might want it",
+          "desc": "If you might want it back, export it first, on the web or in Claude Desktop (Export memory on the same Settings page), because the option disappears once memory is off."
+        },
+        {
+          "title": "If you see Memory under",
+          "desc": "If you see Memory under Settings > Capabilities, or a switch called Generate memory from chat history, you have the older version of memory, and the steps look different."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
+      "points": [
+        {
+          "title": "The code is on GitHub",
+          "desc": "The code is on GitHub at thedotmack/claude-mem, where it had 103,611 stars when we last checked."
+        },
+        {
+          "title": "Repository topics",
+          "desc": "ai, ai-agents, ai-memory, anthropic and artific."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "It is listed as free",
+          "desc": "It is listed as free, and our link check confirmed the official website was online on 2026-11-04."
+        },
+        {
+          "title": "Claude Mem pricing",
+          "desc": "Listed as Free."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Detailed prices haven't been checked",
+          "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+        },
+        {
+          "title": "Detailed prices haven't been checked",
+          "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Detailed prices haven't been checked",
+          "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+        },
+        {
+          "title": "If you might want it",
+          "desc": "If you might want it back, export it first, on the web or in Claude Desktop (Export memory on the same Settings page), because the option disappears once memory is off."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "Detailed prices haven't been checked",
+          "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+        },
+        {
+          "title": "If you might want it",
+          "desc": "If you might want it back, export it first, on the web or in Claude Desktop (Export memory on the same Settings page), because the option disappears once memory is off."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Persistent Context Across Sessions for Every Agent – Captures everything your agent does…",
+        "Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More.",
+        "What is Claude Mem ?: Claude Mem is an open-source AI tool in the Coding category…",
+        "The code is on GitHub at thedotmack/claude-mem, where it had 103,611 stars when we last…"
+      ],
+      "limits": [
+        "Your saved memory is included in data exports.",
+        "Owners and Primary Owners can turn memory on or off for the whole organization in…",
+        "When it is off, members can’t turn it back on for themselves, and existing entries are…"
+      ],
+      "verdict": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Claude Mem",
+  "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More.",
+  "caption": "🔥 Claude Mem\n\nPersistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More.\n\n✅ The code is on GitHub at thedotmack/claude-mem, where it had 103,611 stars when we last checked.\n✅ Repository topics: ai, ai-agents, ai-memory, anthropic and artific.\n✅ It is listed as free, and our link check confirmed the official website was online on 2026-11-04.\n✅ Claude Mem pricing: Listed as Free.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/tools/claude-mem\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

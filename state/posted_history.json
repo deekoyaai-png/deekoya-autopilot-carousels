@@ -39,6 +39,51 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T03:31:22.778388+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/claude-mem",
+      "title": "Claude Mem: Coding AI tool & alternatives",
+      "tokens": [
+        "claude",
+        "mem"
+      ],
+      "slot_ist": "08:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-25T03:36:00.510746+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/anthropic-releases-ai-built-quantum-topology-library-in-lean",
+      "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean",
+      "tokens": [
+        "ai-built",
+        "anthropic",
+        "lean",
+        "library",
+        "quantum",
+        "releases",
+        "topology"
+      ],
+      "slot_ist": "08:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

@@ -239,6 +239,27 @@
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "ECC Coding Toolkit Review: Pricing, Features & Setup Guide | AI by Arjun Dayaveer #Shorts",
       "recorded_at": "2026-12-25T02:41:56.158162+05:30"
+    },
+    "2026-12-25|deekoya|08:00|deekoya_official": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Claude Mem | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+    },
+    "2026-12-25|deekoya|08:00|deekoya_main": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Claude Mem | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+    },
+    "2026-12-25|arjun|08:30|arjun": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
     }
   },
   "telegram_reel": {
@@ -251,6 +272,16 @@
       "status": "posted",
       "message_id": 201,
       "recorded_at": "2026-12-24T23:53:24.630612+05:30"
+    },
+    "2026-12-25|deekoya|08:00": {
+      "status": "posted",
+      "message_id": 216,
+      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+    },
+    "2026-12-25|arjun|08:30": {
+      "status": "posted",
+      "message_id": 212,
+      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
     }
   }
 }
