@@ -266,6 +266,14 @@
       "url": "https://www.facebook.com/reel/1919582492548284",
       "video_status": "ready",
       "recorded_at": "2026-12-25T13:08:51.277560+05:30"
+    },
+    "2026-12-25|arjun|12:30|instagram_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-25T13:07:04.464370+05:30",
+      "id": "18140095585667547",
+      "url": "https://www.instagram.com/reel/DhXQrK6MaQG/",
+      "recorded_at": "2026-12-25T13:09:30.416379+05:30"
     }
   }
 }
