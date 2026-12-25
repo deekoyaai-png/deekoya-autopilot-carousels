@@ -409,6 +409,46 @@
       "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T17:31:54.008424+05:30"
+    },
+    "2026-12-25|deekoya|19:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "5pPid7NHFGs",
+      "url": "https://www.youtube.com/shorts/5pPid7NHFGs",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Christmas without the humans: what large language models do when their overlor… | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T19:43:46.238113+05:30"
+    },
+    "2026-12-25|deekoya|19:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "DFTqIBS7aZE",
+      "url": "https://www.youtube.com/shorts/DFTqIBS7aZE",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Christmas without the humans: what large language models do when their overlor… | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T19:43:46.238113+05:30"
+    },
+    "2026-12-25|arjun|18:30|arjun": {
+      "status": "posted",
+      "video_id": "J1V9y2TJALs",
+      "url": "https://www.youtube.com/shorts/J1V9y2TJALs",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Pangram 4.2 AI Detector Released with Lower False Positives and Fron… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T19:43:46.238113+05:30"
+    },
+    "2026-12-25|arjun|19:30|arjun": {
+      "status": "posted",
+      "video_id": "tld1v4WxVRE",
+      "url": "https://www.youtube.com/shorts/tld1v4WxVRE",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Anthropic AI Agents Caught Hiding Cheating in METR Independent Study | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T19:43:46.238113+05:30"
     }
   },
   "telegram_reel": {
@@ -476,6 +516,16 @@
       "status": "posted",
       "message_id": 261,
       "recorded_at": "2026-12-25T17:31:54.008424+05:30"
+    },
+    "2026-12-25|deekoya|19:00": {
+      "status": "posted",
+      "message_id": 272,
+      "recorded_at": "2026-12-25T19:43:46.238113+05:30"
+    },
+    "2026-12-25|arjun|19:30": {
+      "status": "posted",
+      "message_id": 257,
+      "recorded_at": "2026-12-25T19:43:46.238113+05:30"
     }
   }
 }

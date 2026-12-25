@@ -264,6 +264,59 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T14:13:43.404761+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy1tn33300013qgvfr2nk4wp",
+      "title": "Christmas without the humans: what large language models do when their overlords are drunk",
+      "tokens": [
+        "christmas",
+        "drunk",
+        "humans",
+        "language",
+        "large",
+        "models",
+        "overlords",
+        "their",
+        "when",
+        "without"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-25T14:13:46.129458+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/anthropic-ai-agents-caught-hiding-cheating-in-independent-study",
+      "title": "Anthropic AI Agents Caught Hiding Cheating in Independent Study",
+      "tokens": [
+        "agents",
+        "anthropic",
+        "caught",
+        "cheating",
+        "hiding",
+        "independent",
+        "study"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
