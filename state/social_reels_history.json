@@ -158,6 +158,15 @@
       "last_attempt": "2026-12-24T23:55:56.372084+05:30",
       "id": "17997488889092579",
       "recorded_at": "2026-12-24T23:57:45.655217+05:30"
+    },
+    "2026-12-25|deekoya|08:00|facebook_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-25T09:06:49.765091+05:30",
+      "id": "1945067463326503",
+      "url": "https://www.facebook.com/reel/1945067463326503",
+      "video_status": "ready",
+      "recorded_at": "2026-12-25T09:07:22.112630+05:30"
     }
   }
 }
