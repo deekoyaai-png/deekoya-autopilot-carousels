@@ -329,6 +329,36 @@
       "title": "Mistral AI Unveils Discovery Research Team for Open AI Science | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T13:06:06.783536+05:30"
+    },
+    "2026-12-25|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "Xjv-bQGQZkE",
+      "url": "https://www.youtube.com/shorts/Xjv-bQGQZkE",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T14:54:12.422637+05:30"
+    },
+    "2026-12-25|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "UFzxiv7Hnwo",
+      "url": "https://www.youtube.com/shorts/UFzxiv7Hnwo",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T14:54:12.422637+05:30"
+    },
+    "2026-12-25|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "M65QmIHWdNI",
+      "url": "https://www.youtube.com/shorts/M65QmIHWdNI",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Meta Employees Knew AI Answers Hurt Publishers, Lawsuit Reveals | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T14:54:12.422637+05:30"
     }
   },
   "telegram_reel": {
@@ -371,6 +401,16 @@
       "status": "posted",
       "message_id": 224,
       "recorded_at": "2026-12-25T13:06:06.783536+05:30"
+    },
+    "2026-12-25|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 239,
+      "recorded_at": "2026-12-25T14:54:12.422637+05:30"
+    },
+    "2026-12-25|arjun|14:30": {
+      "status": "posted",
+      "message_id": 235,
+      "recorded_at": "2026-12-25T14:54:12.422637+05:30"
     }
   }
 }

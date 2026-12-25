@@ -404,8 +404,38 @@
           "wedding",
           "whose"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-25/deekoya/1400_openai-to-resume-internal-use-of-ai-model-whose"
+        "status": "published",
+        "output_dir": "output/2026-12-25/deekoya/1400_openai-to-resume-internal-use-of-ai-model-whose",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-25/deekoya/1400"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1458980980637093_122115028287566417"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18126180518056310"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 5,
@@ -1237,8 +1267,38 @@
           "publishers",
           "traffic"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-25/arjun/1430_meta-employees-knew-ai-answers-might-drive-traff"
+        "status": "published",
+        "output_dir": "output/2026-12-25/arjun/1430_meta-employees-knew-ai-answers-might-drive-traff",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-25/arjun/1430"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1461453170386275_122115126501565896"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18141674194710177"
+          },
+          "threads": {
+            "status": "posted",
+            "id": "18146193478628318"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 5,

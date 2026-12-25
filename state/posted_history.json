@@ -133,6 +133,60 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T09:21:37.911238+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy1r1pya000b3q1kxh2l5l9k",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "tokens": [
+        "agents",
+        "internal",
+        "model",
+        "openai",
+        "planned",
+        "resume",
+        "use",
+        "wedding",
+        "whose"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-25T09:24:12.329867+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy1l1mvv00013q9zkcdul55x",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "tokens": [
+        "answers",
+        "away",
+        "drive",
+        "employees",
+        "knew",
+        "meta",
+        "might",
+        "publishers",
+        "traffic"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "posted",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
