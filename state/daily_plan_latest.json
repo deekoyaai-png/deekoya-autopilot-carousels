@@ -1709,41 +1709,8 @@
         "tokens": [
           "rea"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-25/arjun/2200_rea-review",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-25/arjun/2200"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AqMBSjSekRQvBsAbMt-E9L-\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AD7samhvwOP_waV_cTQsYg2\"}}"
-          },
-          "threads": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AmluMDjKec6OeerTtUGUSq_\"}}"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/2200_rea-review"
       },
       {
         "slot_index": 10,
