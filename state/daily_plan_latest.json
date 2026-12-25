@@ -791,40 +791,8 @@
           "zechen",
           "zhang"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-25/deekoya/2300_researchtree-measuring-the-research-horizon-of-l",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-25/deekoya/2300"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AR0hCQWImRiAKHm5HqaeQIx\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AIajRDalEoeyeVqCrndMbtx\"}}"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/2300_researchtree-measuring-the-research-horizon-of-l"
       }
     ],
     "arjun": [
@@ -1868,8 +1836,41 @@
           "self-improving",
           "systems"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-25/arjun/2330_anthropic-projects-self-improving-ai-systems-by"
+        "status": "published",
+        "output_dir": "output/2026-12-25/arjun/2330_anthropic-projects-self-improving-ai-systems-by",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-25/arjun/2330"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5uPI-U-LNTB3uHrE7c1aVC\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AGkzBjei3-zuMMKecAqVc2x\"}}"
+          },
+          "threads": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AysrTfyOddAUK1pvtO2q588\"}}"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       }
     ]
   }

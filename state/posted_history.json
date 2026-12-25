@@ -463,6 +463,29 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T18:21:49.892390+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/anthropic-projects-self-improving-ai-systems-by-2027",
+      "title": "Anthropic Projects Self-Improving AI Systems by 2027",
+      "tokens": [
+        "2027",
+        "anthropic",
+        "projects",
+        "self-improving",
+        "systems"
+      ],
+      "slot_ist": "23:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
