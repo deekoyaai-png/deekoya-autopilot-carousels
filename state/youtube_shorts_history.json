@@ -241,25 +241,64 @@
       "recorded_at": "2026-12-25T02:41:56.158162+05:30"
     },
     "2026-12-25|deekoya|08:00|deekoya_official": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "h5youVT0QHM",
+      "url": "https://www.youtube.com/shorts/h5youVT0QHM",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
       "title": "Claude Mem | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
     },
     "2026-12-25|deekoya|08:00|deekoya_main": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "kgR82E1fTPQ",
+      "url": "https://www.youtube.com/shorts/kgR82E1fTPQ",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
       "title": "Claude Mem | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
     },
     "2026-12-25|arjun|08:30|arjun": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "l_TCxyfxxwo",
+      "url": "https://www.youtube.com/shorts/l_TCxyfxxwo",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
       "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
+    },
+    "2026-12-25|deekoya|10:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "kpSsaNZyTGM",
+      "url": "https://www.youtube.com/shorts/kpSsaNZyTGM",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "OpenAI Revises EIM-1 Agent Assessment After Internal Incident Study | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
+    },
+    "2026-12-25|deekoya|10:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "Olh6XMSUZoY",
+      "url": "https://www.youtube.com/shorts/Olh6XMSUZoY",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "OpenAI Revises EIM-1 Agent Assessment After Internal Incident Study | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
+    },
+    "2026-12-25|arjun|10:30|arjun": {
+      "status": "posted",
+      "video_id": "X7U7SRZnEQQ",
+      "url": "https://www.youtube.com/shorts/X7U7SRZnEQQ",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Anthropic AI Agent Swarms Examined in New Safety Report | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
     }
   },
   "telegram_reel": {
@@ -282,6 +321,16 @@
       "status": "posted",
       "message_id": 212,
       "recorded_at": "2026-12-25T09:06:00.652104+05:30"
+    },
+    "2026-12-25|deekoya|10:00": {
+      "status": "posted",
+      "message_id": 227,
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
+    },
+    "2026-12-25|arjun|10:30": {
+      "status": "posted",
+      "message_id": 223,
+      "recorded_at": "2026-12-25T11:24:30.205612+05:30"
     }
   }
 }

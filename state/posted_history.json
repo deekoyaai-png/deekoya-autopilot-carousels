@@ -84,6 +84,55 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T05:53:19.472345+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/openai-revises-eim-1-agent-assessment-after-internal-project-incident",
+      "title": "OpenAI Revises EIM-1 Agent Assessment After Internal Project Incident",
+      "tokens": [
+        "agent",
+        "assessment",
+        "eim-1",
+        "incident",
+        "internal",
+        "openai",
+        "project",
+        "revises"
+      ],
+      "slot_ist": "10:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-25T05:54:30.025786+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/anthropic-ai-agent-swarms-examined-in-new-safety-report",
+      "title": "Anthropic AI Agent Swarms Examined in New Safety Report",
+      "tokens": [
+        "agent",
+        "anthropic",
+        "examined",
+        "safety",
+        "swarms"
+      ],
+      "slot_ist": "10:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
