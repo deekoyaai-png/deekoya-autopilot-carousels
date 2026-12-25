@@ -175,6 +175,15 @@
       "id": "18002171697053742",
       "url": "https://www.instagram.com/reel/DhW1HiexLGH/",
       "recorded_at": "2026-12-25T09:08:41.692892+05:30"
+    },
+    "2026-12-25|arjun|08:30|facebook_reel": {
+      "status": "posted",
+      "attempts": 1,
+      "last_attempt": "2026-12-25T09:06:49.765091+05:30",
+      "id": "1203892465362224",
+      "url": "https://www.facebook.com/reel/1203892465362224",
+      "video_status": "ready",
+      "recorded_at": "2026-12-25T09:09:14.524512+05:30"
     }
   }
 }
