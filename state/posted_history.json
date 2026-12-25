@@ -187,6 +187,31 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T10:53:31.550600+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/sam-altman-urges-us-to-create-new-federal-ai-regulation-agency",
+      "title": "Sam Altman Urges US to Create New Federal AI Regulation Agency",
+      "tokens": [
+        "agency",
+        "altman",
+        "create",
+        "federal",
+        "regulation",
+        "sam",
+        "urges"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

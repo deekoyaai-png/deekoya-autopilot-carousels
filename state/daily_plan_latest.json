@@ -525,8 +525,38 @@
           "sam",
           "urges"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-25/deekoya/1600_sam-altman-urges-us-to-create-new-federal-ai-reg"
+        "status": "published",
+        "output_dir": "output/2026-12-25/deekoya/1600_sam-altman-urges-us-to-create-new-federal-ai-reg",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-25/deekoya/1600"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1458980980637093_122115050217566417"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18183842680455771"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 6,

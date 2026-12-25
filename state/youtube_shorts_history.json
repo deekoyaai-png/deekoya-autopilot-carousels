@@ -359,6 +359,26 @@
       "title": "Meta Employees Knew AI Answers Hurt Publishers, Lawsuit Reveals | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T14:54:12.422637+05:30"
+    },
+    "2026-12-25|deekoya|16:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "IljgG5LssqA",
+      "url": "https://www.youtube.com/shorts/IljgG5LssqA",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Sam Altman Urges US to Create New Federal AI Regulation Agency | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T16:23:31.664813+05:30"
+    },
+    "2026-12-25|deekoya|16:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "tUS5r-9vcUE",
+      "url": "https://www.youtube.com/shorts/tUS5r-9vcUE",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Sam Altman Urges US to Create New Federal AI Regulation Agency | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T16:23:31.664813+05:30"
     }
   },
   "telegram_reel": {
@@ -411,6 +431,11 @@
       "status": "posted",
       "message_id": 235,
       "recorded_at": "2026-12-25T14:54:12.422637+05:30"
+    },
+    "2026-12-25|deekoya|16:00": {
+      "status": "posted",
+      "message_id": 250,
+      "recorded_at": "2026-12-25T16:23:31.664813+05:30"
     }
   }
 }
