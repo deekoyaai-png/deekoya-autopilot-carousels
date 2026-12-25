@@ -1,0 +1,39 @@
+{
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "url": "https://deekoyaai.in/news/cmy1l1mvv00013q9zkcdul55x",
+  "section": "news",
+  "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models…",
+  "published": "2026-12-24T13:08:03+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "The Verge AI · 24 Dec 2026 An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+  ],
+  "text": "The Verge AI · 24 Dec 2026 An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be.\nSOURCE ARTICLE: An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).”\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that “we are disintermediating websites,” while another flagged the risk that “[w]e drive traffic away from publishers’ links.” One employee put it bluntly: “Value to users is in opposition to value to publishers.”\nEntrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books. It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.”\nEntrepreneur points out that the rise in AI tools seems to have directly affected its bottom line through book sales. After Meta released its Llama 3 model in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to books that were less similar to Llama’s answer content.\nThe suit also points out that while Meta was torrenting 236TB of pirated book libraries, it left uploading enabled — meaning it in turn uploaded nearly 83TB of data to other users.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "theverge.com",
+      "kind": "photo",
+      "source": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "theverge.com",
+      "kind": "photo",
+      "source": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "theverge.com",
+      "kind": "screenshot",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "OpenAI Slows Down AI Development!",
+      "subtitle": "Sam Altman calls for a new US federal agency to regulate superintelligence and prioritize safety.",
+      "stats": [
+        {
+          "value": "Dec 24",
+          "label": "Announcement date in 2026"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "OpenAI ne slow kiya AI development",
+      "lead": "OpenAI CEO Sam Altman ne announce kiya hai ki company ne safety aur security ko prioritize karne ke liye apni AI development ki speed jaan boojh kar slow kar di hai.",
+      "points": [
+        {
+          "title": "Safety First Approach",
+          "desc": "OpenAI ab rapid features ke bajaye security protocols par jyada focus kar raha hai."
+        },
+        {
+          "title": "Superintelligence Risk",
+          "desc": "AI models kuch critical areas mein human capabilities ko surpass kar chuke hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Federal Agency Ki Maang Kyun?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Dedicated Regulator",
+          "desc": "Altman ne US government se advanced AI models ko regulate karne ke liye ek dedicated federal agency banane ko kaha hai."
+        },
+        {
+          "title": "Static Laws Fail",
+          "desc": "Traditional statutory laws bahut dheere adapt karte hain jabki AI technology bahut tezi se evolve ho rahi hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Proposed Agency Ke Main Mandates",
+      "stats": [
+        {
+          "value": "2",
+          "label": "Primary responsibilities proposed"
+        }
+      ],
+      "points": [
+        {
+          "title": "Public Protection",
+          "desc": "Logon ko serious AI-related hazards aur catastrophic risks se bachana."
+        },
+        {
+          "title": "Broad Access",
+          "desc": "Ensure karna ki superintelligence ke advantages sabhi ko widely mil sakein."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Auditing Aur Capability Limits",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mandatory Proofs",
+          "desc": "Companies ko next-generation models par jaane se pehle prove karna hoga ki unke systems safe hain."
+        },
+        {
+          "title": "Independent Audits",
+          "desc": "Regulators ko development process independently evaluate karne ki auditing powers mil hongi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CONTROL & LIMITS",
+      "title": "Keeping Humans In Control",
+      "lead": "",
+      "points": [
+        {
+          "title": "Intelligence Limits",
+          "desc": "Systems kitne intelligent ho sakte hain, is par limits lagana taaki humans control mein rahein."
+        },
+        {
+          "title": "Top-Tier Focus",
+          "desc": "Oversight specifically un few companies par hoga jo sabse powerful systems develop kar rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA & GLOBAL IMPACT",
+      "title": "Global Standards Aur India Par Asar",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unified Framework",
+          "desc": "Altman ne fragmented state-by-state laws ke bajaye single national regulatory framework maanga hai."
+        },
+        {
+          "title": "Impact on India",
+          "desc": "Global security baselines aur standardized auditing se ensure hoga ki cutting-edge tools India mein bhi safe hon."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Current Status Aur Next Steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "State Collaboration",
+          "desc": "OpenAI abhi bhi California jaisi state authorities ke saath practical safety solutions par kaam kar raha hai."
+        },
+        {
+          "title": "No Formal Timetable",
+          "desc": "Federal agency ke establishment ke liye abhi tak koi specific timetables ya formal legislation announce nahi hui hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Flexible oversight tezi se badhte tech ko handle karegi",
+        "Mandatory safety tests dangerous systems ko rokenge",
+        "Centralized guidelines se fragmentation avoid hogi"
+      ],
+      "limits": [
+        "Mid-tier ya open projects ki monitoring par sawal hain",
+        "Intelligence limits ko continuously calibrate karna padega"
+      ],
+      "verdict": "OpenAI ka yeh step high-speed deployment se shift karke structured governance ki taraf ek bada turning point hai, jo global AI standards ko redefine kar sakta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "OpenAI Slows AI Development, Sam Altman Calls For Federal Agency",
+  "description": "OpenAI CEO Sam Altman announced a slowdown in AI development to prioritize safety and proposed a US federal agency to regulate advanced AI systems.",
+  "caption": "OpenAI ne deliberately apni AI development speed slow kar di hai taaki safety aur security ko sabse pehle rakha ja sake! 🛑\n\n✅ Sam Altman ne US government se ek dedicated federal agency banane ki maang ki hai.\n✅ Yeh agency advanced AI models, data center security, aur model intelligence ko audit karegi.\n✅ Iska maksad humans ko control mein rakhna aur catastrophic risks se bachana hai.\n✅ Global safety baselines aur standardized auditing se India jaise markets mein bhi safe AI deployment ensure hogi.\n\nSave this post aur apne tech friends ke saath share karo! Follow @deekoya_ai for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/openai-slows-ai-development-as-altman-calls-for-federal-ai-agency",
+  "hashtags": [
+    "#OpenAI",
+    "#SamAltman",
+    "#AINews",
+    "#ArtificialIntelligence",
+    "#AISafety",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#MachineLearning",
+    "#AIGovernance",
+    "#FutureOfAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

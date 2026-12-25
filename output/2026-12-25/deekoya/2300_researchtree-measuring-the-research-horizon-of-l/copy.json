@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "ResearchTree: Measuring AI Research Capabilities",
+      "subtitle": "Naye AI models research kitna acche se kar sakte hain? Dekhiye naya benchmark!",
+      "stats": [
+        {
+          "value": "40",
+          "label": "Theoretical papers"
+        },
+        {
+          "value": "2,065",
+          "label": "Problems created"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "ResearchTree Framework Introduced",
+      "lead": "Researchers ne ResearchTree introduce kiya hai jo research paper ko self-contained problems ke tree mein convert karta hai.",
+      "points": [
+        {
+          "title": "Problem Tree",
+          "desc": "Main result se lekar atomic steps tak problems banata hai, jiske solutions paper se hi liye jaate hain."
+        },
+        {
+          "title": "Independent Testing",
+          "desc": "Model har problem ka answer independent deta hai, aur ek judge score karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "AI Models Ki Research Limits Measure Karo",
+      "lead": "",
+      "points": [
+        {
+          "title": "Reconstructing Research",
+          "desc": "Yeh measure karta hai ki model kitna existing human research khud se reconstruct kar sakta hai."
+        },
+        {
+          "title": "Decomposition Curve",
+          "desc": "Dekhta hai ki chote parts dene par model kitna paper recover karta hai aur kitna miss hota hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY BENCHMARKS",
+      "title": "Growth Aur Performance Ke Numbers",
+      "stats": [
+        {
+          "value": "4 months",
+          "label": "Horizon doubles every"
+        },
+        {
+          "value": "8 months",
+          "label": "Deficit halves every"
+        }
+      ],
+      "points": [
+        {
+          "title": "Strongest Models",
+          "desc": "Strongest models almost har atomic step solve kar lete hain par whole paper kam recover hota hai."
+        },
+        {
+          "title": "Research Horizons",
+          "desc": "Horizon under 1 step se lekar 30 tak range karta hai aur fields ke beech differ karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Research Horizon Aur Deficit",
+      "lead": "",
+      "points": [
+        {
+          "title": "Research Horizon (H50)",
+          "desc": "Woh problem size atomic steps mein jahan model ka expected score one half tak gir jata hai."
+        },
+        {
+          "title": "Omitted Parts",
+          "desc": "Jab model poore paper par short padta hai, toh judgeerrors ki jagah omitted parts ko blame karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TRAINING METHOD",
+      "title": "Curriculum RL Training",
+      "lead": "",
+      "points": [
+        {
+          "title": "Bottom-Up Training",
+          "desc": "Trees ke through bottom-up train kiya jata hai, atomic steps se lekar larger composite problems tak."
+        },
+        {
+          "title": "Qwen3.5-9B Results",
+          "desc": "Yeh unseen papers par transfer hota hai aur standard mixed-batch RL se behtar perform karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Dynamic Benchmark Aur Training Environment",
+      "lead": "",
+      "points": [
+        {
+          "title": "Dynamic Benchmark",
+          "desc": "Newly posted papers se automatically banta hai aur har model release ke baad renew hota hai."
+        },
+        {
+          "title": "AI Research Progress",
+          "desc": "AI community ko models ki theoretical reasoning aur research capabilities ko accurately measure karne mein madad milti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Public Dataset Aur Code Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Public Dataset",
+          "desc": "40 trees, 2,065 problems, 20,650 answers, aur 62,540 judgments ke sath public release kiya gaya hai."
+        },
+        {
+          "title": "Open Source Code",
+          "desc": "New trees build karne ke liye code aur project page GitHub aur Hugging Face par available hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Automatically builds fresh research benchmarks from new papers",
+        "Measures both atomic steps and whole-paper reconstruction",
+        "Introduces Curriculum RL for better reasoning transfer"
+      ],
+      "limits": [
+        "Strongest models still struggle to recover full papers",
+        "Performance varies significantly across different fields"
+      ],
+      "verdict": "ResearchTree ek powerful benchmark aur training environment hai jo language models ki research capability ko rigorously measure aur improve karta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "ResearchTree: Measuring Research Horizon of Language Models",
+  "description": "Jaaniye ResearchTree ke baare mein jo AI models ki research capability, horizons aur curriculum RL ko measure karta hai.",
+  "caption": "🤖 AI models research papers kitna acche se samajh sakte hain?\n\nResearchTree ek naya benchmark hai jo research papers ko self-contained problems mein convert karta hai!\n\n✅ Measures research horizons across atomic steps and whole papers\n✅ Features Curriculum RL for bottom-up model training\n✅ Includes 40 trees, 2,065 problems, and 62,540 judgments\n✅ Available publicly on GitHub and Hugging Face\n\nSave karo yeh post aur share karo AI tech geeks ke sath!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmy14jgqv000h3qa2t6pna3kn",
+  "hashtags": [
+    "#ResearchTree",
+    "#ArtificialIntelligence",
+    "#LanguageModels",
+    "#AIResearch",
+    "#MachineLearning",
+    "#DeepLearning",
+    "#AIBenchmark",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#OpenSourceAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -119,7 +119,13 @@
       "source": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-releases-ai-built-quantum-topology-library-in-lean.webp"
     },
     {
-      "path": "shot_1.png",
+      "path": "img_01.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/anthropic-releases-ai-built-quantum-topology-library-in-lean/opengraph-image"
+    },
+    {
+      "path": "shot_2.png",
       "caption": "unite.ai",
       "kind": "screenshot",
       "source": "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/"

@@ -1,0 +1,61 @@
+{
+  "title": "Rea Review",
+  "url": "https://deekoyaai.in/tools/rea",
+  "section": "tools",
+  "description": "Rea: Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and…",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features.\nWhat is Rea ?: Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features.\nBest for: Reverse engineering app behavior Analyzing native binary functionality Understanding and modifying browser or runtime activity Creating reinforcement-learning environment examples.\nRea features: Ask the agent a specific feature question about a program or page Inspect the running program while it executes Explain the discovered behavior and rebuild the feature Supports native binaries, JavaScript/Electron apps, and browser activity Includes RL environment examples Provides step-by-step interactive demos such as the dinosaur game Shows how to read and modify calculator functions Guides you through rebuilding rules and testing changes.\nRea pricing: The official site lists the pricing as Free. No other pricing details are provided on the site. Sources: official homepage · last checked 2026-10-26. Prices can change; confirm on the official site.\nHow to use Rea: Visit the REA site and select \"Set up REA\" to start. Choose your target type (native binary, JavaScript/Electron, or browser activity). Ask the agent a specific question about a feature you want to explore. Let REA read the program while it runs and present the code to the agent. Review the agent’s explanation, then apply changes and test the result.\nPros (from the official site): Provides clear, step-by-step guides Interactive examples let you test changes in real time Supports multiple target types (binaries, JavaScript, browser) Helps agents read code while the program runs.\nLimits stated on the site: None stated on the official site.\nWhat is Rea? Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features.\nIs Rea free? Yes. Rea's official website mentions a free plan, free tier or trial (checked 2026-10-26)\nHow much does Rea cost? The official site lists the pricing as Free. No other pricing details are provided on the site.\nHow do I use Rea? 1. Visit the REA site and select \"Set up REA\" to start. 2. Choose your target type (native binary, JavaScript/Electron, or browser activity). 3. Ask the agent a specific question about a feature you want to explore."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Rea?",
+      "a": "Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features."
+    },
+    {
+      "q": "Is Rea free?",
+      "a": "Yes. Rea's official website mentions a free plan, free tier or trial (checked 2026-10-26)"
+    },
+    {
+      "q": "How much does Rea cost?",
+      "a": "The official site lists the pricing as Free. No other pricing details are provided on the site."
+    },
+    {
+      "q": "How do I use Rea?",
+      "a": "1. Visit the REA site and select \"Set up REA\" to start. 2. Choose your target type (native binary, JavaScript/Electron, or browser activity). 3. Ask the agent a specific question about a feature you want to explore."
+    },
+    {
+      "q": "What are the best alternatives to Rea?",
+      "a": "Alternatives in Coding include Cursor, ECC, AutoGPT, Ponytail, Cc Switch."
+    }
+  ],
+  "sources": [
+    "https://rea.tools",
+    "https://rea.tools/"
+  ],
+  "text": "Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features.\nWhat is Rea ?: Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features.\nBest for: Reverse engineering app behavior Analyzing native binary functionality Understanding and modifying browser or runtime activity Creating reinforcement-learning environment examples.\nRea features: Ask the agent a specific feature question about a program or page Inspect the running program while it executes Explain the discovered behavior and rebuild the feature Supports native binaries, JavaScript/Electron apps, and browser activity Includes RL environment examples Provides step-by-step interactive demos such as the dinosaur game Shows how to read and modify calculator functions Guides you through rebuilding rules and testing changes.\nRea pricing: The official site lists the pricing as Free. No other pricing details are provided on the site. Sources: official homepage · last checked 2026-10-26. Prices can change; confirm on the official site.\nHow to use Rea: Visit the REA site and select \"Set up REA\" to start. Choose your target type (native binary, JavaScript/Electron, or browser activity). Ask the agent a specific question about a feature you want to explore. Let REA read the program while it runs and present the code to the agent. Review the agent’s explanation, then apply changes and test the result.\nPros (from the official site): Provides clear, step-by-step guides Interactive examples let you test changes in real time Supports multiple target types (binaries, JavaScript, browser) Helps agents read code while the program runs.\nLimits stated on the site: None stated on the official site.\nWhat is Rea? Rea lets you reverse engineer applications, native binaries, and browser behavior using a coding agent. The site provides clear guides and interactive examples to help you inspect and modify program features.\nIs Rea free? Yes. Rea's official website mentions a free plan, free tier or trial (checked 2026-10-26)\nHow much does Rea cost? The official site lists the pricing as Free. No other pricing details are provided on the site.\nHow do I use Rea? 1. Visit the REA site and select \"Set up REA\" to start. 2. Choose your target type (native binary, JavaScript/Electron, or browser activity). 3. Ask the agent a specific question about a feature you want to explore.\nSOURCE (rea.tools): Trace Aegis's six-digit login code through its released APK,.\nthen move a demo clock to see why it changes every 30 seconds.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "rea.tools",
+      "kind": "photo",
+      "source": "https://rea.tools/assets/rea-social-card.png"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "rea.tools",
+      "kind": "screenshot",
+      "source": "https://rea.tools"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/tools/rea"
+    }
+  ]
+}

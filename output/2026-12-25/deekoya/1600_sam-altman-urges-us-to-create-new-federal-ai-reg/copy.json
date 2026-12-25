@@ -1,0 +1,167 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Sam Altman Urges New US AI Agency",
+      "subtitle": "OpenAI CEO proposes federal regulation for frontier AI safety",
+      "stats": [
+        {
+          "value": "US",
+          "label": "Federal agency proposed"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Sam Altman's New AI Proposal",
+      "lead": "OpenAI CEO Sam Altman has proposed establishing a U.S. federal agency to lead government AI safety efforts and governance.",
+      "points": [
+        {
+          "title": "Federal Leadership",
+          "desc": "Agency to oversee government artificial intelligence safety efforts."
+        },
+        {
+          "title": "X Post Announcement",
+          "desc": "Altman shared the proposal in a post on X, citing urgent qualitative shifts."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why AI Safety Is Urgent Now",
+      "lead": "",
+      "points": [
+        {
+          "title": "Smarter Than Humans",
+          "desc": "Models have become smarter than people in specific key ways."
+        },
+        {
+          "title": "Superintelligence Approach",
+          "desc": "Clear government oversight is necessary as superintelligence approaches."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DUAL MANDATE",
+      "title": "Protecting And Expanding Access",
+      "stats": [
+        {
+          "value": "2",
+          "label": "Core mandate goals"
+        }
+      ],
+      "points": [
+        {
+          "title": "Prevent Harms",
+          "desc": "Protecting people from serious risks and catastrophic harms caused by AI."
+        },
+        {
+          "title": "Expand Access",
+          "desc": "Ensuring people everywhere have abundant access to AI technology and benefits."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CAPABILITY LIMITS",
+      "title": "Focus On Frontier Models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Catastrophic Harm Risk",
+          "desc": "Oversight focused on advanced systems capable of catastrophic harm."
+        },
+        {
+          "title": "Safety Case Requirements",
+          "desc": "Laboratories must meet strict safety requirements before advancing further."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HUMAN CONTROL",
+      "title": "Keeping AI In Check",
+      "lead": "",
+      "points": [
+        {
+          "title": "Intelligence Boundaries",
+          "desc": "Placing limits on how smart AI can be relative to humans to stay in control."
+        },
+        {
+          "title": "Dynamic Limits",
+          "desc": "Limits can expand over time as human capabilities increase."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "AGENCY VS LAW",
+      "title": "Why Fixed Legislation Fails",
+      "lead": "",
+      "points": [
+        {
+          "title": "Rapid Evolution",
+          "desc": "AI science evolves too fast for static laws to remain practical."
+        },
+        {
+          "title": "National Framework",
+          "desc": "Single national framework is preferable to fragmented state regulations."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact On Global And India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Global Standards",
+          "desc": "Agency could represent the U.S. in international discussions for global standards."
+        },
+        {
+          "title": "India Deployment",
+          "desc": "Standardized safety cases from U.S. regulators could influence global safety baselines for Indian enterprises."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Shared safety standards provide predictability",
+        "Adaptable agency handles rapid tech changes"
+      ],
+      "limits": [
+        "No public response yet from Dario Amodei or Elon Musk",
+        "Debate expected on government intervention effectiveness"
+      ],
+      "verdict": "Sam Altman's proposal for a U.S. federal AI agency could unify global safety standards and maintain human control, though industry debate continues."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Sam Altman Urges US to Create New Federal AI Regulation Agency",
+  "description": "OpenAI CEO Sam Altman proposes a U.S. federal AI agency with a dual mandate for safety and access. Read details on capability limits and industry impact.",
+  "caption": "Sam Altman has called for a new U.S. federal AI agency to oversee frontier model safety and ensure broad access!\n\nHere is what you need to know:\n✅ Dual mandate to prevent harms and expand access\n✅ Focus on frontier models capable of catastrophic harm\n✅ Setting limits on AI intelligence relative to humans\n✅ National framework to avoid fragmented state laws\n\nSave this post and share with tech friends!\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/sam-altman-urges-us-to-create-new-federal-ai-regulation-agency\n\nFollow @deekoya_ai for more updates.",
+  "hashtags": [
+    "#SamAltman",
+    "#OpenAI",
+    "#AIRegulation",
+    "#ArtificialIntelligence",
+    "#AISafety",
+    "#TechNews",
+    "#USGovernment",
+    "#Superintelligence",
+    "#DeekoyaAI",
+    "#AIPolicy"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -85,7 +85,8 @@
           "claude",
           "mem"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/0800_claude-mem"
       },
       {
         "slot_index": 2,
@@ -230,39 +231,8 @@
           "project",
           "revises"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-25/deekoya/1000_openai-revises-eim-1-agent-assessment-after-inte",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-25/deekoya/1000"
-          },
-          "facebook": {
-            "status": "posted",
-            "id": "1458980980637093_122114962587566417"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://raw.githubusercontent.com/deekoyaai-png/deekoya-autopilot-carousels/b65273"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/1000_openai-revises-eim-1-agent-assessment-after-inte"
       },
       {
         "slot_index": 3,
@@ -386,7 +356,8 @@
           "openai",
           "slows"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/1200_openai-slows-ai-development-as-altman-calls-for"
       },
       {
         "slot_index": 4,
@@ -433,7 +404,8 @@
           "wedding",
           "whose"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/1400_openai-to-resume-internal-use-of-ai-model-whose"
       },
       {
         "slot_index": 5,
@@ -553,7 +525,8 @@
           "sam",
           "urges"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/1600_sam-altman-urges-us-to-create-new-federal-ai-reg"
       },
       {
         "slot_index": 6,
@@ -592,7 +565,8 @@
           "microsoft",
           "releases"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/1730_microsoft-releases-agensh-1-5-16-coding-agents-b"
       },
       {
         "slot_index": 7,
@@ -642,7 +616,8 @@
           "when",
           "without"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/1900_christmas-without-the-humans-what-large-language"
       },
       {
         "slot_index": 8,
@@ -701,7 +676,8 @@
           "set",
           "singapore"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/2030_nvidia-chip-scandal-explodes-singapore-set-to-cr"
       },
       {
         "slot_index": 9,
@@ -746,7 +722,8 @@
           "mahogany",
           "particle"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/2130_human-as-mahogany-ai-as-particle-board"
       },
       {
         "slot_index": 10,
@@ -814,7 +791,8 @@
           "zechen",
           "zhang"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/deekoya/2300_researchtree-measuring-the-research-horizon-of-l"
       }
     ],
     "arjun": [
@@ -948,7 +926,8 @@
           "releases",
           "topology"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/0830_anthropic-releases-ai-built-quantum-topology-lib"
       },
       {
         "slot_index": 2,
@@ -1078,40 +1057,8 @@
           "safety",
           "swarms"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-25/arjun/1030_anthropic-ai-agent-swarms-examined-in-new-safety",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-25/arjun/1030"
-          },
-          "facebook": {
-            "status": "posted",
-            "id": "1461453170386275_122115079971565896"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://raw.githubusercontent.com/deekoyaai-png/deekoya-autopilot-carousels/b65273"
-          },
-          "threads": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"An unknown error occurred\",\"code\":1,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https:\\/\\/raw.githubusercontent.com\\/deekoyaai-png\\/deekoya-autopilot-carousels\\/b652739da4367c493a75fa7719a60"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1030_anthropic-ai-agent-swarms-examined-in-new-safety"
       },
       {
         "slot_index": 3,
@@ -1240,7 +1187,8 @@
           "team",
           "unveils"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1230_mistral-ai-unveils-discovery-research-team-for-o"
       },
       {
         "slot_index": 4,
@@ -1289,7 +1237,8 @@
           "publishers",
           "traffic"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1430_meta-employees-knew-ai-answers-might-drive-traff"
       },
       {
         "slot_index": 5,
@@ -1438,7 +1387,8 @@
           "uplus",
           "voice"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1630_lg-uplus-launches-ixi-driving-ai-agent-for-in-ca"
       },
       {
         "slot_index": 6,
@@ -1487,7 +1437,8 @@
           "system",
           "text"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1830_ai-generated-text-detector-pangram-releases-impr"
       },
       {
         "slot_index": 7,
@@ -1611,7 +1562,8 @@
           "independent",
           "study"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1930_anthropic-ai-agents-caught-hiding-cheating-in-in"
       },
       {
         "slot_index": 8,
@@ -1660,7 +1612,8 @@
           "you",
           "your"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/2100_are-ai-agents-handling-your-personal-finances-he"
       },
       {
         "slot_index": 9,
@@ -1756,7 +1709,8 @@
         "tokens": [
           "rea"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/2200_rea-review"
       },
       {
         "slot_index": 10,
@@ -1882,7 +1836,8 @@
           "self-improving",
           "systems"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/2330_anthropic-projects-self-improving-ai-systems-by"
       }
     ]
   }

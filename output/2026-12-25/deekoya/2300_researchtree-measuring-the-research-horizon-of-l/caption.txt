@@ -1,0 +1,25 @@
+🤖 AI models research papers kitna acche se samajh sakte hain?
+
+ResearchTree ek naya benchmark hai jo research papers ko self-contained problems mein convert karta hai!
+
+✅ Measures research horizons across atomic steps and whole papers
+✅ Features Curriculum RL for bottom-up model training
+✅ Includes 40 trees, 2,065 problems, and 62,540 judgments
+✅ Available publicly on GitHub and Hugging Face
+
+Save karo yeh post aur share karo AI tech geeks ke sath!
+
+Website: https://deekoyaai.in
+Shop: https://shop.deekoyaai.in
+Source: https://deekoyaai.in/research/cmy14jgqv000h3qa2t6pna3kn
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#ResearchTree #ArtificialIntelligence #LanguageModels #AIResearch #MachineLearning #DeepLearning #AIBenchmark #TechNews #DeekoyaAI #OpenSourceAI

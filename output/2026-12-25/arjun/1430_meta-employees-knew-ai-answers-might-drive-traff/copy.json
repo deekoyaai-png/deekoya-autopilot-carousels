@@ -1,0 +1,179 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Meta employees knew AI hurts publishers",
+      "subtitle": "Unredacted copyright lawsuit filing exposes internal Meta discussions on AI risks.",
+      "stats": [
+        {
+          "value": "2026",
+          "label": "Filing date"
+        },
+        {
+          "value": "0.24%",
+          "label": "External citations"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Lawsuit uncovers Meta AI internal chat",
+      "lead": "Unredacted court filing in copyright lawsuit between Entrepreneur magazine and Meta reveals employees discussing risks.",
+      "points": [
+        {
+          "title": "Entrepreneur vs Meta",
+          "desc": "Lawsuit brings unredacted filings to light, analyzed by Jason Kint."
+        },
+        {
+          "title": "Content training risk",
+          "desc": "Meta employees discussed the risk their AI models posed to source websites."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Internal admissions about publishers",
+      "lead": "",
+      "points": [
+        {
+          "title": "No sharing of benefits",
+          "desc": "One employee admitted: we are benefitting from their content without sharing the benefits($$)."
+        },
+        {
+          "title": "Disintermediating sites",
+          "desc": "An employee acknowledged that we are disintermediating websites."
+        },
+        {
+          "title": "Traffic away",
+          "desc": "Another flagged the risk that we drive traffic away from publishers' links."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Value to users vs publishers",
+      "stats": [
+        {
+          "value": "0.24%",
+          "label": "Responses with citations"
+        },
+        {
+          "value": "60%",
+          "label": "Drop in book sales"
+        }
+      ],
+      "points": [
+        {
+          "title": "Direct opposition",
+          "desc": "One employee put it bluntly: Value to users is in opposition to value to publishers."
+        },
+        {
+          "title": "Intentional design",
+          "desc": "Entrepreneur alleges Meta designed AI answers to prevent users clicking through to publisher websites."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TRAINING DATA",
+      "title": "Copyright and training claims",
+      "lead": "",
+      "points": [
+        {
+          "title": "Website pages",
+          "desc": "Entrepreneur alleges Meta used pages from its websites to train Llama 4, plus books."
+        },
+        {
+          "title": "Test citation rate",
+          "desc": "Internal test showed only a fraction of Meta AI responses shared external citations."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "IMPACT ON SALES",
+      "title": "Book sales drop after Llama release",
+      "lead": "",
+      "points": [
+        {
+          "title": "Llama 3 release impact",
+          "desc": "Rise in AI tools seems to have directly affected the bottom line through book sales."
+        },
+        {
+          "title": "Sales comparison",
+          "desc": "Sales of books closely tracking Llama answers dropped relative to other books."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PIRATED DATA",
+      "title": "Torrenting data details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Torrenting libraries",
+          "desc": "Suit points out Meta was torrenting pirated book libraries."
+        },
+        {
+          "title": "Uploading enabled",
+          "desc": "Meta left uploading enabled, uploading data to other users in turn."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Lawsuit ongoing details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Court filing",
+          "desc": "Details emerged from unredacted legal documents in the ongoing lawsuit."
+        },
+        {
+          "title": "Publisher concerns",
+          "desc": "Highlights growing tension between large AI labs and content publishers."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Transparency via unredacted court filings",
+        "Exposes internal tech industry discussions"
+      ],
+      "limits": [
+        "Allegations form part of an ongoing lawsuit",
+        "Highlights negative impact on publisher traffic"
+      ],
+      "verdict": "Unredacted court filings in Entrepreneur v. Meta reveal internal acknowledgment that AI models drive traffic away from publishers and benefit from content without sharing gains."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Meta Employees Knew AI Answers Hurt Publishers, Lawsuit Reveals",
+  "description": "Unredacted court filing shows Meta employees discussed how AI models drive traffic away from publishers and benefit from content without sharing benefits.",
+  "caption": "Meta employees knew AI answers might drive traffic away from publishers according to unredacted court documents from the Entrepreneur magazine lawsuit.\n\n✅ Lawsuit reveals internal Meta employee chats on AI risk\n✅ Employees admitted benefitting from content without sharing benefits\n✅ Internal test showed low external citation rate in responses\n✅ Book sales dropped after Llama 3 release\n\nSave this post, share with tech friends, and follow @ai_by_arjun_dayaveer for more AI news!\n\nVisit https://deekoyaai.in and store at https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy1l1mvv00013q9zkcdul55x",
+  "hashtags": [
+    "#Meta",
+    "#AI",
+    "#ArtificialIntelligence",
+    "#CopyrightLawsuit",
+    "#Llama4",
+    "#TechNews",
+    "#Publishers",
+    "#AIEthics",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

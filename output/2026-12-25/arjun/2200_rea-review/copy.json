@@ -1,0 +1,176 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Meet Rea: Reverse Engineer Apps with AI",
+      "subtitle": "Coding agent ke sath apps, native binaries aur browser behavior ko reverse engineer karein.",
+      "stats": [
+        {
+          "value": "Free",
+          "label": "Official site pricing"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Rea kya hai aur kaise kaam karta hai?",
+      "lead": "Rea ek coding agent tool hai jo aapko applications, native binaries aur browser behavior ko reverse engineer karne mein madad karta hai.",
+      "points": [
+        {
+          "title": "Coding Agent Support",
+          "desc": "Program ke run hone par usko inspect karta hai aur agent code padh kar explain karta hai."
+        },
+        {
+          "title": "Interactive Examples",
+          "desc": "Clear guides aur interactive demos milte hain jo features inspect aur modify karne mein help karte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Rea features jo ise special banate hain",
+      "lead": "",
+      "points": [
+        {
+          "title": "Specific Feature Questions",
+          "desc": "Program ya page ke baare mein agent se koi bhi specific feature question pooch sakte hain."
+        },
+        {
+          "title": "Runtime Inspection",
+          "desc": "Jab program execute ho raha ho, tabhi usko inspect kar sakte hain."
+        },
+        {
+          "title": "Multiple Target Support",
+          "desc": "Native binaries, JavaScript/Electron apps aur browser activity ko support karta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BEST USE CASES",
+      "title": "Rea kahan use kiya ja sakta hai?",
+      "stats": [
+        {
+          "value": "3+",
+          "label": "Supported target types"
+        }
+      ],
+      "points": [
+        {
+          "title": "Binary & Browser Analysis",
+          "desc": "Native binary functionality analyze karne aur browser runtime activity samajhne ke liye best hai."
+        },
+        {
+          "title": "RL Environments",
+          "desc": "Reinforcement-learning environment examples create karne mein helpful hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Step-by-step interactive demos",
+      "lead": "Rea mein kayi step-by-step interactive demos diye gaye hain.",
+      "points": [
+        {
+          "title": "Dinosaur Game Demo",
+          "desc": "Dinosaur game ke through interactive learning aur testing milti hai."
+        },
+        {
+          "title": "Calculator Functions",
+          "desc": "Calculator functions ko read aur modify karna seekh sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PRACTICAL EXAMPLE",
+      "title": "Login code aur demo clock tracing",
+      "lead": "Source ke anusaar, aap real examples bhi test kar sakte hain.",
+      "points": [
+        {
+          "title": "Aegis Login Code",
+          "desc": "Aegis ke six-digit login code ko uske released APK ke zariye trace kar sakte hain."
+        },
+        {
+          "title": "Demo Clock",
+          "desc": "Demo clock ko move karke dekh sakte hain ki woh har 30 seconds mein kyun change hoti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "HOW TO USE",
+      "title": "Rea ko use kaise karein?",
+      "lead": "",
+      "points": [
+        {
+          "title": "1. Set Up REA",
+          "desc": "REA site par visit karein aur start karne ke liye 'Set up REA' select karein."
+        },
+        {
+          "title": "2. Choose Target",
+          "desc": "Apna target type chuniye - native binary, JavaScript/Electron, ya browser activity."
+        },
+        {
+          "title": "3. Ask & Test",
+          "desc": "Agent se question poochein, code review karein, changes apply karke result test karein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Rea Pricing aur Access details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free Plan",
+          "desc": "Official site ke anusaar pricing Free hai aur website par free plan ya trial mention hai."
+        },
+        {
+          "title": "No Extra Pricing",
+          "desc": "Site par aur koi pricing details di nahi gayi hain. Official site par confirm zaroor karein."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict on Rea",
+      "pros": [
+        "Clear, step-by-step guides milti hain",
+        "Real time mein changes test karne ke liye interactive examples",
+        "Binaries, JavaScript aur browser jaise multiple targets supported"
+      ],
+      "limits": [
+        "Official site par koi specific limitations nahi batayi gayi hain"
+      ],
+      "verdict": "Agar aapko applications aur binaries reverse engineer karni hain, toh Rea ek free aur useful coding agent tool hai jo step-by-step guides ke sath aata hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Rea AI Tool Review: Reverse Engineer Apps with Coding Agent",
+  "description": "Rea review in Hinglish. Learn how Rea uses a coding agent to reverse engineer applications, native binaries, and browser behavior for free.",
+  "caption": "Rea tool ke baare mein poori jankari ab Hinglish mein!\n\n✅ Rea ek coding agent tool hai jo apps aur binaries reverse engineer karta hai\n✅ Native binaries, JavaScript/Electron aur browser activity support karta hai\n✅ Step-by-step interactive demos aur dinosaur game examples milte hain\n✅ Official site par pricing Free di gayi hai\n\nAisi hi AI updates ke liye follow karein @ai_by_arjun_dayaveer aur save karein!\n\nWebsite: https://deekoyaai.in/tools/rea\nStore: https://shop.deekoyaai.in\nSource: rea.tools",
+  "hashtags": [
+    "#ReaAI",
+    "#ReverseEngineering",
+    "#CodingAgent",
+    "#AItools",
+    "#TechNewsIndia",
+    "#AIBased",
+    "#AIbyArjunDayaveer",
+    "#DeveloperTools",
+    "#Programming",
+    "#AITrends",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,5 +1,5 @@
-Anthropic Releases AI-Built Quantum Topology Library in Lean
+Anthropic Releases AI-Built Quantum Topology Library in Lean 4
 
-#Anthropic #Lean4 #QuantumTopology
+#Anthropic #ClaudeAI #Lean4
 https://deekoyaai.in
 https://shop.deekoyaai.in

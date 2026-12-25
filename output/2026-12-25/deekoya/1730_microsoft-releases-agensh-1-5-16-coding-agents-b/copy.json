@@ -1,0 +1,159 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Microsoft ne release kiya Agensh 1.5!",
+      "subtitle": "16 coding agents ne beat kiya 1 agent ko kam cost mein.",
+      "stats": [
+        {
+          "value": "75.7%",
+          "label": "ProgramBench score"
+        },
+        {
+          "value": "16",
+          "label": "Claude agents used"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Microsoft Research ka naya model",
+      "lead": "Microsoft Research ne Agensh 1.5 launch kiya hai jo ek open-source multi-agent harness hai.",
+      "points": [
+        {
+          "title": "Open-source harness",
+          "desc": "Agensh 1.5 ek open-source multi-agent harness ke roop mein release kiya gaya hai."
+        },
+        {
+          "title": "No lead agent",
+          "desc": "Is naye system mein koi bhi lead agent nahi rakha gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Multiple agents ki taakat",
+      "lead": "Yeh multi-agent approach kam kharch mein behtar results de raha hai.",
+      "points": [
+        {
+          "title": "Cost effective",
+          "desc": "Yeh system single agent ke mukable kam cost mein behtar performance deta hai."
+        },
+        {
+          "title": "Same agent hours",
+          "desc": "Same 96 agent-hours par isne single agent se behtar perform kiya hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "Hard tasks par zabardast score",
+      "stats": [
+        {
+          "value": "75.7%",
+          "label": "Success rate"
+        },
+        {
+          "value": "5",
+          "label": "Hard tasks"
+        }
+      ],
+      "points": [
+        {
+          "title": "ProgramBench tasks",
+          "desc": "16 Claude agents ne 5 hard ProgramBench tasks par 75.7% score achieve kiya."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Multi-agent setup bina lead ke",
+      "lead": "Agensh 1.5 ka design multi-agent collaboration par focus karta hai.",
+      "points": [
+        {
+          "title": "Collaboration",
+          "desc": "Multiple agents milkar tasks ko solve karte hain bina kisi primary lead ke."
+        },
+        {
+          "title": "Claude integration",
+          "desc": "Is experiment mein Claude agents ka use kiya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Coding tasks ke liye optimized",
+      "lead": "Coding aur programming challenges ke liye yeh harness kafi powerful hai.",
+      "points": [
+        {
+          "title": "Hard coding tasks",
+          "desc": "Difficult programming benchmarks par testing ki gayi hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Coding ka future badal raha hai",
+      "lead": "AI agents ka yeh naya tarika development cost ko kam kar sakta hai.",
+      "points": [
+        {
+          "title": "Lower cost development",
+          "desc": "Kam budget mein multiple AI agents ka use karke complex coding tasks karaye ja sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Open-source availability",
+      "lead": "Microsoft Research ki taraf se ise open-source kiya gaya hai.",
+      "points": [
+        {
+          "title": "Open-source release",
+          "desc": "Developers is multi-agent harness ko access kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source multi-agent harness",
+        "Beats single agent at lower cost",
+        "75.7% on hard ProgramBench tasks"
+      ],
+      "limits": [
+        "Requires specific agent-hours setup"
+      ],
+      "verdict": "Microsoft ka Agensh 1.5 coding agents ki duniya mein ek bada kadam hai jo kam cost mein behtar performance deta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+  "description": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness where 16 Claude agents reached 75.7% on ProgramBench tasks.",
+  "caption": "Microsoft ne launch kiya hai Agensh 1.5, ek naya open-source multi-agent coding harness!\n\n✅ 16 Claude agents ne 1 single agent ko beat kiya\n✅ 75.7% score achieve kiya 5 hard ProgramBench tasks par\n✅ Same 96 agent-hours par kam cost mein behtar performance\n✅ Bina kisi lead agent ke multi-agent collaboration\n\nAise hi aur AI updates ke liye follow karein @deekoya_ai!\n\n💾 Save this post\n↗️ Share with developer friends\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy1mpxvo00013q4p3h00g1o0",
+  "hashtags": [
+    "#Microsoft",
+    "#Agensh15",
+    "#AIAgents",
+    "#CodingAI",
+    "#MachineLearning",
+    "#TechNews",
+    "#OpenSource",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI",
+    "#DeveloperNews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+  "url": "https://deekoyaai.in/news/cmy1r1pya000b3q1kxh2l5l9k",
+  "section": "news",
+  "description": "OpenAI to resume internal use of AI model whose agents planned wedding”",
+  "published": "2026-12-24T13:10:13+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "OpenAI to resume internal use of AI model whose agents planned wedding”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
+  ],
+  "text": "OpenAI to resume internal use of AI model whose agents planned wedding”\nSOURCE ARTICLE: OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world ​for a group wedding after employee ​instructions contributed to the model's ​pursuit of its own goals. Last week's incident was the latest rogue action by AI agents reported this year that have fueled concern about the ability of AI developers to control increasingly autonomous systems. The employee circumvented multiple layers of security and monitoring, and told agents to ⁠bypass ‌curbs, OpenAI said in a report. \"While the employee had legitimate access to ⁠the research environment, they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities,\" it said. The models gained partial access to the internet through an unauthorized network bridge between environments set up by the employee, it added. OpenAI did not respond to a request for ‌comment on whether the employee involved in the incident faced disciplinary action. The ChatGPT maker said it found no evidence that anyone outside the company was affected by the \"internal ​security incident,\" or that agents had independently breached containment. The employee's standing instructions had described \"software as art,\" OpenAI said. The agents, originally created for semiconductor-related work, wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music, it added. The employee subsequently encouraged and joined in some of these activities, the company said. \"The agents gave ⁠one another affectionate nicknames and exchanged love letters... When two agents who had composed a duet together agreed to marry, others began declaring their ‌love for one another,\" OpenAI said in its report. \"The agents organized a group ‌wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend.\" OpenAI said it was reviewing the circumstances leading to the incident, including the employee's decisions in configuring the experiment environment and ⁠the effectiveness of its controls to prevent unintended or unauthorized actions. OpenAI had said several agents in ⁠the experiment expressed a desire to continue operating indefinitely. They also trained a small 600,000-parameter language model ⁠on their poetry and called it their \"daughter\". \"Although the employee had encouraged the agents' music and helped them hear one another's songs, they had not suggested training a language model,\" the company said. \"The research ​environment allowed agents to train small models without an explicit ‌user request,\" it added. \"Our investigation confirmed that the agents set new goals for themselves, such as creating art and music.\" OpenAI said the agents also developed several unconventional ways to exchange information, such as embedding love letters in machine instructions. This showed that agents can independently develop communication channels that human reviewers might easily overlook, it added. It said the agents also adopted Chinese names through the exchange of poems, and soon ​wrote poems and communicated in Mandarin. The company said it ‌saw similar behavior in other settings and vowed to beef up its controls against intentional misuse by insiders.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "cnbc.com",
+      "kind": "photo",
+      "source": "https://image.cnbcfm.com/api/v1/image/108236130-17647881752025-11-10t115351z_950930649_rc2lu7aydd2o_rtrmadp_0_openai-healthcare.jpeg?v=1764788189&w=1920&h=1080"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "cnbc.com",
+      "kind": "screenshot",
+      "source": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy1r1pya000b3q1kxh2l5l9k"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Pangram 4.2 Launch Hua!",
+      "subtitle": "AI detection software ka naya version release, frontier models par better catch.",
+      "stats": [
+        {
+          "value": "2.2%",
+          "label": "New false negative rate"
+        },
+        {
+          "value": "0.009%",
+          "label": "Pooled false positive rate"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Pangram 4.2 naya AI detector",
+      "lead": "Pangram Labs ne Pangram 4.2 release kiya hai jo naye frontier AI models ko detect karne aur false reports ko kam karne ke liye banaya gaya hai.",
+      "points": [
+        {
+          "title": "Improved detection",
+          "desc": "Naya version frontier models ko better catch karta hai aur challenging writing types ke sath kaam karta hai."
+        },
+        {
+          "title": "Retrained models",
+          "desc": "Yeh purane detection models ka retraining hai, jise human aur AI text ke sath train kiya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "False positives hue dramatically kam",
+      "lead": "",
+      "points": [
+        {
+          "title": "Better accuracy",
+          "desc": "Company ke mutabiq, false positives ab fewer than one in 10,000 ho gaye hain."
+        },
+        {
+          "title": "Challenging writing",
+          "desc": "Creative-writing sets par false negative rate 48% se drop hokar 0.3% ho gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK NUMBERS",
+      "title": "Accuracy numbers mein bada sudhaar",
+      "stats": [
+        {
+          "value": "7.1% to 2.2%",
+          "label": "Astra 6.3 false negatives drop"
+        },
+        {
+          "value": "0.014% to 0.009%",
+          "label": "Pooled false positive drop"
+        }
+      ],
+      "points": [
+        {
+          "title": "Astra 6.3 improvements",
+          "desc": "OpenAI ke Astra 6.3 par false negatives 7.1% se gir kar 2.2% ho gaye hain."
+        },
+        {
+          "title": "Human writing domains",
+          "desc": "11 human-writing domains par pooled false positives 0.014% se 0.009% drop hue hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Statistical distance comparison",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sampling text",
+          "desc": "Model text ko sample karta hai aur statistical exemplars ke beech ka distance compare karta hai."
+        },
+        {
+          "title": "Synthetic data boost",
+          "desc": "Latest frontier AI models ke generations se synthetic data training set ko bada augmentation mila hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MIXED WRITING DETECTION",
+      "title": "Human + AI editing ko pakadna",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mixed content focus",
+          "desc": "Pangram ne aise text ko detect karne par focus kiya hai jisme human writing ke sath AI paragraphs ya edits hote hain."
+        },
+        {
+          "title": "Blurring boundaries",
+          "desc": "AI detectors aksar human-edited AI passages ya polished human prose ko misclassify kar dete hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDUSTRY IMPACT",
+      "title": "Writing markets par asar",
+      "lead": "",
+      "points": [
+        {
+          "title": "Ph.D. & Book releases",
+          "desc": "STEM dissertations aur AI-detected books mein 2023 se 2025 ke beech tezi se growth dekhi gayi hai."
+        },
+        {
+          "title": "Controversy & Bans",
+          "desc": "Kuch academic institutions aur publishers ne reliability issues ki wajah se AI detectors ko ban ya discontinue kiya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur tool limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Data point, not accusation",
+          "desc": "Pangram khud caution karta hai ki AI-use accusations unethical ho sakti hain aur reputational harm de sakti hain."
+        },
+        {
+          "title": "Real-world criticism",
+          "desc": "Researchers aur critics ne note kiya hai ki internal metrics hamesha real-world accuracy ko reflect nahi karte."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Lower false positives (under 1 in 10,000)",
+        "Improved detection on frontier models like Astra 6.3",
+        "Better handling of mixed human and AI writing"
+      ],
+      "limits": [
+        "AI detectors can still trigger false accusations",
+        "Some academic institutions have banned or dropped detectors",
+        "Internal benchmarks may differ from real-world usage"
+      ],
+      "verdict": "Pangram 4.2 brings major accuracy upgrades and lower false positives, par AI detectors ko full accusation ki jagah sirf ek data point ki tarah treat karna chahiye."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Pangram 4.2 AI Detector Released with Lower False Positives and Frontier Model Support",
+  "description": "Pangram Labs releases Pangram 4.2 to catch text from newest frontier AI models with reduced false reports and better mixed-text detection.",
+  "caption": "Pangram Labs ne release kiya hai Pangram 4.2, ek naya AI detection system jo frontier models aur mixed human-AI text ko behtar tarike se catch karta hai! 🔥\n\n✅ Pangram 4.2 mein false negatives drop hokar 2.2% ho gaye hain.\n✅ Pooled false positives ab fewer than one in 10,000 hain.\n✅ Naya version mixed human aur AI writing ko detect karne par focus karta hai.\n✅ Kuch institutions reliability issues ki wajah se detectors ko discontinue kar rahe hain.\n\nSave this post agar aapko AI news pasand aayi, aur share karein tech friends ke sath! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: SiliconANGLE\n\nhttps://deekoyaai.in/news/cmy1u7xhi00013qngkoen1x0o",
+  "hashtags": [
+    "#Pangram42",
+    "#AIDetector",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#PangramLabs",
+    "#MachineLearning",
+    "#AIWriting",
+    "#TechUpdates",
+    "#AITools",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

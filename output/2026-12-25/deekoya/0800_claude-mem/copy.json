@@ -32,16 +32,8 @@
           "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
         },
         {
-          "title": "SOURCE ARTICLE",
-          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
-        },
-        {
-          "title": "If you might want it",
-          "desc": "If you might want it back, export it first, on the web or in Claude Desktop (Export memory on the same Settings page), because the option disappears once memory is off."
-        },
-        {
-          "title": "If you see Memory under",
-          "desc": "If you see Memory under Settings > Capabilities, or a switch called Generate memory from chat history, you have the older version of memory, and the steps look different."
+          "title": "Claude Mem is an open-source",
+          "desc": "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and…"
         }
       ]
     },
@@ -89,16 +81,16 @@
           "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
         },
         {
-          "title": "SOURCE ARTICLE",
-          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+          "title": "Claude Mem is an open-source",
+          "desc": "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and…"
         },
         {
           "title": "Detailed prices haven't been checked",
           "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
         },
         {
-          "title": "SOURCE ARTICLE",
-          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
+          "title": "Claude Mem is an open-source",
+          "desc": "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and…"
         }
       ]
     },
@@ -113,12 +105,8 @@
           "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
         },
         {
-          "title": "SOURCE ARTICLE",
-          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
-        },
-        {
-          "title": "If you might want it",
-          "desc": "If you might want it back, export it first, on the web or in Claude Desktop (Export memory on the same Settings page), because the option disappears once memory is off."
+          "title": "Claude Mem is an open-source",
+          "desc": "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and…"
         }
       ]
     },
@@ -133,12 +121,8 @@
           "desc": "Detailed prices haven't been checked from the official site yet; see Claude Mem."
         },
         {
-          "title": "SOURCE ARTICLE",
-          "desc": "Claude’s memory is on by default for Free, Pro, Max and Ultra plans, on the web, in Claude Desktop and in the phone app."
-        },
-        {
-          "title": "If you might want it",
-          "desc": "If you might want it back, export it first, on the web or in Claude Desktop (Export memory on the same Settings page), because the option disappears once memory is off."
+          "title": "Claude Mem is an open-source",
+          "desc": "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and…"
         }
       ]
     },
@@ -153,9 +137,9 @@
         "The code is on GitHub at thedotmack/claude-mem, where it had 103,611 stars when we last…"
       ],
       "limits": [
-        "Your saved memory is included in data exports.",
-        "Owners and Primary Owners can turn memory on or off for the whole organization in…",
-        "When it is off, members can’t turn it back on for themselves, and existing entries are…"
+        "Claude Mem pricing: Listed as Free.",
+        "Detailed prices haven't been checked from the official site yet; see Claude Mem.",
+        "Claude Mem is an open-source AI tool in the Coding category: Persistent Context Across…"
       ],
       "verdict": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini…"
     },

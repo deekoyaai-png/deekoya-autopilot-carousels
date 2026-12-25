@@ -1,0 +1,24 @@
+Pangram Labs ne release kiya hai Pangram 4.2, ek naya AI detection system jo frontier models aur mixed human-AI text ko behtar tarike se catch karta hai! 🔥
+
+✅ Pangram 4.2 mein false negatives drop hokar 2.2% ho gaye hain.
+✅ Pooled false positives ab fewer than one in 10,000 hain.
+✅ Naya version mixed human aur AI writing ko detect karne par focus karta hai.
+✅ Kuch institutions reliability issues ki wajah se detectors ko discontinue kar rahe hain.
+
+Save this post agar aapko AI news pasand aayi, aur share karein tech friends ke sath! Follow @ai_by_arjun_dayaveer for daily AI updates.
+
+Website: https://deekoyaai.in
+Shop: https://shop.deekoyaai.in
+Source: SiliconANGLE
+
+https://deekoyaai.in/news/cmy1u7xhi00013qngkoen1x0o
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#Pangram42 #AIDetector #ArtificialIntelligence #AINews #TechNews #PangramLabs #MachineLearning #AIWriting #TechUpdates #AITools #DeekoyaAI

@@ -1,0 +1,27 @@
+{
+  "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+  "url": "https://deekoyaai.in/news/cmy1mpxvo00013q4p3h00g1o0",
+  "section": "news",
+  "description": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7%…",
+  "published": "2026-12-24T13:59:18+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "MarkTechPost · 24 Dec 2026 Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents B."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+  ],
+  "text": "MarkTechPost · 24 Dec 2026 Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents B.",
+  "images": [
+    {
+      "path": "shot_0.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy1mpxvo00013q4p3h00g1o0"
+    }
+  ]
+}

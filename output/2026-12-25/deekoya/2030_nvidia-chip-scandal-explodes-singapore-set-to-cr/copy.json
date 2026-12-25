@@ -1,0 +1,167 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Nvidia chip scandal explodes in Singapore",
+      "subtitle": "Singapore is poised to criminally charge data centre firm Megaspeed in a massive global probe.",
+      "stats": [
+        {
+          "value": "1st",
+          "label": "First nation pressing charges"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Megaspeed faces criminal charges",
+      "lead": "Singapore is set to become the first country to press criminal charges against data centre firm Megaspeed amid a global espionage and corporate scandal.",
+      "points": [
+        {
+          "title": "Court filing on Monday",
+          "desc": "Prosecutors are due to charge Megaspeed under anti-money laundering legislation relating to criminal proceeds."
+        },
+        {
+          "title": "Nvidia and Jensen Huang",
+          "desc": "The scandal involves Nvidia and its CEO Jensen Huang, shaking up Southeast Asia's tech landscape."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Global espionage & export probe",
+      "lead": "",
+      "points": [
+        {
+          "title": "US Export Controls Probe",
+          "desc": "The US government is probing Megaspeed over suspected breaches of export controls on advanced Nvidia chips."
+        },
+        {
+          "title": "Espionage Allegations",
+          "desc": "US intelligence alleged that former CEO Alice Huang was passing information to China's Ministry of State Security."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Inside the Megaspeed controversy",
+      "stats": [
+        {
+          "value": "Feb 2025",
+          "label": "Office raided by police"
+        }
+      ],
+      "points": [
+        {
+          "title": "Shao Shuwei indictment",
+          "desc": "US prosecutors indicted a Chinese national over the alleged diversion of computer servers containing Nvidia chips."
+        },
+        {
+          "title": "Loophole exploitation",
+          "desc": "Megaspeed supplied chips allowing Chinese AI companies to remotely tap computing power via a loophole open until November."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KEY DETAILS",
+      "title": "How the chip diversion worked",
+      "lead": "",
+      "points": [
+        {
+          "title": "Remote computing power",
+          "desc": "Data centres enabled Chinese AI companies to remotely access blocked computing power."
+        },
+        {
+          "title": "Physical smuggling",
+          "desc": "American investigators also suspect Megaspeed of physically smuggling restricted chips into China."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KEY DETAILS",
+      "title": "Leadership under the scanner",
+      "lead": "",
+      "points": [
+        {
+          "title": "Alice Huang in China",
+          "desc": "Former CEO Alice Huang is believed to be residing in China after being barred from re-entering Singapore."
+        },
+        {
+          "title": "Unknown shareholder location",
+          "desc": "The location of the company's sole shareholder, Singaporean national James Tan, remains unknown."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & RESPONSE",
+      "title": "Singapore's response to the crisis",
+      "lead": "",
+      "points": [
+        {
+          "title": "Protecting financial hub status",
+          "desc": "Singapore is pushing to dispel perceptions that it serves as a conduit for banned US technology heading to China."
+        },
+        {
+          "title": "Inspector appointed",
+          "desc": "National Security Minister K. Shanmugam revealed the appointment of an inspector, emphasizing zero tolerance for smuggling."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Investigation timeline & status",
+      "lead": "",
+      "points": [
+        {
+          "title": "February 2026 update",
+          "desc": "Authorities determined insufficient evidence to charge Alice Huang criminally, issuing a warning instead."
+        },
+        {
+          "title": "US assistance questioned",
+          "desc": "Singapore stated the US offered minimal assistance during the probe into Alice Huang."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Strict criminal charges initiated by Singapore",
+        "Crackdown on export control loopholes"
+      ],
+      "limits": [
+        "Key individuals like James Tan location unknown",
+        "Past minimal US assistance in investigations"
+      ],
+      "verdict": "Singapore's upcoming criminal charges against Megaspeed mark a major escalation in the global Nvidia chip export and espionage probe."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Nvidia Chip Scandal: Singapore to Criminally Charge Megaspeed in Probe",
+  "description": "Singapore is set to criminally charge data centre firm Megaspeed in a massive Nvidia chip export and espionage probe.",
+  "caption": "Nvidia chip scandal explodes as Singapore prepares to criminally charge Megaspeed!\n\n✅ Singapore poised to press criminal charges under anti-money laundering laws\n✅ US probing Megaspeed over advanced Nvidia chip export controls\n✅ Former CEO Alice Huang linked to espionage allegations\n✅ Singapore moves to protect its standing as a trusted financial hub\n\nSave this post, share with tech friends, and follow @deekoya_ai for more updates!\n\nCheck out https://deekoyaai.in and shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy1wvihs00043qj4x0vwhhdk",
+  "hashtags": [
+    "#Nvidia",
+    "#Megaspeed",
+    "#Singapore",
+    "#AI",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#ChipScandal",
+    "#USChina",
+    "#DeekoyaAI",
+    "#TechUpdate"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

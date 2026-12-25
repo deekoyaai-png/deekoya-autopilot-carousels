@@ -1,0 +1,173 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI Agents in Personal Finance: Security Risks & Guidance",
+      "subtitle": "Financial institutions release new guidance as autonomous AI agents access bank accounts.",
+      "stats": [
+        {
+          "value": "Dec 2026",
+          "label": "Latest security warnings"
+        },
+        {
+          "value": "Banks",
+          "label": "Restricting agent activity"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AI moving beyond simple chatbots",
+      "lead": "AI companies are deploying personalized financial tools that take action within bank, brokerage, and credit card accounts.",
+      "points": [
+        {
+          "title": "Agentic banking phase",
+          "desc": "AI tools complete tasks like rolling over 401(k)s or moving money to high-yield savings."
+        },
+        {
+          "title": "Autonomous actions",
+          "desc": "Tools prevent overdrafts, track subscriptions, and automate investments with permission."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Security warnings from major banks",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unauthorized AI agents",
+          "desc": "Banks detected unauthorized AI agents operating independently inside customer accounts in late October."
+        },
+        {
+          "title": "Credentials risk",
+          "desc": "Institutions advise users never to share passwords or user IDs with AI-enabled outside services."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BANK LIABILITY RULES",
+      "title": "Who is responsible for agent actions?",
+      "stats": [
+        {
+          "value": "Liability",
+          "label": "Customer responsibility"
+        }
+      ],
+      "points": [
+        {
+          "title": "Updated terms",
+          "desc": "JPMorgan Chase, Citi, and Wells Fargo updated terms stating customers are liable for losses from AI agent activity."
+        },
+        {
+          "title": "Shared access comparison",
+          "desc": "Giving credentials to AI is treated like sharing banking info with a spouse or teenager."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW BANKS RESPOND",
+      "title": "Blocking and restricting AI agents",
+      "lead": "",
+      "points": [
+        {
+          "title": "Charles Schwab blocks agents",
+          "desc": "Some banks have chosen to completely block AI agents from their respective platforms."
+        },
+        {
+          "title": "Security concerns",
+          "desc": "Banks cite privacy, liability, and unpredictable agent behavior as reasons for restrictions."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DATA PRIVACY CONCERNS",
+      "title": "Can you take back your data?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Difficult data retrieval",
+          "desc": "Once AI agents obtain information, it can be hard to fully withdraw access or take back seen data."
+        },
+        {
+          "title": "Varying storage rules",
+          "desc": "Data use differs across companies and depends on permission levels, like model training."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "SAFER ALTERNATIVES",
+      "title": "Using 'read-only' AI tools",
+      "lead": "",
+      "points": [
+        {
+          "title": "Read-only access",
+          "desc": "AI can analyze financial data without the ability to move money or manipulate accounts."
+        },
+        {
+          "title": "Google Gemini & Anthropic",
+          "desc": "Offer read-only tools through Plaid as an intermediary between institutions and tech companies."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact on bank business models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Changing profit margins",
+          "desc": "AI tools automatically moving money to higher-yielding accounts could increase bank expenses."
+        },
+        {
+          "title": "Fewer consumer mistakes",
+          "desc": "Attention from AI balance sheet analysis may help users avoid costly financial errors."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Automates budgeting and investments",
+        "Read-only tools offer safe analysis",
+        "Prevents costly financial mistakes"
+      ],
+      "limits": [
+        "High liability risks for account sharing",
+        "Hard to withdraw data once shared",
+        "Banks actively blocking unauthorized agents"
+      ],
+      "verdict": "Exercise extreme caution with agentic finance. Avoid sharing credentials with AI tools and stick to read-only alternatives until clearer safety standards emerge."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "AI Agents Managing Finances: Bank Security Warnings and Rules Explained",
+  "description": "Learn what security experts and major banks say about personal finance AI agents, liability risks, data privacy, and safe read-only alternatives.",
+  "caption": "✅ Financial institutions are issuing new warnings as autonomous AI agents start managing personal bank accounts.\n✅ Banks like JPMorgan, Citi, and Wells Fargo state users are liable for losses if they share login credentials with AI tools.\n✅ Charles Schwab and other banks are actively blocking or restricting unauthorized AI agents.\n✅ Safe alternatives include read-only tools via Plaid from providers like Google Gemini and Anthropic.\n\nSave this post to protect your finances, share with friends exploring AI tools, and follow @ai_by_arjun_dayaveer for daily AI news!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource URL: https://deekoyaai.in/news/cmy1wugvs00013qj4jllf8dpn",
+  "hashtags": [
+    "#AIAgents",
+    "#PersonalFinance",
+    "#BankingSecurity",
+    "#ArtificialIntelligence",
+    "#FintechNews",
+    "#CyberSecurity",
+    "#TechNews",
+    "#AIUpdates",
+    "#Banking",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

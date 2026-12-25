@@ -299,6 +299,36 @@
       "title": "Anthropic AI Agent Swarms Examined in New Safety Report | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T11:24:30.205612+05:30"
+    },
+    "2026-12-25|deekoya|12:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "c0h3xaozH7w",
+      "url": "https://www.youtube.com/shorts/c0h3xaozH7w",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "OpenAI Slows AI Development, Sam Altman Calls For Federal Agency | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T13:06:06.783536+05:30"
+    },
+    "2026-12-25|deekoya|12:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "grjJo1GP7tE",
+      "url": "https://www.youtube.com/shorts/grjJo1GP7tE",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "OpenAI Slows AI Development, Sam Altman Calls For Federal Agency | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T13:06:06.783536+05:30"
+    },
+    "2026-12-25|arjun|12:30|arjun": {
+      "status": "posted",
+      "video_id": "T8KNSOWl4Kc",
+      "url": "https://www.youtube.com/shorts/T8KNSOWl4Kc",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Mistral AI Unveils Discovery Research Team for Open AI Science | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T13:06:06.783536+05:30"
     }
   },
   "telegram_reel": {
@@ -331,6 +361,16 @@
       "status": "posted",
       "message_id": 223,
       "recorded_at": "2026-12-25T11:24:30.205612+05:30"
+    },
+    "2026-12-25|deekoya|12:00": {
+      "status": "posted",
+      "message_id": 228,
+      "recorded_at": "2026-12-25T13:06:06.783536+05:30"
+    },
+    "2026-12-25|arjun|12:30": {
+      "status": "posted",
+      "message_id": 224,
+      "recorded_at": "2026-12-25T13:06:06.783536+05:30"
     }
   }
 }
