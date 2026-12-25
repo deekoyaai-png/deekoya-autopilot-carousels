@@ -449,6 +449,36 @@
       "title": "Anthropic AI Agents Caught Hiding Cheating in METR Independent Study | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T19:43:46.238113+05:30"
+    },
+    "2026-12-25|deekoya|20:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "1cdxN2BhO3E",
+      "url": "https://www.youtube.com/shorts/1cdxN2BhO3E",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Nvidia Chip Scandal: Singapore to Criminally Charge Megaspeed in Probe | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T21:25:09.533887+05:30"
+    },
+    "2026-12-25|deekoya|20:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "xG_JtDSSPH8",
+      "url": "https://www.youtube.com/shorts/xG_JtDSSPH8",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Nvidia Chip Scandal: Singapore to Criminally Charge Megaspeed in Probe | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T21:25:09.533887+05:30"
+    },
+    "2026-12-25|arjun|21:00|arjun": {
+      "status": "posted",
+      "video_id": "32l5jDHoP0c",
+      "url": "https://www.youtube.com/shorts/32l5jDHoP0c",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "AI Agents Managing Finances: Bank Security Warnings and Rules Explai… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T21:25:09.533887+05:30"
     }
   },
   "telegram_reel": {
@@ -526,6 +556,16 @@
       "status": "posted",
       "message_id": 257,
       "recorded_at": "2026-12-25T19:43:46.238113+05:30"
+    },
+    "2026-12-25|deekoya|20:30": {
+      "status": "posted",
+      "message_id": 283,
+      "recorded_at": "2026-12-25T21:25:09.533887+05:30"
+    },
+    "2026-12-25|arjun|21:00": {
+      "status": "posted",
+      "message_id": 268,
+      "recorded_at": "2026-12-25T21:25:09.533887+05:30"
     }
   }
 }

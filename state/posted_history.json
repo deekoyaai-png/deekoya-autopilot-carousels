@@ -317,6 +317,68 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T15:55:04.890642+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy1wvihs00043qj4x0vwhhdk",
+      "title": "Nvidia chip scandal explodes: Singapore set to criminally charge Megaspeed in global probe",
+      "tokens": [
+        "ago",
+        "charge",
+        "chip",
+        "criminally",
+        "explodes",
+        "global",
+        "india",
+        "megaspeed",
+        "news.net",
+        "nvidia",
+        "policy",
+        "probe",
+        "scandal",
+        "set",
+        "singapore"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-25T15:55:09.426717+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy1wugvs00013qj4jllf8dpn",
+      "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
+      "tokens": [
+        "agents",
+        "experts",
+        "finances",
+        "handling",
+        "here",
+        "know",
+        "personal",
+        "security",
+        "want",
+        "you",
+        "your"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
