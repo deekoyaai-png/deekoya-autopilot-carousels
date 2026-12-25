@@ -565,8 +565,38 @@
           "microsoft",
           "releases"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-25/deekoya/1730_microsoft-releases-agensh-1-5-16-coding-agents-b"
+        "status": "published",
+        "output_dir": "output/2026-12-25/deekoya/1730_microsoft-releases-agensh-1-5-16-coding-agents-b",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-25/deekoya/1730"
+          },
+          "facebook": {
+            "status": "posted",
+            "id": "1458980980637093_122115069483566417"
+          },
+          "instagram": {
+            "status": "posted",
+            "id": "18227066929345852"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 7,
@@ -1387,38 +1417,8 @@
           "uplus",
           "voice"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-25/arjun/1630_lg-uplus-launches-ixi-driving-ai-agent-for-in-ca",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-25/arjun/1630"
-          },
-          "facebook": {
-            "status": "posted",
-            "id": "1461453170386275_122115156711565896"
-          },
-          "instagram": {
-            "status": "posted",
-            "id": "17922867135542174"
-          },
-          "threads": {
-            "status": "posted",
-            "id": "18036375617919787"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-25/arjun/1630_lg-uplus-launches-ixi-driving-ai-agent-for-in-ca"
       },
       {
         "slot_index": 6,

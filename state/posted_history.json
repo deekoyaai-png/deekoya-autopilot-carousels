@@ -237,6 +237,33 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-25T12:01:53.904983+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy1mpxvo00013q4p3h00g1o0",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "tokens": [
+        "1.5",
+        "agensh",
+        "agents",
+        "beat",
+        "coding",
+        "cost",
+        "lower",
+        "microsoft",
+        "releases"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "posted",
+        "instagram": "posted",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

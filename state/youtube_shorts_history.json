@@ -389,6 +389,26 @@
       "title": "LG Uplus Launches ixi Driving AI Agent for In-Car Voice Control | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-25T17:13:58.570637+05:30"
+    },
+    "2026-12-25|deekoya|17:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "MI4S1MhczDg",
+      "url": "https://www.youtube.com/shorts/MI4S1MhczDg",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T17:31:54.008424+05:30"
+    },
+    "2026-12-25|deekoya|17:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "2cwd-KTI-9w",
+      "url": "https://www.youtube.com/shorts/2cwd-KTI-9w",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-25T17:31:54.008424+05:30"
     }
   },
   "telegram_reel": {
@@ -451,6 +471,11 @@
       "status": "posted",
       "message_id": 246,
       "recorded_at": "2026-12-25T17:13:58.570637+05:30"
+    },
+    "2026-12-25|deekoya|17:30": {
+      "status": "posted",
+      "message_id": 261,
+      "recorded_at": "2026-12-25T17:31:54.008424+05:30"
     }
   }
 }
