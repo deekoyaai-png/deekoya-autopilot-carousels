@@ -755,40 +755,8 @@
         "tokens": [
           "langflow"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-26/deekoya/1900_langflow",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-26/deekoya/1900"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AJAf-5KSDKf165yN-EQyswL\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AaZa5qvAD-QSVp48gkhsIDo\"}}"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-26/deekoya/1900_langflow"
       },
       {
         "slot_index": 8,
@@ -1485,41 +1453,8 @@
           "turn",
           "videos"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-26/arjun/1830_ai-agents-still-struggle-to-turn-meeting-videos",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-26/arjun/1830"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AmjtMlPvyQcZBubgWYK1nT_\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AlPUps6NZIFVA2YrqvP0y4P\"}}"
-          },
-          "threads": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AdYTzW6Fnd0UpntDgZI8Chj\"}}"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-26/arjun/1830_ai-agents-still-struggle-to-turn-meeting-videos"
       },
       {
         "slot_index": 7,
@@ -1572,8 +1507,41 @@
           "third",
           "top"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-26/arjun/1930_even-top-ai-agents-still-miss-nearly-a-third-of"
+        "status": "published",
+        "output_dir": "output/2026-12-26/arjun/1930_even-top-ai-agents-still-miss-nearly-a-third-of",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-26/arjun/1930"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AEJIVi_k7pgXez6_1uEEKmH\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Auu2CgQ7MMNSTDqaz75EjUN\"}}"
+          },
+          "threads": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A5-mRkdst8Uc-nB-fINzGpH\"}}"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 8,

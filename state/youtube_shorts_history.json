@@ -739,6 +739,16 @@
       "title": "AI agents struggle to edit files from meeting videos, Alibaba study… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T19:08:12.148270+05:30"
+    },
+    "2026-12-26|arjun|19:30|arjun": {
+      "status": "posted",
+      "video_id": "pyd850g3Lms",
+      "url": "https://www.youtube.com/shorts/pyd850g3Lms",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Google Deepmind MultiVerse Benchmark: AI Agents Fail Tasks | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T19:30:28.025786+05:30"
     }
   },
   "telegram_reel": {
@@ -886,6 +896,11 @@
       "status": "posted",
       "message_id": 344,
       "recorded_at": "2026-12-26T19:08:12.148270+05:30"
+    },
+    "2026-12-26|arjun|19:30": {
+      "status": "posted",
+      "message_id": 355,
+      "recorded_at": "2026-12-26T19:30:28.025786+05:30"
     }
   }
 }

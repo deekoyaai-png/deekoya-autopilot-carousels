@@ -663,6 +663,37 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T14:00:27.916564+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy2psa1z00013qeyff2succd",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "tokens": [
+        "agents",
+        "benchmark",
+        "deepmind",
+        "even",
+        "everyday",
+        "finds",
+        "google",
+        "miss",
+        "nearly",
+        "still",
+        "tasks",
+        "third",
+        "top"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
