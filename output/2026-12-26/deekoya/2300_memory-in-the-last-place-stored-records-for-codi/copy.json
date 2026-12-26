@@ -1,0 +1,175 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Coding Agents Ki Memory Ka Naya Rule",
+      "subtitle": "Last-place memory rule with a prepaid loss account to fix LLM agent errors.",
+      "stats": [
+        {
+          "value": "0.461",
+          "label": "Net solved functions gain"
+        },
+        {
+          "value": "< 0.05",
+          "label": "Loss against stopping"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New Research On Coding Agent Memory",
+      "lead": "A new study by Mehmet Iscan introduces a last-place memory rule with a prepaid loss account for LLM coding agents.",
+      "points": [
+        {
+          "title": "The Problem with Memory",
+          "desc": "Unsuitable records retrieved from earlier issues can make an LLM fail tasks it would otherwise solve alone."
+        },
+        {
+          "title": "Prepaid Loss Account",
+          "desc": "A budget covers the cost and worst-case harm of each last attempt until human assessment or hidden tests check it."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Memory Rules Matter",
+      "lead": "Coding agents often reuse past fixes, but bad memory can destroy solutions that the model could solve without help.",
+      "points": [
+        {
+          "title": "Hiding Averages",
+          "desc": "Reported changes range from a loss to gains of over ten percentage points depending on the benchmark and model."
+        },
+        {
+          "title": "Success to Failure",
+          "desc": "Studies show that 4.8% to 9.9% of run pairs turned from success to failure when bad memory was introduced."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK RESULTS",
+      "title": "Evaluated on Qwen Models",
+      "stats": [
+        {
+          "value": "274",
+          "label": "Faulty MBPP+ functions"
+        },
+        {
+          "value": "108",
+          "label": "HumanEvalFix functions"
+        }
+      ],
+      "points": [
+        {
+          "title": "Model Testing",
+          "desc": "The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B models."
+        },
+        {
+          "title": "Net Gain Measured",
+          "desc": "On MBPP+, the larger LLM gained a net 0.461 solved functions per failed one over another retry."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "The Last-Place Memory Rule",
+      "lead": "To keep the gain without losing baseline performance, the strategy changes when memory is introduced.",
+      "points": [
+        {
+          "title": "First Without Memory",
+          "desc": "The LLM first attempts to solve the issue entirely without using any historical memory records."
+        },
+        {
+          "title": "Clean Context Last Attempt",
+          "desc": "Only when all attempts fail tests is one record placed in a clean context for a final attempt, kept only if it passes."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TESTING HARM",
+      "title": "Measuring Loss Against Retries",
+      "lead": "Researchers tested incorrect patches to see how much harm the memory approach could potentially cause.",
+      "points": [
+        {
+          "title": "Low Loss Rate",
+          "desc": "Any loss against stopping was below 0.05, while the loss against another retry stood at 0.082."
+        },
+        {
+          "title": "Budget Protection",
+          "desc": "A budget of 5 held the maximum net loss of the larger LLM to 4.0 functions across 400 replayed streams."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PROVED PROPERTIES",
+      "title": "Guarantees of the New Rule",
+      "lead": "The research establishes mathematical and logical properties to ensure safe execution.",
+      "points": [
+        {
+          "title": "Cost & Harm Bounded",
+          "desc": "Provided assessments are correct, cost and harm remain strictly bounded, and no single issue affects another."
+        },
+        {
+          "title": "Solutions Preserved",
+          "desc": "A solution that has already passed the tests is never replaced by the agent."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access & Research Availability",
+      "lead": "This study is available as an open research paper from Yildiz Technical University.",
+      "points": [
+        {
+          "title": "ArXiv Paper",
+          "desc": "Authored by Mehmet Iscan from PythaLab, Yildiz Technical University, Istanbul, Türkiye."
+        },
+        {
+          "title": "Open Preprint",
+          "desc": "Published under arXiv:2612.41406v1 [cs.AI] on 24 December 2026."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERdict",
+      "title": "Quick verdict",
+      "pros": [
+        "Adds solutions within a preset loss limit without learning which records to trust",
+        "Successfully bounds cost and worst-case harm for coding agents"
+      ],
+      "limits": [
+        "Records only describing faults gave smaller LLMs no significant gain",
+        "Requires proper budget configurations to prevent negative net outcomes"
+      ],
+      "verdict": "A robust framework for coding agents that uses a last-place memory rule and prepaid loss account to boost performance while protecting baseline task success."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Memory in the Last Place: Stored Records for Coding Agents AI Research",
+  "description": "Explore the new AI research paper introducing a last-place memory rule with a prepaid loss account for LLM coding agents to control net loss and boost performance.",
+  "caption": "Coding agents face a major issue: bad memory can ruin tasks they could solve alone! 🤖\n\n✅ New research proposes a last-place memory rule with a prepaid loss account\n✅ Tested on Qwen3.5-4B and Qwen2.5-1.5B using MBPP+ and HumanEvalFix benchmarks\n✅ Achieved a net gain of 0.461 solved functions per failed one over regular retries\n✅ Keeps cost and worst-case harm strictly bounded within a preset budget limit\n\n💾 Save this post to remember how memory rules protect LLM agents!\n🔄 Share with your AI developer friends!\n👉 Follow @deekoya_ai for daily AI research updates!\n\nRead more at https://deekoyaai.in and check out store items at https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmy2jzsbh000e3qfeknsuwk6r",
+  "hashtags": [
+    "#CodingAgents",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#LLM",
+    "#AIResearch",
+    "#PythonCoding",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AIBenchmark",
+    "#SoftwareEngineering"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

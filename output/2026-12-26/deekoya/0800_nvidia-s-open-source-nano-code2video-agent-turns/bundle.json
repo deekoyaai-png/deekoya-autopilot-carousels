@@ -1,0 +1,39 @@
+{
+  "title": "Nvidia s open-source nano-code2video agent turns code into editable 3D scenes",
+  "url": "https://deekoyaai.in/news/cmy3cvkpz00013qpq6jevg8cm",
+  "section": "news",
+  "description": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo…",
+  "published": "2026-12-25T18:45:28+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+  ],
+  "text": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI.\nSOURCE ARTICLE: Nvidia's \"nano-code2video\" generates editable 3D scenes directly from code. For a rally racing demo, AI agents built a car in Blender down to the chassis, simulated tire physics, and even showed muddy water being wiped off the windshield. Yukang Chen's team at Nvidia paired the agent harness with the publicly available GPT-6.3 Astra model. The result is on par with the rally scene OpenAI showed when it unveiled GPT-Ada, a model it hasn't released yet, Chen writes. Producing the video took 515 agents running for 33 hours, according to the team. Together, they consumed 6.28 billion tokens at a cost of $4,518.60. A new, always-on \"nano-skill\" aims to cut that overhead from the very first line of code. Chen says that with GPT-6.3 Astra, the skill cuts token costs by 69 percent, actual spending by 53 percent, and the amount of code by 51 percent without sacrificing video quality. Ad The agent grew out of Nanolize, an Nvidia framework that uses AI agents to rewrite bloated code to save tokens. Rather than trimming code after the fact, the new \"nano-skill\" has agents write it as lean as possible from the start. The team has open-sourced both the skill and the code on GitHub. Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy3cvkpz00013qpq6jevg8cm"
+    }
+  ]
+}

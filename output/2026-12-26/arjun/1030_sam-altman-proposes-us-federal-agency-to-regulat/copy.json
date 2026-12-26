@@ -1,0 +1,170 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Sam Altman Proposes US Federal Agency for AI",
+      "subtitle": "OpenAI CEO Sam Altman ne advanced AI systems ko regulate karne ke liye naye federal agency ka proposal diya hai.",
+      "stats": [
+        {
+          "value": "Dec 23",
+          "label": "Proposal Date 2026"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Sam Altman Ka New AI Regulation Proposal",
+      "lead": "OpenAI CEO Sam Altman ne X par ek dedicated US federal agency banane ka proposal share kiya jo top AI developers ko oversee karegi.",
+      "points": [
+        {
+          "title": "Dual Mandate",
+          "desc": "Public ko catastrophic AI harms se bachana aur advanced AI tech ke benefits tak abundant access dena."
+        },
+        {
+          "title": "Targeted Approach",
+          "desc": "Yeh agency sirf aisi companies par focus karegi jo advanced AI systems develop kar rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "AI Systems Ab Humans Se Smarter Hain",
+      "lead": "AI systems ek qualitative shift tak pahunch chuke hain, jo kuch important ways mein humans se smarter ho gaye hain.",
+      "points": [
+        {
+          "title": "Direct Attention",
+          "desc": "Is qualitative shift ki wajah se US federal government ki direct oversight aur attention ki zarurat hai."
+        },
+        {
+          "title": "Unified Framework",
+          "desc": "Altman ne state-by-state approach ki jagah ek unified national framework ko advocate kiya hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Agency Ke Powers Aur Inspections",
+      "stats": [
+        {
+          "value": "Data Centers",
+          "label": "Mandatory Inspection Powers"
+        }
+      ],
+      "points": [
+        {
+          "title": "Capability Limits",
+          "desc": "Common capability limits set karna aur systems ko aage badhane se pehle safety cases require karna."
+        },
+        {
+          "title": "Strict Inspections",
+          "desc": "Regulator ke pas AI development facilities aur data centers ko inspect karne ki formal authority hogi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Safety Cases Aur Intelligence Caps",
+      "lead": "Developers ko threshold cross karne se pehle comprehensive safety cases present karne honge.",
+      "points": [
+        {
+          "title": "Safety Evaluations",
+          "desc": "General intelligence, dangerous capabilities, alignment confidence, aur physical/cyber security check hongi."
+        },
+        {
+          "title": "Human Control",
+          "desc": "Long-term mein AI intelligence par caps lagane ka proposal hai taaki humans control maintain kar sakein."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "INDUSTRY CONTEXT",
+      "title": "Microsoft, Anthropic, Meta & Google",
+      "lead": "Major industry players alag-alag regulatory frameworks aur safety testing ke tareeqe propose kar rahe hain.",
+      "points": [
+        {
+          "title": "OpenAI's Action",
+          "desc": "OpenAI ne safety aur security ko prioritize karne ke liye apni model capability improvements ko voluntarily slow down kiya hai."
+        },
+        {
+          "title": "Global Standards",
+          "desc": "Proposed US agency aage chalkar international safety standards establish karne mein lead karegi."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT FOR INDIA",
+      "title": "What It Means For India & Global Markets",
+      "lead": "Centralized US framework global markets aur India ke liye clarity la sakta hai.",
+      "points": [
+        {
+          "title": "Standardized Safety",
+          "desc": "US-based AI giants ke commercial APIs use karne wale Indian enterprises ko standardized safety protocols milenge."
+        },
+        {
+          "title": "No Startup Overhead",
+          "desc": "Standard ya low-risk tools target nahi hone ki wajah se application-layer builders ko extra regulatory burden nahi hoga."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Current Status & Next Steps",
+      "lead": "Legislative action ya formal government response ke liye specific timelines announce nahi ki gayi hain.",
+      "points": [
+        {
+          "title": "Ongoing Engagement",
+          "desc": "OpenAI federal authorities aur California sameshit US ke state officials ke sath engage karna jari rakhega."
+        },
+        {
+          "title": "Frontier Focus",
+          "desc": "Regulation sirf high-risk frontier models par apply hoga, chote startups par nahi."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Frontier models par strict safety inspections",
+        "Unified national regulatory framework",
+        "Smaller startups par regulatory overhead nahi"
+      ],
+      "limits": [
+        "Dynamic capability limits ke methods abhi evolving hain",
+        "US federal aur state jurisdictions ki complexity"
+      ],
+      "verdict": "Sam Altman ka proposal AI governance ke liye ek turning point ban sakta hai, jo frontier AI safety aur human control par focus karta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Sam Altman Proposes US Federal Agency to Regulate Advanced AI | AI News",
+  "description": "OpenAI CEO Sam Altman proposes a dedicated US federal agency to regulate advanced AI models, enforce capability limits, and ensure human control.",
+  "caption": "OpenAI CEO Sam Altman ne advanced AI systems ko regulate karne ke liye ek dedicated US federal agency ka proposal rakha hai! 🚀\n\n✅ Proposed agency top AI developers par common capability limits aur safety checks lagayegi.\n✅ Data centers ki mandatory inspections aur AI intelligence par long-term caps ka suggestion.\n✅ Chote startups par unnecessary burden nahi hoga, regulation sirf frontier models ke liye hai.\n✅ Indian enterprises aur developers ko US AI APIs ke liye standard safety baselines milenge.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🌐 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/sam-altman-proposes-us-federal-agency-to-regulate-advanced-ai",
+  "hashtags": [
+    "#SamAltman",
+    "#OpenAI",
+    "#AIRegulation",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#USGovernment",
+    "#AIGovernance",
+    "#MachineLearning",
+    "#DeepLearning",
+    "#AIUpdates",
+    "#TechPolicy"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

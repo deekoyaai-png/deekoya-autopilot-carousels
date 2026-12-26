@@ -1,0 +1,135 @@
+{
+  "title": "Rabbit R1 Relaunches with OS3 Agentic System Overhaul",
+  "url": "https://deekoyaai.in/posts/rabbit-r1-relaunches-with-os3-agentic-system-overhaul",
+  "section": "posts",
+  "description": "Rabbit has released the OS3 agentic operating system update for the R1, transforming the device into a remote control for multi-device AI agents.",
+  "published": "2026-12-25T03:08:33+00:00",
+  "tags": [
+    "Rabbit R1",
+    "OS3",
+    "Jesse Lyu",
+    "AI Agents",
+    "Vibe Coding",
+    "Hardware"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: Rabbit has released the OS3 'agentic operating system' update for its R1 hardware. The software update turns the device into a remote voice interface to direct AI agents operating across up to 20 connected computers, while extending standby battery life to 30 to 40 hours."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "OS3 converts the Rabbit R1 into a voice controller for AI agents running across up to 20 devices per account. Battery standby performance has been upgraded from 6 hours at launch to between 30 and 40 hours. Users can now vibe-code native apps and games directly for the R1 using text prompts and simple sketches. Rabbit plans to shift focus toward a cyberdeck inspired by the Sony Vaio P rather than prioritizing new R1 production."
+    },
+    {
+      "heading": "What happened",
+      "text": "Rabbit has deployed a major software overhaul for the R1 pocket device, introducing its OS3 operating system to the hardware. Described by the company as a \"rebirth\" for the standalone gadget, OS3 positions the R1 as an agentic operating system interface rather than an isolated tool. The software previously debuted on macOS, Windows, and Linux in September before arriving on the R1. Under the updated framework, the R1 functions as a portable voice control portal. Instead of handling all computational tasks directly on the small hardware, the device connects to an ecosystem of user computers running OS3, giving its virtual agents direct access to local applications and files across multiple machines."
+    },
+    {
+      "heading": "Background and context",
+      "text": "The Rabbit R1 originally debuted in 2024 as a dedicated handheld AI companion. Upon release, the device received critical reviews regarding its performance and limited feature set, with media outlets such as The Verge rating it 3 out of 10 and characterizing it as underpowered. Early integrations were limited to basic web-based connections for services such as Spotify and Uber. Since that launch, the broader capabilities of AI agents have advanced significantly. Rabbit founder and CEO Jesse Lyu has adjusted the vision for the R1, shifting from a standalone smartphone replacement toward a compact controller within a broader network of personal computing devices."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "Rabbit: The hardware and software company behind the R1 and the OS3 operating system. Jesse Lyu: Founder and CEO of Rabbit, who outlined the strategic shift to position OS3 across multi-device ecosystems. Competitors and Industry Context: The R1, priced at $199, operates in a space alongside other dedicated hardware offerings like Meta's $299 Muse Charm and software-based virtual machine agents such as Muse or Instinct."
+    },
+    {
+      "heading": "Multi-device agent network",
+      "text": "With OS3, a single user account can now link up to 20 devices running the operating system. Autonomous agents—referred to as \"Rabbits\"—operate on these connected computers, gaining context and access to local files and software. The R1 serves as an on-the-go remote voice interface to prompt, supervise, and issue instructions to those agents across your desktop and laptop network."
+    },
+    {
+      "heading": "Vibe-coding native apps",
+      "text": "OS3 allows users to build native applications and games directly for the R1 using natural language prompts and simple stick figure sketches. Users can preview and iterate on these builds live via a virtual visualization of the R1 hardware on a connected computer. Initial demonstrations include custom creations such as a swimming koi simulation and a side-scrolling beat 'em up game."
+    },
+    {
+      "heading": "Battery life improvements",
+      "text": "The software overhaul addresses the hardware's original power management limitations. Standby battery life on the R1 has been extended to 30 to 40 hours, representing a significant increase over the 6 hours of standby time recorded at the product's launch."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "Architecture: OS3 relies on local desktop agents that interact directly with the user's local operating system and files. This setup is designed to be more private and cost-effective than running cloud-based agents inside virtual machines. Model Support: The backend intelligence can utilize hosted models provided by Rabbit starting at $20 per month. Alternatively, users can input API keys for third-party models or link locally hosted AI models. Hardware Agnosticism: Experimental tests conducted by Lyu demonstrated OS3 voice inputs routed via landline phones and ham radio. A mobile smartphone app is currently under development but has not been released yet."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "According to details provided by Rabbit, the primary benefits of the OS3 ecosystem include: Improved privacy and reduced compute costs by relying on local computer access rather than continuous virtual machine hosting. Significantly enhanced battery standby efficiency for portable voice interactions. Greater flexibility for custom app creation via natural language vibe-coding. However, limitations remain: The R1 is not designed to function as a standalone smartphone replacement. The workflow requires users to install and maintain OS3 across their primary desktop or laptop computers to utilize full multi-device agent capabilities. Stock of the original hardware is limited, with no confirmed plans for additional production runs. 1. User installs OS3 on up to 20 personal computers per account → 2. Local agents access files and applications across the connected computers → 3. User issues remote voice commands to agents via the portable Rabbit R1 interface → 4. Agents execute tasks across connected desktop environments Diagram: DEEKOYA AI, based on the sources below."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The OS3 update reflects a shift in how specialized hardware makers approach consumer AI. Rather than forcing a small handheld device to execute complex cloud tasks independently, the updated model uses dedicated hardware primarily as a voice input terminal connected to existing personal computing infrastructure."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "In DEEKOYA AI's view, the transition of the Rabbit R1 from a standalone gadget to a distributed agent interface underscores a growing industry trend: hardware dedicated purely to AI interaction is increasingly dependent on integration with existing operating systems. By routing operations through local desktop agents rather than relying entirely on cloud virtual machines, hardware startups are seeking to mitigate high inference costs and privacy concerns associated with centralized cloud computing."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "In DEEKOYA AI's view, Indian tech enthusiasts and developers exploring agentic workflows can leverage OS3 to unify tasks across multiple workstations without relying entirely on expensive enterprise cloud subscriptions. The ability to plug in third-party API keys or connect local models offers flexibility for users managing bandwidth constraints or localized data security requirements."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Rabbit currently has limited inventory remaining for the R1 hardware. Market reception to the OS3 software release will determine whether the company manufactures additional R1 units. Meanwhile, Rabbit's hardware division is directing development toward a cyberdeck design inspired by the Sony Vaio P, featuring a colorful miniature laptop form factor with a 40 percent keyboard and full-size keys. The company is also evaluating a compact, stick-shaped AI voice device and potential concepts for a future R2 model."
+    },
+    {
+      "heading": "What is the primary function of the Rabbit R1 under OS3?",
+      "text": "Under OS3, the Rabbit R1 acts as a remote voice interface that allows users to manage and command AI agents running locally across up to 20 connected computers."
+    },
+    {
+      "heading": "How much does the Rabbit R1 cost compared to alternatives?",
+      "text": "The Rabbit R1 is priced at $199, compared to alternative devices such as Meta's Muse Charm, which is priced at $299."
+    },
+    {
+      "heading": "What battery life improvements does OS3 bring to the R1?",
+      "text": "The OS3 software update improves the R1's standby battery life to between 30 and 40 hours, up from 6 hours at launch."
+    },
+    {
+      "heading": "Can users create custom apps for the R1 using OS3?",
+      "text": "Yes, users can use natural language prompts and stick figure sketches to vibe-code native apps and games, previewing them on a virtual computer interface before running them on the R1."
+    },
+    {
+      "heading": "Sources",
+      "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — The Verge AI (24 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the primary function of the Rabbit R1 under OS3?",
+      "a": "Under OS3, the Rabbit R1 acts as a remote voice interface that allows users to manage and command AI agents running locally across up to 20 connected computers."
+    },
+    {
+      "q": "How much does the Rabbit R1 cost compared to alternatives?",
+      "a": "The Rabbit R1 is priced at $199, compared to alternative devices such as Meta's Muse Charm, which is priced at $299."
+    },
+    {
+      "q": "What battery life improvements does OS3 bring to the R1?",
+      "a": "The OS3 software update improves the R1's standby battery life to between 30 and 40 hours, up from 6 hours at launch."
+    },
+    {
+      "q": "Can users create custom apps for the R1 using OS3?",
+      "a": "Yes, users can use natural language prompts and stick figure sketches to vibe-code native apps and games, previewing them on a virtual computer interface before running them on the R1."
+    }
+  ],
+  "sources": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+  ],
+  "text": "Quick answer: Rabbit has released the OS3 'agentic operating system' update for its R1 hardware. The software update turns the device into a remote voice interface to direct AI agents operating across up to 20 connected computers, while extending standby battery life to 30 to 40 hours.\nKey takeaways: OS3 converts the Rabbit R1 into a voice controller for AI agents running across up to 20 devices per account. Battery standby performance has been upgraded from 6 hours at launch to between 30 and 40 hours. Users can now vibe-code native apps and games directly for the R1 using text prompts and simple sketches. Rabbit plans to shift focus toward a cyberdeck inspired by the Sony Vaio P rather than prioritizing new R1 production.\nWhat happened: Rabbit has deployed a major software overhaul for the R1 pocket device, introducing its OS3 operating system to the hardware. Described by the company as a \"rebirth\" for the standalone gadget, OS3 positions the R1 as an agentic operating system interface rather than an isolated tool. The software previously debuted on macOS, Windows, and Linux in September before arriving on the R1. Under the updated framework, the R1 functions as a portable voice control portal. Instead of handling all computational tasks directly on the small hardware, the device connects to an ecosystem of user computers running OS3, giving its virtual agents direct access to local applications and files across multiple machines.\nBackground and context: The Rabbit R1 originally debuted in 2024 as a dedicated handheld AI companion. Upon release, the device received critical reviews regarding its performance and limited feature set, with media outlets such as The Verge rating it 3 out of 10 and characterizing it as underpowered. Early integrations were limited to basic web-based connections for services such as Spotify and Uber. Since that launch, the broader capabilities of AI agents have advanced significantly. Rabbit founder and CEO Jesse Lyu has adjusted the vision for the R1, shifting from a standalone smartphone replacement toward a compact controller within a broader network of personal computing devices.\nWho is involved: Rabbit: The hardware and software company behind the R1 and the OS3 operating system. Jesse Lyu: Founder and CEO of Rabbit, who outlined the strategic shift to position OS3 across multi-device ecosystems. Competitors and Industry Context: The R1, priced at $199, operates in a space alongside other dedicated hardware offerings like Meta's $299 Muse Charm and software-based virtual machine agents such as Muse or Instinct.\nMulti-device agent network: With OS3, a single user account can now link up to 20 devices running the operating system. Autonomous agents—referred to as \"Rabbits\"—operate on these connected computers, gaining context and access to local files and software. The R1 serves as an on-the-go remote voice interface to prompt, supervise, and issue instructions to those agents across your desktop and laptop network.\nVibe-coding native apps: OS3 allows users to build native applications and games directly for the R1 using natural language prompts and simple stick figure sketches. Users can preview and iterate on these builds live via a virtual visualization of the R1 hardware on a connected computer. Initial demonstrations include custom creations such as a swimming koi simulation and a side-scrolling beat 'em up game.\nBattery life improvements: The software overhaul addresses the hardware's original power management limitations. Standby battery life on the R1 has been extended to 30 to 40 hours, representing a significant increase over the 6 hours of standby time recorded at the product's launch.\nTechnical breakdown: Architecture: OS3 relies on local desktop agents that interact directly with the user's local operating system and files. This setup is designed to be more private and cost-effective than running cloud-based agents inside virtual machines. Model Support: The backend intelligence can utilize hosted models provided by Rabbit starting at $20 per month. Alternatively, users can input API keys for third-party models or link locally hosted AI models. Hardware Agnosticism: Experimental tests conducted by Lyu demonstrated OS3 voice inputs routed via landline phones and ham radio. A mobile smartphone app is currently under development but has not been released yet.\nBenefits and limitations: According to details provided by Rabbit, the primary benefits of the OS3 ecosystem include: Improved privacy and reduced compute costs by relying on local computer access rather than continuous virtual machine hosting. Significantly enhanced battery standby efficiency for portable voice interactions. Greater flexibility for custom app creation via natural language vibe-coding. However, limitations remain: The R1 is not designed to function as a standalone smartphone replacement. The workflow requires users to install and maintain OS3 across their primary desktop or laptop computers to utilize full multi-device agent capabilities. Stock of the original hardware is limited, with no confirmed plans for additional production runs. 1. User installs OS3 on up to 20 personal computers per account → 2. Local agents access files and applications across the connected computers → 3. User issues remote voice commands to agents via the portable Rabbit R1 interface → 4. Agents execute tasks across connected desktop environments Diagram: DEEKOYA AI, based on the sources below.\nWhy it matters: The OS3 update reflects a shift in how specialized hardware makers approach consumer AI. Rather than forcing a small handheld device to execute complex cloud tasks independently, the updated model uses dedicated hardware primarily as a voice input terminal connected to existing personal computing infrastructure.\nImpact on the global AI industry: In DEEKOYA AI's view, the transition of the Rabbit R1 from a standalone gadget to a distributed agent interface underscores a growing industry trend: hardware dedicated purely to AI interaction is increasingly dependent on integration with existing operating systems. By routing operations through local desktop agents rather than relying entirely on cloud virtual machines, hardware startups are seeking to mitigate high inference costs and privacy concerns associated with centralized cloud computing.\nWhat it means for users and businesses in India: In DEEKOYA AI's view, Indian tech enthusiasts and developers exploring agentic workflows can leverage OS3 to unify tasks across multiple workstations without relying entirely on expensive enterprise cloud subscriptions. The ability to plug in third-party API keys or connect local models offers flexibility for users managing bandwidth constraints or localized data security requirements.\nWhat happens next: Rabbit currently has limited inventory remaining for the R1 hardware. Market reception to the OS3 software release will determine whether the company manufactures additional R1 units. Meanwhile, Rabbit's hardware division is directing development toward a cyberdeck design inspired by the Sony Vaio P, featuring a colorful miniature laptop form factor with a 40 percent keyboard and full-size keys. The company is also evaluating a compact, stick-shaped AI voice device and potential concepts for a future R2 model.\nWhat is the primary function of the Rabbit R1 under OS3?: Under OS3, the Rabbit R1 acts as a remote voice interface that allows users to manage and command AI agents running locally across up to 20 connected computers.\nHow much does the Rabbit R1 cost compared to alternatives?: The Rabbit R1 is priced at $199, compared to alternative devices such as Meta's Muse Charm, which is priced at $299.\nWhat battery life improvements does OS3 bring to the R1?: The OS3 software update improves the R1's standby battery life to between 30 and 40 hours, up from 6 hours at launch.\nCan users create custom apps for the R1 using OS3?: Yes, users can use natural language prompts and stick figure sketches to vibe-code native apps and games, previewing them on a virtual computer interface before running them on the R1.\nSources: Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — The Verge AI (24 Dec 2026)\nSOURCE (theverge.com): Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware. OS3 — which it calls an “agentic operating system” — arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\nWhen the R1 was released in 2024 it underwhelmed — The Verge gave it 3/10 in our review, calling it “underpowered and undercooked.” OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit’s ambitions.\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu now sees it as just one device in a network of hardware running OS3. With up to 20 devices now enabled per account, it’s possible to run OS3 agents — called Rabbits — across every computer you own, with their own access to the files and apps on each, and all the context about you that entails. The R1 then becomes a remote voice interface to not only manage those agents on-the-go, but also direct them to use the files and apps across your other devices.\nIf you’re wondering if all that couldn’t be achieved with a smartphone app instead of the R1, so did I (in fact, Lyu himself proved the point by setting up OS3 interfaces via landline phone and ham radio, so it really is pretty hardware-agnostic). Lyu showed me a work-in-progress version of a mobile app, which is on the way, but not launching yet. That’s because Lyu is worried that users of an app will expect direct access to an agent running in the cloud, while R1 owners will be more willing to install OS3 and its agents on a computer first, and understand that “the best use of OS3 is connected to 20 of your devices.”\nThe crux of Lyu’s new vision for Rabbit is that local agents, running on your device with access to your files, are cheaper, more private, and more useful than agents like Muse or Instinct that run in a virtual machine. That said, the model behind it will likely run in the cloud anyway — Rabbit offers its own hosted models, from $20 per month, or will let you plug in the API key for third-party models, or connect a local model if you have one.\nThe update does more than just turn the R1 into a portal for OS3 agents though. You can also use the OS to vibe-code apps and games to run natively on the R1, using natural language prompts and stick figure sketches, which you can preview and update live from your computer on a small visualization of the bright orange hardware. Lyu mostly shows me little games — one with swimming koi, another a side-scrolling beat ‘em up — but in theory it opens up the possibility of more complex day-to-day apps than the basic Spotify and Uber integrations the R1 first launched with, which Lyu says were “basically web apps.”\nMore mundanely, OS3 fixes battery life too. Lyu tells me the R1 should now get “30 to 40 hours” of standby time, a marked step up from the meager six it managed at launch.\n[Image: https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25415497/DSC08592.JPG?quality=90&strip=all].\nFor all the talk of a rebirth, Rabbit isn’t about to start manufacturing new R1 hardware. Lyu tells me there’s a “limited inventory left,” and the reception to the new software will determine whether they make more. It doesn’t sound likely though. Instead the hardware team’s focus is on a planned cyberdeck. The design I see is essentially a chunky, colorful miniature laptop with a 40 percent keyboard and full-size keys, which Lyu says was inspired by the Sony Vaio P — a device we’ve called both “stunningly unusable” and “the sickest laptop of the late 2000s,” so all bets are off. Further afield Rabbit is looking at a compact, stick-shaped AI voice tool, and whatever the R2 might become if and when it arrives.\nLyu says the R1 was never really intended to replace your phone, and the OS3 update doesn’t change that. In a sense, its ambition has become smaller: a portable tool to talk to your AI agents, a little more like Meta’s Muse Charm (though Lyu also points out that at $199, the R1 was a bargain compared to the $299 Charm). But install those agents — and OS3 — across enough other devices, and Lyu envisions a level of hardware interconnectivity that even Apple can’t offer in its iOS ecosystem. It’s not a bad pitch — but then the original R1 sounded pretty great too. Let’s wait and see how the rebirth turns out.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "theverge.com",
+      "kind": "photo",
+      "source": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "theverge.com",
+      "kind": "photo",
+      "source": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25415497/DSC08592.JPG?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/rabbit-r1-relaunches-with-os3-agentic-system-overhaul/opengraph-image"
+    }
+  ]
+}

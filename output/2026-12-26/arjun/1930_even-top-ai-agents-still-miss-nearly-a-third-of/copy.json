@@ -1,0 +1,156 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Top AI agents abhi bhi tasks miss karte hain!",
+      "subtitle": "Google Deepmind ke naye benchmark mein khulaasa.",
+      "stats": [
+        {
+          "value": "33+",
+          "label": "Services tested"
+        },
+        {
+          "value": "70%",
+          "label": "Top model success rate"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google Deepmind ka MultiVerse benchmark",
+      "lead": "Naya benchmark 12 AI models ko test karta hai everyday tasks par.",
+      "points": [
+        {
+          "title": "Replicas mein test",
+          "desc": "Models ko Gmail, Slack aur 33 aur services ke replicas mein kaam par lagaya gaya."
+        },
+        {
+          "title": "Real-world scenarios",
+          "desc": "Jaise dinner plans reschedule karna jab new time inbox ya calendar mein na ho."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "AI agents kyun fail ho rahe hain?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Missing information",
+          "desc": "Almost 30 percent attempts fail hote hain kyunki agents users se missing info nahi maangte."
+        },
+        {
+          "title": "Wrong assumptions",
+          "desc": "Agent khud hi recurring calendar event ka usual time use kar leta hai aur task fail ho jaata hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK NUMBERS",
+      "title": "MultiVerse test results",
+      "stats": [
+        {
+          "value": "12",
+          "label": "AI models tested"
+        },
+        {
+          "value": "30%",
+          "label": "Failure rate for top models"
+        }
+      ],
+      "points": [
+        {
+          "title": "GPT-6 Astra",
+          "desc": "Yeh model about 70 percent success rate ke saath lead karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Multiple services par test",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cross-service tasks",
+          "desc": "AI ko multiple apps ke beech coordination karke kaam complete karna hota hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CHALLENGES",
+      "title": "Communication gap in AI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Asking users",
+          "desc": "Jab detail missing ho, tab AI ko user se puchna chahiye instead of guessing."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "MATTER KYUN KARTA HAI?",
+      "title": "AI reliability ki asli test",
+      "lead": "",
+      "points": [
+        {
+          "title": "Everyday work",
+          "desc": "Real life mein emails aur calendar manage karte waqt accuracy sabse zaroori hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Research update",
+          "desc": "Google Deepmind ne yeh benchmark naye AI limitations ko samajhne ke liye banaya hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Tests AI across 33+ services",
+        "GPT-6 Astra achieves ~70% success"
+      ],
+      "limits": [
+        "Nearly 30% failure rate",
+        "Agents fail to ask users for missing info"
+      ],
+      "verdict": "Google Deepmind ka MultiVerse dikhata hai ki top AI agents bhi everyday tasks mein lagbhag ek tihai baar fail ho jaate hain jab unhe missing info ke liye puchna padta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Deepmind MultiVerse Benchmark: AI Agents Fail Tasks",
+  "description": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in Gmail and Slack. GPT-6 Astra leads with 70% success, but 30% fail.",
+  "caption": "Google Deepmind ka naya MultiVerse benchmark aa gaya hai!\n\n✅ 12 AI models ko Gmail aur Slack jaisi 33+ services par test kiya gaya\n✅ GPT-6 Astra lead karta hai about 70 percent success rate ke saath\n✅ Almost 30 percent attempts fail hote hain kyunki agents users se missing info nahi maangte\n✅ Real-world scenarios mein AI assumptions galat le leta hai\n\nSave karo yeh post aur share karo tech friends ke saath!\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more on https://deekoyaai.in/news/cmy2psa1z00013qeyff2succd\nCheck out store: https://shop.deekoyaai.in",
+  "hashtags": [
+    "#GoogleDeepmind",
+    "#AIBenchmark",
+    "#ArtificialIntelligence",
+    "#GPT6Astra",
+    "#AIAgents",
+    "#TechNews",
+    "#MachineLearning",
+    "#AIBreakthrough",
+    "#Deepmind",
+    "#AIUpdates",
+    "#FutureOfWork"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

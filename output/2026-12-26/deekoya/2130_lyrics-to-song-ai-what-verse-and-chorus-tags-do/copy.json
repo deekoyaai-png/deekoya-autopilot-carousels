@@ -1,0 +1,179 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Lyrics to Song AI: Tags & Where It Breaks",
+      "subtitle": "Learn what Verse and Chorus tags do across AI models and how to fix bad lines.",
+      "stats": [
+        {
+          "value": "3,500",
+          "label": "Max characters in MiniMax"
+        },
+        {
+          "value": "14",
+          "label": "Tags in MiniMax"
+        },
+        {
+          "value": "3",
+          "label": "Tags in Lyria docs"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Turn Words Into Sung Tracks",
+      "lead": "Lyrics to song AI turns up to 3,500 characters of your own words into a sung track, guided by a short style prompt.",
+      "points": [
+        {
+          "title": "Two Main Inputs",
+          "desc": "Every tool splits the job into a lyrics field and a style prompt field."
+        },
+        {
+          "title": "Stage Directions",
+          "desc": "Section tags tell the model which lines are the hook, build-up, or change of scene."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Songwriters Use AI Models",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Singer Needed",
+          "desc": "Built for songwriters, creators, and anyone with a notebook of lyrics and no singer."
+        },
+        {
+          "title": "Structured Compositions",
+          "desc": "Models understand musical structure to create distinct verses, choruses, and bridges."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS & BENCHMARKS",
+      "title": "How Different Models Handle Tags",
+      "stats": [
+        {
+          "value": "14",
+          "label": "MiniMax tags"
+        },
+        {
+          "value": "30",
+          "label": "Max ElevenLabs sections"
+        }
+      ],
+      "points": [
+        {
+          "title": "MiniMax Limits",
+          "desc": "Names 14 tags with a 3,500-character lyrics box and a style prompt up to 2,000 characters."
+        },
+        {
+          "title": "Google Lyria",
+          "desc": "Lyria 4 makes songs from 45 seconds to 5 minutes at $0.10 per request."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Inputs and Section Formatting",
+      "lead": "",
+      "points": [
+        {
+          "title": "Separate Fields",
+          "desc": "Keep style prompts and lyrics separate. Putting style notes in the lyrics box makes the AI sing them."
+        },
+        {
+          "title": "Clean Formatting",
+          "desc": "Put one tag per line and a blank line between sections so the AI guesses less."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "ElevenLabs and Timed Cues",
+      "lead": "",
+      "points": [
+        {
+          "title": "Timed Structures",
+          "desc": "Lyria lets you write timed structures like introductory beats using specific timestamps."
+        },
+        {
+          "title": "Composition Plans",
+          "desc": "ElevenLabs allows structured section lists running from 3 seconds to 10 minutes."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact for Creators and Songwriters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Write Out Choruses",
+          "desc": "Write out the chorus in full every time instead of typing 'repeat chorus' to avoid weird outputs."
+        },
+        {
+          "title": "Spell Tricky Words",
+          "desc": "Spell words like numbers phonetically (e.g., 'twenty twenty-seven') so the model pronounces them right."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Model Access and Pricing Details",
+      "lead": "",
+      "points": [
+        {
+          "title": "MiniMax API",
+          "desc": "MiniMax API models are for paying users only, as free-tier models were discontinued on August 20, 2026."
+        },
+        {
+          "title": "Lyria Billing",
+          "desc": "Google bills edit turns as separate requests for Lyria 4 at $0.10 per request."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Quickly turns text into structured sung tracks",
+        "Supports precise section tags and timing cues"
+      ],
+      "limits": [
+        "Results vary between calls with the same prompt",
+        "Models can get confused by long lines and stage directions"
+      ],
+      "verdict": "Lyrics to song AI is a powerful tool for turning text into music, but formatting lyrics cleanly and keeping lines short is essential to prevent the model from breaking."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Lyrics to Song AI Guide: Verse and Chorus Tags, Pricing & Fixes",
+  "description": "Learn how lyrics to song AI models use verse and chorus tags, where vocals go wrong, and how to format lyrics across MiniMax, Lyria, and ElevenLabs.",
+  "caption": "✅ Learn how lyrics to song AI models use verse and chorus tags across platforms like MiniMax, Lyria, and ElevenLabs.\n✅ Discover why models trip on stage directions and how clean formatting prevents errors.\n✅ Check out pricing, timestamps, and tips for fixing bad syllables.\n✅ Save and share this post with fellow songwriters and creators!\n\nFollow @deekoya_ai for more AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy395jm100013qh773cm0gex",
+  "hashtags": [
+    "#LyricsToSongAI",
+    "#MiniMaxMusic",
+    "#GoogleLyria",
+    "#ElevenLabs",
+    "#AISongwriting",
+    "#MusicAI",
+    "#DeekoyaAI",
+    "#AIUpdates",
+    "#AITools",
+    "#AIForCreators"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

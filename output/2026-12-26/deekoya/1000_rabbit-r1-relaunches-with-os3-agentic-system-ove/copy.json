@@ -1,0 +1,172 @@
+{
+  "category": "AI HARDWARE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Rabbit R1 Relaunches With OS3 Update",
+      "subtitle": "Major software overhaul turns the device into an agentic voice controller.",
+      "stats": [
+        {
+          "value": "30-40h",
+          "label": "New standby battery"
+        },
+        {
+          "value": "$199",
+          "label": "Original price tag"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Rabbit R1 Gets A Major OS3 Rebirth",
+      "lead": "Rabbit has deployed the OS3 agentic operating system update to its R1 pocket device, turning the standalone gadget into a portable voice control portal.",
+      "points": [
+        {
+          "title": "Agentic OS",
+          "desc": "Turns the R1 into a voice interface for AI agents."
+        },
+        {
+          "title": "Previous macOS Release",
+          "desc": "The software previously debuted on desktop operating systems in September."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "From Standalone Gadget To Network Hub",
+      "lead": "",
+      "points": [
+        {
+          "title": "Strategic Vision Shift",
+          "desc": "CEO Jesse Lyu adjusted the vision from a smartphone replacement to a multi-device controller."
+        },
+        {
+          "title": "Addressing Early Reviews",
+          "desc": "The update solves original performance limitations noted in early critical reviews."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY SPECS & STATS",
+      "title": "Performance And Network Upgrades",
+      "stats": [
+        {
+          "value": "20",
+          "label": "Connected computers per account"
+        },
+        {
+          "value": "40h",
+          "label": "Max standby battery life"
+        }
+      ],
+      "points": [
+        {
+          "title": "Battery Improvement",
+          "desc": "Standby battery life increased from 6 hours at launch to 30-40 hours."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Link Up To 20 Computers Per Account",
+      "lead": "",
+      "points": [
+        {
+          "title": "Local Desktop Agents",
+          "desc": "Autonomous agents called Rabbits operate on connected personal computers."
+        },
+        {
+          "title": "Direct File Access",
+          "desc": "Agents gain context and access to local applications and files across machines."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "NEW FEATURES",
+      "title": "Vibe-Code Native Apps And Games",
+      "lead": "",
+      "points": [
+        {
+          "title": "Natural Language Prompts",
+          "desc": "Build native apps for the R1 using text prompts and simple stick figure sketches."
+        },
+        {
+          "title": "Live Virtual Preview",
+          "desc": "Preview and iterate on custom creations live via a virtual visualization on your computer."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact For Creators And Tech Ecosystem",
+      "lead": "",
+      "points": [
+        {
+          "title": "Privacy And Cost Efficiency",
+          "desc": "Local computer access reduces reliance on expensive cloud virtual machine hosting."
+        },
+        {
+          "title": "Flexible Model Support",
+          "desc": "Use Rabbit hosted models, third-party API keys, or connect your own local AI model."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Pricing And Hardware Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Priced At $199",
+          "desc": "The R1 costs $199 compared to alternatives like Meta's $299 Muse Charm."
+        },
+        {
+          "title": "Limited Inventory Remaining",
+          "desc": "Stock is limited with no confirmed plans for additional R1 manufacturing runs."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Significantly improved 30-40 hour standby battery life",
+        "Multi-device agent control across up to 20 computers",
+        "Vibe-coding native apps using natural language"
+      ],
+      "limits": [
+        "Limited remaining hardware inventory for the R1",
+        "Requires OS3 installation across desktop computers"
+      ],
+      "verdict": "The OS3 update gives the Rabbit R1 a fresh start as a multi-device voice controller, improving battery life and adding vibe-coding capabilities."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Rabbit R1 Relaunches With OS3 Agentic System Overhaul",
+  "description": "Rabbit releases the OS3 update for the R1 hardware, turning it into a voice controller for up to 20 connected computers with improved battery life.",
+  "caption": "Rabbit has released the OS3 agentic operating system update for its R1 hardware, giving the pocket device a major software overhaul.\n\n✅ OS3 turns the R1 into a voice interface for AI agents across up to 20 connected computers\n✅ Standby battery life extended to between 30 and 40 hours\n✅ Users can vibe-code native apps and games using natural language prompts\n✅ Backend supports Rabbit hosted models from $20/month or third-party API keys\n\nSave this post and share with your tech friends!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/rabbit-r1-relaunches-with-os3-agentic-system-overhaul",
+  "hashtags": [
+    "#RabbitR1",
+    "#OS3",
+    "#AgenticAI",
+    "#AIGadgets",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI",
+    "#HardwareUpdate",
+    "#AIModels",
+    "#TechTrends"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

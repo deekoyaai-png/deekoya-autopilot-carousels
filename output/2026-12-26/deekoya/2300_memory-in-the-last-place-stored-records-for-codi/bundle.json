@@ -1,0 +1,50 @@
+{
+  "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+  "url": "https://deekoyaai.in/research/cmy2jzsbh000e3qfeknsuwk6r",
+  "section": "research",
+  "description": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alo.",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Mehmet Iscan · 25 Dec 2026 · arXiv."
+    },
+    {
+      "heading": "Abstract",
+      "text": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://arxiv.org/abs/2612.41406v1",
+    "https://arxiv.org/pdf/2612.41406v1"
+  ],
+  "text": "Mehmet Iscan · 25 Dec 2026 · arXiv.\nAbstract: Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was.\nPAPER: Memory in the Last Place:.\nStored Records for Coding Agents.\nwith a Bounded Net Loss.\narXiv:2612.41406v1 [cs.AI] 24 Dec 2026.\nMehmet Iscan∗.\nPythaLab, Yildiz Technical University.\nIstanbul, Türkiye.\nAbstract.\nLarge language model (LLM) coding agents retrieve records of earlier issues as.\nmemory. An unsuitable record can make an agent fail tasks it would solve alone. For.\nagents with memory, known guarantees hold in expectation or with high probability,.\nnot in every run. In this study, a last-place memory rule with a prepaid loss account.\nis developed. The LLM first works without memory. Only when all its attempts.\nfail the tests is one record placed in a clean context for a last attempt, kept only.\nif it passes. Last attempts share an account, whose budget covers the cost and.\nworst-case harm of each until a person or hidden tests assess it. The rule was.\nevaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+.\nand 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM.\nwas given constructed records with the repair. Over another retry, the last attempt.\ngained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records.\nonly describing the fault gave the smaller LLM no such significant gain. To test the.\nharm, it was given incorrect patches that tests mostly rejected. Any loss against.\nstopping was below 0.05, but against another retry it was 0.082. In 400 streams.\nreplayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a.\nbudget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against.\n30.8 without one. Three properties are proved for any record, if assessments are.\ncorrect, cost and harm are bounded, and no issue affects another. A solution that.\npassed the tests is never replaced. While the budget lasts, even an oracle selector of.\nthe same retry or last attempt gains at most the cost of one per failed issue over.\nmaking both, apart from test errors. In every run, the net loss of last attempts stays.\nwithin the budget. Memory can add solutions within a preset loss limit, without.\nlearning which records to trust.\n1.\nIntroduction.\nLarge language models (LLMs) are applied as coding agents that resolve software issues [34] and.\nwork in a terminal [9]. Such an agent reads an issue, changes the code and runs the tests. Memory.\nof earlier episodes is kept so that this experience can be reused [18]. A stored record of an earlier.\nissue and its resolution is retrieved for a similar issue and placed in the context of the agent. The.\nrecord helps only when it fits the present issue. A resolution that does not apply can be followed.\ninstead of being reassessed against the task [11]. Memory that is meant to improve an agent can.\ntherefore also harm it, and this harm has to be understood before memory can be relied on.\nTo understand it, both the gain and the loss caused by memory are measured on benchmarks.\nReported changes range from a loss to gains of more than ten percentage points, and they depend on.\nthe benchmark, the model and how similar the record is to the task [45, 51, 81]. Such averages hide.\ntasks that are solved without memory and failed with it. On 133 tasks that had failed in at least.\ntwo of three runs without memory, 4.8% to 9.9% of the pairs of runs turned from success to failure.\nwith memory [11]. In the same pairs, 9.9% to 13.2% turned from failure to success. On another.\nbenchmark, a net 127 resolved runs were lost over 1,332 pairings of a task, a model and a memory.\n∗.\nCorresponding author. E-mail: miscan@yildiz.edu.tr.\nPreprint.\nsystem, with four runs each [22]. It is therefore essential to use memory in such a way that its gain.\nis kept and the tasks that the agent already solves are not lost.\nTo keep the gain without the loss, many methods decide what the agent sees of its memory before.\nor during its work. Past repairs, summaries or trajectories are shown before the first attempt, often.\nafter similarity-based retrieval [11, 22, 51]. Repair plans are drawn from an earlier fix and are left out.\nwhen a model rates this fix as unsuitable [36]. Controllers learn whether to use stored evidence, some.\nof them before the work starts [62, 81] and others while it goes on [33, 43]. None of these methods.\nrequires a finished attempt without memory, so there may be no memory-free solution that could.\nbe kept if the record is incorrect. A task that the agent would have solved alone can then remain.\nunsolved, and it has to be decided when a record may be retrieved.\nThis decision is made in other methods by triggering the retrieval only after a failure. The stored.\nmaterial is shown after a failed attempt or validation in hardware design [14, 72], database queries.\nand web tasks [13, 71], and repository repair [12, 45]. Up to ten memory-free attempts come first in.\nsome of them [19, 72], and low confidence can serve as the trigger instead of a failure [47]. Detected.\nfailures and rejected answers are also followed by lessons from earlier recoveries, solved examples.\nor stored skills [17, 32, 78]. Some of these methods also show other stored material from the start.\n[12, 17, 78]. The advantage over attempts without such records differs widely between studies [12,.\n45]. Moreover, a success after a failure is no proof of a useful record. With a model of four billion.\nparameters, a second attempt without any new information succeeded after 13.7% of the failed first.\nattempts at 500 repository tasks [46]. It therefore has to be determined whether a record adds more.\nthan a further memory-free attempt.\nTo determine this, several studies compare memory or feedback with further attempts, some of.\nthem at an equal budget. Part or all of the gain disappeared in some of them [23, 70]. Fresh attempts.\nwere in several cases as good as or better than the repair of a failed one [28, 53, 72]. Memory of the.\nsame failed attempt performed better than a plain retry, but not significantly [79]. Over repeated.\nattempts at one task, memory was not consistently better.",
+  "images": [
+    {
+      "path": "paper-01.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.41406v1"
+    },
+    {
+      "path": "paper-02.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.41406v1"
+    },
+    {
+      "path": "paper-03.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.41406v1"
+    },
+    {
+      "path": "paper-04.png",
+      "caption": "Research paper · arXiv",
+      "kind": "paper",
+      "source": "https://arxiv.org/pdf/2612.41406v1"
+    }
+  ]
+}

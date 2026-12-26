@@ -1,0 +1,151 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Langflow kya hai?",
+      "subtitle": "Build aur deploy karo powerful AI agents aur workflows easily.",
+      "stats": [
+        {
+          "value": "155,674",
+          "label": "GitHub stars"
+        },
+        {
+          "value": "Free",
+          "label": "Pricing"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Langflow introduction",
+      "lead": "Langflow ek open-source AI tool hai jo Automation & Agents category me aata hai.",
+      "points": [
+        {
+          "title": "AI agents and workflows",
+          "desc": "Ye ek powerful tool hai for building and deploying AI-powered agents and workflows."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "GitHub popularity aur topics",
+      "lead": "",
+      "points": [
+        {
+          "title": "GitHub repository",
+          "desc": "Iska code GitHub par langflow-ai/langflow par available hai."
+        },
+        {
+          "title": "Repository topics",
+          "desc": "Isme agents, chatgpt, generative-ai aur large-langu jaise topics shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Numbers aur status check",
+      "stats": [
+        {
+          "value": "155,674",
+          "label": "GitHub stars"
+        }
+      ],
+      "points": [
+        {
+          "title": "Website status",
+          "desc": "Official website check karne par online mili."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Build aur deploy",
+      "lead": "Langflow ki madad se aap easily AI agents bana sakte hain.",
+      "points": [
+        {
+          "title": "Workflows creation",
+          "desc": "Workflows ko build aur deploy karna ab hua aasan."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Open-source power",
+      "lead": "Open-source hone ki wajah se developers isko easily use kar sakte hain.",
+      "points": [
+        {
+          "title": "Open source",
+          "desc": "Community-driven development aur GitHub par code access."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "LATEST UPDATES",
+      "title": "Recent news aur updates",
+      "lead": "",
+      "points": [
+        {
+          "title": "Microsoft case update",
+          "desc": "IP behind Microsoft's AI secret-hunt case also hit Langflow."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "Langflow pricing details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Listed as free",
+          "desc": "Langflow ko free list kiya gaya hai."
+        },
+        {
+          "title": "Detailed prices",
+          "desc": "Detailed prices haven't been checked from the official site yet."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source AI tool",
+        "Great for building agents",
+        "Listed as free"
+      ],
+      "limits": [
+        "Detailed prices not yet checked"
+      ],
+      "verdict": "Langflow ek powerful open-source AI tool hai automation aur agents ke liye, jise GitHub par 155,674 stars mile hain aur ye free available hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Langflow Open-Source AI Tool: Features, Pricing & GitHub Stars",
+  "description": "Langflow ke baare me sab kuch jaanein. Yeh ek open-source AI tool hai building aur deploying agents ke liye. Pricing aur updates check karein.",
+  "caption": "Langflow ek powerful open-source AI tool hai jo Automation & Agents ke liye use hota hai! 🚀\n\n✅ Build aur deploy karein AI-powered agents aur workflows\n✅ GitHub par milte hain isko 155,674 stars\n✅ Listed as free, website online check ki gayi\n✅ Latest updates aur Microsoft case ke baare me jaanein\n\nSave aur share karein apne developer doston ke sath! Follow @deekoya_ai for more.\n\nWebsite: https://deekoyaai.in/tools/langflow-8\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/langflow-8",
+  "hashtags": [
+    "#Langflow",
+    "#AIAgents",
+    "#OpenSource",
+    "#GenerativeAI",
+    "#ChatGPT",
+    "#AIAutomation",
+    "#GitHub",
+    "#DeekoyaAI",
+    "#AITools",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

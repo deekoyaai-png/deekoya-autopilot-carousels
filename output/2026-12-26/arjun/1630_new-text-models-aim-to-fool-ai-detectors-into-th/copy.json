@@ -1,0 +1,177 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "New AI models aim to fool AI detectors",
+      "subtitle": "Slashy Labs and EcoGPT launch models to rewrite AI text and catch it.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "New language models"
+        },
+        {
+          "value": "122.6B",
+          "label": "EcoHuman-1 parameters"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Three new models fuel AI writing arms race",
+      "lead": "Slashy Labs and EcoGPT released three new models designed to rewrite AI text or catch disguised AI writing.",
+      "points": [
+        {
+          "title": "Prose by Slashy Labs",
+          "desc": "Rewrites AI drafts to fool detectors into thinking a human wrote them, available via paid API."
+        },
+        {
+          "title": "EcoHuman-1 & EcoSlop-9B",
+          "desc": "EcoGPT released a rewriting model and a companion detector available for public download."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why AI writing is changing",
+      "lead": "",
+      "points": [
+        {
+          "title": "Stiff AI prose",
+          "desc": "Slashy CEO argues LLMs are getting worse at writing prose, sounding stiff with empty platitudes."
+        },
+        {
+          "title": "Bypassing detectors",
+          "desc": "New tools pick up writer styles and cut filler words to pass tests like GPTZero and Pangram."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Model architectures and training data",
+      "stats": [
+        {
+          "value": "27B",
+          "label": "Qwen base model for Prose"
+        },
+        {
+          "value": "250K",
+          "label": "Human writing samples"
+        }
+      ],
+      "points": [
+        {
+          "title": "Prose design",
+          "desc": "Built as a LoRA adapter for Qwen3.8-27B and trained using Gemini models and reinforcement learning."
+        },
+        {
+          "title": "EcoHuman-1 scale",
+          "desc": "Builds on Mistral-Large-Instruct-2411 at 122.6 billion parameters, using reinforcement learning."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Rewriting and detection tech",
+      "lead": "",
+      "points": [
+        {
+          "title": "Preserving facts",
+          "desc": "EcoHuman-1 aims to make text sound natural without changing facts, figures, quotes, or structure."
+        },
+        {
+          "title": "EcoSlop-9B modules",
+          "desc": "Uses three specialized output modules to analyze internal representations in a single pass."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PERFORMANCE",
+      "title": "Claimed success rates vs detectors",
+      "lead": "",
+      "points": [
+        {
+          "title": "High in-house claims",
+          "desc": "Slashy and EcoGPT report high pass rates against detectors like GPTZero and Pangram in small tests."
+        },
+        {
+          "title": "Detector limits",
+          "desc": "EcoGPT's detector still misses nearly 40 percent of rewritten AI texts in its own tests."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "The growing gap between human and machine",
+      "lead": "",
+      "points": [
+        {
+          "title": "Blurring online lines",
+          "desc": "With public weights available, telling human and machine writing apart online will blur further."
+        },
+        {
+          "title": "Unreliable detection",
+          "desc": "Tools like Pangram struggle with mixed text, yet schools and media rely on their percentages."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "API pricing and public downloads",
+      "lead": "",
+      "points": [
+        {
+          "title": "Slashy API pricing",
+          "desc": "Starts at $1 per million input tokens and $2.50 per million output tokens with a waitlist."
+        },
+        {
+          "title": "EcoGPT public downloads",
+          "desc": "Model weights available on Hugging Face subject to Mistral's research license."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Rewrites AI text to sound more natural",
+        "Open weights available for public download",
+        "Specialized detectors built to analyze text"
+      ],
+      "limits": [
+        "Claims rest entirely on small in-house tests",
+        "Commercial use of Eco weights requires separate license",
+        "Detectors still miss rewritten AI drafts"
+      ],
+      "verdict": "Slashy Labs and EcoGPT escalate the AI writing race with models designed to bypass detectors, though claims rely on small samples and independent testing is missing."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Slashy Labs and EcoGPT Launch Models to Fool AI Detectors",
+  "description": "New AI models from Slashy Labs and EcoGPT aim to rewrite AI-generated text to fool detectors like GPTZero, while introducing new detection tech.",
+  "caption": "✅ Slashy Labs and EcoGPT have launched new language models to rewrite AI text and fool detectors.\n✅ Prose and EcoHuman-1 make AI drafts sound human, while EcoSlop-9B tries to catch them.\n✅ Slashy charges $1 per input million tokens, while EcoGPT offers public downloads on Hugging Face.\n✅ Independent testing is missing, and claims rely entirely on small in-house samples.\n\nSave and share this post if you found it useful! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nExplore more at https://deekoyaai.in and shop merchandise at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy2siejz00013q9jd0iqw6pi",
+  "hashtags": [
+    "#AINews",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#LLM",
+    "#OpenSource",
+    "#TechNews",
+    "#AIModels",
+    "#DeepLearning",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

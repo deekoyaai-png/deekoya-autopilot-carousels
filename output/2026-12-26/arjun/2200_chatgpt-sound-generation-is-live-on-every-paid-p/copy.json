@@ -1,0 +1,183 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "ChatGPT Sound Generation Live on Paid Plans",
+      "subtitle": "Create stereo effects, ambience, instrumental music, and speech from text prompts.",
+      "stats": [
+        {
+          "value": "Dec 23",
+          "label": "OpenAI Documented Feature"
+        },
+        {
+          "value": "Stereo",
+          "label": "High-Fidelity Audio Output"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Audio generation comes to paid ChatGPT plans",
+      "lead": "OpenAI rolled out sound generation for every paid plan from Go up, allowing users to turn text prompts directly into audio.",
+      "points": [
+        {
+          "title": "Paid Plans Access",
+          "desc": "Available on Go, Plus, Pro, Business, Enterprise, and Edu plans."
+        },
+        {
+          "title": "Codex Support",
+          "desc": "Codex can do the same inside a software project."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "What ChatGPT sound generation actually makes",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sound Effects",
+          "desc": "Generate high-fidelity stereo sound effects with text prompts."
+        },
+        {
+          "title": "Ambience & Music",
+          "desc": "Create background ambience and instrumental music."
+        },
+        {
+          "title": "Speech Generation",
+          "desc": "Produce speech using synthetic voices for narration."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "RULES & LIMITS",
+      "title": "What the tool refuses to do",
+      "stats": [
+        {
+          "value": "0",
+          "label": "Standalone Songs Made"
+        },
+        {
+          "value": "No",
+          "label": "Uploaded Audio Accepted"
+        }
+      ],
+      "points": [
+        {
+          "title": "No Standalone Songs",
+          "desc": "The tool won't do standalone songs, lyrics, or singing music in the style of a specific artist."
+        },
+        {
+          "title": "No Voice Cloning",
+          "desc": "Narration uses synthetic voices only, avoiding specific artist styles."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Prompting and revision details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Work Mode Required",
+          "desc": "Requires Work mode with higher reasoning switched on; not available in Instant."
+        },
+        {
+          "title": "Revision Replacement",
+          "desc": "Each revision replaces the previous one, so keep anything liked before asking for changes."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "THE MIDI BAN",
+      "title": "Codex stops writing MIDI as sound arrives",
+      "lead": "",
+      "points": [
+        {
+          "title": "Refusing Code Composition",
+          "desc": "Codex now refuses most requests to compose original music as code."
+        },
+        {
+          "title": "Team Confirmation",
+          "desc": "Codex team member Axel Delafosse answered Yes when asked if blocking MIDI was intended."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & WATERMARK",
+      "title": "Ownership and SynthID watermarking",
+      "lead": "",
+      "points": [
+        {
+          "title": "Terms of Use",
+          "desc": "You own your clip to the extent permitted by applicable law, but output may not be unique."
+        },
+        {
+          "title": "SynthID Watermark",
+          "desc": "Every clip carries Google DeepMind's SynthID watermark showing audio was AI-made."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Availability across plans",
+      "lead": "",
+      "points": [
+        {
+          "title": "Paid Plans Only",
+          "desc": "Available on Go, Plus, Pro, Business, Enterprise, and Edu. Free users do not get it."
+        },
+        {
+          "title": "API Access",
+          "desc": "API access is not available for now."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Fast way to sketch ideas",
+        "Generates stereo effects and instrumental beds",
+        "Integrated right inside ChatGPT and Codex tabs"
+      ],
+      "limits": [
+        "Does not accept uploaded audio or clean up recordings",
+        "Revisions overwrite previous versions",
+        "Codex refuses MIDI composition in code"
+      ],
+      "verdict": "Treat ChatGPT sound generation as a fast way to sketch ideas for now, and handle final exports carefully with copyright checks."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "ChatGPT Sound Generation Live: Effects, Music and Speech Explained",
+  "description": "ChatGPT sound generation is live on paid plans for effects, music, and speech. Learn what it makes, what it refuses, and the MIDI ban.",
+  "caption": "ChatGPT sound generation is now live on every paid plan from Go up!\n\n✅ Generate stereo sound effects, ambience, instrumental music, and speech from text prompts\n✅ Codex blocks MIDI and music composition in code as the sound tool rolls out\n✅ Every clip carries Google DeepMind's SynthID watermark\n✅ Revisions replace previous versions, so save files you like\n\nSave this post and share with your creator friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy30kdge00013qak0dlgmicl",
+  "hashtags": [
+    "#ChatGPT",
+    "#OpenAI",
+    "#AISound",
+    "#AudioAI",
+    "#AIUpdates",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#ContentCreators",
+    "#AITools",
+    "#MachineLearning",
+    "#DeekoyaAI",
+    "#Codex"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

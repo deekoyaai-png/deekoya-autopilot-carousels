@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "OpenAI Slows Down AI Development!",
+      "subtitle": "Sam Altman calls for a US federal agency to regulate advanced AI systems and superintelligence.",
+      "stats": [
+        {
+          "value": "Dec 24",
+          "label": "Announcement Date"
+        },
+        {
+          "value": "US",
+          "label": "Federal Agency Proposed"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "OpenAI ne AI development slow kiya",
+      "lead": "OpenAI CEO Sam Altman ne announce kiya ki company ne deliberate tareeqe se AI development ka pace slow kar diya hai taaki safety aur security ko priority di ja sake.",
+      "points": [
+        {
+          "title": "Safety First Approach",
+          "desc": "OpenAI ne speed ke bajaye security protocols par focus karne ka decision liya hai."
+        },
+        {
+          "title": "Federal Agency Call",
+          "desc": "Altman ne US government se ek dedicated federal agency banane ki maang ki hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Superintelligence ki taraf fast progress",
+      "lead": "",
+      "points": [
+        {
+          "title": "Human Capabilities Surpassed",
+          "desc": "AI models kuch critical areas mein already humans se better perform kar rahe hain."
+        },
+        {
+          "title": "Regulatory Scrutiny",
+          "desc": "Washington DC mein legislative scrutiny aur governance par debates badh gayi hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY PROPOSALS",
+      "title": "New Federal Agency Mandates",
+      "stats": [
+        {
+          "value": "2",
+          "label": "Primary Mandates"
+        },
+        {
+          "value": "Top",
+          "label": "Tier Labs Focus"
+        }
+      ],
+      "points": [
+        {
+          "title": "Protect Public",
+          "desc": "Serious AI-related risks aur catastrophic harm se public ko bachana."
+        },
+        {
+          "title": "Broad Access",
+          "desc": "Superintelligence ke benefits ko widespread aur accessible banana."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Auditing aur Capability Limits",
+      "lead": "",
+      "points": [
+        {
+          "title": "Independent Audits",
+          "desc": "Regulators ko development process independently audit karne ki power dena."
+        },
+        {
+          "title": "Safety Proofs",
+          "desc": "Next-generation models par jaane se pehle companies ko safety prove karni hogi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SAFETY CONTROLS",
+      "title": "Humans control mein rahenge",
+      "lead": "",
+      "points": [
+        {
+          "title": "Intelligence Limits",
+          "desc": "Systems kitne intelligent ho sakte hain, uspar limits set karna."
+        },
+        {
+          "title": "Data Center Security",
+          "desc": "Model intelligence, capabilities aur data center security evaluate karna."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "GLOBAL IMPACT",
+      "title": "National vs State Regulation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unified US Framework",
+          "desc": "Fragmented state-by-state rules ki jagah ek single national framework chahte hain Altman."
+        },
+        {
+          "title": "International Norms",
+          "desc": "US agency ko global level par safety standards establish karne mein help karni chahiye."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "India par kya impact hoga?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Global Standards for India",
+          "desc": "Unified US framework aur international norms India ke AI adoption aur standards ko influence kar sakte hain."
+        },
+        {
+          "title": "Timetables Pending",
+          "desc": "Formal legislation ya specific timetables abhi announce nahi kiye gaye hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Flexible oversight fast tech changes ko adapt kar sakti hai",
+        "Mandatory safety proofs dangerous deployments rokte hain"
+      ],
+      "limits": [
+        "Mid-tier ya open source projects par oversight unclear hai",
+        "Static laws ki tarah limits ko continuously calibrate karna padega"
+      ],
+      "verdict": "OpenAI ka slowdown aur federal regulation ki maang dikhati hai ki industry ab speed ke bajaye structured governance aur safety par focus kar rahi hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "OpenAI Slows AI Development as Altman Calls for Federal AI Agency",
+  "description": "OpenAI CEO Sam Altman announced a slowdown in AI development for safety, proposing a US federal agency to regulate advanced AI and superintelligence.",
+  "caption": "OpenAI ne safety ke liye apna AI development pace slow kar diya hai! 🛑\n\n✅ Sam Altman ne US federal agency banane ki maang ki hai\n✅ Proposed agency advanced AI models aur superintelligence ko regulate karegi\n✅ Independent safety audits aur capability limits par hoga focus\n✅ International safety norms aur broad access ensure karna main goal hai\n\nSave this post aur share karo tech friends ke sath! Follow @deekoya_ai for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/openai-slows-ai-development-as-altman-calls-for-federal-ai-agency",
+  "hashtags": [
+    "#OpenAI",
+    "#SamAltman",
+    "#AINews",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI",
+    "#AIRegulation",
+    "#TechNews",
+    "#MachineLearning",
+    "#Superintelligence",
+    "#AIUpdates",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

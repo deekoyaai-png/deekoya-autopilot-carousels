@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Can AI agents edit files from meeting videos?",
+      "subtitle": "New study shows how AI struggles to turn meeting discussions into file edits.",
+      "stats": [
+        {
+          "value": "New",
+          "label": "Omni-CoWork benchmark study"
+        },
+        {
+          "value": "Alibaba",
+          "label": "Researchers built test"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Naya benchmark: Omni-CoWork",
+      "lead": "Alibaba aur several universities ke researchers ne milkar ek naya benchmark banaya hai jiska naam Omni-CoWork hai.",
+      "points": [
+        {
+          "title": "Meeting video test",
+          "desc": "Yeh test check karta hai ki kya AI agents meeting dekhkar khud files update kar sakte hain."
+        },
+        {
+          "title": "Skip manual steps",
+          "desc": "Maksaad yeh tha ki meetings ke baad manual instructions dene ki zarurat na pade."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Meeting ke baad kya hota hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Manual work",
+          "desc": "Meeting ke baad kisi ko notes likhne padte hain aur decisions implement karne padte hain."
+        },
+        {
+          "title": "Complex instructions",
+          "desc": "Jaise ek person kahe dono charts blue karne hain, dusra sirf right wala change karna chahe."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK RESULTS",
+      "title": "AI models vs Humans",
+      "stats": [
+        {
+          "value": "Failed",
+          "label": "Best AI models"
+        },
+        {
+          "value": "Most",
+          "label": "Tasks done by humans"
+        }
+      ],
+      "points": [
+        {
+          "title": "AI agents failed",
+          "desc": "Study mein paya gaya ki even the best models almost every time fail ho gaye."
+        },
+        {
+          "title": "Humans won",
+          "desc": "Dusri taraf humans ne apne tasks easily complete kar liye."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Agent ko chahiye clear instructions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Watching meetings",
+          "desc": "AI agents ko meeting video dekhne aur participants ki baatein samajhne ke liye test kiya gaya."
+        },
+        {
+          "title": "Making file changes",
+          "desc": "Expected yeh tha ki agents khud decisions ke mutabiq files mein changes kar dein."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CURRENT LIMITS",
+      "title": "Kahan peeche reh gaya AI?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Rarely got right",
+          "desc": "Testing ke dauran best models bhi shayad hi kabhi sab kuch sahi kar paaye."
+        },
+        {
+          "title": "Dependency",
+          "desc": "AI agents ko abhi bhi tasks execute karne ke liye clear aur explicit instructions chahiye."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "What this means for the future",
+      "lead": "",
+      "points": [
+        {
+          "title": "Workplace automation",
+          "desc": "Meetings ko direct file edits mein convert karna abhi ek bada challenge hai."
+        },
+        {
+          "title": "Research gap",
+          "desc": "Alibaba ka yeh benchmark dikhata hai ki autonomous agents ko abhi aur kitna improve hona baaki hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access & Archive info",
+      "lead": "",
+      "points": [
+        {
+          "title": "Plus archive",
+          "desc": "Full access ke liye plus archive explore kar sakte hain."
+        },
+        {
+          "title": "Pricing note",
+          "desc": "Prices USD mein hain before tax aur aapko local currency mein charge kiya ja sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Omni-CoWork ek accha benchmark hai real-world testing ke liye",
+        "Alibaba aur universities ki research se limits pata chalti hain"
+      ],
+      "limits": [
+        "AI models almost har baar fail ho gaye",
+        "Clear instructions ke bina agents kaam nahi kar paate"
+      ],
+      "verdict": "AI agents meetings se direct file edits karne mein abhi kaafi peeche hain, aur humans ko hi saare tasks complete karne padte hain."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "AI agents struggle to edit files from meeting videos, Alibaba study shows",
+  "description": "Alibaba researchers used Omni-CoWork benchmark to test AI agents on meeting video tasks. Even the best models failed while humans completed tasks.",
+  "caption": "Alibaba aur universities ke naye benchmark Omni-CoWork ne prove kar diya hai ki AI agents abhi meeting videos se direct files edit nahi kar paate!\n\n✅ Omni-CoWork benchmark ne test kiya AI agents ko meeting videos par\n✅ Even the best models almost every time fail ho gaye\n✅ Humans ne apne tasks easily complete kar liye\n✅ AI agents ko abhi bhi clear instructions ki zarurat padti hai\n\nAise hi aur AI updates ke liye follow karein @ai_by_arjun_dayaveer!\n\nSave this post aur dosto ke sath share karein.\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy2unmsv00013qwya780xbu7",
+  "hashtags": [
+    "#AIAgents",
+    "#AlibabaAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#MachineLearning",
+    "#AIResearch",
+    "#FutureOfWork",
+    "#AIUpdates",
+    "#TechHinglish",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

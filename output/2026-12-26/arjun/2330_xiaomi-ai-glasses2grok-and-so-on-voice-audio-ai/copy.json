@@ -1,0 +1,172 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Xiaomi AI Glasses Voice Assistant Tool",
+      "subtitle": "Connect Xiaomi AI Glasses to any LLM like Grok and DeepSeek with this open-source tool.",
+      "stats": [
+        {
+          "value": "Free",
+          "label": "Open source tool"
+        },
+        {
+          "value": "40",
+          "label": "GitHub stars"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Custom Voice Assistant for Xiaomi Glasses",
+      "lead": "Ek naya open-source AI tool launch hua hai jo Xiaomi AI Glasses ke liye unofficial Bluetooth protocol, Android SDK aur cloud voice backend provide karta hai.",
+      "points": [
+        {
+          "title": "Voice & Audio Category",
+          "desc": "Ye tool Voice & Audio category ke andar aata hai jisse custom voice assistant banana asaan ho gaya hai."
+        },
+        {
+          "title": "Model Integration",
+          "desc": "Isse aap kisi bhi LLM jaise ki Grok ya DeepSeek ko apne glasses se connect kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Developers Are Talking About It",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unofficial Protocol",
+          "desc": "Xiaomi AI Glasses (M2442G1) ke liye unofficial Bluetooth protocol aur Android SDK milta hai."
+        },
+        {
+          "title": "GitHub Popularity",
+          "desc": "Is project ko GitHub par slchy/xiaomi-ai-glasses2grok-and-so-on par 40 stars mil chuke hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS",
+      "title": "Project Details & Metrics",
+      "stats": [
+        {
+          "value": "M2442G1",
+          "label": "Supported glasses model"
+        },
+        {
+          "value": "40",
+          "label": "GitHub stars count"
+        }
+      ],
+      "points": [
+        {
+          "title": "Repository Info",
+          "desc": "Source code GitHub par available hai jiske topics mein ai-glasses, android-sdk, asr aur bluetooth-spp shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "What You Can Do With It",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cloud Voice Backend",
+          "desc": "Cloud voice backend ka use karke aap apne smart glasses ko voice commands de sakte hain."
+        },
+        {
+          "title": "Any LLM Connection",
+          "desc": "Apni pasand ke kisi bhi large language model ko custom voice assistant ki tarah use karein."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Connecting Hardware to AI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Bluetooth SPP",
+          "desc": "Bluetooth-spp aur Android SDK ke madhyam se glasses aur phone/cloud ke beech communication hota hai."
+        },
+        {
+          "title": "ASR Integration",
+          "desc": "Automatic Speech Recognition (ASR) ki madad se voice input ko process kiya jata hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact for Developers & Users",
+      "lead": "",
+      "points": [
+        {
+          "title": "Customization",
+          "desc": "Users ab apne hardware par proprietary restrictions ke bina custom AI experiences build kar sakte hain."
+        },
+        {
+          "title": "Open Source Access",
+          "desc": "Developers ke liye ye hardware hacking aur AI experimentation ka ek accha mauka hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "How to Access & Pricing",
+      "lead": "",
+      "points": [
+        {
+          "title": "100% Free",
+          "desc": "Ye tool listed as free hai aur GitHub par sabhi ke liye available hai."
+        },
+        {
+          "title": "Non-Commercial License",
+          "desc": "Ye non-commercial license ke tahat aata hai, isliye ise personal ya experimental use ke liye rakha gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Free aur open source code",
+        "Grok aur DeepSeek jaise LLMs ka support",
+        "Android SDK aur Bluetooth protocol included"
+      ],
+      "limits": [
+        "Non-commercial license keval",
+        "Detailed official pricing check nahi ki gayi hai"
+      ],
+      "verdict": "Agar aapke paas Xiaomi AI Glasses hain aur aap use kisi bhi custom LLM se jodna chahte hain, toh ye free open-source tool ek great option hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Xiaomi AI Glasses Grok & DeepSeek Voice Tool: Free Open-Source SDK",
+  "description": "Discover the free open-source tool for Xiaomi AI Glasses to connect with Grok, DeepSeek and any LLM using an Android SDK and cloud voice backend.",
+  "caption": "Xiaomi AI Glasses ke liye aa gaya hai ek naya open-source AI tool! 🚀\n\n✅ Connect any LLM like Grok and DeepSeek to your Xiaomi AI Glasses\n✅ Unofficial Bluetooth protocol and Android SDK included\n✅ Listed as free with a non-commercial license\n✅ GitHub repository features ASR and bluetooth-spp topics\n\nSave this post agar aapko AI hardware tools pasand hain, aur follow karein @ai_by_arjun_dayaveer aisi updates ke liye!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/xiaomi-ai-glasses2grok-and-so-on",
+  "hashtags": [
+    "#AITools",
+    "#Xiaomi",
+    "#Grok",
+    "#DeepSeek",
+    "#AIGlasses",
+    "#OpenSource",
+    "#AndroidSDK",
+    "#VoiceAI",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

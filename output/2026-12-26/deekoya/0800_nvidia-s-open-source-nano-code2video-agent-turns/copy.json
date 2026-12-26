@@ -1,0 +1,163 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Nvidia Ka Naya Code-To-Video Agent!",
+      "subtitle": "Nano-code2video turns code into editable 3D scenes in Blender.",
+      "stats": [
+        {
+          "value": "515",
+          "label": "AI Agents Used"
+        },
+        {
+          "value": "33 hrs",
+          "label": "Total Time"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Nvidia Ka Nano-Code2Video Agent",
+      "lead": "Nvidia ki Nanolize team ne open-source code-to-video agent launch kiya hai jo Blender me editable 3D scenes banata hai.",
+      "points": [
+        {
+          "title": "Blender 3D Scenes",
+          "desc": "Directly code se editable 3D scenes create karta hai."
+        },
+        {
+          "title": "Rally Racing Demo",
+          "desc": "Car chassis, tire physics aur windshield par muddy water wipe hone ka scene banaya."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "OpenAI Ke Muqable Ka Demo",
+      "lead": "",
+      "points": [
+        {
+          "title": "Yukang Chen's Team",
+          "desc": "Nvidia team ne agent harness ko GPT-6.3 Astra model ke sath pair kiya."
+        },
+        {
+          "title": "OpenAI Comparison",
+          "desc": "Result OpenAI ke unreleased GPT-Ada rally scene ke barabar hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "RESOURCES & COSTS",
+      "title": "Demo Banane Me Kya Laga?",
+      "stats": [
+        {
+          "value": "6.28B",
+          "label": "Tokens Consumed"
+        },
+        {
+          "value": "$4,500",
+          "label": "Approx Cost"
+        }
+      ],
+      "points": [
+        {
+          "title": "Massive Scale",
+          "desc": "Rally racing demo ko produce karne me 515 agents aur 33 hours lage."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Naya Nano-Skill",
+      "lead": "",
+      "points": [
+        {
+          "title": "Lean Code From Start",
+          "desc": "Naya skill agents ko shuruat se hi lean code likhne me madad karta hai."
+        },
+        {
+          "title": "Nanolize Framework",
+          "desc": "Yeh agent Nanolize se develop hua hai jo bloated code ko rewrite karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PERFORMANCE",
+      "title": "Cost Aur Code Me Badi Bachat",
+      "lead": "",
+      "points": [
+        {
+          "title": "Token Costs Cut",
+          "desc": "GPT-6.3 Astra ke sath yeh skill token costs ko 69 percent reduce karta hai."
+        },
+        {
+          "title": "Actual Spending",
+          "desc": "Spending me 53 percent aur code ki amount me 51 percent ki kami aati hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Quality Bina Compromise Kiye",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Quality Loss",
+          "desc": "Itni cost aur token cutting ke baad bhi video quality par koi asar nahi padta."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "GitHub Par Open Source",
+      "lead": "",
+      "points": [
+        {
+          "title": "Publicly Available",
+          "desc": "Team ne skill aur code dono ko GitHub par open-source kar diya hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source code on GitHub",
+        "Reduces token costs by 69%",
+        "Creates editable 3D scenes"
+      ],
+      "limits": [
+        "High initial resource requirement for large demos"
+      ],
+      "verdict": "Nvidia ka nano-code2video aur naya nano-skill 3D video creation aur code efficiency ke liye ek powerful open-source tool hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Nvidia Nano-Code2Video Agent: Code Se Banao Editable 3D Scenes",
+  "description": "Nvidia ne open-source nano-code2video agent launch kiya hai jo code se editable 3D scenes banata hai. Jaaniye iske features aur cost cuts.",
+  "caption": "Nvidia ne launch kiya naya nano-code2video agent! 🚀\n\n✅ Code se direct editable 3D Blender scenes bante hain\n✅ 515 agents aur 33 hours lage rally racing demo me\n✅ Naya nano-skill token cost 69% tak reduce karta hai\n✅ GitHub par open-source available hai code aur skill\n\nSave karo yeh post aur share karo tech friends ke sath! Follow @deekoya_ai for more AI updates.\n\n🌐 Visit: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n📰 Source: https://deekoyaai.in/news/cmy3cvkpz00013qpq6jevg8cm",
+  "hashtags": [
+    "#Nvidia",
+    "#AI",
+    "#Code2Video",
+    "#3DScenen",
+    "#Blender",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#OpenSource",
+    "#MachineLearning",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

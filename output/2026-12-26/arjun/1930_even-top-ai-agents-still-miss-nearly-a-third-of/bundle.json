@@ -1,0 +1,39 @@
+{
+  "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+  "url": "https://deekoyaai.in/news/cmy2psa1z00013qeyff2succd",
+  "section": "news",
+  "description": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with…",
+  "published": "2026-12-25T08:00:10+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing informa."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+  ],
+  "text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing informa.\nSOURCE ARTICLE: A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks. An AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar. The agent has to ask the user. If it goes with the usual time from a recurring calendar event instead, it fails the task. Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services. Finish this article and get full access to the Plus archive Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy2psa1z00013qeyff2succd"
+    }
+  ]
+}

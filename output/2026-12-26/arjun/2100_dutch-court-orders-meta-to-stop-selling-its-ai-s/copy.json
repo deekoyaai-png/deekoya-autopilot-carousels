@@ -1,0 +1,191 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "subtitle": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training.",
+      "stats": [
+        {
+          "value": "10 million",
+          "label": "Starting January 18, 2027, the…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and…",
+      "points": [
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses in the Netherlands."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Ad The glasses' discreet design",
+          "desc": "Ad The glasses' discreet design and problems with the LED recording indicator make it easier to film people without their knowledge, the court found."
+        },
+        {
+          "title": "It cited media reports",
+          "desc": "It cited media reports that secretly recorded footage of hundreds of women had circulated in a Telegram group with 32,000 members."
+        },
+        {
+          "title": "Ad Meta is also violating",
+          "desc": "Ad Meta is also violating the EU's General Data Protection Regulation (GDPR), according to the court."
+        },
+        {
+          "title": "The company hasn't explained how",
+          "desc": "The company hasn't explained how it processes personal data or identified a legal basis for doing so."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "10 million",
+          "label": "Starting January 18, 2027, the…"
+        }
+      ],
+      "points": [
+        {
+          "title": "Meta can no longer process",
+          "desc": "Meta can no longer process recordings of people who live in the Netherlands or use those recordings to train AI, the Amsterdam court said."
+        },
+        {
+          "title": "Starting January 18, 2027",
+          "desc": "Starting January 18, 2027, the company faces fines of €100,000 a day for failing to comply, up to a total of €10 million."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "The two rulings stem",
+          "desc": "The two rulings stem from lawsuits brought by the Offlimits and Firewall foundations and the consumer advocacy group Consumentenbond."
+        },
+        {
+          "title": "The court dismissed the foundations'",
+          "desc": "The court dismissed the foundations' claims against eyewear maker Luxottica."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Ad The glasses' discreet design",
+          "desc": "Ad The glasses' discreet design and problems with the LED recording indicator make it easier to film people without their knowledge, the court found."
+        },
+        {
+          "title": "It cited media reports",
+          "desc": "It cited media reports that secretly recorded footage of hundreds of women had circulated in a Telegram group with 32,000 members."
+        },
+        {
+          "title": "Ad The glasses' discreet design",
+          "desc": "Ad The glasses' discreet design and problems with the LED recording indicator make it easier to film people without their knowledge, the court found."
+        },
+        {
+          "title": "It cited media reports",
+          "desc": "It cited media reports that secretly recorded footage of hundreds of women had circulated in a Telegram group with 32,000 members."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Ad The glasses' discreet design",
+          "desc": "Ad The glasses' discreet design and problems with the LED recording indicator make it easier to film people without their knowledge, the court found."
+        },
+        {
+          "title": "It cited media reports",
+          "desc": "It cited media reports that secretly recorded footage of hundreds of women had circulated in a Telegram group with 32,000 members."
+        },
+        {
+          "title": "Ad Meta is also violating",
+          "desc": "Ad Meta is also violating the EU's General Data Protection Regulation (GDPR), according to the court."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "Ad The glasses' discreet design",
+          "desc": "Ad The glasses' discreet design and problems with the LED recording indicator make it easier to film people without their knowledge, the court found."
+        },
+        {
+          "title": "It cited media reports",
+          "desc": "It cited media reports that secretly recorded footage of hundreds of women had circulated in a Telegram group with 32,000 members."
+        },
+        {
+          "title": "Ad Meta is also violating",
+          "desc": "Ad Meta is also violating the EU's General Data Protection Regulation (GDPR), according to the court."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and…",
+        "The court found that the glasses' discreet design makes it easier to film people without…",
+        "SOURCE ARTICLE: A Dutch court has ordered Meta to immediately stop selling its AI smart…",
+        "Meta can no longer process recordings of people who live in the Netherlands or use those…"
+      ],
+      "limits": [
+        "Meta's glasses offer safeguards that go well beyond those on smartphones, the…",
+        "Use Ask AI to explore different perspectives and get answers about any article Prices are…",
+        "You may be charged in your local currency."
+      ],
+      "verdict": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+  "description": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating t.",
+  "caption": "🔥 Dutch court orders Meta to stop selling its AI smart glasses immediately\n\nA Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating t.\n\n✅ Meta can no longer process recordings of people who live in the Netherlands or use those recordings to train AI, the Amsterdam court said.\n✅ Starting January 18, 2027, the company faces fines of €100,000 a day for failing to comply, up to a total of €10 million.\n✅ The two rulings stem from lawsuits brought by the Offlimits and Firewall foundations and the consumer advocacy group Consumentenbond.\n✅ The court dismissed the foundations' claims against eyewear maker Luxottica.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy33q08t00013q3dzwgdx6w8\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ],
+  "llm_rejected_numbers": [
+    "100"
+  ]
+}

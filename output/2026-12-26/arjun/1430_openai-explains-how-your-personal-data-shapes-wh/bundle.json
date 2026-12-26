@@ -1,0 +1,39 @@
+{
+  "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+  "url": "https://deekoyaai.in/news/cmy33q09200023q3djkokroyl",
+  "section": "news",
+  "description": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all…",
+  "published": "2026-12-25T14:32:20+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. Th AI tools mentioned: ChatGPT."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+  ],
+  "text": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. Th AI tools mentioned: ChatGPT.\nSOURCE ARTICLE: Whether you're using Google, Claude, or ChatGPT, AI is becoming the default way to search the web. But giving you a complete answer takes more work than putting together a list of links. Chatbots also have to decide which sources to trust and how to combine what they find. ChatGPT turns your latest message and the conversation so far into one or more search queries. It also factors in your location and, if you've enabled Memory, any preferences it's saved. OpenAI lists three main factors that determine which results you see and in what order: relevance, freshness, and search intent. If you ask about seasonal allergies, for example, a page on that topic might rank higher than a general article on respiratory conditions. For train delays or election results, freshness matters more. Even a slight change in wording can signal a different intent. Ask \"How do I renew my passport?\" and a step-by-step guide might come out on top. Ask \"Where do I renew my passport?\" and you might get a direct link to the online form instead. ChatGPT can personalize your searches even with Memory turned off ChatGPT's Memory feature can significantly change both what it searches for and how it answers. Depending on your plan, region, and account settings, it can draw on past chats, saved memories, custom instructions, files in \"Library\" or \"Space,\" and connected apps. If ChatGPT knows you prefer vegetarian or vegan food, for instance, it might specifically look for those options even if you just ask for recipes or restaurant recommendations. OpenAI says Memory is off by default in the European Economic Area, but you can turn it on in the personalization settings. Turning Memory off doesn't eliminate personalization altogether. ChatGPT can still tailor search results to your location, earlier messages in the same conversation, custom instructions, and information from connected apps. If you don't want personalized results, OpenAI recommends starting a temporary chat and selecting \"Unpersonalized\" before you send your first message. That disables custom instructions and plugins for the session. Other search engines help shape ChatGPT's list of sources ChatGPT Search draws on its own web index as well as those of other search providers, including Microsoft's Bing and, apparently, Google in some experiments. How those providers rank their results can influence the order of related links in ChatGPT's list of sources. Depending on what turns up in the initial search, ChatGPT may refine its queries and send them to additional providers. It also works with specialized partners for local services like restaurant reservations and ticket bookings. To show up in ChatGPT Search, a website has to allow OpenAI's OAI-SearchBot crawler and accept traffic from OpenAI's published SearchBot IP addresses. Businesses may also want to look into Businesses in ChatGPT, OpenAI's answer to Google My Business. Google's listings can help companies show up more prominently in search results. OpenAI hasn't said whether its own listings give businesses a similar boost in ChatGPT. ChatGPT can share your location without sharing your IP address When you ask about nearby restaurants, local news, or the weather, ChatGPT uses your IP address to estimate your location, typically down to the country, state, or city. A VPN or the location of your network can throw off that estimate. Sharing your device's location is optional and off by default, according to OpenAI. You can manage the setting in ChatGPT's data controls, on your device, or through parental controls. On iOS and Android, you may also be able to choose between sharing your precise and approximate location. OpenAI says it may pass your approximate location along to external search providers to get local results. It may also share location data with other companies for specific purposes, such as providing business listings or weather reports. Your IP address and ChatGPT account details, however, aren't shared with third parties, the company says. According to OpenAI's documentation, ChatGPT doesn't store your precise location separately from the conversation and removes it from maps in your chat history. But any places mentioned in the conversation itself remain there until you delete the chat. Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern-1200x675.png"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy33q09200023q3djkokroyl"
+    }
+  ]
+}

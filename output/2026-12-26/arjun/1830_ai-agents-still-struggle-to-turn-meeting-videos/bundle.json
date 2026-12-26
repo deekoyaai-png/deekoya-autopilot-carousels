@@ -1,0 +1,39 @@
+{
+  "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+  "url": "https://deekoyaai.in/news/cmy2unmsv00013qwya780xbu7",
+  "section": "news",
+  "description": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their…",
+  "published": "2026-12-25T10:15:53+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/"
+  ],
+  "text": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a.\nSOURCE ARTICLE: A new benchmark asks AI agents to watch a meeting and carry out the decisions on their own. Even the best models rarely got everything right, while humans completed most tasks. After a meeting, someone usually has to write down what everyone agreed on. Say one person wants to turn two charts blue, but someone else wants to change only the one on the right. An AI agent needs clear instructions before it can update the presentation. Researchers at Alibaba and several universities built a benchmark called Omni-CoWork to see if agents could skip that step. Finish this article and get full access to the Plus archive Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy2unmsv00013qwya780xbu7"
+    }
+  ]
+}

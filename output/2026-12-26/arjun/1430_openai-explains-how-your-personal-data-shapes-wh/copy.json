@@ -1,0 +1,166 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Aapka personal data kaise ChatGPT search ko shape karta hai?",
+      "subtitle": "OpenAI ne explain kiya ki kaise location aur messages search results ko badalte hain.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "Main ranking factors"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "OpenAI ne bataya ChatGPT search kaise kaam karta hai",
+      "lead": "ChatGPT abhi search queries banane ke liye aapka latest message aur conversation use karta hai.",
+      "points": [
+        {
+          "title": "Search queries banana",
+          "desc": "ChatGPT aapke latest message aur conversation ko ek ya zyada search queries mein convert karta hai."
+        },
+        {
+          "title": "Context aur location",
+          "desc": "Yeh aapki location aur Memory enable hone par saved preferences ko bhi factor in karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Personalization aur Memory ka bada impact",
+      "lead": "Logon ko jaan na hai ki data off karne ke baad bhi search results personalize kyun hote hain.",
+      "points": [
+        {
+          "title": "Memory off hone par bhi",
+          "desc": "Aapka data aur location fir bhi search results ko influence kar sakte hain."
+        },
+        {
+          "title": "Neutral answers ke liye",
+          "desc": "Purely neutral answers paane ke liye users ko temporary chat use karni padti hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "OpenAI ke 3 main ranking factors",
+      "stats": [
+        {
+          "value": "3",
+          "label": "Core ranking rules"
+        }
+      ],
+      "points": [
+        {
+          "title": "Relevance, Freshness, Intent",
+          "desc": "Ye teen factors decide karte hain ki kaunse results dikhenge aur kis order mein."
+        },
+        {
+          "title": "Wording matters",
+          "desc": "Thoda sa bhi wording change karne par search intent badal jata hai jaise passport renewal queries."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Memory aur Search features ki kahani",
+      "lead": "ChatGPT ki Memory feature aapki purani chats aur preferences ke basis par answers badal sakti hai.",
+      "points": [
+        {
+          "title": "Saved preferences",
+          "desc": "Agar aapne vegetarian food prefer kiya hai, toh recommendations waisi hi milengi."
+        },
+        {
+          "title": "EEA settings",
+          "desc": "European Economic Area mein Memory default off hoti hai, par settings se on kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "OTHER PROVIDERS",
+      "title": "Dusre search engines ka role",
+      "lead": "ChatGPT apne web index ke alawa Microsoft Bing aur kuch experiments mein Google ka bhi use karta hai.",
+      "points": [
+        {
+          "title": "External web indexes",
+          "desc": "Dusre providers ki ranking bhi ChatGPT ki source list ko influence karti hai."
+        },
+        {
+          "title": "Specialized partners",
+          "desc": "Local services jaise restaurant reservations ke liye specialized partners ka use hota hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "LOCATION PRIVACY",
+      "title": "Location data kaise share hota hai",
+      "lead": "ChatGPT IP address ka use karke location estimate karta hai, par device location optional hai.",
+      "points": [
+        {
+          "title": "IP address usage",
+          "desc": "IP address se country, state, ya city ka estimate lagta hai jo third parties ko share nahi hota."
+        },
+        {
+          "title": "Device location off by default",
+          "desc": "Device location optional hai aur off by default hoti hai, jise data controls se manage kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "pricina": "PRICING · ACCESS",
+      "title": "Temporary chat aur unpersonalized mode",
+      "lead": "Aap kaise apne search results ko unpersonalized rakh sakte hain.",
+      "points": [
+        {
+          "title": "Temporary chat",
+          "desc": "Bina personalization ke search ke liye temporary chat start karke 'Unpersonalized' select karein."
+        },
+        {
+          "title": "Custom instructions off",
+          "desc": "Unpersonalized mode session ke liye custom instructions aur plugins disable kar deta hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Location aur Memory se ultra-personalized local aur relevant search results milte hain.",
+        "Temporary chat option available hai jab aapko unpersonalized answers chahiye ho."
+      ],
+      "limits": [
+        "Memory turn off karne ke baad bhi kuch data jaise location aur messages search ko influence kar sakte hain."
+      ],
+      "verdict": "Agar aapko ChatGPT par pure neutral results chahiye, toh temporary chat aur unpersonalized mode use karna best option hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "OpenAI Explains How Personal Data Shapes ChatGPT Web Search",
+  "description": "Jaaniye kaise ChatGPT aapki location, memory, aur messages ko use karke web search results ko personalize karta hai.",
+  "caption": "✅ OpenAI ne explain kiya hai ki ChatGPT search results mein personal data ka kya role hota hai.\n✅ Location, past messages, aur Memory feature aapke search results aur sources ko directly influence karte hain.\n✅ Memory off hone par bhi kuch personalization factors active rehte hain.\n✅ Temporary chat aur unpersonalized mode use karke aap neutral results pa sakte hain.\n\nSave this post agar aapko AI search privacy samajhni hai, aur follow karo @ai_by_arjun_dayaveer for daily AI updates!\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy33q09200023q3djkokroyl",
+  "hashtags": [
+    "#ChatGPT",
+    "#OpenAI",
+    "#AISearch",
+    "#AINEWS",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AIbyArjunDayaveer",
+    "#DataPrivacy",
+    "#TechUpdates",
+    "#HinglishTech"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

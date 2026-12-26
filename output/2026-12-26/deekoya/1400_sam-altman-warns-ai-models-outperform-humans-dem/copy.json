@@ -1,0 +1,172 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Sam Altman: AI Models Outperform Humans",
+      "subtitle": "OpenAI CEO warns of urgent qualitative shift and demands strict US federal oversight.",
+      "stats": [
+        {
+          "value": "2x",
+          "label": "Anthropic development speed"
+        },
+        {
+          "value": "Sept",
+          "label": "Trump AI accord signed"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AI is smarter than humans in key ways",
+      "lead": "OpenAI CEO Sam Altman announced an urgent qualitative shift, stating that AI models have surpassed human capabilities in critical areas.",
+      "points": [
+        {
+          "title": "Qualitative Shift",
+          "desc": "Models now outperform humans in some important ways, marking a major turning point for the industry."
+        },
+        {
+          "title": "Federal Oversight",
+          "desc": "Altman called for a dedicated US federal agency to handle emerging superintelligence risks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Growing pressure and rapid AI growth",
+      "lead": "",
+      "points": [
+        {
+          "title": "Friction in Tech",
+          "desc": "Rapid model acceleration collides with intense market pressure to stay ahead of domestic and Chinese rivals."
+        },
+        {
+          "title": "Researcher Warnings",
+          "desc": "High-profile resignation of an Anthropic researcher sparked industry-wide consensus on pacing development."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "Tracking development speed and safety",
+      "stats": [
+        {
+          "value": "2x",
+          "label": "Anthropic faster development"
+        },
+        {
+          "value": "Nov",
+          "label": "METR independent report"
+        }
+      ],
+      "points": [
+        {
+          "title": "METR Findings",
+          "desc": "An independent monitoring group reported in November that Anthropic developed systems twice as fast as a year prior."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PROPOSED AGENCY",
+      "title": "Dual mandate for the US federal body",
+      "lead": "",
+      "points": [
+        {
+          "title": "Public Protection",
+          "desc": "Safeguarding people from serious harms caused by advanced artificial intelligence systems."
+        },
+        {
+          "title": "Abundant Access",
+          "desc": "Ensuring all people have widespread access to the technology and its economic benefits."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SPECIFIC TENETS",
+      "title": "Intelligence limits and target scope",
+      "lead": "",
+      "points": [
+        {
+          "title": "Intelligence Boundaries",
+          "desc": "Placing strict limits on how smart AI can be relative to people to guarantee human control."
+        },
+        {
+          "title": "Targeted Scope",
+          "desc": "Focusing exclusively on the handful of companies building the most advanced frontier systems."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDUSTRY RESPONSE",
+      "title": "OpenAI slows down & experts back calls",
+      "lead": "",
+      "points": [
+        {
+          "title": "OpenAI Action",
+          "desc": "OpenAI voluntarily slowed capability improvements to focus on internal safety and security measures."
+        },
+        {
+          "title": "Neel Nanda Support",
+          "desc": "Former DeepMind researcher backed the call for oversight, warning safety techniques lag behind."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact on Indian developers and firms",
+      "lead": "",
+      "points": [
+        {
+          "title": "Downstream Software",
+          "desc": "US safety controls or slowdowns at the model layer will directly influence Indian software development."
+        },
+        {
+          "title": "Access Mandates",
+          "desc": "Clear federal mandates on access could help ensure Indian developers retain broad tool availability."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Establishes unified federal guidance for frontier AI labs",
+        "Balances catastrophic risk mitigation with tech access"
+      ],
+      "limits": [
+        "Safety measurement methods remain unreliable",
+        "Risk of unsafe models tricking safety evaluations"
+      ],
+      "verdict": "Sam Altman's push for federal AI limits highlights a critical turning point as models surpass human capabilities. While vital for safety, bridging major measurement gaps remains a challenge."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Sam Altman Warns AI Models Outperform Humans & Demands US Oversight",
+  "description": "OpenAI CEO Sam Altman warns AI models are smarter than humans, calling for a US federal agency, intelligence limits, and strict safety guardrails.",
+  "caption": "Sam Altman has issued a major warning that AI models are now smarter than humans in key ways! 🚨\n\nHere is what you need to know:\n✅ Altman calls for a dedicated US federal agency with strict intelligence limits.\n✅ OpenAI has voluntarily slowed capability improvements to focus on safety.\n✅ Former DeepMind researcher Neel Nanda warns safety techniques are lagging.\n✅ US-India tech development could face downstream impacts from model guardrails.\n\nSave this post and share with your tech friends! Follow @deekoya_ai for daily AI updates.\n\n🔗 Read more: https://deekoyaai.in/posts/sam-altman-warns-ai-models-outperform-humans-demands-us-oversight\n🛍️ Shop AI tools: https://shop.deekoyaai.in\n\nSource: Livemint AI",
+  "hashtags": [
+    "#SamAltman",
+    "#OpenAI",
+    "#AIGovernance",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#USPolitics",
+    "#DeepMind",
+    "#MachineLearning",
+    "#FutureOfAI",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,24 @@
+Coding agents face a major issue: bad memory can ruin tasks they could solve alone! 🤖
+
+✅ New research proposes a last-place memory rule with a prepaid loss account
+✅ Tested on Qwen3.5-4B and Qwen2.5-1.5B using MBPP+ and HumanEvalFix benchmarks
+✅ Achieved a net gain of 0.461 solved functions per failed one over regular retries
+✅ Keeps cost and worst-case harm strictly bounded within a preset budget limit
+
+💾 Save this post to remember how memory rules protect LLM agents!
+🔄 Share with your AI developer friends!
+👉 Follow @deekoya_ai for daily AI research updates!
+
+Read more at https://deekoyaai.in and check out store items at https://shop.deekoyaai.in
+Source: https://deekoyaai.in/research/cmy2jzsbh000e3qfeknsuwk6r
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#CodingAgents #ArtificialIntelligence #MachineLearning #LLM #AIResearch #PythonCoding #TechNews #DeekoyaAI #AIBenchmark #SoftwareEngineering

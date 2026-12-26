@@ -1,0 +1,171 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic Throttles Claude Opus 5.6 & Sonnet 5.6",
+      "subtitle": "New models blocked from math and crypto queries over security fears.",
+      "stats": [
+        {
+          "value": "5.6",
+          "label": "Opus and Sonnet version"
+        },
+        {
+          "value": "20",
+          "label": "Old chats tested by MIT"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Anthropic releases Claude 5.6 models",
+      "lead": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, implementing conservative safeguards in math and biology.",
+      "points": [
+        {
+          "title": "New model launch",
+          "desc": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 as publicly available AI models."
+        },
+        {
+          "title": "Conservative safeguards",
+          "desc": "Safeguards block Claude from helping pretrain new AI models and restrict math queries."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Math queries blocked by filters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cryptanalysis safeguards",
+          "desc": "Within hours, researchers found models refusing math problems citing cryptanalysis rules."
+        },
+        {
+          "title": "Academic backlash",
+          "desc": "Mathematicians report being bumped down to older models or having research blocked."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Professor feedback and tests",
+      "stats": [
+        {
+          "value": "20+",
+          "label": "Old chats tested by MIT"
+        }
+      ],
+      "points": [
+        {
+          "title": "University of Toronto",
+          "desc": "Daniel Litt was bumped down to Opus 5.5 after asking about arithmetic geometry."
+        },
+        {
+          "title": "MIT Testing",
+          "desc": "Ryan Williams tested over 20 different old chats with nothing getting through Opus 5.6."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Targeted math fields",
+      "lead": "",
+      "points": [
+        {
+          "title": "Triggered fields",
+          "desc": "Safeguards trigger for cryptography, number theory, complexity theory, and quantum algorithms."
+        },
+        {
+          "title": "Adjacent fields",
+          "desc": "Some research in algebraic geometry and combinatorics is also impacted."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BENCHMARK IMPACT",
+      "title": "MathArena testing results",
+      "lead": "",
+      "points": [
+        {
+          "title": "ETH Zurich testing",
+          "desc": "Jasper Dekoninck tested the MathArena benchmark covering various math topics."
+        },
+        {
+          "title": "Outright refusals",
+          "desc": "Opus 5.6 outright refused to answer half of the questions on the benchmark."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Safety vs academic research",
+      "lead": "",
+      "points": [
+        {
+          "title": "Internet security fears",
+          "desc": "Anthropic fears AI could find shortcuts to break RSA and elliptic curve cryptography."
+        },
+        {
+          "title": "Research censorship",
+          "desc": "Mathematicians describe the sweeping restrictions as research censorship."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Availability of previous models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Opus 5.5 and Sonnet 5.5",
+          "desc": "Older models remain available with their previous safeguard classifiers unchanged."
+        },
+        {
+          "title": "India impact",
+          "desc": "Indian researchers and developers can rely on older iterations when safety classifiers limit workflows."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Protects internet security and prevents encryption cracking risks",
+        "Opus 5.5 and Sonnet 5.5 remain fully available as alternatives"
+      ],
+      "limits": [
+        "Overly broad safeguards block legitimate academic research",
+        "Flagship models rendered impractical for specialized mathematicians"
+      ],
+      "verdict": "Anthropic's strict safeguards on Claude 5.6 models successfully protect internet security risks but heavily restrict legitimate mathematical research, leaving academics to rely on older 5.5 iterations."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Throttles Claude Opus 5.6 and Sonnet 5.6 Over Math Safeguards",
+  "description": "Anthropic has placed strict math safeguards on Claude Opus 5.6 and Sonnet 5.6, sparking backlash from mathematicians over research censorship.",
+  "caption": "Anthropic has implemented strict safeguards on Claude Opus 5.6 and Sonnet 5.6, blocking them from handling certain mathematical and cryptographic problems.\n\n✅ Anthropic restricted Claude 5.6 models to prevent internet security risks\n✅ Mathematicians criticize heavy-handed restrictions on math research\n✅ Opus 5.5 and Sonnet 5.5 remain available with old classifiers\n✅ Read the full breakdown on Deekoya AI\n\nSave this post and share with fellow tech enthusiasts!\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-throttles-claude-opus-5-6-and-sonnet-5-6-over-math",
+  "hashtags": [
+    "#Claude56",
+    "#Anthropic",
+    "#AIModel",
+    "#ArtificialIntelligence",
+    "#AISafety",
+    "#MachineLearning",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#IndiaAI",
+    "#AIByArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
