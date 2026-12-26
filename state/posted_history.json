@@ -486,6 +486,57 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T08:53:25.905346+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/sam-altman-warns-ai-models-outperform-humans-demands-us-oversight",
+      "title": "Sam Altman Warns AI Models Outperform Humans, Demands US Oversight",
+      "tokens": [
+        "altman",
+        "demands",
+        "humans",
+        "models",
+        "outperform",
+        "oversight",
+        "sam",
+        "warns"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-26T08:53:30.291722+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/anthropic-throttles-claude-opus-5-6-and-sonnet-5-6-over-math",
+      "title": "Anthropic Throttles Claude Opus 5.6 and Sonnet 5.6 Over Math",
+      "tokens": [
+        "5.6",
+        "anthropic",
+        "claude",
+        "math",
+        "opus",
+        "sonnet",
+        "throttles"
+      ],
+      "slot_ist": "12:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

@@ -619,6 +619,36 @@
       "title": "Sam Altman Proposes US Federal Agency to Regulate Advanced AI | AI N… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T12:40:39.138444+05:30"
+    },
+    "2026-12-26|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "Y38qT7deZuI",
+      "url": "https://www.youtube.com/shorts/Y38qT7deZuI",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Sam Altman Warns AI Models Outperform Humans & Demands US Oversight | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T14:23:30.411243+05:30"
+    },
+    "2026-12-26|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "J9_Du0NEO38",
+      "url": "https://www.youtube.com/shorts/J9_Du0NEO38",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Sam Altman Warns AI Models Outperform Humans & Demands US Oversight | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T14:23:30.411243+05:30"
+    },
+    "2026-12-26|arjun|12:30|arjun": {
+      "status": "posted",
+      "video_id": "Axt5lxCRmKI",
+      "url": "https://www.youtube.com/shorts/Axt5lxCRmKI",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Anthropic Throttles Claude Opus 5.6 and Sonnet 5.6 Over Math Safegua… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T14:23:30.411243+05:30"
     }
   },
   "telegram_reel": {
@@ -736,6 +766,11 @@
       "status": "posted",
       "message_id": 291,
       "recorded_at": "2026-12-26T12:40:39.138444+05:30"
+    },
+    "2026-12-26|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 317,
+      "recorded_at": "2026-12-26T14:23:30.411243+05:30"
     }
   }
 }
