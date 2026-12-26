@@ -809,6 +809,26 @@
       "title": "ChatGPT Sound Generation Live: Effects, Music and Speech Explained | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T22:06:48.662106+05:30"
+    },
+    "2026-12-26|deekoya|23:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "50LzmP4vzYc",
+      "url": "https://www.youtube.com/shorts/50LzmP4vzYc",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents AI Research | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T23:26:39.362089+05:30"
+    },
+    "2026-12-26|deekoya|23:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "b53ij1FEZEI",
+      "url": "https://www.youtube.com/shorts/b53ij1FEZEI",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents AI Research | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T23:26:39.362089+05:30"
     }
   },
   "telegram_reel": {
@@ -981,6 +1001,11 @@
       "status": "posted",
       "message_id": 377,
       "recorded_at": "2026-12-26T22:06:48.662106+05:30"
+    },
+    "2026-12-26|deekoya|23:00": {
+      "status": "posted",
+      "message_id": 383,
+      "recorded_at": "2026-12-26T23:26:39.362089+05:30"
     }
   }
 }

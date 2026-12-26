@@ -799,6 +799,39 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T17:56:39.256226+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmy2jzsbh000e3qfeknsuwk6r",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "tokens": [
+        "2026",
+        "agents",
+        "arxiv",
+        "bounded",
+        "coding",
+        "dec",
+        "iscan",
+        "last",
+        "loss",
+        "mehmet",
+        "memory",
+        "net",
+        "place",
+        "records",
+        "stored"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
