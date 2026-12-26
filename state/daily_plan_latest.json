@@ -570,8 +570,40 @@
           "openai",
           "slows"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-26/deekoya/1600_openai-slows-ai-development-as-altman-calls-for"
+        "status": "published",
+        "output_dir": "output/2026-12-26/deekoya/1600_openai-slows-ai-development-as-altman-calls-for",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-26/deekoya/1600"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AGR8bsfNPnrsO1rQxH43fNF\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Aw7nngknR5GwLyO1Q45bcHw\"}}"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 6,
@@ -1348,41 +1380,8 @@
           "web",
           "your"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-26/arjun/1430_openai-explains-how-your-personal-data-shapes-wh",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-26/arjun/1430"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Av5FFmreNEV_PUKT7gA6py5\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AP1j3WmAiZyPCYvf7iUsSPC\"}}"
-          },
-          "threads": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AHOtZyddkaldP8QfkpR5gHO\"}}"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-26/arjun/1430_openai-explains-how-your-personal-data-shapes-wh"
       },
       {
         "slot_index": 5,
@@ -1434,8 +1433,41 @@
           "thinking",
           "wrote"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-26/arjun/1630_new-text-models-aim-to-fool-ai-detectors-into-th"
+        "status": "published",
+        "output_dir": "output/2026-12-26/arjun/1630_new-text-models-aim-to-fool-ai-detectors-into-th",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-26/arjun/1630"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AsIFwlP21fT9a-g5yCK6dzN\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AKjqvYo4OZgeYQChV1pQtMq\"}}"
+          },
+          "threads": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AOlNwZeOPLEpzjTr9y6cmMf\"}}"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 6,

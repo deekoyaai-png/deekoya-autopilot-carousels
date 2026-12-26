@@ -659,6 +659,36 @@
       "title": "OpenAI Explains How Personal Data Shapes ChatGPT Web Search | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T14:42:48.713996+05:30"
+    },
+    "2026-12-26|deekoya|16:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "0i0-A-UGCG4",
+      "url": "https://www.youtube.com/shorts/0i0-A-UGCG4",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "OpenAI Slows AI Development as Altman Calls for Federal AI Agency | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T16:41:32.079787+05:30"
+    },
+    "2026-12-26|deekoya|16:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "2O5_DSFij04",
+      "url": "https://www.youtube.com/shorts/2O5_DSFij04",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "OpenAI Slows AI Development as Altman Calls for Federal AI Agency | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T16:41:32.079787+05:30"
+    },
+    "2026-12-26|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "KxDgdOipA70",
+      "url": "https://www.youtube.com/shorts/KxDgdOipA70",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Slashy Labs and EcoGPT Launch Models to Fool AI Detectors | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T16:41:32.079787+05:30"
     }
   },
   "telegram_reel": {
@@ -786,6 +816,16 @@
       "status": "posted",
       "message_id": 322,
       "recorded_at": "2026-12-26T14:42:48.713996+05:30"
+    },
+    "2026-12-26|deekoya|16:00": {
+      "status": "posted",
+      "message_id": 339,
+      "recorded_at": "2026-12-26T16:41:32.079787+05:30"
+    },
+    "2026-12-26|arjun|16:30": {
+      "status": "posted",
+      "message_id": 333,
+      "recorded_at": "2026-12-26T16:41:32.079787+05:30"
     }
   }
 }

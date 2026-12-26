@@ -564,6 +564,57 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T11:11:26.511295+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/openai-slows-ai-development-as-altman-calls-for-federal-ai-agency",
+      "title": "OpenAI Slows AI Development as Altman Calls for Federal AI Agency",
+      "tokens": [
+        "agency",
+        "altman",
+        "calls",
+        "development",
+        "federal",
+        "openai",
+        "slows"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-26T11:11:31.972653+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy2siejz00013q9jd0iqw6pi",
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "tokens": [
+        "aim",
+        "detectors",
+        "fool",
+        "human",
+        "models",
+        "text",
+        "thinking",
+        "wrote"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
