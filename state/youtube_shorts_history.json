@@ -829,6 +829,16 @@
       "title": "Memory in the Last Place: Stored Records for Coding Agents AI Research | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T23:26:39.362089+05:30"
+    },
+    "2026-12-26|arjun|23:30|arjun": {
+      "status": "posted",
+      "video_id": "kJlPyOqM-Xc",
+      "url": "https://www.youtube.com/shorts/kJlPyOqM-Xc",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Xiaomi AI Glasses Grok & DeepSeek Voice Tool: Free Open-Source SDK | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T23:47:33.257249+05:30"
     }
   },
   "telegram_reel": {
@@ -1006,6 +1016,11 @@
       "status": "posted",
       "message_id": 383,
       "recorded_at": "2026-12-26T23:26:39.362089+05:30"
+    },
+    "2026-12-26|arjun|23:30": {
+      "status": "posted",
+      "message_id": 388,
+      "recorded_at": "2026-12-26T23:47:33.257249+05:30"
     }
   }
 }

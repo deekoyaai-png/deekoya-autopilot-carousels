@@ -832,6 +832,26 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T18:17:33.115782+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/xiaomi-ai-glasses2grok-and-so-on",
+      "title": "Xiaomi Ai Glasses2grok And So On: Voice & Audio AI tool",
+      "tokens": [
+        "glasses2grok",
+        "xiaomi"
+      ],
+      "slot_ist": "23:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
