@@ -715,6 +715,33 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T15:37:12.553172+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy33q08t00013q3dzwgdx6w8",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "tokens": [
+        "court",
+        "dutch",
+        "glasses",
+        "immediately",
+        "meta",
+        "orders",
+        "selling",
+        "smart",
+        "stop"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
