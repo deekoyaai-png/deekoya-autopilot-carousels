@@ -749,6 +749,26 @@
       "title": "Google Deepmind MultiVerse Benchmark: AI Agents Fail Tasks | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T19:30:28.025786+05:30"
+    },
+    "2026-12-26|deekoya|20:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "y6rugUXSZ7c",
+      "url": "https://www.youtube.com/shorts/y6rugUXSZ7c",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Ui Ux Pro Max Skill: Open Source AI Tool for UI/UX Design Intelligence | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T20:34:19.502093+05:30"
+    },
+    "2026-12-26|deekoya|20:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "wmFIbpIA4HU",
+      "url": "https://www.youtube.com/shorts/wmFIbpIA4HU",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Ui Ux Pro Max Skill: Open Source AI Tool for UI/UX Design Intelligence | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T20:34:19.502093+05:30"
     }
   },
   "telegram_reel": {
@@ -901,6 +921,11 @@
       "status": "posted",
       "message_id": 355,
       "recorded_at": "2026-12-26T19:30:28.025786+05:30"
+    },
+    "2026-12-26|deekoya|20:30": {
+      "status": "posted",
+      "message_id": 361,
+      "recorded_at": "2026-12-26T20:34:19.502093+05:30"
     }
   }
 }

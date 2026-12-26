@@ -694,6 +694,27 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T15:04:19.357394+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/ui-ux-pro-max-skill",
+      "title": "Ui Ux Pro Max Skill: Coding AI tool & alternatives",
+      "tokens": [
+        "max",
+        "pro",
+        "skill"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
