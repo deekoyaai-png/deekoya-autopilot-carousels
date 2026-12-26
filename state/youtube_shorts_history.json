@@ -649,6 +649,16 @@
       "title": "Anthropic Throttles Claude Opus 5.6 and Sonnet 5.6 Over Math Safegua… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-26T14:23:30.411243+05:30"
+    },
+    "2026-12-26|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "YY8w2CQsNeo",
+      "url": "https://www.youtube.com/shorts/YY8w2CQsNeo",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "OpenAI Explains How Personal Data Shapes ChatGPT Web Search | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-26T14:42:48.713996+05:30"
     }
   },
   "telegram_reel": {
@@ -771,6 +781,11 @@
       "status": "posted",
       "message_id": 317,
       "recorded_at": "2026-12-26T14:23:30.411243+05:30"
+    },
+    "2026-12-26|arjun|14:30": {
+      "status": "posted",
+      "message_id": 322,
+      "recorded_at": "2026-12-26T14:42:48.713996+05:30"
     }
   }
 }

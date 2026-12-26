@@ -537,6 +537,33 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T09:12:48.612442+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy33q09200023q3djkokroyl",
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "tokens": [
+        "chatgpt",
+        "data",
+        "explains",
+        "finds",
+        "openai",
+        "personal",
+        "shapes",
+        "web",
+        "your"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
