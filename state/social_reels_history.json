@@ -575,11 +575,11 @@
     },
     "2026-12-26|arjun|12:30|threads_video": {
       "status": "error",
-      "attempts": 1,
-      "last_attempt": "2026-12-26T12:43:06.265020+05:30",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T14:24:02.864854+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A2bFGlADxiKWGI0ootLt9zf\"}}",
-      "recorded_at": "2026-12-26T12:43:20.052572+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AKVqh6TtOUg_0PZt6-8P4Qc\"}}",
+      "recorded_at": "2026-12-26T14:24:16.484806+05:30"
     },
     "2026-12-26|deekoya|14:00|facebook_reel": {
       "status": "error",
