@@ -615,6 +615,54 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T13:38:08.994359+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/langflow-8",
+      "title": "Langflow: Automation & Agents AI tool & alternatives",
+      "tokens": [
+        "langflow"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-26T13:38:12.032036+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy2unmsv00013qwya780xbu7",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "tokens": [
+        "agents",
+        "edits",
+        "file",
+        "finished",
+        "meeting",
+        "shows",
+        "still",
+        "struggle",
+        "study",
+        "turn",
+        "videos"
+      ],
+      "slot_ist": "18:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
