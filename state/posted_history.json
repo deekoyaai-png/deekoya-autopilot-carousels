@@ -742,6 +742,63 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-26T16:36:43.809930+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy395jm100013qh773cm0gex",
+      "title": "Lyrics to Song AI: What Verse and Chorus Tags Do, and Where the Singer Still Trips",
+      "tokens": [
+        "chorus",
+        "lyrics",
+        "singer",
+        "song",
+        "still",
+        "tags",
+        "trips",
+        "verse",
+        "where"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-26T16:36:48.540535+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy30kdge00013qak0dlgmicl",
+      "title": "ChatGPT Sound Generation Is Live on Every Paid Plan: Effects, Music and Speech, With No Songs and No MIDI",
+      "tokens": [
+        "chatgpt",
+        "effects",
+        "every",
+        "generation",
+        "live",
+        "midi",
+        "music",
+        "paid",
+        "plan",
+        "songs",
+        "sound",
+        "speech"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
