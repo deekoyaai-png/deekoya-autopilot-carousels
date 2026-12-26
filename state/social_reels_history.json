@@ -815,11 +815,11 @@
     },
     "2026-12-26|deekoya|23:00|instagram_reel": {
       "status": "error",
-      "attempts": 1,
-      "last_attempt": "2026-12-26T23:27:06.718960+05:30",
+      "attempts": 2,
+      "last_attempt": "2026-12-26T23:48:06.904105+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AxMh1dFOKX_U0fl3E_Q8f-v\"}}",
-      "recorded_at": "2026-12-26T23:27:12.145826+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AbOeIlDjrVx4oGU6hj8U0P4\"}}",
+      "recorded_at": "2026-12-26T23:48:11.949357+05:30"
     }
   }
 }
