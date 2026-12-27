@@ -1149,6 +1149,32 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-27T17:49:00.435684+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/meta-ai-agent-helps-sue-mark-zuckerberg-s-company-for-75-000",
+      "title": "Meta AI Agent Helps Sue Mark Zuckerberg's Company for $75,000",
+      "tokens": [
+        "000",
+        "agent",
+        "company",
+        "helps",
+        "mark",
+        "meta",
+        "sue",
+        "zuckerberg"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
