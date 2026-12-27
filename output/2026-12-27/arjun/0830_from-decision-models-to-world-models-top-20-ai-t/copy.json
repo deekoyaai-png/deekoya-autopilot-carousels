@@ -1,0 +1,173 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Top 20 AI Technologies of 2026",
+      "subtitle": "A field guide covering decision models to world models that defined 2026.",
+      "stats": [
+        {
+          "value": "20",
+          "label": "Top AI Technologies"
+        },
+        {
+          "value": "2026",
+          "label": "Defining Year"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "A field guide to 20 AI tech",
+      "lead": "MarkTechPost ne 2026 ko define karne wali top 20 AI technologies ka field guide release kiya hai.",
+      "points": [
+        {
+          "title": "Decision Models",
+          "desc": "Decision models se lekar RL environments tak ke technologies ko cover kiya gaya hai."
+        },
+        {
+          "title": "World Models",
+          "desc": "AI field me 2026 ke dauran define hone wali technologies ki poori list."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Defining the year in AI",
+      "lead": "Yeh guide batata hai ki 2026 me kaunsi AI tech ne sabse zyada impact dala.",
+      "points": [
+        {
+          "title": "Comprehensive Guide",
+          "desc": "Har section me bataya gaya hai ki technology kaise kaam karti hai."
+        },
+        {
+          "title": "Best Models & Tools",
+          "desc": "Best models aur tools ki jankari di gayi hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "What the guide covers",
+      "stats": [
+        {
+          "value": "20",
+          "label": "Technologies covered"
+        }
+      ],
+      "points": [
+        {
+          "title": "How it works",
+          "desc": "Har technology ka working mechanism explain kiya gaya hai."
+        },
+        {
+          "title": "Where it breaks",
+          "desc": "Technologies ki limitations aur kahan wo fail hoti hain, yeh bhi bataya hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURE 1",
+      "title": "Decision to World Models",
+      "lead": "Yeh guide decision-making models se start hokar world models aur RL environments par khatam hoti hai.",
+      "points": [
+        {
+          "title": "Decision Models",
+          "desc": "Complex decision making ke liye use hone wali AI tech."
+        },
+        {
+          "title": "World Models",
+          "desc": "Environment ko simulate karne wale advanced models."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURE 2",
+      "title": "Tools and Frameworks",
+      "lead": "Guide me har technology ke liye best tools aur models ko highlight kiya gaya hai.",
+      "points": [
+        {
+          "title": "Best Models",
+          "desc": "Top performing models ki list di gayi hai."
+        },
+        {
+          "title": "RL Environments",
+          "desc": "Reinforcement learning environments ka detailed overview."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on AI development",
+      "lead": "Yeh 2026 ki AI journey ko samajhne ke liye ek complete blueprint hai.",
+      "points": [
+        {
+          "title": "Complete Overview",
+          "desc": "Developers aur researchers ke liye 2026 ka tech recap."
+        },
+        {
+          "title": "Limitations Known",
+          "desc": "Sirf pros nahi, limits bhi pata chalti hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "How to access the guide",
+      "lead": "MarkTechPost par publish kiya gaya yeh field guide easily accessible hai.",
+      "points": [
+        {
+          "title": "Published on MarkTechPost",
+          "desc": "Dec 26, 2026 ko release kiya gaya."
+        },
+        {
+          "title": "Open Field Guide",
+          "desc": "Anyone can read and explore all 20 technologies."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Covers 20 defining AI technologies of 2026",
+        "Explains how it works and best tools",
+        "Highlights limitations and where it breaks"
+      ],
+      "limits": [
+        "Summary level overview of 20 diverse tech"
+      ],
+      "verdict": "MarkTechPost ka yeh field guide 2026 ki top 20 AI technologies ko samajhne ke liye ek must-read resource hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Top 20 AI Technologies of 2026: Decision to World Models Guide",
+  "description": "Explore the top 20 AI technologies that defined 2026, from decision models to RL environments, best tools, and limitations.",
+  "caption": "MarkTechPost ne release kiya hai 2026 ka sabse bada AI field guide! 🚀\n\n✅ 20 defining AI technologies covered from decision to world models\n✅ Details on how each tech works and best tools\n✅ Insights on where technologies break and limitations\n✅ Complete recap of 2026 AI landscape\n\nSave this post and share with your tech friends!\n\nCheck out https://deekoyaai.in and store at https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy4c8k4600023qpsy5zgl47g",
+  "hashtags": [
+    "#AI2026",
+    "#ArtificialIntelligence",
+    "#WorldModels",
+    "#TechNews",
+    "#MachineLearning",
+    "#AIModels",
+    "#MarkTechPost",
+    "#AITech",
+    "#DeepLearning",
+    "#FutureOfAI",
+    "#AIUpdates",
+    "#TechTrends"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,36 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+  "source_url": "https://deekoyaai.in/research/cmy2jzs8t00053qfeqs4e40zn",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.41437v1",
+    "https://arxiv.org/pdf/2612.41437v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "RUA-R1: Scaling Reinforcement Learning Across Heterogeneous Simulators for Robot-Use Agents",
+  "description": "Explore RUA-R1, a generalist robot-use agent trained from Qwen3.8-27B via online RL across 13,890 scenarios, achieving 80% average success and zero-shot real-world transfer.",
+  "caption": "🤖 RUA-R1 has arrived! A brand new generalist robot-use agent trained purely via online reinforcement learning across 13,890 scenarios.\n\n✅ Trained across 7 simulators, 5 physics engines, and 10 robot embodiments\n✅ Achieves 80.0% average success across benchmark suites\n✅ Zero-shot transfer to physical robots with up to 3.1x speedup\n✅ Preserves general multimodal, math, and coding capabilities\n\n💾 Save this post & share with AI enthusiasts!\n🔗 Read more: https://deekoyaai.in/research/cmy2jzs8t00053qfeqs4e40zn\n🛒 Check our shop: https://shop.deekoyaai.in\nSource: arXiv:2612.41437v1\n\nFollow @deekoya_ai for daily AI updates!",
+  "hashtags": [
+    "#RUAR1",
+    "#RobotUseAgents",
+    "#ReinforcementLearning",
+    "#RoboticsAI",
+    "#Qwen",
+    "#AIResearch",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.41437v1",
+    "https://arxiv.org/pdf/2612.41437v1",
+    "https://arxiv.org/pdf/2612.41437v1",
+    "https://arxiv.org/pdf/2612.41437v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "🤖 RUA-R1 has arrived! A brand new generalist robot-use agent trained purely via online reinforcement learning across 13,890 scenarios.\n\n✅ Trained across 7 simulators, 5 physics engines, and 10 robot embodiments\n✅ Achieves 80.0% average success across benchmark suites\n✅ Zero-shot transfer to physical robots with up to 3.1x speedup\n✅ Preserves general multimodal, math, and coding capabilities\n\n💾 Save this post & share with AI enthusiasts!\n🔗 Read more: https://deekoyaai.in/research/cmy2jzs8t00053qfeqs4e40zn\n🛒 Check our shop: https://shop.deekoyaai.in\nSource: arXiv:2612.41437v1\n\nFollow @deekoya_ai for daily AI updates!\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#RUAR1 #RobotUseAgents #ReinforcementLearning #RoboticsAI #Qwen #AIResearch #ArtificialIntelligence #MachineLearning #TechNews #DeekoyaAI #IndiaAI",
+  "caption_short": "RUA-R1: Scaling Reinforcement Learning Across Heterogeneous Simulators for Robot-Use Agents\n\n#RUAR1 #RobotUseAgents #ReinforcementLearning\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

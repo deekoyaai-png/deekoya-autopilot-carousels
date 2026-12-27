@@ -1,0 +1,172 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "RUA-R1: Scaling RL Across Simulators",
+      "subtitle": "Generalist robot-use agents trained purely via online reinforcement learning.",
+      "stats": [
+        {
+          "value": "13,890",
+          "label": "Interactive scenarios"
+        },
+        {
+          "value": "80.0%",
+          "label": "Average success"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Introducing RUA-R1 Generalist Agent",
+      "lead": "A new generalist robot-use agent trained from Qwen3.8-27B using online reinforcement learning alone across diverse simulators.",
+      "points": [
+        {
+          "title": "Demonstration-Free RL",
+          "desc": "Learns manipulation via online reinforcement learning without costly teacher demonstrations."
+        },
+        {
+          "title": "Massive Simulation Scale",
+          "desc": "Trained across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving Cross-Simulator Challenges",
+      "lead": "",
+      "points": [
+        {
+          "title": "Simulator Diversity",
+          "desc": "Training across simulators introduces variations in appearance, dynamics, and embodiment to improve generalization."
+        },
+        {
+          "title": "Sustaining Improvements",
+          "desc": "Broader simulator and task coverage with frontier sampling sustains performance improvements beyond fixed domain plateaus."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS & BENCHMARKS",
+      "title": "Performance Across Suites",
+      "stats": [
+        {
+          "value": "89.0%",
+          "label": "Success on LIBERO"
+        },
+        {
+          "value": "88.3%",
+          "label": "Zero-shot LIBERO-PRO"
+        }
+      ],
+      "points": [
+        {
+          "title": "60.1 pp Higher",
+          "desc": "Achieves 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, outperforming base Qwen."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CORE ARCHITECTURE",
+      "title": "RUA-Harness & RUA-Infra",
+      "lead": "",
+      "points": [
+        {
+          "title": "RUA-Harness",
+          "desc": "Facilitates cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame."
+        },
+        {
+          "title": "RUA-Infra",
+          "desc": "Balances asynchronous rollouts across simulators despite a 20x variation in episode duration."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "OPTIMIZATION",
+      "title": "DAGPO Algorithm",
+      "lead": "",
+      "points": [
+        {
+          "title": "Decoupled Asynchronous Optimization",
+          "desc": "DAGPO pairs asynchronous policy optimization with a progressive frontier curriculum."
+        },
+        {
+          "title": "Targeting Capabilities",
+          "desc": "Focuses on the frontier of the agent's evolving capabilities to scale physical generalization effectively."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "REAL-WORLD TRANSFER",
+      "title": "Zero-Shot Physical Deployment",
+      "lead": "",
+      "points": [
+        {
+          "title": "Physical Platforms",
+          "desc": "Transfers zero-shot to four single- and dual-arm physical robot platforms including Franka FR3, ARX X5, and YAM."
+        },
+        {
+          "title": "High Speed Execution",
+          "desc": "Achieves comparable success to GPT-6 Astra in matched trials with up to a 3.1x speedup in end-to-end execution."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Open Source Access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Model & Code Availability",
+          "desc": "Model weights available on Hugging Face at RLinf/RUA-R1 and code on GitHub."
+        },
+        {
+          "title": "General Capabilities",
+          "desc": "Preserves general multimodal, mathematical, and coding capabilities while controlling robots."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Trained purely in simulation without costly demonstrations",
+        "High zero-shot transfer to real-world robots with faster execution",
+        "Maintains general multimodal and coding capabilities"
+      ],
+      "limits": [
+        "Relies on complex heterogeneous simulation scaling infrastructure"
+      ],
+      "verdict": "RUA-R1 successfully scales reinforcement learning across heterogeneous simulators, achieving robust real-world robotic manipulation transfer without human demonstrations."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "RUA-R1: Scaling Reinforcement Learning Across Heterogeneous Simulators for Robot-Use Agents",
+  "description": "Explore RUA-R1, a generalist robot-use agent trained from Qwen3.8-27B via online RL across 13,890 scenarios, achieving 80% average success and zero-shot real-world transfer.",
+  "caption": "🤖 RUA-R1 has arrived! A brand new generalist robot-use agent trained purely via online reinforcement learning across 13,890 scenarios.\n\n✅ Trained across 7 simulators, 5 physics engines, and 10 robot embodiments\n✅ Achieves 80.0% average success across benchmark suites\n✅ Zero-shot transfer to physical robots with up to 3.1x speedup\n✅ Preserves general multimodal, math, and coding capabilities\n\n💾 Save this post & share with AI enthusiasts!\n🔗 Read more: https://deekoyaai.in/research/cmy2jzs8t00053qfeqs4e40zn\n🛒 Check our shop: https://shop.deekoyaai.in\nSource: arXiv:2612.41437v1\n\nFollow @deekoya_ai for daily AI updates!",
+  "hashtags": [
+    "#RUAR1",
+    "#RobotUseAgents",
+    "#ReinforcementLearning",
+    "#RoboticsAI",
+    "#Qwen",
+    "#AIResearch",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

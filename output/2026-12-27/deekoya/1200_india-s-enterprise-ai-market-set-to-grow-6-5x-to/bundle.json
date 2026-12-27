@@ -1,0 +1,39 @@
+{
+  "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+  "url": "https://deekoyaai.in/news/cmy4q7kz000043qmdwxu3wrvg",
+  "section": "news",
+  "description": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030”",
+  "published": "2026-12-26T17:48:00.000Z",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/"
+  ],
+  "text": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030”\nSOURCE ARTICLE: With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity to build consumer-facing apps in the coming years. Enterprise AI is projected to become the largest segment of India's $126 Bn AI market, growing 6.5X from $11 Bn in 2025 to $71 Bn by 2030, as per Inc42's India's AI Uprising: Physical AI & Robotics, Report 2026. Its share of the overall AI market is expected to rise from 46% to 56%, overtaking consumer AI in the process. This enterprise AI dominance is expected to be fuelled by enterprises moving beyond AI experimentation towards budgeted deployments. In the process, functions like customer support, financial operations, compliance and recruitment all are expected to be automated with AI and thereby reduce human costs. \"Enterprise AI wins because it simply has to beat a cost line, and capturing attention is not one of their issues,\" said Arpit Agarwal, partner at Blume Ventures. He pointed to the sharp decline in model inference costs and the growing potential to automate India's large service workforces as key drivers of adoption. However, this projected growth hinges on enterprises moving beyond experimentation and converting AI pilots into production deployments. BFSI, Healthcare To Drive Enterprise AI Adoption Currently, the BFSI sector is emerging as an early market for enterprise AI, with voice AI applications across banking and insurance, followed by healthcare, manufacturing and logistics, according to Agarwal. Inflection Point Ventures cofounder Ankur Mittal also believes workflow automation, enterprise copilots, agentic AI, data analytics and cybersecurity are emerging as promising categories. The investment opportunity could be particularly significant in industry-specific or vertical AI solutions. The Inc42 report's survey of institutional investors found that 39% expect vertical AI is expected to create the most value in India's AI ecosystem over the next five years. However, these startups have received only 17% of the $3.4 Bn raised by Indian AI startups between 2022 and September 2026, suggesting that investments is yet to catch up with expectations. Recent funding activity nevertheless reflects the growing interest in this space as investors increasingly back startups building specialised solutions for business workflows. For instance, voice AI startup GreyLabs AI raised ₹85 Cr in a Series A round last year to scale its platform for BFSI clients. Similarly, healthcare and insurance AI startup Consint.AI raised ₹22 Cr in a Series A round in August to expand its offerings across claims processing, fraud detection and clinical record digitisation. On the deployment front, SBI Life Insurance recently partnered with Sarvam AI to roll out an AI-powered WhatsApp assistant for more than 3.5 Lakh sales agents, supporting product queries, premium calculations and sales-related tasks. Such use cases could make BFSI an important testing ground for enterprise AI, given the industry's high-volume customer interactions, extensive documentation requirements and need to automate repetitive processes while maintaining compliance. Conversion Remains Key Challenge Despite the opportunity, investors believe reliability, integration and demonstrable returns will determine how quickly enterprise AI adoption scales. Agarwal said the pilot-to-production conversion rate currently stands at around 10-15% and would need to roughly double to support the projected growth. AI products, he added, need to deliver around 95% reliability against business outcomes that enterprises measure and consider important. Legacy system integration, data access and the cost of human oversight remain key barriers. Agarwal said startups should initially focus on solving a specific workflow, demonstrate measurable returns and then expand to other use cases within the same enterprise. Agarwal said AI startups would also need to align their pricing models with business outcomes already tracked by enterprise customers. Mittal similarly highlighted data readiness, integration costs and security concerns as obstacles to wider deployment. Businesses, he said, would expect demonstrable improvements in costs, turnaround time, accuracy and employee productivity before committing larger budgets. \"That starts with noticing the problem that five different clients keep bringing to you and turning the answer into a product,” he said. Ultimately, India's enterprise AI opportunity will depend on startups moving beyond generic tools to products that integrate into existing business processes and deliver measurable commercial value.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "inc42.com",
+      "kind": "photo",
+      "source": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Enterprise-AI-Growth-social.jpg"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "inc42.com",
+      "kind": "photo",
+      "source": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Enterprise-AI-Growth-Ftr.jpg"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "inc42.com",
+      "kind": "screenshot",
+      "source": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/"
+    }
+  ]
+}

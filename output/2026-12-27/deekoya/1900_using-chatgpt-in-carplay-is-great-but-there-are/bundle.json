@@ -1,0 +1,39 @@
+{
+  "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+  "url": "https://deekoyaai.in/news/cmy4m6a9f00013qwf1vfpqub9",
+  "section": "news",
+  "description": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like.",
+  "published": "2026-12-26T16:00:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like. AI tools mentioned: ChatGPT."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/"
+  ],
+  "text": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like. AI tools mentioned: ChatGPT.\nSOURCE ARTICLE: OpenAI's chatbot works great for answering questions while you're driving, but it can't actually control your car. Apple's CarPlay uses Siri as its default assistant, but even with Siri AI now available, it may still not seem as smart as other AI chatbots depending on what you need. The good news is that using third-party AI apps on CarPlay has recently become possible, and you can now have ChatGPT's Voice mode in your car for hands-free answers. All you need is an iPhone running iOS 26.4 or later. It works with any ChatGPT plan, so you don't even have to pay for it. Still, there are some limitations you need to be aware of. Being able to ask an AI assistant just about anything while you're driving is certainly one of the coolest things CarPlay can do. You can use it for how-to advice, brainstorming and language practice, or start a voice chat inside one of your ChatGPT projects without touching your phone. But the ChatGPT app in your car isn't the same as the one on your phone, and it doesn't fully replace Siri either. Here's a breakdown of what you can do with ChatGPT on CarPlay and what doesn't work yet. ChatGPT on CarPlay is voice-only and has some quirks Perhaps the biggest limitation of ChatGPT and other AI apps on CarPlay is that they're all built around voice conversations. There's no way to type a prompt and the app won't show you written responses or images. This makes some sense given that the application is designed to be used while you're driving, but it also means ChatGPT won't work very well when you need to read a long list or see the result of a generated image. You can, however, resume a previous chat from the CarPlay screen, including one you started on your phone. Another big annoyance is how you start conversations. Unlike Siri, which has its own wake word, AI chatbots can only be launched through their apps on the CarPlay Home Screen. Saying \"Hey ChatGPT\" won't do anything — you have to tap the app icon instead to start talking. There's also no option to replace Siri with ChatGPT on the voice button on the steering wheel. One thing you can do to save yourself a few taps is to open the ChatGPT app on your phone, go to Settings > Voice and turn on Start automatically in CarPlay. Once you do that, ChatGPT will start listening to you every time you open it in CarPlay, with no need to tap New voice chat. Also, keep in mind that the experience may vary from car to car. If your vehicle has low-quality microphones without noise cancellation, ChatGPT may not understand your requests when you're driving at high speeds. Not only that, but the app requires your phone to be constantly connected to the internet, so it won't work in areas with poor or no cellular coverage. ChatGPT can't control your car, see your location or use other apps Not being able to replace Siri as the default assistant isn't the only limitation Apple has imposed on third-party AI chatbots. ChatGPT on CarPlay also doesn't have access to vehicle information and can't control anything in the car, so you won't be able to ask it to turn on the AC, for example. It also can't interact with other apps, so it won't work for skipping songs or starting a new route in Apple Maps. AI apps on CarPlay don't have access to your live location, so asking them to find nearby restaurants or gas stations won't work unless you tell them where you are first. None of this is exclusive to ChatGPT, and other chatbot apps that work with CarPlay, such as Claude and Perplexity, must follow the same rules. These limitations extend even beyond your car, as Apple's HomeView smart hub also runs CarPlay apps. With the recent 27.3 update, it gained support for the same AI apps you can run in your car. And just like with CarPlay, AI apps on HomeView can't fully replace Siri either and are voice-only.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/using-chatgpt-in-carplay-is-great-but-there-are-some-limitations/l-intro-1797518154.jpg"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/using-chatgpt-in-carplay-is-great-but-there-are-some-limitations/chatgpt-on-carplay-is-voice-only-and-has-some-quirks-1797518156.jpg"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/using-chatgpt-in-carplay-is-great-but-there-are-some-limitations/chatgpt-cant-control-your-car-see-your-location-or-use-other-apps-1797518157.jpg"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+🤖 RUA-R1 has arrived! A brand new generalist robot-use agent trained purely via online reinforcement learning across 13,890 scenarios.
+
+✅ Trained across 7 simulators, 5 physics engines, and 10 robot embodiments
+✅ Achieves 80.0% average success across benchmark suites
+✅ Zero-shot transfer to physical robots with up to 3.1x speedup
+✅ Preserves general multimodal, math, and coding capabilities
+
+💾 Save this post & share with AI enthusiasts!
+🔗 Read more: https://deekoyaai.in/research/cmy2jzs8t00053qfeqs4e40zn
+🛒 Check our shop: https://shop.deekoyaai.in
+Source: arXiv:2612.41437v1
+
+Follow @deekoya_ai for daily AI updates!
+
+🔗 Follow / visit us everywhere:
+🌐 Website: https://deekoyaai.in
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#RUAR1 #RobotUseAgents #ReinforcementLearning #RoboticsAI #Qwen #AIResearch #ArtificialIntelligence #MachineLearning #TechNews #DeekoyaAI #IndiaAI

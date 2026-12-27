@@ -1,0 +1,172 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Gemini Gems are becoming Skills!",
+      "subtitle": "Gems ab ja rahe hain aur Google unhe Skills se replace kar raha hai.",
+      "stats": [
+        {
+          "value": "Free",
+          "label": "Sabhi ke liye available"
+        },
+        {
+          "value": "Auto",
+          "label": "Transition process"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Gemini me Gems ab ban gaye hain Skills",
+      "lead": "Google Gemini ke custom versions yaani Gems ab Skills mein badal rahe hain. Ye update sabhi Gemini users ke liye free rahega.",
+      "points": [
+        {
+          "title": "Free aur Paid dono ke liye",
+          "desc": "Chahe aap free plan use kar rahe ho ya paid, Skills har Gemini user ke liye available honge."
+        },
+        {
+          "title": "Automatic transition",
+          "desc": "Personal Google accounts ke liye Gems automatically Skills mein transition hone lage hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Skills ke aane se kya badla?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Chat mein direct use",
+          "desc": "Skills ko kisi bhi Gemini chat mein use kiya ja sakta hai, ye Gems ki tarah siloed nahi hain."
+        },
+        {
+          "title": "Multiple Skills combine",
+          "desc": "Ab aap ek sath multiple Skills ko bhi combine karke use kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "TIMELINE",
+      "title": "Kab hoga accounts mein transition?",
+      "stats": [
+        {
+          "value": "Nov 2026",
+          "label": "Personal Google accounts"
+        },
+        {
+          "value": "2027",
+          "label": "Workspace accounts"
+        }
+      ],
+      "points": [
+        {
+          "title": "Business aur Education accounts",
+          "desc": "Workspace Business accounts ke liye March 2027 aur Education accounts ke liye June 2027 mein transition hoga."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Kaise kaam karte hain Skills?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Backslash key shortcut",
+          "desc": "Skills ko prompts mein backslash key ke baad Skill ka naam likh kar bulaya ja sakta hai."
+        },
+        {
+          "title": "Automatic load",
+          "desc": "Gemini ko jab bhi lagega ki Skill ki zaroorat hai, ye automatically load ho jayenge."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW TO CREATE",
+      "title": "Khud ka Skill kaise banayein?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Manual creation",
+          "desc": "Settings cog icon par click karke Skills choose karein, Create manually select karein aur details paste karein."
+        },
+        {
+          "title": "Create with Gemini",
+          "desc": "Natural language mein Gemini se baat karke bhi aap goal, keywords aur rules ke sath Skill bana sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "USE CASES",
+      "title": "Kya kar sakte hain Skills se?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Multiple perspectives",
+          "desc": "Kisi bhi topic par multiple perspectives provide karne ke liye Skill use kar sakte hain."
+        },
+        {
+          "title": "Meeting preparation",
+          "desc": "Same format aur elements ke sath meeting ke liye prep karne mein madad milti hai."
+        }
+      ]
+    },
+    {
+      "type": "PRICING · ACCESS · INDIA",
+      "title": "Pricing aur availability ki details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Bilkul Free",
+          "desc": "Skills har Gemini user ke liye available hain, chahe aap subscription ke liye pay kar rahe ho ya nahi."
+        },
+        {
+          "title": "Saved Gems",
+          "desc": "Aapke paas jo bhi saved Gems hain wo automatically Skills ban jayenge jab tak aap unhe manually delete na karein."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Sabhi free aur paid users ke liye available",
+        "Kisi bhi chat mein multiple Skills combine karne ka option",
+        "Backslash key se easy access"
+      ],
+      "limits": [
+        "Filhal Skills ko doosron ke sath share nahi kar sakte",
+        "Google Drive ya Gemini Notebook se files add karne ka feature abhi nahi hai"
+      ],
+      "verdict": "Google ke Gemini Gems ab Skills mein transition ho rahe hain jo ki zyada flexible hain aur free users ke liye bhi live hain."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Gemini Gems Are Becoming Skills And They Are Free",
+  "description": "Google Gemini Gems are transitioning to Skills for all users, bringing chat flexibility, automatic triggers, and free access. Read the full update.",
+  "caption": "✅ Google Gemini ke Gems ab Skills mein badal rahe hain aur ye sabhi users ke liye free hain!\n✅ Personal accounts ke liye transition shuru ho chuka hai aur 2027 tak Workspace accounts ke liye bhi aa jayega.\n✅ Ab aap multiple Skills ko combine karke kisi bhi chat mein use kar sakte hain.\n✅ Backslash key ya automatic trigger se Skills ko call kiya ja sakta hai.\n\nSave this post agar informative laga, apne AI friends ke sath share karo, aur follow karo @ai_by_arjun_dayaveer for daily AI updates!\n\nRead more details on https://deekoyaai.in\nExplore cool merch on https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy4acfu000013qfjcaelvaog",
+  "hashtags": [
+    "#GoogleGemini",
+    "#GeminiGems",
+    "#GeminiSkills",
+    "#Aikit",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#GoogleAI",
+    "#AIUpdates",
+    "#HinglishTech",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

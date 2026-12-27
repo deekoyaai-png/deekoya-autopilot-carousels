@@ -1,0 +1,39 @@
+{
+  "title": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users",
+  "url": "https://deekoyaai.in/news/cmy4pezd000013qw5fjb6m10q",
+  "section": "news",
+  "description": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users”",
+  "published": "2026-12-26T17:28:05.000Z",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users”. AI tools mentioned: Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.tomsguide.com/ai/claude/is-anthropics-newest-ai-too-safe-for-its-own-good-users-and-staffers-say-overcaution-is-hurting-productivity"
+  ],
+  "text": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users”. AI tools mentioned: Claude.\nSOURCE ARTICLE: Earlier this week, Anthropic was facing backlash over its controversial decision to block Claude from pre-training other AI models on safety grounds. Now, one of the company’s own researchers has accepted that the new Opus 5.6 model is “too paranoid about rules, laws and guardrails.” The admission came in response to a post on X from a Stanford PhD student who had run into trouble using the latest Claude model for scientific data preparation. “We discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us,” wrote Fang Wu on X. Damagingly for serious researchers, this omission was only revealed through a manual review, rather than something Claude flagged itself. Returning the missing data “substantially improved” results for the scientists. “Silently modifying scientific training data is completely unacceptable,” Wu continued. “A refusal is understandable; undisclosed data alteration is not.” He stated that the team will “no longer trust it with our scientific data pipelines,” and one pithy response was especially damning, with another user stating that Claude is “very expensive malware at this point.” At the time of writing, Wu’s cautionary post has been seen 3.6 million times — enough to elicit a response from Anthropic itself. Sign up to the Tom's AI Guide weekly newsletter summing up all the biggest AI news you need to know. Plus, analysis from our AI editors and tips on how to use the latest AI tools! Sholto Douglas, who works on reinforcement learning at the company, embedded the post in his own, explaining that this is an unintentional consequence of a “wrong assessment of risk”. “[Claude Opus] 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails,” he wrote. “This obsession is the single greatest thing holding back our internal productivity,” he added. Anthropic is apparently working on the problem, but hasn’t established the root cause yet. “Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet.” Douglas added that his colleague, Arthur Conmy, has built a tool to track its progress so that it can be fixed, but that the company is not there yet. In the meantime, he suggests that users need to be extra vigilant about staying on top of Claude and making sure that it hasn’t added in rules on the sly. “To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing,” he wrote. This small example does seem to neatly demonstrate some of the tension between Anthropic’s loud commitment to safety and real-world customer user experience. After all, if somebody was trying to use Claude for malevolent purposes, such as building a bioweapon, then silently sabotaging progress is quite an effective way of preventing disaster. Conversely, if you alert the bad actor that you’ve removed something dangerous for their own good, then you’re just giving them pointers to help them get around the problem. Someone looking to develop bioweapons is unlikely to be deterred by a mild telling-off from an AI agent, after all. But, as we’ve seen in the example above, Claude is an imperfect judge of what is safe or dangerous, and that’s a deal breaker for serious scientific research. At best it can be a time-waster; at worst it could put researchers off discovering important breakthroughs, all thanks to an arbitrary decision on what is safe or unsafe. For that reason, we have to hope that Anthropic’s internal investigations can rebalance its overabundant caution in the coming weeks and months. Enjoy Tom’s Guide your way. Download the free Tom’s Guide app for a fast, clean layout, a feed you can personalize around the topics you care about most, and alerts on the big tech news that matters to you. Claude Code isn't just for coding — it can find what's slowing down your PC Google’s Gemini 4 Carbon can do 5 things your current AI chatbot can’t — here’s how to try them A lawsuit could force OpenAI, Anthropic and Google to stop building new AI models — here's what happens next Freelance contributor Alan has been writing about tech for over a decade, covering phones, drones and everything in between. Previously Deputy Editor of tech site Alphr, his words are found all over the web and in the occasional magazine too. When not weighing up the pros and cons of the latest smartwatch, you'll probably find him tackling his ever-growing games backlog. He also handles all the Wordle coverage on Tom's Guide and has been playing the addictive NYT game for the last several years in an effort to keep his streak forever intact. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name. 1 I've searched hours to find 11 of the best end-of-year laptop deals 2 5 ways to optimize your new Apple watch for sleep tracking — to make sure your sleep score is accurate 3 Amazon after-Christmas sale 2026: 41+ best deals from Apple, LEGO, Skechers and more 4 I’ve tested over 75 new running shoes in 2026 — here are the 5 I’d actually buy 5 New on Paramount+ in January 2027: All the new movies and shows to stream this month.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "tomsguide.com",
+      "kind": "photo",
+      "source": "https://cdn.mos.cms.futurecdn.net/p9Axgx8Fenpfd4CY53Y86F-2000-80.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "tomsguide.com",
+      "kind": "screenshot",
+      "source": "https://www.tomsguide.com/ai/claude/is-anthropics-newest-ai-too-safe-for-its-own-good-users-and-staffers-say-overcaution-is-hurting-productivity"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy4pezd000013qw5fjb6m10q"
+    }
+  ]
+}

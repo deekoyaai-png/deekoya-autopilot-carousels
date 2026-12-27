@@ -1,0 +1,193 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Laptop par Frontier AI: Open Models Ka Naya Zamana!",
+      "subtitle": "Small open-weight models ab 11 months mein frontier capabilities match kar rahe hain.",
+      "stats": [
+        {
+          "value": "11.2 mo",
+          "label": "Average frontier gap"
+        },
+        {
+          "value": "48GB",
+          "label": "MacBook Pro requirement"
+        },
+        {
+          "value": "30B",
+          "label": "Muse Glimmer params"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Laptop-Sized Open Models",
+      "lead": "January 2024 se, 48GB MacBook Pro par fit hone wale open-weight models ne frontier models ki capability match karne ke liye average 11.2 months ka samay liya hai.",
+      "points": [
+        {
+          "title": "Cloud ki zaroorat nahi",
+          "desc": "Users ab bina API provider ke connect kiye coding tasks aur advanced reasoning workflows run kar sakte hain."
+        },
+        {
+          "title": "Meta ka Muse Glimmer 1.5",
+          "desc": "December 18, 2026 ko release hue 30-billion parameter model ne under-40-billion record banaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Small Open Models Are Surging",
+      "lead": "",
+      "points": [
+        {
+          "title": "ECI Score Milestone",
+          "desc": "Muse Glimmer 1.5 ka ECI score 156.3 hai, jo February 2026 ke Claude Opus 4.6 aur Gemini 3.1 Pro ke kareeb hai."
+        },
+        {
+          "title": "Top Providers",
+          "desc": "January 2026 se sirf Google, Alibaba, Thinking Machines, aur Meta ke models ne under-40B category top ki hai."
+        },
+        {
+          "title": "Mid-2027 Outlook",
+          "desc": "Mid-2027 tak laptop-sized open models Claude Fable 5-level performance tak pahunchne ki track par hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARKS & GAPS",
+      "title": "Coding vs Factual Recall Gap",
+      "stats": [
+        {
+          "value": "5-7 mos",
+          "label": "Coding & STEM gap"
+        },
+        {
+          "value": "28 mos",
+          "label": "Offline factual gap"
+        }
+      ],
+      "points": [
+        {
+          "title": "Coding mein aage",
+          "desc": "Small open models agentic coding aur STEM reasoning mein frontier ke bahut kareeb hain."
+        },
+        {
+          "title": "Factual recall mein piche",
+          "desc": "SimpleQA Verified par offline factual recall mein yeh models lagbhag 28 months piche hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ARCHITECTURAL TECH",
+      "title": "Kaise Chalte Hain Itne Bade Models?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Multi-token prediction",
+          "desc": "Ek sath multiple tokens predict karke text generation ko fast banaya jata hai."
+        },
+        {
+          "title": "Offloaded n-gram lookup tables",
+          "desc": "Lookup tables ko SSD ya system RAM par offload karke VRAM weights aur context ke liye choda jata hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MEMORY OPTIMIZATION",
+      "title": "Advanced Local Workflows",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sparse and linear attention",
+          "desc": "Long prompts ke liye memory aur compute costs kam karke 256,000-token context windows practical banate hain."
+        },
+        {
+          "title": "Layer looping & MoE",
+          "desc": "Layers reuse karna aur Mixture-of-experts se sirf fraction of parameters activate karke compute cut kiya jata hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA & CREATORS IMPACT",
+      "title": "Developer Laptops Par Asar",
+      "lead": "",
+      "points": [
+        {
+          "title": "Practical Testing",
+          "desc": "Developers 48GB MacBook Pro par coding agent tasks bina cloud dependency ke run kar sakte hain."
+        },
+        {
+          "title": "Throughput Speeds",
+          "desc": "Test kiye gaye models mein generation throughput 38.3 se lekar 157.4 tokens per second tak dekhi gayi."
+        },
+        {
+          "title": "Parameter Scale",
+          "desc": "SimpleQA data ke mutabik parameter count total score variance ka lagbhag 73% explain karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Hardware & License Info",
+      "lead": "",
+      "points": [
+        {
+          "title": "Hardware Cost",
+          "desc": "48GB Mac jaise $3,299 MacBook Pro par yeh open-weight models run karna ab possible ho gaya hai."
+        },
+        {
+          "title": "Free License",
+          "desc": "Epoch's work Creative Commons BY license ke tahat free to use, distribute, and reproduce hai."
+        },
+        {
+          "title": "Model Weights",
+          "desc": "Inkling 2 Mini native weights aur Meta ke INT4 weights directly use kiye ja sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "No cloud or API dependency required",
+        "High performance on agentic coding and STEM",
+        "Practical 256,000-token context windows on laptops"
+      ],
+      "limits": [
+        "Lag behind by ~28 months in offline factual recall",
+        "Requires high-end hardware like a 48GB Mac",
+        "Factual recall scales strictly with parameter count"
+      ],
+      "verdict": "Laptop-sized open models are rapidly closing the frontier gap, enabling powerful offline coding workflows on devices like the 48GB MacBook Pro."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Laptop-Sized Open Models Reach Frontier AI Capabilities in 2026",
+  "description": "Discover how small open-weight models under 40B parameters are matching frontier AI capabilities on 48GB MacBooks, driven by new architectural innovations.",
+  "caption": "🚀 Frontier AI ab aapke laptop par! Discover how open models are bridging the gap.\n\n✅ Small open models match frontier AI in 11.2 months on average\n✅ Run coding agents offline on a 48GB MacBook Pro\n✅ Architectural tricks like multi-token prediction and MoE make it possible\n✅ Meta's Muse Glimmer 1.5 sets new under-40B records\n\n💾 Save this post and share with fellow developers!\n🌐 Read more on https://deekoyaai.in and check gear on https://shop.deekoyaai.in\nSource: https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "hashtags": [
+    "#OpenSourceAI",
+    "#MachineLearning",
+    "#MacBookPro",
+    "#MetaAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#DeepLearning",
+    "#DeveloperTools",
+    "#DeekoyaAI",
+    "#AIModels"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

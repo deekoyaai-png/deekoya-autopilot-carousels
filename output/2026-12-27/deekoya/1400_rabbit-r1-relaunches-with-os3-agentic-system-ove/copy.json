@@ -1,0 +1,177 @@
+{
+  "category": "AI HARDWARE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Rabbit R1 Gets OS3 Rebirth",
+      "subtitle": "Major software overhaul turns the $199 AI device into a powerful remote voice controller.",
+      "stats": [
+        {
+          "value": "30-40h",
+          "label": "New standby battery life"
+        },
+        {
+          "value": "20",
+          "label": "Connected computers per account"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Rabbit OS3 Update Arrives",
+      "lead": "Rabbit has deployed its OS3 agentic operating system update for the R1 hardware, marking a fundamental rebirth for the device.",
+      "points": [
+        {
+          "title": "Voice interface portal",
+          "desc": "Turns the R1 into a remote voice controller for AI agents operating across multiple computers."
+        },
+        {
+          "title": "From macOS to R1",
+          "desc": "The software previously debuted on macOS, Windows, and Linux in September before arriving on the R1."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "A Complete Strategic Rethink",
+      "lead": "",
+      "points": [
+        {
+          "title": "Catching up to AI ambitions",
+          "desc": "AI agents have now advanced significantly since the R1 originally debuted in 2024 with limited features."
+        },
+        {
+          "title": "Multi-device network",
+          "desc": "Founder Jesse Lyu shifted the vision from a standalone smartphone replacement to a compact controller."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY SPECS & UPGRADES",
+      "title": "Massive Standby Battery Boost",
+      "stats": [
+        {
+          "value": "$199",
+          "label": "Rabbit R1 price tag"
+        },
+        {
+          "value": "$299",
+          "label": "Meta Muse Charm price"
+        }
+      ],
+      "points": [
+        {
+          "title": "30 to 40 hours standby",
+          "desc": "Standby battery life has been significantly increased over the meager 6 hours recorded at launch."
+        },
+        {
+          "title": "Affordable hardware",
+          "desc": "Priced at $199, positioning it as a bargain compared to alternative devices like Meta's Muse Charm."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Link Up To 20 Devices",
+      "lead": "",
+      "points": [
+        {
+          "title": "Autonomous Rabbits",
+          "desc": "Run OS3 agents across every computer you own with direct access to local files and apps."
+        },
+        {
+          "title": "Local desktop architecture",
+          "desc": "Relies on local desktop agents interacting with your OS, offering better privacy and lower costs."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURE SPOTLIGHT",
+      "title": "Vibe-Code Native Apps",
+      "lead": "",
+      "points": [
+        {
+          "title": "Natural language prompts",
+          "desc": "Build native applications and games directly for the R1 using simple text prompts and stick figure sketches."
+        },
+        {
+          "title": "Live virtual previews",
+          "desc": "Preview and update custom creations live on a virtual visualization of the hardware on your computer."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Industry Shift Toward Local Agents",
+      "lead": "",
+      "points": [
+        {
+          "title": "Reduced inference costs",
+          "desc": "Using local computer access avoids expensive cloud virtual machine hosting fees."
+        },
+        {
+          "title": "Hardware agnosticism",
+          "desc": "Experimental voice inputs have been routed via landline phones and ham radio."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Flexible Backend & Limited Stock",
+      "lead": "",
+      "points": [
+        {
+          "title": "Hosted models from $20/mo",
+          "desc": "Rabbit offers its own hosted models, or users can plug in third-party API keys or local models."
+        },
+        {
+          "title": "Limited remaining inventory",
+          "desc": "Rabbit has limited inventory left for the R1, with future production depending on software reception."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Significantly improved 30 to 40 hours standby battery life",
+        "Links up to 20 computers for powerful agentic workflows",
+        "Vibe-code custom native apps and games easily"
+      ],
+      "limits": [
+        "Not designed to function as a standalone smartphone replacement",
+        "Requires installing and maintaining OS3 across desktop computers",
+        "Limited remaining hardware inventory with no confirmed production runs"
+      ],
+      "verdict": "The OS3 update gives the Rabbit R1 a much-needed rebirth, turning a previously underpowered gadget into a versatile voice interface for multi-device AI agent networks."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Rabbit R1 Relaunches with OS3 Agentic System Overhaul - Deekoya AI",
+  "description": "Rabbit releases the OS3 agentic operating system update for the R1 hardware, extending battery life to 40 hours and adding multi-device control and vibe-coding.",
+  "caption": "✅ Rabbit R1 gets a major software rebirth with the new OS3 'agentic operating system' update.\n✅ Standby battery life is significantly upgraded to between 30 and 40 hours.\n✅ Users can link up to 20 computers and use the R1 as a remote voice interface for AI agents.\n✅ Vibe-code native apps and games directly for the R1 using natural language prompts and sketches.\n\nSave this post and share with your tech friends! Follow @deekoya_ai for daily AI updates.\n\n🔗 Read full details: https://deekoyaai.in/posts/rabbit-r1-relaunches-with-os3-agentic-system-overhaul\n🛍️ Visit our shop: https://shop.deekoyaai.in\n\nSource: The Verge AI",
+  "hashtags": [
+    "#RabbitR1",
+    "#OS3",
+    "#ArtificialIntelligence",
+    "#AIHardware",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AgenticAI",
+    "#AIGadgets",
+    "#TechTrends",
+    "#Innovation"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

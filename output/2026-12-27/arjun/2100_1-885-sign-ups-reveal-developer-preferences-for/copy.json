@@ -1,0 +1,178 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026",
+      "subtitle": "In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) saw 1,885 sign-ups from 1,778 individuals across 1,147…",
+      "stats": []
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) saw 1,885 sign-ups from 1,778 individuals across 1,147 organizations. The data indicates that developers are increasingly seeking intensive, day-long \"build…",
+      "points": [
+        {
+          "title": "1,885 sign-ups were recorded across",
+          "desc": "1,885 sign-ups were recorded across four major brand-run AI events in 2026."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Throughout 2026, AIM managed",
+          "desc": "Throughout 2026, AIM managed a diverse calendar of developer-facing events for various technology brands."
+        },
+        {
+          "title": "While many brand-run events are",
+          "desc": "While many brand-run events are private, these developer sessions were open and publicly listed on aim.media."
+        },
+        {
+          "title": "The year’s activities included",
+          "desc": "The year’s activities included a hardware developer meetup and a data-platform masterclass in Bengaluru, followed by day-long build workshops in Chennai, Hyderabad, and Kolkata."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
+      "points": [
+        {
+          "title": "The build days were structured",
+          "desc": "The build days were structured to simulate real-world business environments rather than traditional hackathons."
+        },
+        {
+          "title": "The technical process involved several",
+          "desc": "The technical process involved several key stages: User Journey Mapping: Participants were placed in small teams to map out the specific journey of a user within a given business problem."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Human-in-the-Loop Identification",
+          "desc": "Teams identified critical points where human intervention remains necessary within an automated system."
+        },
+        {
+          "title": "Architecture Design",
+          "desc": "Developers drew up solution blueprints and deployment architectures."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "The primary benefit of these",
+          "desc": "The primary benefit of these formats, as noted by the organizers, is the ability for developers to build something tangible."
+        },
+        {
+          "title": "The high sign-up numbers",
+          "desc": "The high sign-up numbers for day-long sessions indicate that developers are willing to dedicate significant time if the outcome is a practical, working prototype."
+        },
+        {
+          "title": "The \"gap\" between using",
+          "desc": "The \"gap\" between using a model and owning/fine-tuning it remains a hurdle for many."
+        },
+        {
+          "title": "DEEKOYA AI notes that this",
+          "desc": "DEEKOYA AI notes that this gap is a primary driver behind the increasing adoption of small language models (SLMs) and open-weight models, as enterprises seek more control over their AI…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "The data from 2026 confirms",
+          "desc": "The data from 2026 confirms that the developer community is moving toward more sophisticated AI implementation."
+        },
+        {
+          "title": "The shift from using third-party",
+          "desc": "The shift from using third-party APIs to fine-tuning local models is a significant trend."
+        },
+        {
+          "title": "This movement is reflected",
+          "desc": "This movement is reflected in broader industry shifts, such as India's IT majors replacing large models with smaller, more efficient ones."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "For businesses in India",
+          "desc": "For businesses in India, the 2026 data highlights a highly engaged and building-oriented talent pool."
+        },
+        {
+          "title": "The high registration numbers",
+          "desc": "The high registration numbers in cities like Kolkata and Hyderabad show that technical interest is not confined to traditional hubs like Bengaluru."
+        },
+        {
+          "title": "DEEKOYA AI suggests that Indian",
+          "desc": "DEEKOYA AI suggests that Indian enterprises should leverage this \"builder\" mindset by providing internal opportunities for hands-on AI development, similar to the 24-hour agentic AI hackathons…"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "The primary benefit of these formats, as noted by the organizers, is the ability for…",
+        "The high sign-up numbers for day-long sessions indicate that developers are willing to…",
+        "However, a limitation identified during the sessions is the current reliance on APIs."
+      ],
+      "limits": [
+        "The \"gap\" between using a model and owning/fine-tuning it remains a hurdle for many.",
+        "DEEKOYA AI notes that this gap is a primary driver behind the increasing adoption of…",
+        "Identify human-in-the-loop requirements → 3."
+      ],
+      "verdict": "The 2026 event calendar is set to conclude in Bengaluru with a developer summit for a global software company in December. Registrations for this event are already being processed through aim.media, and it is expected to be the largest…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026",
+  "description": "In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) saw 1,885 sign-ups from 1,778 individuals across 1,147 organizations. The data indicates that developers are increasingly seeking intensive, day-long \"build workshops\" focused on solving real business…",
+  "caption": "🔥 1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026\n\nIn 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) saw 1,885 sign-ups from 1,778 individuals across 1,147 organizations. The data indicates that developers are increasingly seeking intensive, day-long \"build workshops\" focused on solving real business problems and fine-tuning models locally rather than just using APIs.\n\n✅ 1,885 sign-ups were recorded across four major brand-run AI events in 2026.\n✅ 55% of participants were active builders, including software engineers and data scientists.\n✅ Build workshops require a four-week promotional lead time compared to two weeks for meetups.\n✅ There is a significant shift toward fine-tuning and owning models locally rather than relying solely on APIs.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/1-885-sign-ups-reveal-developer-preferences-for-ai-workshops-in-2026\n\n#AIWorkshops #DeveloperTrends #GenAI #MachineLearning #IndiaAI #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIWorkshops",
+    "#DeveloperTrends",
+    "#GenAI",
+    "#MachineLearning",
+    "#IndiaAI",
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

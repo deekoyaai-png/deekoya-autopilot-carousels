@@ -1,0 +1,120 @@
+{
+  "title": "1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026",
+  "url": "https://deekoyaai.in/posts/1-885-sign-ups-reveal-developer-preferences-for-ai-workshops-in-2026",
+  "section": "posts",
+  "description": "A review of 2026 brand-run AI events shows 1,885 sign-ups, highlighting a strong demand for hands-on building and local model fine-tuning.",
+  "published": "2026-12-26T02:15:35+00:00",
+  "tags": [
+    "AI Workshops",
+    "Developer Trends",
+    "GenAI",
+    "Machine Learning",
+    "India AI"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) saw 1,885 sign-ups from 1,778 individuals across 1,147 organizations. The data indicates that developers are increasingly seeking intensive, day-long \"build workshops\" focused on solving real business problems and fine-tuning models locally rather than just using APIs."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "1,885 sign-ups were recorded across four major brand-run AI events in 2026. 55% of participants were active builders, including software engineers and data scientists. Build workshops require a four-week promotional lead time compared to two weeks for meetups. There is a significant shift toward fine-tuning and owning models locally rather than relying solely on APIs."
+    },
+    {
+      "heading": "What happened",
+      "text": "In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) revealed significant trends in how technical professionals engage with artificial intelligence. Across four specific events that utilized AIM for registrations, a total of 1,885 sign-ups were recorded. These registrations came from 1,778 unique individuals representing 1,147 different organizations. The data suggests a strong preference for hands-on, practical sessions over theoretical discussions, with developers showing a particular interest in local model ownership and fine-tuning."
+    },
+    {
+      "heading": "Background and context",
+      "text": "Throughout 2026, AIM managed a diverse calendar of developer-facing events for various technology brands. While many brand-run events are private, these developer sessions were open and publicly listed on aim.media. The year’s activities included a hardware developer meetup and a data-platform masterclass in Bengaluru, followed by day-long build workshops in Chennai, Hyderabad, and Kolkata. Additionally, two Generative AI (GenAI) meetups were held for a hardware partner in Hyderabad and Mumbai. The reporting focuses on four specific events: the build days in Hyderabad and Kolkata, and the GenAI meetups in Hyderabad and Mumbai. These events provided a clean data set to analyze developer interests, sign-up behaviors, and professional demographics."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "The participant pool for these events was heavily weighted toward those who actively build technology. Software engineers constituted the largest single group at 26% of all sign-ups. Roles specifically in AI, machine learning, and data science made up 20%, while data engineers and analysts accounted for 9%. Collectively, these \"builders\" represented 55% of the total sign-ups. Management and technical leadership roles comprised 18% of the audience, while students and interns made up 9%. The remaining 18% of participants held titles that did not fall into these primary categories. Interestingly, the demographic mix shifted based on the event format. For instance, the Mumbai GenAI meetup saw managers and leaders making up nearly a third of the audience, whereas the Hyderabad GenAI meetup had the highest share of students and interns at 14%."
+    },
+    {
+      "heading": "High Demand for Build Workshops",
+      "text": "The data shows that intensive, day-long workshops are highly sought after. The Hyderabad build day on May 23 recorded 660 sign-ups, resulting in approximately six or seven applicants for every available seat in the 100-person room. Similarly, the Kolkata build day on August 8—the first of its kind in that city—drew 573 sign-ups for a full-day session running from 10 am to 5 pm."
+    },
+    {
+      "heading": "The Shift Toward Model Ownership",
+      "text": "A key insight from the GenAI meetups was the growing interest in moving beyond simple API usage. While many developers are currently using generative AI through APIs, the events highlighted a gap: fewer developers are downloading models, and even fewer are fine-tuning them. The workshops addressed this by teaching developers how to run and fine-tune large models locally on desk-side AI systems before scaling that work to data-center infrastructure."
+    },
+    {
+      "heading": "Strategic Planning for Brand Events",
+      "text": "The timing of sign-ups provided a clear signal for event organizers. Build days, which require a significant time commitment, saw a median sign-up time of 24 days before the event in Kolkata and 12 days in Hyderabad. In contrast, shorter GenAI meetups had much shorter lead times, with half of all Mumbai sign-ups arriving in the final week and nearly a quarter in the last two days. This suggests that while a build day needs roughly four weeks of promotion, a shorter meetup can be successfully filled in two weeks."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "The build days were structured to simulate real-world business environments rather than traditional hackathons. The technical process involved several key stages: User Journey Mapping: Participants were placed in small teams to map out the specific journey of a user within a given business problem. Human-in-the-Loop Identification: Teams identified critical points where human intervention remains necessary within an automated system. Architecture Design: Developers drew up solution blueprints and deployment architectures. AI Agent Development: In Kolkata, participants worked in 10 pods to build AI agents on the host's platform, breaking complex business processes into modular tasks that an agent could manage. Prototyping: Each team concluded the day by presenting a functional prototype of their solution."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "The primary benefit of these formats, as noted by the organizers, is the ability for developers to build something tangible. The high sign-up numbers for day-long sessions indicate that developers are willing to dedicate significant time if the outcome is a practical, working prototype. However, a limitation identified during the sessions is the current reliance on APIs. The \"gap\" between using a model and owning/fine-tuning it remains a hurdle for many. DEEKOYA AI notes that this gap is a primary driver behind the increasing adoption of small language models (SLMs) and open-weight models, as enterprises seek more control over their AI implementations. 1. Map the user journey → 2. Identify human-in-the-loop requirements → 3. Design solution blueprint and architecture → 4. Develop and present a prototype Diagram: DEEKOYA AI, based on the sources below. Figures as reported by Analytics India Magazine. Chart: DEEKOYA AI."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The data from 2026 confirms that the developer community is moving toward more sophisticated AI implementation. The shift from using third-party APIs to fine-tuning local models is a significant trend. This movement is reflected in broader industry shifts, such as India's IT majors replacing large models with smaller, more efficient ones. The interest in local model ownership is also tied to enterprise cost-management strategies, similar to moves seen by companies like Coinbase, which have utilized open-weight models to reduce AI-related expenditures."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "DEEKOYA AI views these findings as a microcosm of a global shift toward \"agentic AI\" and localized model control. The fact that developers are prioritizing workshops that teach them how to scale from desk-side systems to data centers suggests that the future of AI development will be less about consuming black-box services and more about building custom, modular architectures. The rise of SLMs is a direct response to the needs identified in these 2026 workshops."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "For businesses in India, the 2026 data highlights a highly engaged and building-oriented talent pool. The high registration numbers in cities like Kolkata and Hyderabad show that technical interest is not confined to traditional hubs like Bengaluru. DEEKOYA AI suggests that Indian enterprises should leverage this \"builder\" mindset by providing internal opportunities for hands-on AI development, similar to the 24-hour agentic AI hackathons already being adopted by some firms. The move by IT majors toward smaller models also indicates a maturing market focused on efficiency and specific business use cases."
+    },
+    {
+      "heading": "What happens next",
+      "text": "The 2026 event calendar is set to conclude in Bengaluru with a developer summit for a global software company in December. Registrations for this event are already being processed through aim.media, and it is expected to be the largest brand-run developer room of the year. For the broader community, public engagement will continue through platforms like MLDS, Code Kitchen, and certification tracks at ADaSci."
+    },
+    {
+      "heading": "What was the most popular event format in 2026 based on sign-ups?",
+      "text": "The day-long 'build workshops' were the most popular, with the Hyderabad build day drawing 660 sign-ups and the Kolkata build day drawing 573."
+    },
+    {
+      "heading": "How early do developers typically sign up for intensive AI workshops?",
+      "text": "For day-long build workshops, the median sign-up occurred between 12 and 24 days before the event. In contrast, shorter meetups saw half of their sign-ups arrive in the final week."
+    },
+    {
+      "heading": "What percentage of workshop participants were in technical building roles?",
+      "text": "Builders made up 55% of sign-ups, including software engineers (26%), AI/ML/data science roles (20%), and data engineers/analysts (9%)"
+    },
+    {
+      "heading": "Sources",
+      "text": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026 — Analytics India Magazine (26 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What was the most popular event format in 2026 based on sign-ups?",
+      "a": "The day-long 'build workshops' were the most popular, with the Hyderabad build day drawing 660 sign-ups and the Kolkata build day drawing 573."
+    },
+    {
+      "q": "How early do developers typically sign up for intensive AI workshops?",
+      "a": "For day-long build workshops, the median sign-up occurred between 12 and 24 days before the event. In contrast, shorter meetups saw half of their sign-ups arrive in the final week."
+    },
+    {
+      "q": "What percentage of workshop participants were in technical building roles?",
+      "a": "Builders made up 55% of sign-ups, including software engineers (26%), AI/ML/data science roles (20%), and data engineers/analysts (9%)"
+    }
+  ],
+  "sources": [
+    "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for"
+  ],
+  "text": "Quick answer: In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) saw 1,885 sign-ups from 1,778 individuals across 1,147 organizations. The data indicates that developers are increasingly seeking intensive, day-long \"build workshops\" focused on solving real business problems and fine-tuning models locally rather than just using APIs.\nKey takeaways: 1,885 sign-ups were recorded across four major brand-run AI events in 2026. 55% of participants were active builders, including software engineers and data scientists. Build workshops require a four-week promotional lead time compared to two weeks for meetups. There is a significant shift toward fine-tuning and owning models locally rather than relying solely on APIs.\nWhat happened: In 2026, a series of brand-run AI developer events organized by Analytics India Magazine (AIM) revealed significant trends in how technical professionals engage with artificial intelligence. Across four specific events that utilized AIM for registrations, a total of 1,885 sign-ups were recorded. These registrations came from 1,778 unique individuals representing 1,147 different organizations. The data suggests a strong preference for hands-on, practical sessions over theoretical discussions, with developers showing a particular interest in local model ownership and fine-tuning.\nBackground and context: Throughout 2026, AIM managed a diverse calendar of developer-facing events for various technology brands. While many brand-run events are private, these developer sessions were open and publicly listed on aim.media. The year’s activities included a hardware developer meetup and a data-platform masterclass in Bengaluru, followed by day-long build workshops in Chennai, Hyderabad, and Kolkata. Additionally, two Generative AI (GenAI) meetups were held for a hardware partner in Hyderabad and Mumbai. The reporting focuses on four specific events: the build days in Hyderabad and Kolkata, and the GenAI meetups in Hyderabad and Mumbai. These events provided a clean data set to analyze developer interests, sign-up behaviors, and professional demographics.\nWho is involved: The participant pool for these events was heavily weighted toward those who actively build technology. Software engineers constituted the largest single group at 26% of all sign-ups. Roles specifically in AI, machine learning, and data science made up 20%, while data engineers and analysts accounted for 9%. Collectively, these \"builders\" represented 55% of the total sign-ups. Management and technical leadership roles comprised 18% of the audience, while students and interns made up 9%. The remaining 18% of participants held titles that did not fall into these primary categories. Interestingly, the demographic mix shifted based on the event format. For instance, the Mumbai GenAI meetup saw managers and leaders making up nearly a third of the audience, whereas the Hyderabad GenAI meetup had the highest share of students and interns at 14%.\nHigh Demand for Build Workshops: The data shows that intensive, day-long workshops are highly sought after. The Hyderabad build day on May 23 recorded 660 sign-ups, resulting in approximately six or seven applicants for every available seat in the 100-person room. Similarly, the Kolkata build day on August 8—the first of its kind in that city—drew 573 sign-ups for a full-day session running from 10 am to 5 pm.\nThe Shift Toward Model Ownership: A key insight from the GenAI meetups was the growing interest in moving beyond simple API usage. While many developers are currently using generative AI through APIs, the events highlighted a gap: fewer developers are downloading models, and even fewer are fine-tuning them. The workshops addressed this by teaching developers how to run and fine-tune large models locally on desk-side AI systems before scaling that work to data-center infrastructure.\nStrategic Planning for Brand Events: The timing of sign-ups provided a clear signal for event organizers. Build days, which require a significant time commitment, saw a median sign-up time of 24 days before the event in Kolkata and 12 days in Hyderabad. In contrast, shorter GenAI meetups had much shorter lead times, with half of all Mumbai sign-ups arriving in the final week and nearly a quarter in the last two days. This suggests that while a build day needs roughly four weeks of promotion, a shorter meetup can be successfully filled in two weeks.\nTechnical breakdown: The build days were structured to simulate real-world business environments rather than traditional hackathons. The technical process involved several key stages: User Journey Mapping: Participants were placed in small teams to map out the specific journey of a user within a given business problem. Human-in-the-Loop Identification: Teams identified critical points where human intervention remains necessary within an automated system. Architecture Design: Developers drew up solution blueprints and deployment architectures. AI Agent Development: In Kolkata, participants worked in 10 pods to build AI agents on the host's platform, breaking complex business processes into modular tasks that an agent could manage. Prototyping: Each team concluded the day by presenting a functional prototype of their solution.\nBenefits and limitations: The primary benefit of these formats, as noted by the organizers, is the ability for developers to build something tangible. The high sign-up numbers for day-long sessions indicate that developers are willing to dedicate significant time if the outcome is a practical, working prototype. However, a limitation identified during the sessions is the current reliance on APIs. The \"gap\" between using a model and owning/fine-tuning it remains a hurdle for many. DEEKOYA AI notes that this gap is a primary driver behind the increasing adoption of small language models (SLMs) and open-weight models, as enterprises seek more control over their AI implementations. 1. Map the user journey → 2. Identify human-in-the-loop requirements → 3. Design solution blueprint and architecture → 4. Develop and present a prototype Diagram: DEEKOYA AI, based on the sources below. Figures as reported by Analytics India Magazine. Chart: DEEKOYA AI.\nWhy it matters: The data from 2026 confirms that the developer community is moving toward more sophisticated AI implementation. The shift from using third-party APIs to fine-tuning local models is a significant trend. This movement is reflected in broader industry shifts, such as India's IT majors replacing large models with smaller, more efficient ones. The interest in local model ownership is also tied to enterprise cost-management strategies, similar to moves seen by companies like Coinbase, which have utilized open-weight models to reduce AI-related expenditures.\nImpact on the global AI industry: DEEKOYA AI views these findings as a microcosm of a global shift toward \"agentic AI\" and localized model control. The fact that developers are prioritizing workshops that teach them how to scale from desk-side systems to data centers suggests that the future of AI development will be less about consuming black-box services and more about building custom, modular architectures. The rise of SLMs is a direct response to the needs identified in these 2026 workshops.\nWhat it means for users and businesses in India: For businesses in India, the 2026 data highlights a highly engaged and building-oriented talent pool. The high registration numbers in cities like Kolkata and Hyderabad show that technical interest is not confined to traditional hubs like Bengaluru. DEEKOYA AI suggests that Indian enterprises should leverage this \"builder\" mindset by providing internal opportunities for hands-on AI development, similar to the 24-hour agentic AI hackathons already being adopted by some firms. The move by IT majors toward smaller models also indicates a maturing market focused on efficiency and specific business use cases.\nWhat happens next: The 2026 event calendar is set to conclude in Bengaluru with a developer summit for a global software company in December. Registrations for this event are already being processed through aim.media, and it is expected to be the largest brand-run developer room of the year. For the broader community, public engagement will continue through platforms like MLDS, Code Kitchen, and certification tracks at ADaSci.\nWhat was the most popular event format in 2026 based on sign-ups?: The day-long 'build workshops' were the most popular, with the Hyderabad build day drawing 660 sign-ups and the Kolkata build day drawing 573.\nHow early do developers typically sign up for intensive AI workshops?: For day-long build workshops, the median sign-up occurred between 12 and 24 days before the event. In contrast, shorter meetups saw half of their sign-ups arrive in the final week.\nWhat percentage of workshop participants were in technical building roles?: Builders made up 55% of sign-ups.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/1-885-sign-ups-reveal-developer-preferences-for-ai-workshops-in-2026/opengraph-image"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/posts/1-885-sign-ups-reveal-developer-preferences-for-ai-workshops-in-2026"
+    }
+  ]
+}

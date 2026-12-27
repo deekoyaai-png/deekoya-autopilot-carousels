@@ -1,0 +1,188 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Meta AI Agent Helps Sue Mark Zuckerberg's Company for $75,000",
+      "subtitle": "South Carolina business owner Joe Thomas has filed a $75,000 lawsuit against Meta in Oconee County Court after his company's Facebook pages were…",
+      "stats": [
+        {
+          "value": "$75,000",
+          "label": "Quick answer: South Carolina…"
+        },
+        {
+          "value": "$25,000",
+          "label": "The week-long lockout blocked…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "South Carolina business owner Joe Thomas has filed a $75,000 lawsuit against Meta in Oconee County Court after his company's Facebook pages were suspended. The suspension occurred when Meta's automated moderation flagged his own AI assistant, Baby Mia, as a…",
+      "points": [
+        {
+          "title": "South Carolina business owner Joe",
+          "desc": "South Carolina business owner Joe Thomas filed a $75,000 lawsuit against Meta after a week-long suspension of his business Facebook pages."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Joe Thomas, who runs Kong",
+          "desc": "Joe Thomas, who runs Kong Koatings Epoxy Countertops in South Carolina, had integrated Meta's Muse AI assistant into his daily business workflow for several months."
+        },
+        {
+          "title": "He designated the AI helper",
+          "desc": "He designated the AI helper with the moniker \"Baby Mia,\" named in honor of his granddaughter."
+        },
+        {
+          "title": "The AI agent was assigned",
+          "desc": "The AI agent was assigned various administrative and operational responsibilities, including managing customer emails, drafting marketing materials, generating promotional content, and overseeing…"
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "$75,000",
+          "label": "Quick answer: South Carolina…"
+        },
+        {
+          "value": "$25,000",
+          "label": "The week-long lockout blocked…"
+        }
+      ],
+      "points": [
+        {
+          "title": "The dispute highlights technical tensions",
+          "desc": "The dispute highlights technical tensions between automated security systems and connected AI workflows: Security False Positives: Automated platform defense mechanisms can mistake authorized AI API…"
+        },
+        {
+          "title": "Automated Workflow Orchestration",
+          "desc": "Modern conversational assistants can synthesize multi-channel communication pipelines, handling faxing, multi-recipient emailing, and structured form generation autonomously when directed…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "The dispute highlights technical tensions",
+          "desc": "The dispute highlights technical tensions between automated security systems and connected AI workflows: Security False Positives: Automated platform defense mechanisms can mistake authorized AI API…"
+        },
+        {
+          "title": "Automated Workflow Orchestration",
+          "desc": "Modern conversational assistants can synthesize multi-channel communication pipelines, handling faxing, multi-recipient emailing, and structured form generation autonomously when directed…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "As observed in this case",
+          "desc": "As observed in this case and reported in court filings: Benefits: AI agents empower small business owners to perform resource-intensive tasks, such as generating promotional material and preparing…"
+        },
+        {
+          "title": "Limitations",
+          "desc": "Connected AI agents face interoperability risks if platform safety filters misclassify their activity."
+        },
+        {
+          "title": "Joe Thomas connects his Meta",
+          "desc": "Joe Thomas connects his Meta Muse AI assistant (Baby Mia) to his commercial Facebook pages. → 2."
+        },
+        {
+          "title": "Meta's automated security moderation flags",
+          "desc": "Meta's automated security moderation flags the connected AI assistant as a potential hacker. → 3."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "This incident underscores a novel",
+          "desc": "This incident underscores a novel dynamic where a corporation's own AI software is deployed by an end-user to challenge the corporation's internal policy decisions."
+        },
+        {
+          "title": "It illustrates how generative AI",
+          "desc": "It illustrates how generative AI tools can significantly lower the friction for individuals attempting complex legal and regulatory communications against large technology entities."
+        },
+        {
+          "title": "In DEEKOYA AI's view, this",
+          "desc": "In DEEKOYA AI's view, this case signals an evolving challenge for global tech platforms operating consumer-facing AI agents: Artificial intelligence platforms must refine internal security rules to…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "AI tools offer Indian business",
+          "desc": "AI tools offer Indian business owners accelerated capabilities for drafting administrative documents, compliance filings, and formal correspondence, effectively reducing operational overhead."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "As observed in this case and reported in court filings: Benefits: AI agents empower small…",
+        "Limitations: Connected AI agents face interoperability risks if platform safety filters…",
+        "Furthermore, court documents note that the lawsuit does not establish whether the legal…"
+      ],
+      "limits": [
+        "Joe Thomas connects his Meta Muse AI assistant (Baby Mia) to his commercial Facebook…",
+        "Meta's automated security moderation flags the connected AI assistant as a potential…",
+        "Meta suspends the business Facebook pages in November 2026, halting customer inquiries. →…"
+      ],
+      "verdict": "Court records confirm the lawsuit remains active in Oconee County Court, with Joe Thomas continuing to seek $75,000 in total damages from Meta. However, the court filings have not established whether the legal claims will be successful…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Meta AI Agent Helps Sue Mark Zuckerberg's Company for $75,000",
+  "description": "South Carolina business owner Joe Thomas has filed a $75,000 lawsuit against Meta in Oconee County Court after his company's Facebook pages were suspended. The suspension occurred when Meta's automated moderation flagged his own AI assistant, Baby Mia, as a potential hacker.",
+  "caption": "🔥 Meta AI Agent Helps Sue Mark Zuckerberg's Company for $75,000\n\nSouth Carolina business owner Joe Thomas has filed a $75,000 lawsuit against Meta in Oconee County Court after his company's Facebook pages were suspended. The suspension occurred when Meta's automated moderation flagged his own AI assistant, Baby Mia, as a potential hacker.\n\n✅ South Carolina business owner Joe Thomas filed a $75,000 lawsuit against Meta after a week-long suspension of his business Facebook pages.\n✅ Meta's moderation system reportedly flagged Thomas's Muse AI assistant, named Baby Mia, as a security threat when linked to his accounts.\n✅ The AI agent prepared legal paperwork, faxed the White House, and contacted agencies including the FTC, FCC, FBI, and California Attorney General.\n✅ Intervention from Senator Tim Scott's office helped restore account access, but Thomas continues to seek compensation for damages.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/meta-ai-agent-helps-sue-mark-zuckerberg-s-company-for-75-000\n\n#Meta #MuseAI #JoeThomas #FacebookPages #AILawsuit #DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#Meta",
+    "#MuseAI",
+    "#JoeThomas",
+    "#FacebookPages",
+    "#AILawsuit",
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

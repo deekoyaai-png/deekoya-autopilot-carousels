@@ -1,0 +1,176 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Ponytail AI Coding Assistant Launch",
+      "subtitle": "Write kam code, save tokens aur boost karo speed!",
+      "stats": [
+        {
+          "value": "53%",
+          "label": "Code reduction"
+        },
+        {
+          "value": "Free",
+          "label": "Official pricing"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Ponytail 5 Coding Assistant",
+      "lead": "Ponytail 5 ek AI coding assistant hai jo kisi task ke liye sabse kam code likhne par focus karta hai. Ye minimal solutions banata hai.",
+      "points": [
+        {
+          "title": "Minimal code approach",
+          "desc": "Aims to write the least amount of code needed for any given task."
+        },
+        {
+          "title": "Smart reuse",
+          "desc": "Emphasizes reusing existing code, standard libraries, and dependencies."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Kyun hai ye developers ke liye khaas",
+      "lead": "",
+      "points": [
+        {
+          "title": "Token cost reduction",
+          "desc": "Ideal for projects where token usage cost is a major concern."
+        },
+        {
+          "title": "Faster generation",
+          "desc": "Delivers faster code generation along with built-in testing."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS",
+      "title": "Performance benchmarks and numbers",
+      "stats": [
+        {
+          "value": "41%",
+          "label": "Faster generation"
+        },
+        {
+          "value": "26%",
+          "label": "Lower cost"
+        }
+      ],
+      "points": [
+        {
+          "title": "Code volume reduction",
+          "desc": "Reduces code volume by about 53% compared to typical generation."
+        },
+        {
+          "title": "Automatic testing",
+          "desc": "Adds tests for risky logic in 98% of cases."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Kaise kaam karta hai Ponytail",
+      "lead": "",
+      "points": [
+        {
+          "title": "Codebase check",
+          "desc": "Reuses code already present in your existing codebase."
+        },
+        {
+          "title": "Standard libraries",
+          "desc": "Leverages standard libraries before writing any new code."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Smart dependencies & one-liners",
+      "lead": "",
+      "points": [
+        {
+          "title": "Platform features",
+          "desc": "Utilizes platform-provided functionality whenever it is available."
+        },
+        {
+          "title": "One-line solutions",
+          "desc": "Generates one-line solutions and minimal working code with tests."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "HOW TO USE",
+      "title": "Steps to use Ponytail AI agent",
+      "lead": "",
+      "points": [
+        {
+          "title": "1. Task description",
+          "desc": "Provide a clear task description to the Ponytail AI agent."
+        },
+        {
+          "title": "2. Smart search",
+          "desc": "Agent checks codebase, standard library, and dependencies to build solutions."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "Kitna cost karega Ponytail?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free pricing",
+          "desc": "The official site lists the product as Free based on official source checks."
+        },
+        {
+          "title": "Confirm updates",
+          "desc": "Prices can change, so always confirm details on the official site."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Reduces code volume by about 53%",
+        "Speeds up generation by roughly 41%",
+        "Lowers cost by about 26% through fewer tokens",
+        "Adds tests for risky logic in 98% of cases"
+      ],
+      "limits": [
+        "None stated on the official site"
+      ],
+      "verdict": "Ponytail 5 ek zabardast AI coding assistant hai jo minimal code, built-in testing aur free access ke sath coding ko fast aur sasta banata hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Ponytail AI Coding Assistant Review: Features, Pricing & Stats",
+  "description": "Janiye Ponytail 5 AI coding assistant ke bare mein. Code size kam karo, tokens bachao aur faster code generation pao. Check out full details.",
+  "caption": "Ponytail 5 ek aisa AI coding assistant hai jo kam se kam code likh kar aapke tasks ko asaan banata hai!\n\n✅ Code volume ko 53% tak reduce karta hai\n✅ Generation speed ko 41% tak fast karta hai\n✅ Token usage kam karke cost 26% bachata hai\n✅ Risky logic ke liye 98% cases mein tests add karta hai\n✅ Official site ke mutabiq bilkul Free hai\n\nSave karo is post ko, share karo apne developer dosto ke sath, aur follow karo @ai_by_arjun_dayaveer aisi AI updates ke liye!\n\nWebsite: https://deekoyaai.in/tools/ponytail\nExplore more tools: https://deekoyaai.in & https://shop.deekoyaai.in\nSource: official homepage and official pricing page",
+  "hashtags": [
+    "#PonytailAI",
+    "#AICoding",
+    "#DeveloperTools",
+    "#ArtificialIntelligence",
+    "#CodingAssistant",
+    "#TechNewsIndia",
+    "#AIbyArjunDayaveer",
+    "#CodeMinimal",
+    "#AIUpdates",
+    "#ProgrammingTools"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

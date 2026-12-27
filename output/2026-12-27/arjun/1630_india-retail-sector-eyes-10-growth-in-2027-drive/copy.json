@@ -1,0 +1,175 @@
+{
+  "category": "INDIA AI",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "India Retail AI & Quick Commerce Boom",
+      "subtitle": "Retail sector eyes 10% growth in 2027 driven by AI and quick commerce.",
+      "stats": [
+        {
+          "value": "10%",
+          "label": "2027 Retail Growth"
+        },
+        {
+          "value": "$1.9T",
+          "label": "Market by 2030"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Retail Sector Accelerates",
+      "lead": "India's retail sector is preparing for significant acceleration, moving from 7-8% growth in 2026 to an expected 10% in 2027.",
+      "points": [
+        {
+          "title": "Market Projections",
+          "desc": "Deloitte India projects the overall retail market to reach $1.9 trillion by 2030."
+        },
+        {
+          "title": "Online Retail Surge",
+          "desc": "Online retail is expected to grow from $90 billion in 2025 to $250 billion by the end of the decade."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "AI & Quick Commerce Drive",
+      "lead": "",
+      "points": [
+        {
+          "title": "Quick Commerce Volumes",
+          "desc": "Quick commerce festive volumes surged 70-75% in 2026 and expanded into non-food categories."
+        },
+        {
+          "title": "Smaller Cities Demand",
+          "desc": "Increased demand from smaller cities is a primary growth driver for the 2027 forecast."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "MARKET NUMBERS",
+      "title": "Key Retail Metrics",
+      "stats": [
+        {
+          "value": "15%",
+          "label": "Online Festive Share"
+        },
+        {
+          "value": "9%+",
+          "label": "Food Inflation Rate"
+        }
+      ],
+      "points": [
+        {
+          "title": "Festive Share Growth",
+          "desc": "Quick commerce's share of online festive sales rose to 15% in 2026, up from 10-12% previously."
+        },
+        {
+          "title": "Inflation Pressures",
+          "desc": "Food inflation surpassed 9% in November, impacting household budgets and spending power."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "AI INTEGRATION",
+      "title": "AI in Retail Operations",
+      "lead": "Artificial intelligence is moving from a peripheral tool to a core component of retail logistics and front-end consumer experience.",
+      "points": [
+        {
+          "title": "Supply Chain & Inventory",
+          "desc": "AI plays a critical role in inventory management, demand forecasting, and supply-chain optimization."
+        },
+        {
+          "title": "AI Shopping Agents",
+          "desc": "Retailers are preparing for AI-powered shopping agents that influence consumer product discovery."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "THE PAFE FRAMEWORK",
+      "title": "Consumer Expectations",
+      "lead": "RAI CEO Kumar Rajagopalan outlined the PAFE framework representing key expectations from modern retailers.",
+      "points": [
+        {
+          "title": "Personalised & Accurate",
+          "desc": "Retailers must deliver personalized experiences while maintaining strict accuracy to avoid customer loss."
+        },
+        {
+          "title": "Fast & Everywhere",
+          "desc": "Meeting consumer demand for speed and seamless omnichannel presence across all markets."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDUSTRY IMPACT",
+      "title": "Voices & Strategy",
+      "lead": "",
+      "points": [
+        {
+          "title": "Accenture Insights",
+          "desc": "Managing Director Ankur Chaudhary discussed the necessity of AI-led personalization and AI agents."
+        },
+        {
+          "title": "PwC India Focus",
+          "desc": "Partner Ravi Kapoor emphasized rural purchasing power and consumer discernment."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Challenges & Expansion",
+      "lead": "",
+      "points": [
+        {
+          "title": "Operating Costs",
+          "desc": "High operating costs for labor, rentals, and materials squeeze profit margins despite revenue growth."
+        },
+        {
+          "title": "Tier 2 and Tier 3 Markets",
+          "desc": "Smaller cities offer lower rental costs but present logistical challenges like longer delivery distances."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "AI-driven efficiency and predictive inventory management",
+        "Rapid growth in quick commerce and smaller cities"
+      ],
+      "limits": [
+        "High operating costs and food inflation impacting margins",
+        "Logistical challenges in dispersed smaller markets"
+      ],
+      "verdict": "India's retail sector is maturing rapidly toward 10% growth in 2027 by integrating AI and quick commerce, though maintaining profitability amidst high operating costs remains a critical hurdle."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "India Retail Sector Eyes 10% Growth in 2027 Driven by AI and Quick Commerce",
+  "description": "Discover how AI, quick commerce, and smaller cities are driving India's retail sector toward 10% growth in 2027.",
+  "caption": "India's retail sector is set for 10% growth in 2027! 🚀\n\n✅ Quick commerce festive volumes surged 70-75% in 2026.\n✅ AI is transforming inventory, demand forecasting, and shopping agents.\n✅ Deloitte projects the retail market to reach $1.9 trillion by 2030.\n✅ Profitability remains challenged by high operating costs and food inflation.\n\nSave and share this post to stay updated on AI and retail trends! Follow @ai_by_arjun_dayaveer for more.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\nSource: YourStory (25 Dec 2026)",
+  "hashtags": [
+    "#IndiaRetail",
+    "#QuickCommerce",
+    "#RetailAI",
+    "#AIinRetail",
+    "#DeloitteIndia",
+    "#EcommerceIndia",
+    "#RetailGrowth",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

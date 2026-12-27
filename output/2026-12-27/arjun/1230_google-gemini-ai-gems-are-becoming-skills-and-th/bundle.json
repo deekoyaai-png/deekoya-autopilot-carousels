@@ -1,0 +1,45 @@
+{
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "url": "https://deekoyaai.in/news/cmy4acfu000013qfjcaelvaog",
+  "section": "news",
+  "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+  "published": "2026-12-26T10:30:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Level up your AI interactions, even if you’re not on a paid Gemini plan. AI tools mentioned: Gemini."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+  ],
+  "text": "Level up your AI interactions, even if you’re not on a paid Gemini plan. AI tools mentioned: Gemini.\nSOURCE ARTICLE: Now, Gems are going away, and Google is replacing them inside Gemini with Skills. There are some differences, and some similarities, and Skills will be available to every Gemini user—whether you're paying for a subscription or not. Here's what you need to know about the transition, and how to get started with your own Skills.\nGoodbye to Gems.\nGems were initially exclusive to paying Gemini users, but eventually made their way to free accounts in March 2025. They were marketed as “custom versions of Gemini” that can act as “an expert on topics” or as bots to work towards specific goals. There were even some premade Gems to get you started, including a learning coach and a career guide.\nThese Gems had their own spot in the navigation pane in Gemini on mobile and on the web, though you had to use the desktop web app to create new ones. The conversations were very similar to standard Gemini chats, only using the instructions set out in the Gem's configuration—always tweaking your writing in the same style, for example, or whatever you asked for.\nFor personal Google accounts, Gems started transitioning over to Skills in November 2026. For Workspace Business accounts the transition will happen in March 2027, and for Workspace Education accounts, it’s June 2027. This happens automatically, and any Gems you've got saved will become Skills unless you manually delete them first.\nYou can transition Gems over to Skills yourself if you prefer, which gives you an opportunity to check they work properly. Head to Gemini on the web, then click Gems on the left. Next to one of the Gems you've made, click the pencil icon to edit it, then download any knowledge files you've added (keep them all in the same folder, with filenames in lowercase and using hyphens for spaces)\nNext, open up a new browser tab with Gemini’s web interface, click the settings cog icon on the left, then choose Skills. Select Create manually, then copy and paste over the name, description, and instructions fields from the Gem in your other browser tab. Click Create to make the Skill, and unless you have knowledge files to add, you're all done.\nIf you do have knowledge files, there are a few more steps. Click the three dots next to your new Skill then Download: You'll get a zip file with a SKILL.md file in it. Put this file in the same folder as your Gem, and then click the three dots next to your new Skill again, and select Replace Skill. Choose the folder with the relevant files in, and you then have your original SKILL.md file combined with your old Gem's knowledge.\nHello to Skills.\nWhile the packaging and messaging around Skills might sound more technical, they're not actually that different to Gems. The benefit of the switch is that Skills can be used in any Gemini chat and aren't siloed off like Gems have been, and that also means multiple Skills can be combined together.\nThe same elements transfer across: a name, a description, and a block of written instructions that say something like “you are my own personal motivator, helping me to avoid procrastination and breaking down tasks into stages so I can complete them more easily” (or whatever it is you're looking for)\nSkills can be called up in prompts via the backslash key followed by the same of the Skill, and they'll also be loaded automatically whenever Gemini thinks they're going to be needed (another difference from Gems). So, you might have an ideas generator Skill that loads up whenever you're brainstorming.\nWhen you're on the Skills creation page, you'll notice you can Create with Gemini as well as building Skills manually. This launches a conversation with the Gemini AI that lets you describe in natural language what you're after. You'll be asked for a goal for the Skill, the keywords that should trigger it, and the rules for the subsequent output.\nThat's actually a good way to think about what they can do for you: They're defined by what they do, when they launch, and how they respond. Some of the examples Google gives include a Skill for providing multiple perspectives on a topic, and prepping for a meeting with the same elements in the same format each time.\nSkills are live right now and can be used already, though Google is still getting around to adding all of the features that Gems had—right now, for example, you can't share Skills with other people, and you can't add files from Google Drive or Gemini Notebook. Google says these features will be transferred over in due course.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "wired.com",
+      "kind": "photo",
+      "source": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/191:100/w_1280,c_limit/GettyImages-2248947426.jpg"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "wired.com",
+      "kind": "photo",
+      "source": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/w_2560%2Cc_limit/GettyImages-2248947426.jpg"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "wired.com",
+      "kind": "photo",
+      "source": "https://media.wired.com/photos/6b21c9d898372a0732f959b9/master/w_1600%2Cc_limit/01-gems.jpg"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "wired.com",
+      "kind": "photo",
+      "source": "https://media.wired.com/photos/6b21c9e0ac1791d3946f9b8e/master/w_1600%2Cc_limit/02-skills.jpg"
+    }
+  ]
+}

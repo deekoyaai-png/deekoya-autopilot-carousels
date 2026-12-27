@@ -1,0 +1,175 @@
+{
+  "category": "INDIA AI",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "India Enterprise AI Market To Hit $71 Bn",
+      "subtitle": "Market is set to grow 6.5X by 2030, overtaking consumer AI.",
+      "stats": [
+        {
+          "value": "$71 Bn",
+          "label": "By 2030 market size"
+        },
+        {
+          "value": "6.5X",
+          "label": "Growth from 2025"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Enterprise AI is taking over",
+      "lead": "According to Inc42's report, enterprise AI will become the largest segment of India's $126 Bn AI market.",
+      "points": [
+        {
+          "title": "Market Share Growth",
+          "desc": "Share of overall AI market expected to rise from 46% to 56%, overtaking consumer-facing apps."
+        },
+        {
+          "title": "From $11 Bn to $71 Bn",
+          "desc": "Projected to grow 6.5X from 2025 to 2030 as businesses move towards budgeted deployments."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why enterprise AI is winning",
+      "lead": "Experts highlight cost reduction and workflow automation as primary growth drivers.",
+      "points": [
+        {
+          "title": "Beating The Cost Line",
+          "desc": "Arpit Agarwal of Blume Ventures notes enterprise AI wins because it reduces human costs in operations."
+        },
+        {
+          "title": "Falling Inference Costs",
+          "desc": "Sharp decline in model inference costs and large service workforces drive rapid adoption."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS & SECTORS",
+      "title": "Sectors driving the adoption",
+      "stats": [
+        {
+          "value": "39%",
+          "label": "Investors expect vertical AI value"
+        },
+        {
+          "value": "17%",
+          "label": "Funding received by vertical AI"
+        }
+      ],
+      "points": [
+        {
+          "title": "BFSI & Healthcare",
+          "desc": "BFSI is an early market with voice AI, followed by healthcare, manufacturing and logistics."
+        },
+        {
+          "title": "Promising Categories",
+          "desc": "Workflow automation, enterprise copilots, agentic AI, data analytics and cybersecurity."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "STARTUP FUNDING",
+      "title": "Recent funding in AI startups",
+      "lead": "Investors are increasingly backing startups building specialised solutions for business workflows.",
+      "points": [
+        {
+          "title": "GreyLabs AI",
+          "desc": "Raised ₹85 Cr in a Series A round last year to scale its voice AI platform for BFSI clients."
+        },
+        {
+          "title": "Consint.AI",
+          "desc": "Raised ₹22 Cr in a Series A round in August for claims processing and clinical record digitisation."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "REAL DEPLOYMENTS",
+      "title": "How enterprises are using AI",
+      "lead": "Major partnerships are already testing AI at scale in high-volume customer environments.",
+      "points": [
+        {
+          "title": "SBI Life & Sarvam AI",
+          "desc": "Rolled out an AI-powered WhatsApp assistant for over 3.5 Lakh sales agents for queries and calculations."
+        },
+        {
+          "title": "Automating Functions",
+          "desc": "Customer support, financial operations, compliance, and recruitment are being automated."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "CHALLENGES AHEAD",
+      "title": "Conversion remains key challenge",
+      "lead": "Scaling adoption requires overcoming reliability and integration barriers.",
+      "points": [
+        {
+          "title": "10-15% Pilot Conversion",
+          "desc": "Current pilot-to-production conversion needs to roughly double to support projected growth."
+        },
+        {
+          "title": "95% Reliability Needed",
+          "desc": "AI products must deliver high reliability against business outcomes measured by enterprises."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "What businesses expect",
+      "lead": "Integration costs and data readiness remain obstacles to wider enterprise deployment.",
+      "points": [
+        {
+          "title": "Measurable Returns",
+          "desc": "Businesses expect demonstrable improvements in costs, turnaround time, accuracy, and productivity."
+        },
+        {
+          "title": "Aligned Pricing Models",
+          "desc": "Startups need to align pricing models with business outcomes already tracked by enterprise customers."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Enterprise AI market projected to reach $71 Bn by 2030",
+        "Strong backing from growing venture investments and real deployments like SBI Life"
+      ],
+      "limits": [
+        "Low pilot-to-production conversion rate of 10-15%",
+        "Legacy system integration and data security concerns"
+      ],
+      "verdict": "India's enterprise AI opportunity is massive, but success depends on startups moving beyond generic tools to deliver measurable commercial value and high reliability."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "India Enterprise AI Market To Grow 6.5X To $71 Bn By 2030 | Deekoya AI",
+  "description": "India's enterprise AI market is set to grow 6.5X to reach $71 Bn by 2030. Discover key sectors, funding trends, and challenges driving adoption.",
+  "caption": "India's enterprise AI market is booming! 🇮🇳\n\nHere is what you need to know about the latest reports:\n\n✅ Enterprise AI is projected to grow 6.5X from $11 Bn in 2025 to $71 Bn by 2030.\n✅ BFSI and healthcare are leading early adoption with voice AI and workflow automation.\n✅ Startups like GreyLabs AI and Consint.AI are securing major funding rounds.\n✅ SBI Life partnered with Sarvam AI to launch a WhatsApp assistant for sales agents.\n\nSave this post and share with your tech network! Follow @deekoya_ai for daily AI updates.\n\nRead full details: https://deekoyaai.in/news/cmy4q7kz000043qmdwxu3wrvg\nExplore our shop: https://shop.deekoyaai.in\n\nSource: Inc42's India's AI Uprising Report 2026",
+  "hashtags": [
+    "#EnterpriseAI",
+    "#IndiaAI",
+    "#ArtificialIntelligence",
+    "#AIStartup",
+    "#TechNews",
+    "#MachineLearning",
+    "#BFSI",
+    "#DeekoyaAI",
+    "#BusinessAutomation",
+    "#AIGrowth"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

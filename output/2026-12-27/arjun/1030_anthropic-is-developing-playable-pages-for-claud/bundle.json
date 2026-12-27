@@ -1,0 +1,39 @@
+{
+  "title": "Anthropic is developing Playable pages for Claude",
+  "url": "https://deekoyaai.in/news/cmy4gusyf00043qmf9hruclif",
+  "section": "news",
+  "description": "Anthropic is developing Playable pages for Claude”",
+  "published": "2026-12-26T13:34:36.000Z",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Anthropic is developing Playable pages for Claude”. AI tools mentioned: Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/"
+  ],
+  "text": "Anthropic is developing Playable pages for Claude”. AI tools mentioned: Claude.\nSOURCE ARTICLE: Anthropic is developing Playable pages for Claude, a hidden, unreleased kind of interactive, step-based page that Claude can generate directly inside a conversation. Instead of stopping at a static response or a standard artifact, Claude shows a dedicated preview card in the chat, complete with a title, subtitle, and light- and dark-mode thumbnails. The card opens into an interactive side pane on web and desktop, or a full-screen view inside the Claude mobile app. BREAKING 🚨: Anthropic released \"Imagine with Claude\", where Claude can generate software on the fly! This is the future of the internet 👀 Sadly, \"Available to Max users for 5 days\" https://t.co/bPZaLFcnUI pic.twitter.com/WgF5lNdbLc Once open, a playable page tracks where you are in the experience, including the current step and which element you tapped. It runs inside its own isolated sandbox, so each page is separated from the rest of your session. What sets Playable pages apart is a two-way exchange with the conversation. A playable page can prompt you with questions or suggested replies inside the experience, either handling your answers in the page itself or sending them back into the main chat thread labeled as coming from that page. An open page stays pinned after reloads, includes quick thumbs-up and thumbs-down feedback, and stays private to your own session, hidden from shared or spectator views of a chat. The Imagine with Claude demo is now expanded to Pro users. Give it a try: https://t.co/WGduQBBgAx In one example, Claude introduces a 4-step interactive page called Interactive Orbit Explorer covering Kepler's laws. The player shows \"Step 2 of 4,\" lets users tap points on an orbit or pick from buttons such as periapsis and apoapsis, and moves between steps with previous and next controls. Below the player, suggested follow-ups such as \"Quiz me on Step 2\" sit above an \"Ask about Step 2\" box, and a question sent from the page appears in the chat marked Sent from \"Interactive Orbit Explorer.\" Playable pages are not yet available or officially announced, and the card and player experience remain unreleased, with no confirmed rollout date. Your work tools are now interactive in Claude. Draft Slack messages, visualize ideas as Figma diagrams, or build and see Asana timelines. pic.twitter.com/ROWwUOU5vA Playable pages fit a generative UI direction that Anthropic has been exploring for a while. In 2025, the company released Imagine with Claude as a temporary research preview in which Claude generated software and working interfaces on the fly. Later, we spotted Conway, Anthropic's always-on agent, being built with extensions that could ship custom UI tabs, such as dashboards or mission control panels, alongside the conversation. Playable pages are another example of an interactive artifact that helps users navigate their conversation with Claude, letting them click buttons to move through a topic without typing every follow-up question. ANTHROPIC 🚨: CONWAY WILL EVOLVE ALWAYS-ON AGENTS TO THE NEXT LEVEL! Imagine an always-on Agent with custom UI tabs that users can share and reuse as packages. Mission control, any custom workflow that requires a UI, etc. And all these to be powered by top models from… pic.twitter.com/oeh12G3sFx What are artifacts and how do I use them? | Claude Help Center: Related context: Describes artifacts as designs, decks, documents, dashboards or small interactive tools that open beside the conversation and can be edited, kept and shared. Introducing Claude Sonnet 4.5 | Anthropic: Related context: Anthropic introduced Imagine with Claude as a temporary research preview in which Claude generates software on the fly, an earlier step in Anthropic's generative UI work. Use interactive animations in chat | Claude Help Center: Related context: Covers Claude step-based interactive animations, which appear as a card labeled Artifact, open beside the chat, and pause at \"Your turn\" moments.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "testingcatalog.com",
+      "kind": "photo",
+      "source": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/IMG_1481.webp"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "testingcatalog.com",
+      "kind": "screenshot",
+      "source": "https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy4gusyf00043qmf9hruclif"
+    }
+  ]
+}

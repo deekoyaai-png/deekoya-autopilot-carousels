@@ -1,0 +1,189 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "ChatGPT CarPlay mein aa gaya!",
+      "subtitle": "Lekin drive karte waqt kya kaam nahi karta, jaano.",
+      "stats": [
+        {
+          "value": "iOS 26.4",
+          "label": "Required iPhone version"
+        },
+        {
+          "value": "Free",
+          "label": "Works with any plan"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "ChatGPT ab aapke car screen par",
+      "lead": "ChatGPT app ab CarPlay par available hai, jisse aap driving ke dauran hands-free answers ke liye Voice mode use kar sakte hain.",
+      "points": [
+        {
+          "title": "Free to use",
+          "desc": "Yeh kisi bhi ChatGPT plan ke saath kaam karta hai, toh aapko extra pay nahi karna padega."
+        },
+        {
+          "title": "Recent iPhones",
+          "desc": "Iske liye aapke paas iOS 26.4 ya usse latest version wala iPhone hona zaroori hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Car mein AI use karna hua aasan",
+      "lead": "",
+      "points": [
+        {
+          "title": "Voice mode in car",
+          "desc": "Aap bina phone touch kiye voice chat start kar sakte hain."
+        },
+        {
+          "title": "Helpful features",
+          "desc": "How-to advice, brainstorming, aur language practice ke liye badhiya hai."
+        },
+        {
+          "title": "Resume chats",
+          "desc": "Aap phone par shuru kiye gaye purane chats ko bhi CarPlay screen se resume kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "IMPORTANT DETAILS",
+      "title": "Experience aur limitations",
+      "stats": [
+        {
+          "value": "Voice-only",
+          "label": "No typing or images"
+        },
+        {
+          "value": "No Siri",
+          "label": "Cannot replace default"
+        }
+      ],
+      "points": [
+        {
+          "title": "No typing allowed",
+          "desc": "App puri tarah voice conversations par based hai, koi written response ya image nahi dikhegi."
+        },
+        {
+          "title": "Siri replacement nahi",
+          "desc": "Yeh Siri ko puri tarah replace nahi karta aur na hi steering wheel button par set hota hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES & QUIRKS",
+      "title": "Kaise start hota hai ChatGPT?",
+      "lead": "",
+      "points": [
+        {
+          "title": "No wake word",
+          "desc": "Siri ki tarah 'Hey ChatGPT' kaam nahi karta, aapko CarPlay Home Screen par app icon tap karna padega."
+        },
+        {
+          "title": "Start automatically",
+          "desc": "Phone mein Settings > Voice par jaakar 'Start automatically in CarPlay' on karke taps bacha sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "LIMITATIONS",
+      "title": "Yeh sab kaam nahi karega",
+      "lead": "",
+      "points": [
+        {
+          "title": "Car control nahi",
+          "desc": "ChatGPT aapki car ko control nahi kar sakta, jaise AC on karna ya vehicle info access karna."
+        },
+        {
+          "title": "No app integration",
+          "desc": "Yeh Apple Maps ya music apps ke saath interact karke gaane skip nahi kar sakta."
+        },
+        {
+          "title": "No live location",
+          "desc": "App ko aapki live location nahi milti, jab tak aap khud jagah na batayein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "DRIVING CONDITIONS",
+      "title": "Internet aur Mic par depend karta hai",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mic quality matters",
+          "desc": "Agar car mein noise cancellation wale mics nahi hain, toh high speed driving mein app samajh nahi payega."
+        },
+        {
+          "title": "Constant internet",
+          "desc": "Poor cellular coverage ya bina internet wale areas mein app kaam nahi karega."
+        },
+        {
+          "title": "Other apps too",
+          "desc": "Claude aur Perplexity jaise doosre chatbots ko bhi yahi rules follow karne padte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur HomeView support",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free access",
+          "desc": " Kisi bhi paid ya free ChatGPT plan ke saath iPhone par chalaya ja sakta hai."
+        },
+        {
+          "title": "HomeView smart hub",
+          "desc": "Apple ke HomeView smart hub par bhi 27.3 update ke baad yhi CarPlay apps run hote hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Voice mode works hands-free in car",
+        "Free to use with any plan",
+        "Can resume previous chats from phone"
+      ],
+      "limits": [
+        "Voice-only with no typing or images",
+        "Cannot control car or access location",
+        "Requires manual tap to launch"
+      ],
+      "verdict": "ChatGPT on CarPlay is great for voice chats and brainstorming while driving, par car controls, live location aur typing ki limitations ke sath yeh Siri ka complete replacement nahi hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "ChatGPT on Apple CarPlay: Features, Limitations & How It Works",
+  "description": "Jaano ChatGPT ka naya CarPlay integration kaisa hai, iske voice-only features, car control limitations aur iPhone requirements ke baare mein.",
+  "caption": "✅ ChatGPT ab aapke car screen par CarPlay ke through available hai!\n✅ iOS 26.4 aur recent iPhones par free mein voice mode use kar sakte hain.\n✅ Lekin yeh car control, live location ya typing support nahi deta.\n✅ Siri ko puri tarah replace nahi karta aur manual tap se start hota hai.\n\nSave karo is post ko aur share karo car tech lovers ke saath!\n\nVisits https://deekoyaai.in for more AI news and checkout https://shop.deekoyaai.in for AI gear.\nSource: https://deekoyaai.in/news/cmy4m6a9f00013qwf1vfpqub9",
+  "hashtags": [
+    "#ChatGPT",
+    "#CarPlay",
+    "#AppleCarPlay",
+    "#AITools",
+    "#TechNews",
+    "#OpenAI",
+    "#iPhone",
+    "#DeekoyaAI",
+    "#AINews",
+    "#VoiceAssistant"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

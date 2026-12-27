@@ -1,0 +1,185 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI Song Cover Rules: Song vs Voice",
+      "subtitle": "License the song legally, but cloning a famous voice is a whole different trap.",
+      "stats": [
+        {
+          "value": "13.1¢",
+          "label": "Song cost per copy in 2026"
+        },
+        {
+          "value": "$5K",
+          "label": "Proposed damages under NO FAKES Act"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AI song cover laws aur platform rules",
+      "lead": "US law mein AI song cover tab legal hai jab aapke paas song ka licence ho aur voice use karne ki permission ho. Song part kharida ja sakta hai, par famous voice ko koi nahi bechta.",
+      "points": [
+        {
+          "title": "Double permission",
+          "desc": "Har cover mein do cheezein hoti hain: composition (melody/lyrics) aur performance (original recording/voice)."
+        },
+        {
+          "title": "The voice problem",
+          "desc": "Voice-conversion models (jaise Alibaba's HappyShrimp 2.0) se fake-star covers banana easy ho gaya hai, par voice ke liye koi rent agency nahi hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why AI covers bring two kinds of trouble",
+      "lead": "",
+      "points": [
+        {
+          "title": "Publishers vs Singers",
+          "desc": "Publishers song ke peeche aate hain aur paisa chahte hain. Singers aur labels voice ke peeche aate hain aur content ko remove karwana chahte hain."
+        },
+        {
+          "title": "Hotel room analogy",
+          "desc": "AI cover banana aisa hai jaise hotel room book karke manager ka face pehen kar check-in karna. Room ka paisa diya, face problem hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "Statutory rates aur copyright rules",
+      "stats": [
+        {
+          "value": "13.1¢",
+          "label": "US statutory rate per copy in 2026"
+        },
+        {
+          "value": "$12",
+          "label": "DistroKid annual fee per cover song"
+        }
+      ],
+      "points": [
+        {
+          "title": "Playing time rate",
+          "desc": "2.52 cents per minute of playing time, whichever is higher, set by Copyright Royalty Judges."
+        },
+        {
+          "title": "Section 115 limits",
+          "desc": "Compulsory licence ke liye song pehle release hona chahiye, melody change nahi ho sakti, aur ye audio records par lagta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Teen popular moves jo fail ho jaate hain",
+      "lead": "",
+      "points": [
+        {
+          "title": "1. New lyrics",
+          "desc": "Naye lyrics track ko derivative work bana dete hain, jiske liye publisher ki direct permission chahiye."
+        },
+        {
+          "title": "2. Stem splitting",
+          "desc": "Original record se instrumental alag karne wala AI tool bhi compulsory licence mein cover nahi hota."
+        },
+        {
+          "title": "3. Genre flip",
+          "desc": "Agar genre change karne se melody badal jaye, toh woh naye lyrics ke sath alag song ban jata hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "LEGAL REALITY",
+      "title": "Publicity law aur voice imitation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Voice copyright nahi hoti",
+          "desc": "Lekin commercial use ke liye famous voice imitate nahi kar sakte kyunki right-of-publicity law identity protect karta hai."
+        },
+        {
+          "title": "Midler v. Ford case",
+          "desc": "1988 mein court ne mana ki distinctive voice ko bina consent ke ad ya commercial mein use karna misappropriation hai."
+        },
+        {
+          "title": "Tennessee ELVIS Act",
+          "desc": "March 2024 mein sign hua ye act voice ko publicity law mein add karta hai aur simulated voice ko bhi cover karta hai."
+        }
+      ]
+    },
+    {
+      "points": [
+        {
+          "title": "NO FAKES Act bill",
+          "desc": "May 2026 mein revised version introduce hua jo voice aur likeness par federal right create karega."
+        },
+        {
+          "title": "Heavy penalties",
+          "desc": "Committee draft ke mutabiq damages individuals ke liye $5,000, companies ke liye $25,000 aur services ke liye $750,000 tak hain."
+        }
+      ],
+      "kicker": "FEDERAL BILL",
+      "title": "NO FAKES Act aur strict platform action",
+      "lead": ""
+    },
+    {
+      "points": [
+        {
+          "title": "Spotify policy",
+          "desc": "Spotify September 2025 se unauthorized voice clones aur vocal impersonation ko ban karta hai jab artist claim file kare."
+        },
+        {
+          "title": "YouTube singing detection",
+          "desc": "YouTube ne December 2026 mein likeness detection roll out kiya jo background mein AI singing voices scan karta hai."
+        },
+        {
+          "title": "Heart on My Sleeve",
+          "desc": "April 2023 mein Drake aur The Weeknd ki AI vocals wala track viral hua tha, jo baad mein sabhi platforms se hata diya gaya."
+        }
+      ],
+      "kicker": "PRICING · ACCESS",
+      "title": "Spotify aur YouTube ka strict action",
+      "lead": ""
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Song composition ko Section 115 ke tahat legally license kiya ja sakta hai",
+        "DistroKid jaise distributors cover licence files handle kar dete hain"
+      ],
+      "limits": [
+        "Famous singer ki voice bina consent ke clone karna publicity law ke khilaf hai",
+        "Spotify aur YouTube automated tools se unauthorized voice clones turant hata rahe hain"
+      ],
+      "verdict": "AI song cover banana hai toh song ke liye 13.1 cents pay karo aur distrokid use karo, lekin celebrity voice clone karne ki koshish mat karo kyunki platforms aur laws ab bahut strict ho chuke hain."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "AI Song Cover Rules: License the Song, Not the Famous Voice Explained",
+  "description": "Janiye AI song cover laws ke baare mein. Kya song license karna kaafi hai ya voice clone karna illegal hai? Spotify aur YouTube rules padhein.",
+  "caption": "AI song covers banana chahte ho? Ruko aur yeh rules padh lo! 🛑\n\n✅ US law mein song license karna aur voice clone karna do alag baatein hain.\n✅ 2026 mein song rate 13.1 cents per copy hai, par voice ke liye koi legal rate nahi hai.\n✅ Spotify aur YouTube unauthorized voice clones ko automated detection se hata rahe hain.\n✅ Tennessee ka ELVIS Act aur NO FAKES Act simulated voice par strict penalties laate hain.\n\nSave karo aur share karo is important update ko!\n\nRead full details: https://deekoyaai.in/news/cmy4opaa700013q438ps15wxv\nVisit: https://deekoyaai.in | Shop: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy4opaa700013q438ps15wxv",
+  "hashtags": [
+    "#AISongCover",
+    "#AINAWS",
+    "#MusicLaw",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#Spotify",
+    "#YouTubeAI",
+    "#CopyrightLaw",
+    "#DeekoyaAI",
+    "#AIUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
