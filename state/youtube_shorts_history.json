@@ -1129,6 +1129,16 @@
       "title": "Meta AI Agent Helps Sue Mark Zuckerberg's Company for $75,000 | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-27T23:19:00.600664+05:30"
+    },
+    "2026-12-27|arjun|23:30|arjun": {
+      "status": "posted",
+      "video_id": "S0QaUdiAMAw",
+      "url": "https://www.youtube.com/shorts/S0QaUdiAMAw",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Ponytail AI Coding Assistant Review: Features, Pricing & Stats | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T23:52:10.894203+05:30"
     }
   },
   "telegram_reel": {
@@ -1381,6 +1391,11 @@
       "status": "posted",
       "message_id": 450,
       "recorded_at": "2026-12-27T23:19:00.600664+05:30"
+    },
+    "2026-12-27|arjun|23:30": {
+      "status": "posted",
+      "message_id": 466,
+      "recorded_at": "2026-12-27T23:52:10.894203+05:30"
     }
   }
 }
