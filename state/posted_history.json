@@ -852,6 +852,53 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-27T09:01:19.496816+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/rabbit-r1-relaunches-with-os3-agentic-system-overhaul",
+      "title": "Rabbit R1 Relaunches with OS3 Agentic System Overhaul",
+      "tokens": [
+        "agentic",
+        "os3",
+        "overhaul",
+        "rabbit",
+        "relaunches",
+        "system"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-27T09:01:22.286872+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/10-ai-breakthroughs-of-2026-from-math-proofs-to-robotics",
+      "title": "10 AI Breakthroughs of 2026: From Math Proofs to Robotics",
+      "tokens": [
+        "2026",
+        "breakthroughs",
+        "math",
+        "proofs",
+        "robotics"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

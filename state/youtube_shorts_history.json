@@ -919,6 +919,46 @@
       "title": "Anthropic is developing Playable pages for Claude | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-27T12:30:38.769706+05:30"
+    },
+    "2026-12-27|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "7zNTuxek4Js",
+      "url": "https://www.youtube.com/shorts/7zNTuxek4Js",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Rabbit R1 Relaunches with OS3 Agentic System Overhaul - Deekoya AI | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T14:31:22.403333+05:30"
+    },
+    "2026-12-27|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "mS6lnkNuhaA",
+      "url": "https://www.youtube.com/shorts/mS6lnkNuhaA",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Rabbit R1 Relaunches with OS3 Agentic System Overhaul - Deekoya AI | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T14:31:22.403333+05:30"
+    },
+    "2026-12-27|arjun|12:30|arjun": {
+      "status": "posted",
+      "video_id": "AwuZCPphD9I",
+      "url": "https://www.youtube.com/shorts/AwuZCPphD9I",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Google Gemini Gems Are Becoming Skills And They Are Free | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T14:31:22.403333+05:30"
+    },
+    "2026-12-27|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "43B6CUGIFLU",
+      "url": "https://www.youtube.com/shorts/43B6CUGIFLU",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "10 AI Breakthroughs of 2026: Math Proofs, Robotics & Biology | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T14:31:22.403333+05:30"
     }
   },
   "telegram_reel": {
@@ -1111,6 +1151,16 @@
       "status": "posted",
       "message_id": 389,
       "recorded_at": "2026-12-27T12:30:38.769706+05:30"
+    },
+    "2026-12-27|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 395,
+      "recorded_at": "2026-12-27T14:31:22.403333+05:30"
+    },
+    "2026-12-27|arjun|14:30": {
+      "status": "posted",
+      "message_id": 400,
+      "recorded_at": "2026-12-27T14:31:22.403333+05:30"
     }
   }
 }
