@@ -1128,26 +1128,26 @@
     "2026-12-27|arjun|23:30|facebook_reel": {
       "status": "error",
       "attempts": 4,
-      "last_attempt": "2026-12-28T01:59:36.154435+05:30",
+      "last_attempt": "2026-12-28T02:01:16.789104+05:30",
       "step": "start",
-      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AuZrW7irP-w7j540N5nFeoy\"}}",
-      "recorded_at": "2026-12-28T01:59:39.520477+05:30"
+      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A2pQeHHpv7KTBdlqyRyNECF\"}}",
+      "recorded_at": "2026-12-28T02:01:19.659515+05:30"
     },
     "2026-12-27|arjun|23:30|instagram_reel": {
       "status": "error",
-      "attempts": 4,
-      "last_attempt": "2026-12-28T01:59:36.154435+05:30",
+      "attempts": 3,
+      "last_attempt": "2026-12-28T01:28:16.742202+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AZ63FwE7oentVhee-DMvOEv\"}}",
-      "recorded_at": "2026-12-28T01:59:41.815500+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A7Ewpo8Aay_v8xguU1lMkHF\"}}",
+      "recorded_at": "2026-12-28T01:28:25.464688+05:30"
     },
     "2026-12-27|arjun|23:30|threads_video": {
       "status": "error",
-      "attempts": 4,
-      "last_attempt": "2026-12-28T01:59:36.154435+05:30",
+      "attempts": 3,
+      "last_attempt": "2026-12-28T01:28:16.742202+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ANNHMDOD0OSoWy_b4C6g2Pg\"}}",
-      "recorded_at": "2026-12-28T01:59:44.797857+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Au1VyMgcg32X195SwpnVkJ7\"}}",
+      "recorded_at": "2026-12-28T01:28:27.139608+05:30"
     }
   }
 }
