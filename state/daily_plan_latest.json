@@ -642,8 +642,40 @@
           "usa",
           "users"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-27/deekoya/2030_why-claude-keeps-saying-no-anthropic-s-safety-ap"
+        "status": "published",
+        "output_dir": "output/2026-12-27/deekoya/2030_why-claude-keeps-saying-no-anthropic-s-safety-ap",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-27/deekoya/2030"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AhJ2UuvObVJB6bNtvMHSaJ0\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AnnPXLJQMmiZ0jNq0xR2RS7\"}}"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 9,
@@ -1521,41 +1553,8 @@
           "resist",
           "voice"
         ],
-        "status": "published",
-        "output_dir": "output/2026-12-27/arjun/1930_german-voice-actors-resist-netflix-ai-dubbing-co",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2026-12-27/arjun/1930"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AlrFXhX6301lrsDhASolK8j\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AD2WvrJFwHvmi6dC8igKLLE\"}}"
-          },
-          "threads": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ADCtflf_m8aSzaNerAQbPUg\"}}"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2026-12-27/arjun/1930_german-voice-actors-resist-netflix-ai-dubbing-co"
       },
       {
         "slot_index": 8,
@@ -1679,8 +1678,41 @@
           "sign-ups",
           "workshops"
         ],
-        "status": "generated",
-        "output_dir": "output/2026-12-27/arjun/2100_1-885-sign-ups-reveal-developer-preferences-for"
+        "status": "published",
+        "output_dir": "output/2026-12-27/arjun/2100_1-885-sign-ups-reveal-developer-preferences-for",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2026-12-27/arjun/2100"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AU2JIMw1IFQTUGFdFpHc3Rk\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A36yIht6Cu4O8KgzGalVZI2\"}}"
+          },
+          "threads": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AEd7FHkjp4TysLsBeXnJjmK\"}}"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 9,

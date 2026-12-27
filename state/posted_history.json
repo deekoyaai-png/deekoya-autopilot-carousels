@@ -1029,6 +1029,62 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-27T15:31:39.499157+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy4pezd000013qw5fjb6m10q",
+      "title": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users",
+      "tokens": [
+        "50m",
+        "ago",
+        "anthropic",
+        "approach",
+        "claude",
+        "frustrating",
+        "guide",
+        "keeps",
+        "safety",
+        "saying",
+        "tom",
+        "usa",
+        "users"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-27T15:31:42.271101+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/1-885-sign-ups-reveal-developer-preferences-for-ai-workshops-in-2026",
+      "title": "1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026",
+      "tokens": [
+        "2026",
+        "885",
+        "developer",
+        "preferences",
+        "reveal",
+        "sign-ups",
+        "workshops"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

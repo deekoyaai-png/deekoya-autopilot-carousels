@@ -1049,6 +1049,36 @@
       "title": "German Voice Actors Resist Netflix AI Dubbing Contracts | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-27T19:47:36.141467+05:30"
+    },
+    "2026-12-27|deekoya|20:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "UUOPv0V_8g4",
+      "url": "https://www.youtube.com/shorts/UUOPv0V_8g4",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Why Claude keeps saying no: Anthropic safety approach frustrates users | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T21:01:42.386744+05:30"
+    },
+    "2026-12-27|deekoya|20:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "U3PhjidqJnQ",
+      "url": "https://www.youtube.com/shorts/U3PhjidqJnQ",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Why Claude keeps saying no: Anthropic safety approach frustrates users | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T21:01:42.386744+05:30"
+    },
+    "2026-12-27|arjun|21:00|arjun": {
+      "status": "posted",
+      "video_id": "1DvDJPigB5g",
+      "url": "https://www.youtube.com/shorts/1DvDJPigB5g",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026 | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T21:01:42.386744+05:30"
     }
   },
   "telegram_reel": {
@@ -1276,6 +1306,16 @@
       "status": "posted",
       "message_id": 433,
       "recorded_at": "2026-12-27T19:47:36.141467+05:30"
+    },
+    "2026-12-27|deekoya|20:30": {
+      "status": "posted",
+      "message_id": 428,
+      "recorded_at": "2026-12-27T21:01:42.386744+05:30"
+    },
+    "2026-12-27|arjun|21:00": {
+      "status": "posted",
+      "message_id": 444,
+      "recorded_at": "2026-12-27T21:01:42.386744+05:30"
     }
   }
 }
