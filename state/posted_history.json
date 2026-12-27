@@ -899,6 +899,60 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-27T11:19:57.898923+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy4opaa700013q438ps15wxv",
+      "title": "AI Song Cover Rules: You Can License the Song, but Not the Famous Voice",
+      "tokens": [
+        "but",
+        "cover",
+        "famous",
+        "license",
+        "not",
+        "rules",
+        "song",
+        "voice",
+        "you"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-27T11:20:01.080016+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/india-retail-sector-eyes-10-growth-in-2027-driven-by-ai-and-quick-commerce",
+      "title": "India Retail Sector Eyes 10% Growth in 2027 Driven by AI and Quick Commerce",
+      "tokens": [
+        "2027",
+        "commerce",
+        "driven",
+        "eyes",
+        "growth",
+        "india",
+        "quick",
+        "retail",
+        "sector"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

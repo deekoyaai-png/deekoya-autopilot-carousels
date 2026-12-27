@@ -959,6 +959,36 @@
       "title": "10 AI Breakthroughs of 2026: Math Proofs, Robotics & Biology | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-27T14:31:22.403333+05:30"
+    },
+    "2026-12-27|deekoya|16:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "TatD3OVQt9E",
+      "url": "https://www.youtube.com/shorts/TatD3OVQt9E",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "AI Song Cover Rules: License the Song, Not the Famous Voice Explained | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T16:50:01.194415+05:30"
+    },
+    "2026-12-27|deekoya|16:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "Sz04oiwCYLo",
+      "url": "https://www.youtube.com/shorts/Sz04oiwCYLo",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "AI Song Cover Rules: License the Song, Not the Famous Voice Explained | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T16:50:01.194415+05:30"
+    },
+    "2026-12-27|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "x3D7x1nR57g",
+      "url": "https://www.youtube.com/shorts/x3D7x1nR57g",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "India Retail Sector Eyes 10% Growth in 2027 Driven by AI and Quick C… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T16:50:01.194415+05:30"
     }
   },
   "telegram_reel": {
@@ -1161,6 +1191,16 @@
       "status": "posted",
       "message_id": 400,
       "recorded_at": "2026-12-27T14:31:22.403333+05:30"
+    },
+    "2026-12-27|deekoya|16:00": {
+      "status": "posted",
+      "message_id": 406,
+      "recorded_at": "2026-12-27T16:50:01.194415+05:30"
+    },
+    "2026-12-27|arjun|16:30": {
+      "status": "posted",
+      "message_id": 411,
+      "recorded_at": "2026-12-27T16:50:01.194415+05:30"
     }
   }
 }
