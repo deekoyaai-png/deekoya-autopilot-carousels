@@ -1100,6 +1100,14 @@
       "step": "container",
       "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJKdthOlmki5vC8J19k_Qrt\"}}",
       "recorded_at": "2026-12-27T22:35:37.089618+05:30"
+    },
+    "2026-12-27|arjun|22:00|threads_video": {
+      "status": "error",
+      "attempts": 1,
+      "last_attempt": "2026-12-27T22:35:23.868714+05:30",
+      "step": "container",
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A9pX_xIAA4Y_gCOWBV_T1Xq\"}}",
+      "recorded_at": "2026-12-27T22:35:38.659611+05:30"
     }
   }
 }
