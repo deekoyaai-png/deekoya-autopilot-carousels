@@ -1079,6 +1079,36 @@
       "title": "1,885 Sign-Ups Reveal Developer Preferences for AI Workshops in 2026 | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-27T21:01:42.386744+05:30"
+    },
+    "2026-12-27|deekoya|21:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "zi7zjq-AQ-k",
+      "url": "https://www.youtube.com/shorts/zi7zjq-AQ-k",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "RUA-R1: Scaling Reinforcement Learning Across Heterogeneous Simulators for Rob… | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T22:34:20.056123+05:30"
+    },
+    "2026-12-27|deekoya|21:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "x4sl4QXtTaM",
+      "url": "https://www.youtube.com/shorts/x4sl4QXtTaM",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "RUA-R1: Scaling Reinforcement Learning Across Heterogeneous Simulators for Rob… | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T22:34:20.056123+05:30"
+    },
+    "2026-12-27|arjun|22:00|arjun": {
+      "status": "posted",
+      "video_id": "xlHb0o0TdgQ",
+      "url": "https://www.youtube.com/shorts/xlHb0o0TdgQ",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Chanlun Engine Skill | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T22:34:20.056123+05:30"
     }
   },
   "telegram_reel": {
@@ -1316,6 +1346,16 @@
       "status": "posted",
       "message_id": 444,
       "recorded_at": "2026-12-27T21:01:42.386744+05:30"
+    },
+    "2026-12-27|deekoya|21:30": {
+      "status": "posted",
+      "message_id": 439,
+      "recorded_at": "2026-12-27T22:34:20.056123+05:30"
+    },
+    "2026-12-27|arjun|22:00": {
+      "status": "posted",
+      "message_id": 455,
+      "recorded_at": "2026-12-27T22:34:20.056123+05:30"
     }
   }
 }

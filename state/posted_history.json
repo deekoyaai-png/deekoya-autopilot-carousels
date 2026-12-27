@@ -1085,6 +1085,70 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-27T17:04:16.988892+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmy2jzs8t00053qfeqs4e40zn",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "tokens": [
+        "2026",
+        "across",
+        "agents",
+        "arxiv",
+        "changwei",
+        "cheng",
+        "chunyang",
+        "dec",
+        "guo",
+        "hao",
+        "heterogeneous",
+        "learning",
+        "lin",
+        "peng",
+        "reinforcement",
+        "robot-use",
+        "rua-r1",
+        "scaling",
+        "simulators",
+        "yan",
+        "yuchen",
+        "zhen",
+        "zhexuan",
+        "zhu",
+        "zuojun"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-27T17:04:19.920169+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/chanlun-engine-skill",
+      "title": "Chanlun Engine Skill: Coding AI tool & alternatives",
+      "tokens": [
+        "chanlun",
+        "engine",
+        "skill"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
