@@ -911,11 +911,11 @@
     },
     "2026-12-27|arjun|14:30|instagram_reel": {
       "status": "error",
-      "attempts": 1,
-      "last_attempt": "2026-12-27T14:32:22.363510+05:30",
+      "attempts": 2,
+      "last_attempt": "2026-12-27T15:06:39.669942+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Ay79-nZxG55AMZH8NTSSK6r\"}}",
-      "recorded_at": "2026-12-27T14:32:35.018076+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ABt8ktTfJZnyXvzzjiDq4vq\"}}",
+      "recorded_at": "2026-12-27T15:06:48.926705+05:30"
     },
     "2026-12-27|arjun|14:30|threads_video": {
       "status": "error",
