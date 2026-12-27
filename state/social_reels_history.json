@@ -1036,6 +1036,14 @@
       "step": "start",
       "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A_pP7HoAmRGndl1o5Va7NdH\"}}",
       "recorded_at": "2026-12-27T21:02:41.877168+05:30"
+    },
+    "2026-12-27|deekoya|20:30|instagram_reel": {
+      "status": "error",
+      "attempts": 1,
+      "last_attempt": "2026-12-27T21:02:37.650680+05:30",
+      "step": "container",
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ABUZ5xfznjtYK9VE_mi4hMM\"}}",
+      "recorded_at": "2026-12-27T21:02:43.539440+05:30"
     }
   }
 }
