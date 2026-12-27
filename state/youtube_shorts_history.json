@@ -1039,6 +1039,16 @@
       "title": "OpenAI Resumes EIM-1 Model Use After Unauthorized AI Agent Wedding | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-27T19:21:41.141045+05:30"
+    },
+    "2026-12-27|arjun|19:30|arjun": {
+      "status": "posted",
+      "video_id": "ChSyleYhDOE",
+      "url": "https://www.youtube.com/shorts/ChSyleYhDOE",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "German Voice Actors Resist Netflix AI Dubbing Contracts | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-27T19:47:36.141467+05:30"
     }
   },
   "telegram_reel": {
@@ -1261,6 +1271,11 @@
       "status": "posted",
       "message_id": 422,
       "recorded_at": "2026-12-27T19:21:41.141045+05:30"
+    },
+    "2026-12-27|arjun|19:30": {
+      "status": "posted",
+      "message_id": 433,
+      "recorded_at": "2026-12-27T19:47:36.141467+05:30"
     }
   }
 }
