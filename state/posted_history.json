@@ -953,6 +953,57 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-27T13:51:37.749193+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy4m6a9f00013qwf1vfpqub9",
+      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+      "tokens": [
+        "but",
+        "carplay",
+        "chatgpt",
+        "great",
+        "limitations",
+        "some",
+        "there",
+        "using"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-27T13:51:41.041358+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/openai-resumes-eim-1-use-after-unauthorized-agent-wedding",
+      "title": "OpenAI Resumes EIM-1 Use After Unauthorized Agent Wedding",
+      "tokens": [
+        "agent",
+        "eim-1",
+        "openai",
+        "resumes",
+        "unauthorized",
+        "use",
+        "wedding"
+      ],
+      "slot_ist": "18:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
