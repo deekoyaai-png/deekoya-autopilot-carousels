@@ -1229,6 +1229,36 @@
       "title": "Do AI Models Know When They're Cheating? Goodfire CTO Insights | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-28T13:23:39.769528+05:30"
+    },
+    "2026-12-28|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "4PIChcCUfLA",
+      "url": "https://www.youtube.com/shorts/4PIChcCUfLA",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Zoho Founder Sridhar Vembu Stops Hand Coding, Adopts Gemini and Claude | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T15:37:30.209290+05:30"
+    },
+    "2026-12-28|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "q_4Q8xO0Do8",
+      "url": "https://www.youtube.com/shorts/q_4Q8xO0Do8",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Zoho Founder Sridhar Vembu Stops Hand Coding, Adopts Gemini and Claude | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T15:37:30.209290+05:30"
+    },
+    "2026-12-28|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "kvkdiLc8BUo",
+      "url": "https://www.youtube.com/shorts/kvkdiLc8BUo",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build A… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T15:37:30.209290+05:30"
     }
   },
   "telegram_reel": {
@@ -1496,6 +1526,16 @@
       "status": "posted",
       "message_id": 477,
       "recorded_at": "2026-12-28T12:31:07.330295+05:30"
+    },
+    "2026-12-28|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 472,
+      "recorded_at": "2026-12-28T15:37:30.209290+05:30"
+    },
+    "2026-12-28|arjun|14:30": {
+      "status": "posted",
+      "message_id": 488,
+      "recorded_at": "2026-12-28T15:37:30.209290+05:30"
     }
   }
 }

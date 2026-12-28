@@ -1246,6 +1246,59 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T10:07:26.934833+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/sridhar-vembu-stops-hand-coding-adopts-ai-tools-gemini-and-claude",
+      "title": "Sridhar Vembu Stops Hand Coding, Adopts AI Tools Gemini and Claude",
+      "tokens": [
+        "adopts",
+        "claude",
+        "coding",
+        "gemini",
+        "hand",
+        "sridhar",
+        "stops",
+        "tools",
+        "vembu"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-28T10:07:30.061062+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/what-1-214-approach-notes-reveal-about-how-indian-developers-build-ai-apps",
+      "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+      "tokens": [
+        "214",
+        "approach",
+        "apps",
+        "build",
+        "developers",
+        "indian",
+        "notes",
+        "reveal"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
