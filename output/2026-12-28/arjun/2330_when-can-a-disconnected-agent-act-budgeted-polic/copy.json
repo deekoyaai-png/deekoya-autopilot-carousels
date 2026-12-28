@@ -1,0 +1,177 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Disconnected AI Agents & Policy Leases",
+      "subtitle": "New research studies sound authorization under stale policy state using time-bounded predicate commitments.",
+      "stats": [
+        {
+          "value": "50.25 ms",
+          "label": "Semantic ACFI time"
+        },
+        {
+          "value": "92 ALLOW",
+          "label": "Certified by budget leases"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Research Paper on Offline Agent Authorization",
+      "lead": "A new AI research paper by Muralidhar Kurni and Ramesh Krishnamaneni explores when a disconnected agent can act safely using budgeted policy leases.",
+      "points": [
+        {
+          "title": "Authors from India & USA",
+          "desc": "Authored by Muralidhar Kurni (Anantha Lakshmi Institute of Tech, India) and Ramesh Krishnamaneni (IBM, USA)."
+        },
+        {
+          "title": "Published on arXiv",
+          "desc": "Released on 24 Dec 2026, studying sound authorization under stale policy state."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving The Disconnected Agent Dilemma",
+      "lead": "AI agents often plan offline without current authority to invoke tools. Cached approvals might be invalid, raising serious trust issues.",
+      "points": [
+        {
+          "title": "Stale State Problem",
+          "desc": "Even a perfectly reasoned action can lack current authorization when disconnected from enterprise identity and policy services."
+        },
+        {
+          "title": "Safe Abstention",
+          "desc": "When current policy cannot be established, abstention or reconnection is a legitimate outcome rather than a model failure."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY METRICS & BENCHMARKS",
+      "title": "Performance and Simulation Results",
+      "stats": [
+        {
+          "value": "9.50x",
+          "label": "Speedup vs explicit quotient"
+        },
+        {
+          "value": "183 DENY",
+          "label": "Certified deny decisions"
+        }
+      ],
+      "points": [
+        {
+          "title": "Synthetic Configurations",
+          "desc": "In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables."
+        },
+        {
+          "title": "Simulation Zero False Auth",
+          "desc": "Scripted-tool simulation yielded 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Policy Leases & ACFI Explained",
+      "lead": "The framework uses time-bounded, authority-enforced predicate commitments instead of cached verdicts.",
+      "points": [
+        {
+          "title": "Adaptive Channel-Factored Inference",
+          "desc": "ACFI computes exact messages while retaining feasible signature correlations for independent policy modules."
+        },
+        {
+          "title": "Budgeted Lease Selection",
+          "desc": "Maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor, distinct from action continuation."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ARCHITECTURE",
+      "title": "Two-Phase Authorization Design",
+      "lead": "The design separates the connected authority phase from the disconnected evaluation phase.",
+      "points": [
+        {
+          "title": "Connected Authority",
+          "desc": "Solves the lease-selection problem and issues valid time-bounded predicate commitments before disconnection."
+        },
+        {
+          "title": "Independent Policy Gate",
+          "desc": "Evaluates fully specified candidate actions against compatible states during disconnection, returning allow, deny, or abstain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on On-Device & Offline AI",
+      "lead": "Better separation of proposed agent actions from trusted enforcement decisions for secure operations.",
+      "points": [
+        {
+          "title": "Stale-Cache Comparison",
+          "desc": "Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none."
+        },
+        {
+          "title": "Lease Blocking",
+          "desc": "Leases successfully block 13 of 78 attempted policy updates, proving reliable conditional authorization."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Research Paper Availability",
+      "lead": "This is an academic research paper detailing theoretical and experimental frameworks.",
+      "points": [
+        {
+          "title": "Open Access on arXiv",
+          "desc": "Available publicly as arXiv:2612.41317v1 [cs.AI] dated 24 Dec 2026."
+        },
+        {
+          "title": "Academic Origins",
+          "desc": "Contributed by researchers from Anantha Lakshmi Institute of Technology & Sciences, India and IBM, USA."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Zero false authorizations in test simulations",
+        "Principled mathematical approach using ACFI",
+        "Clear separation of policy authorization boundary"
+      ],
+      "limits": [
+        "No LLM or production agent evaluated",
+        "No real tool execution or physical device tested",
+        "Conditional authorization gate, not end-to-end safety"
+      ],
+      "verdict": "An important theoretical step forward for offline and on-device AI agent safety, establishing formal decision boundaries for disconnected operations using budgeted policy leases."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Disconnected AI Agents & Policy Leases: New Research Paper Breakdown",
+  "description": "Explore the new research paper on offline AI agent authorization using budgeted policy leases and safe abstention under stale state.",
+  "caption": "AI agents working offline often face stale policy states and lack fresh authorization to execute tools securely.\n\nA new research paper by Muralidhar Kurni and Ramesh Krishnamaneni introduces budgeted policy leases and adaptive channel-factored inference (ACFI) to solve this.\n\n✅ Studies sound offline authorization using time-bounded predicate commitments\n✅ Achieves zero false authorizations in scripted tool simulations\n✅ Uses ACFI to compute exact messages efficiently\n✅ Authored by researchers from India and IBM USA\n\nSave this post to stay updated on AI research! Share with your tech network and follow @ai_by_arjun_dayaveer for more.\n\nRead more at https://deekoyaai.in/research/cmy2jzscz000s3qfeur4g6ln8\nExplore our shop: https://shop.deekoyaai.in\nSource: arXiv:2612.41317v1",
+  "hashtags": [
+    "#AIAgents",
+    "#AIResearch",
+    "#MachineLearning",
+    "#ArXiv",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AISafety",
+    "#CyberSecurity",
+    "#DeepLearning",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,21 @@
+✅ LLM agent harnesses are facing a brand new security threat called cross-carrier composition attacks!
+✅ Researchers revealed how two modified components from different carriers bypass individual checks and violate security boundaries together.
+✅ The automated CrossCraft framework achieved a 50.8% attack success rate while evading state-of-the-art detectors.
+✅ Read more details on how skills, memory, and MCP tools can be exploited in multi-tenant workflows.
+
+Save this post & share with fellow developers! Follow @deekoya_ai for daily AI updates.
+
+🔗 https://deekoyaai.in
+🛍️ https://shop.deekoyaai.in
+📄 Source: https://deekoyaai.in/research/cmy2jzsbs000h3qfejkuysuea
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#AIResearch #LLMAgents #CyberSecurity #ArtificialIntelligence #MachineLearning #AISafety #DeepSeek #TechNews #DeekoyaAI #AIBreakthrough

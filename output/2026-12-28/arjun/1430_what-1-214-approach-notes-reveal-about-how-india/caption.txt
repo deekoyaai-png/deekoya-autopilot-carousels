@@ -1,0 +1,20 @@
+✅ Analysis of 1,214 Code Kitchen 2026 audition notes reveals how Indian developers build AI apps.
+✅ Firestore is the leading database choice, named in 63% of notes.
+✅ Gemini appeared in 93% of notes and Cloud Run in 94%.
+✅ True multi-agent systems appeared in only 5% of submissions.
+
+Save and share this post if you found it useful! Follow @ai_by_arjun_dayaveer for daily AI updates.
+
+Explore more at https://deekoyaai.in and shop at https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/posts/what-1-214-approach-notes-reveal-about-how-indian-developers-build-ai-apps
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#AIDevelopers #CodeKitchen #Firestore #GoogleCloud #VertexAI #ArtificialIntelligence #TechNewsIndia #AIApp #MachineLearning #DeekoyaAI

@@ -1,0 +1,124 @@
+{
+  "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+  "url": "https://deekoyaai.in/posts/what-1-214-approach-notes-reveal-about-how-indian-developers-build-ai-apps",
+  "section": "posts",
+  "description": "DEEKOYA AI analyzes 1,214 Code Kitchen audition notes to explore how developers choose databases, architectures, and AI models for their applications.",
+  "published": "2026-12-27T01:46:06+00:00",
+  "tags": [
+    "Code Kitchen",
+    "Firestore",
+    "Gemini",
+    "AI Apps",
+    "Vertex AI"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: An analysis of 1,214 passing approach notes from the Code Kitchen 2026 auditions reveals insights into how developers design AI applications. The findings show that Firestore is the leading database choice, scheduled jobs feature prominently in designs, and true multi-agent systems appear in only a small fraction of submissions."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "Firestore was named as the first database in 63% of the 1,214 analyzed audition notes. Gemini appeared in 93% of the notes, Cloud Run in 94%, and Vertex AI in 70%. Only 63 notes, or about 5%, mentioned agents in their designs. Half of the designs incorporated scheduled or event-driven jobs."
+    },
+    {
+      "heading": "What happened",
+      "text": "Every Code Kitchen audition required entrants to submit a short design of under 200 words explaining their target audience, end-to-end functionality, AI models, data products, hosting choices, rationale, sign-in management, privacy approach, and scalability plans. DEEKOYA AI has examined the analysis of 1,214 notes that achieved a score of 40 or higher out of 100 across three tracks: an AI code reviewer, a job application tracker, and a startup pitch builder. Out of these designs, 114 entrants proceeded to submit working code."
+    },
+    {
+      "heading": "Background and context",
+      "text": "The source briefs and note templates included a heading for the GCP stack, resulting in the AI and cloud infrastructure layers being largely predetermined by the structure. Gemini was named in 93% of the notes, Cloud Run in 94%, and Vertex AI in 70%. Entrants faced a more critical decision when selecting a database, which the rubric evaluated based on its suitability for the intended task."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "The findings draw on audition notes from participants in Code Kitchen 2026, evaluated across three tracks. The analysis was published following observations from AIM's newsroom coverage throughout the year, noting trends ranging from OpenAI bringing Codex to Google Cloud to the popularity of Gemini Neon among developers."
+    },
+    {
+      "heading": "Database selections",
+      "text": "Firestore emerged as the primary database in 766 notes, accounting for 63% of the total. BigQuery followed at 15%, while Cloud SQL represented 12%. AlloyDB, Spanner, and other SQL databases combined made up 3%, and 7.5% of the notes listed no database."
+    },
+    {
+      "heading": "Automation and background tasks",
+      "text": "Half of the total designs, amounting to 627 notes, utilized scheduled or event-driven jobs such as Pub/Sub, Cloud Scheduler, Cloud Tasks, or Cloud Functions. On the job tracker track specifically, this share reached 74% due to the requirement for automatic reminders. Additionally, two out of five designs incorporated a managed sign-in service, and 37% addressed privacy or encryption."
+    },
+    {
+      "heading": "Retrieval and parsing patterns",
+      "text": "Retrieval over embeddings, commonly referred to as RAG, appeared in 24% of all notes and reached 39% on the pitch-builder track. Furthermore, nearly a third of the pitch-builder notes, equating to 73 out of 237, planned to parse PDFs using Document AI or OCR. On the reviewer track, 35% described integrating with GitHub or GitLab pull requests."
+    },
+    {
+      "heading": "The low prevalence of agents",
+      "text": "Only 63 notes, representing approximately 5%, used the word \"agents.\" Most participants designed pipelines featuring a single model call at the center rather than collaborating teams of agents. Furthermore, fewer than one in five notes, specifically 19%, discussed cost, quotas, or rate limits."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "The analysis classified notes by the services and patterns specified by developers. Because a single note could fall into multiple categories, the aggregate shares do not total 100%. The notes demonstrated that Firestore was favored for user records and documents changing state, whereas BigQuery was primarily selected on the code reviewer track by 111 notes to process historical review data. Cloud SQL secured 72 of 427 picks on the tracker track for structured state transitions. The highest-scoring notes, achieving 99 or 100 out of 100, exhibited restraint through deterministic checks preceding model calls, retrieval before generation, and evidence attached to claims."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "According to DEEKOYA AI's view of the findings, the reliance on single-model pipelines and managed cloud services demonstrates a pragmatic approach to building reliable application architectures. However, the low discussion rates around cost, quotas, and rate limits point to potential blind spots in early-stage design planning for scalable deployment. 1. State app target audience and end-to-end workflow → 2. Select AI model, data product, and hosting stack → 3. Justify database selection based on application requirements → 4. Define sign-in, privacy, and scale management strategies Diagram: DEEKOYA AI, based on the sources below. Figures as reported by Analytics India Magazine. Chart: DEEKOYA AI."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The architectural patterns selected by developers highlight a cautious and structured approach to building generative AI applications. The strong emphasis on deterministic checks and retrieval steps before model generation reflects growing industry efforts to maintain reliability and prevent production errors."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "In DEEKOYA AI's view, the preference for single model calls and structured event-driven workflows over complex multi-agent systems illustrates how independent developers are prioritizing foundational reliability over speculative architectures during early prototyping."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "From DEEKOYA AI's perspective, the widespread adoption of Google Cloud services, Firestore, and structured workflows by Indian developers offers clear templates for building production-ready AI tools. These patterns suggest that local solutions are closely aligned with standard cloud-native paradigms."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Upcoming Code Kitchen Season 01 episodes will test these design instincts on camera. Meanwhile, enterprise adoption data remains available through AIM Research and GCC Explorer, ADaSci continues to offer practitioner certifications, and Cypher is scheduled to return to Bengaluru in September 2027."
+    },
+    {
+      "heading": "What was the most popular database in the Code Kitchen 2026 audition notes?",
+      "text": "Firestore was the first database named in 63% of the 1,214 notes, making it the most popular choice."
+    },
+    {
+      "heading": "How common were AI agents in the submitted designs?",
+      "text": "AI agents were rarely mentioned, appearing in only 63 notes, which is about 5% of the total submissions."
+    },
+    {
+      "heading": "What percentage of notes included scheduled or event-driven jobs?",
+      "text": "Half of the designs, totaling 627 notes, used scheduled or event-driven jobs."
+    },
+    {
+      "heading": "Sources",
+      "text": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps — Analytics India Magazine (27 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What was the most popular database in the Code Kitchen 2026 audition notes?",
+      "a": "Firestore was the first database named in 63% of the 1,214 notes, making it the most popular choice."
+    },
+    {
+      "q": "How common were AI agents in the submitted designs?",
+      "a": "AI agents were rarely mentioned, appearing in only 63 notes, which is about 5% of the total submissions."
+    },
+    {
+      "q": "What percentage of notes included scheduled or event-driven jobs?",
+      "a": "Half of the designs, totaling 627 notes, used scheduled or event-driven jobs."
+    }
+  ],
+  "sources": [
+    "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built"
+  ],
+  "text": "Quick answer: An analysis of 1,214 passing approach notes from the Code Kitchen 2026 auditions reveals insights into how developers design AI applications. The findings show that Firestore is the leading database choice, scheduled jobs feature prominently in designs, and true multi-agent systems appear in only a small fraction of submissions.\nKey takeaways: Firestore was named as the first database in 63% of the 1,214 analyzed audition notes. Gemini appeared in 93% of the notes, Cloud Run in 94%, and Vertex AI in 70%. Only 63 notes, or about 5%, mentioned agents in their designs. Half of the designs incorporated scheduled or event-driven jobs.\nWhat happened: Every Code Kitchen audition required entrants to submit a short design of under 200 words explaining their target audience, end-to-end functionality, AI models, data products, hosting choices, rationale, sign-in management, privacy approach, and scalability plans. DEEKOYA AI has examined the analysis of 1,214 notes that achieved a score of 40 or higher out of 100 across three tracks: an AI code reviewer, a job application tracker, and a startup pitch builder. Out of these designs, 114 entrants proceeded to submit working code.\nBackground and context: The source briefs and note templates included a heading for the GCP stack, resulting in the AI and cloud infrastructure layers being largely predetermined by the structure. Gemini was named in 93% of the notes, Cloud Run in 94%, and Vertex AI in 70%. Entrants faced a more critical decision when selecting a database, which the rubric evaluated based on its suitability for the intended task.\nWho is involved: The findings draw on audition notes from participants in Code Kitchen 2026, evaluated across three tracks. The analysis was published following observations from AIM's newsroom coverage throughout the year, noting trends ranging from OpenAI bringing Codex to Google Cloud to the popularity of Gemini Neon among developers.\nDatabase selections: Firestore emerged as the primary database in 766 notes, accounting for 63% of the total. BigQuery followed at 15%, while Cloud SQL represented 12%. AlloyDB, Spanner, and other SQL databases combined made up 3%, and 7.5% of the notes listed no database.\nAutomation and background tasks: Half of the total designs, amounting to 627 notes, utilized scheduled or event-driven jobs such as Pub/Sub, Cloud Scheduler, Cloud Tasks, or Cloud Functions. On the job tracker track specifically, this share reached 74% due to the requirement for automatic reminders. Additionally, two out of five designs incorporated a managed sign-in service, and 37% addressed privacy or encryption.\nRetrieval and parsing patterns: Retrieval over embeddings, commonly referred to as RAG, appeared in 24% of all notes and reached 39% on the pitch-builder track. Furthermore, nearly a third of the pitch-builder notes, equating to 73 out of 237, planned to parse PDFs using Document AI or OCR. On the reviewer track, 35% described integrating with GitHub or GitLab pull requests.\nThe low prevalence of agents: Only 63 notes, representing approximately 5%, used the word \"agents.\" Most participants designed pipelines featuring a single model call at the center rather than collaborating teams of agents. Furthermore, fewer than one in five notes, specifically 19%, discussed cost, quotas, or rate limits.\nTechnical breakdown: The analysis classified notes by the services and patterns specified by developers. Because a single note could fall into multiple categories, the aggregate shares do not total 100%. The notes demonstrated that Firestore was favored for user records and documents changing state, whereas BigQuery was primarily selected on the code reviewer track by 111 notes to process historical review data. Cloud SQL secured 72 of 427 picks on the tracker track for structured state transitions. The highest-scoring notes, achieving 99 or 100 out of 100, exhibited restraint through deterministic checks preceding model calls, retrieval before generation, and evidence attached to claims.\nBenefits and limitations: According to DEEKOYA AI's view of the findings, the reliance on single-model pipelines and managed cloud services demonstrates a pragmatic approach to building reliable application architectures. However, the low discussion rates around cost, quotas, and rate limits point to potential blind spots in early-stage design planning for scalable deployment. 1. State app target audience and end-to-end workflow → 2. Select AI model, data product, and hosting stack → 3. Justify database selection based on application requirements → 4. Define sign-in, privacy, and scale management strategies Diagram: DEEKOYA AI, based on the sources below. Figures as reported by Analytics India Magazine. Chart: DEEKOYA AI.\nWhy it matters: The architectural patterns selected by developers highlight a cautious and structured approach to building generative AI applications. The strong emphasis on deterministic checks and retrieval steps before model generation reflects growing industry efforts to maintain reliability and prevent production errors.\nImpact on the global AI industry: In DEEKOYA AI's view, the preference for single model calls and structured event-driven workflows over complex multi-agent systems illustrates how independent developers are prioritizing foundational reliability over speculative architectures during early prototyping.\nWhat it means for users and businesses in India: From DEEKOYA AI's perspective, the widespread adoption of Google Cloud services, Firestore, and structured workflows by Indian developers offers clear templates for building production-ready AI tools. These patterns suggest that local solutions are closely aligned with standard cloud-native paradigms.\nWhat happens next: Upcoming Code Kitchen Season 01 episodes will test these design instincts on camera. Meanwhile, enterprise adoption data remains available through AIM Research and GCC Explorer, ADaSci continues to offer practitioner certifications, and Cypher is scheduled to return to Bengaluru in September 2027.\nWhat was the most popular database in the Code Kitchen 2026 audition notes?: Firestore was the first database named in 63% of the 1,214 notes, making it the most popular choice.\nHow common were AI agents in the submitted designs?: AI agents were rarely mentioned, appearing in only 63 notes, which is about 5% of the total submissions.\nWhat percentage of notes included scheduled or event-driven jobs?: Half of the designs, totaling 627 notes, used scheduled or event-driven jobs.\nSources: What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps — Analytics India Magazine (27 Dec 2026)",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/what-1-214-approach-notes-reveal-about-how-indian-developers-build-ai-apps/opengraph-image"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/posts/what-1-214-approach-notes-reveal-about-how-indian-developers-build-ai-apps"
+    }
+  ]
+}

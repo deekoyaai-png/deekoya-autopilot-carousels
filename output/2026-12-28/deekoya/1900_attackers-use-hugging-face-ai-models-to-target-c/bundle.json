@@ -1,0 +1,39 @@
+{
+  "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+  "url": "https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag",
+  "section": "news",
+  "description": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials”. This page links to…",
+  "published": "2026-12-27T05:54:10+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://cybersecuritynews.com/hugging-face-ai-models-attacks/"
+  ],
+  "text": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials”\nSOURCE ARTICLE: Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the likely target. JFrog did not confirm that fal.ai was breached or that anyone stole credentials. The repositories focused on LoRA adapters, which are smaller files used to fine-tune an existing AI model. The activity targeted the software that downloads, checks, and loads those files. That puts the risk before the model ever answers a prompt or generates an image. Some files looked like ordinary model weights but contained Python pickle objects, which can run code when loaded by software that trusts them. Both accounts published files tied to the campaign on Dec. 20. The newly registered reyaelora7976 account posted 40 model repositories that day. The second account, introvoyz041, had been active since 2023 and had published models and datasets on unrelated topics. JFrog found matching model descriptions posted less than three minutes apart and the same external collection endpoint in files from both accounts. The evidence links the uploads, but it does not show whether one person controlled both accounts or gained access to the older account. One malicious file was designed to read 15 selected environment variables, which are settings available to a running program. Another tried to collect the entire process environment. Depending on how a server is set up, those settings can hold cloud credentials, API keys, database connection details, and Hugging Face tokens. Other files were tested for server-side request forgery (SSRF), where a server is tricked into making requests to private resources. The probes looked for internal services and cloud metadata on AWS and Google Cloud. A related Hugging Face Space looked like a branding agency website. However, four pages held scripts that probed internal services from a browser. Cyber Security News previously reported on a separate case involving phishing pages hosted on Hugging Face Spaces. In this campaign, JFrog linked the browser probes to the model files through their shared collection endpoint. One repository repeatedly switched between valid SafeTensors data and malicious pickle content while keeping the same filenames. The last two changes came just 17 seconds apart. JFrog also found malformed SafeTensors files and model descriptions crafted to test how backend software handled unexpected inputs. The commit history shows what the operator tried, not that any of those tests worked against the suspected target. For teams running AI workloads in the cloud, the practical step is to make sure the loader uses the exact file that passed inspection. Pin downloads to a specific repository revision, verify the file hash before loading, and reject untrusted pickle files. Run model imports in isolated workers with limited permissions and block access to cloud metadata unless the worker needs it. If a team finds that a suspicious file was loaded, it should review outbound traffic and rotate any credentials the worker could access. JFrog published repository and network indicators that defenders can use to check their logs. Stay ahead of cyberattacks! Follow Cyber Security News on Google News, X, and LinkedIn for breaking security alerts.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "cybersecuritynews.com",
+      "kind": "photo",
+      "source": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-f2521c5bf9-Attackers-Use-Hugging-Face-AI-Models-to-Target-Cloud-Servers-and-Sensitive-Credentials.webp/Featuredimage"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "cybersecuritynews.com",
+      "kind": "screenshot",
+      "source": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag"
+    }
+  ]
+}

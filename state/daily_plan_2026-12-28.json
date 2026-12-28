@@ -121,7 +121,7 @@
           "mass",
           "production"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2026-12-28/deekoya/0800_sk-hynix-begins-early-mass-production-of-32gb-hb"
       },
       {
@@ -269,7 +269,7 @@
           "stories",
           "tech"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2026-12-28/deekoya/1000_aim-highlights-25-key-stories-defining-india-s-2"
       },
       {
@@ -322,7 +322,8 @@
           "use",
           "you"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/1200_claude-or-chatgpt-here-s-why-you-should-actually"
       },
       {
         "slot_index": 4,
@@ -445,7 +446,8 @@
           "tools",
           "vembu"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/1400_sridhar-vembu-stops-hand-coding-adopts-ai-tools"
       },
       {
         "slot_index": 5,
@@ -495,7 +497,8 @@
           "seem",
           "your"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/1600_claude-may-seem-a-little-meaner-than-chatgpt-but"
       },
       {
         "slot_index": 6,
@@ -626,7 +629,8 @@
           "releases",
           "voice"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/1730_alibaba-releases-happyshrimp-2-0-ai-music-model"
       },
       {
         "slot_index": 7,
@@ -674,7 +678,8 @@
           "target",
           "use"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/1900_attackers-use-hugging-face-ai-models-to-target-c"
       },
       {
         "slot_index": 8,
@@ -716,7 +721,8 @@
           "gemini",
           "safeguards"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/2030_dedicated-cryptanalysis-safeguards-for-gemini"
       },
       {
         "slot_index": 9,
@@ -752,7 +758,8 @@
           "ends",
           "high"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/2130_asia-pacific-ends-2026-on-high-cyber-alert"
       },
       {
         "slot_index": 10,
@@ -816,7 +823,8 @@
           "xiaoyu",
           "zhang"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/deekoya/2300_cross-carrier-composition-attacks-a-novel-attack"
       }
     ],
     "arjun": [
@@ -947,7 +955,7 @@
           "sectors",
           "surge"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2026-12-28/arjun/0830_ai-driven-cyberattacks-surge-across-indian-secto"
       },
       {
@@ -998,7 +1006,7 @@
           "using",
           "you"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2026-12-28/arjun/1030_the-important-chatgpt-security-settings-you-shou"
       },
       {
@@ -1124,7 +1132,8 @@
           "they",
           "when"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/1230_do-ai-models-know-when-they-re-cheating-goodfire"
       },
       {
         "slot_index": 4,
@@ -1253,7 +1262,8 @@
           "notes",
           "reveal"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/1430_what-1-214-approach-notes-reveal-about-how-india"
       },
       {
         "slot_index": 5,
@@ -1373,7 +1383,8 @@
           "power-hungry",
           "welcome"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/1630_power-hungry-data-centers-welcome-analog-chips-i"
       },
       {
         "slot_index": 6,
@@ -1418,7 +1429,8 @@
           "use",
           "world"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/1830_nvidia-s-ai-chips-use-6-9-of-world-euv-capacity"
       },
       {
         "slot_index": 7,
@@ -1466,7 +1478,8 @@
           "limiting",
           "starts"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/1930_google-deepmind-starts-limiting-gemini-help-for"
       },
       {
         "slot_index": 8,
@@ -1511,7 +1524,8 @@
           "save",
           "video"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/2100_why-ai-video-credits-run-out-so-fast-costs-by-mo"
       },
       {
         "slot_index": 9,
@@ -1573,7 +1587,8 @@
           "awesome",
           "llm"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/2200_awesome-llm-on-anything"
       },
       {
         "slot_index": 10,
@@ -1635,7 +1650,8 @@
           "under",
           "when"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-28/arjun/2330_when-can-a-disconnected-agent-act-budgeted-polic"
       }
     ]
   }

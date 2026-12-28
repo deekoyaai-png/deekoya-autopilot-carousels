@@ -3,12 +3,12 @@
   "slides": [
     {
       "type": "cover",
-      "title": "25 Key Stories Defining India's 2026 AI & Tech Shift",
-      "subtitle": "Analytics India Magazine highlights major developments across AI, space, and deep tech.",
+      "title": "25 Key Stories Defining India's 2026 AI Shift",
+      "subtitle": "Analytics India Magazine highlights major developments in AI, space, and tech across India",
       "stats": [
         {
           "value": "25",
-          "label": "Pivotal stories covered"
+          "label": "Pivotal Stories"
         },
         {
           "value": "1,000+",
@@ -19,125 +19,121 @@
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "AIM releases 25-story retrospective on India tech",
-      "lead": "Analytics India Magazine published a compilation covering developments across artificial intelligence, space exploration, and technology over the past 12 months.",
+      "title": "AIM releases 2026 retrospective on India tech",
+      "lead": "Analytics India Magazine published a compilation of 25 pivotal stories covering India's developments in AI, space exploration, and technology across the past 12 months.",
       "points": [
         {
-          "title": "Tech & Space Advances",
-          "desc": "Ground-level coverage spanning private space achievements, sovereign AI challenges, and tech hubs."
+          "title": "Private space achievements",
+          "desc": "Documentation of milestones like Skyroot Aerospace's Vikram-1 rocket launch from Sriharikota."
         },
         {
-          "title": "Societal Tensions",
-          "desc": "Documents emerging tensions as AI transitions into everyday enterprise workflows and public systems."
+          "title": "Ground-level reporting",
+          "desc": "Coverage spans rocket launches, farmland protests, language labs, and major technology hubs."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why India's 2026 tech shift is making headlines",
+      "title": "Balancing tech growth with real-world tensions",
       "lead": "",
       "points": [
         {
-          "title": "Sovereign AI Hurdles",
-          "desc": "Compute shortages remain the central constraint hindering India's push for sovereign AI independent of global tech platforms."
+          "title": "Enterprise workflow transition",
+          "desc": "AI is moving into everyday enterprise workflows, public systems, and physical infrastructure."
         },
         {
-          "title": "Land & Livelihood Protests",
-          "desc": "Bidadi farmers are protesting against land acquisition of 518 acres for Karnataka's planned AI-driven township."
-        },
-        {
-          "title": "Bengaluru Tech Hub",
-          "desc": "Bengaluru hosts nearly 1,000 global capability centers employing over 6 lakh people and generating over $22 billion annually."
+          "title": "Emerging societal tensions",
+          "desc": "The retrospective details both technological advances and societal friction points across India."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY STATS & BREAKTHROUGHS",
-      "title": "Milestones in aerospace and regional tech",
+      "kicker": "BENGALURU TECH STATS",
+      "title": "Bengaluru remains primary tech hub",
       "stats": [
         {
-          "value": "1,000+",
-          "label": "Hours of field audio"
+          "value": "1,000",
+          "label": "Global capability centers"
         },
         {
-          "value": "22%",
-          "label": "Surge in Indian IT stocks"
+          "value": "$22B+",
+          "label": "Annual generation"
         }
       ],
       "points": [
         {
-          "title": "Vikram-1 Rocket Launch",
-          "desc": "Skyroot Aerospace completed its Vikram-1 launch featuring an all-carbon composite airframe and a fully 3D-printed engine."
+          "title": "Employment scale",
+          "desc": "Global capability centers in Bengaluru currently employ over 6 lakh people."
         },
         {
-          "title": "Northeast Speech AI",
-          "desc": "Shillong-based MWire Labs compiled over 1,000 hours of consent-backed field audio to build speech AI models for underrepresented languages."
+          "title": "Compute constraints",
+          "desc": "Compute shortages remain the central bottleneck hindering India's push for sovereign AI."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "FEATURED INNOVATIONS",
-      "title": "Aviation automation and physical AI training",
+      "kicker": "SPACE & AVIATION",
+      "title": "Vikram-1 and AeroMach innovations",
       "lead": "",
       "points": [
+        {
+          "title": "Skyroot Vikram-1",
+          "desc": "Completed a launch featuring an all-carbon composite airframe and a fully 3D-printed engine."
+        },
         {
           "title": "RayMach AeroMach",
-          "desc": "Introduced a platform to solve data fragmentation across Indian airlines by integrating maintenance, scheduling, and flight operations data."
-        },
-        {
-          "title": "Physical Data Gathering",
-          "desc": "Companies record physical labor using GoPros, microphones, motion-tracking gloves, and sensors for AI training."
+          "desc": "A platform introduced to solve data fragmentation across Indian airlines using AI and automation."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "SECURITY & MONITORING",
-      "title": "Public portals and surveillance developments",
+      "kicker": "LOCAL & REGIONAL AI",
+      "title": "Bidadi protests and Shillong speech labs",
       "lead": "",
       "points": [
         {
-          "title": "Cybersecurity Gaps",
-          "desc": "Ethical hackers discovered basic security flaws in high-stakes public systems including visa portals and CBSE, NEET, and JEE exams."
+          "title": "Bidadi land disputes",
+          "desc": "Farmers are protesting against land acquisition of 518 acres for an AI-driven township over livelihoods."
         },
         {
-          "title": "Facial Recognition Deployment",
-          "desc": "Delhi Police deployed facial recognition software and cameras during demonstrations at Jantar Mantar to monitor participants."
+          "title": "MWire Labs in Shillong",
+          "desc": "Compiled 1,000+ hours of consent-backed field audio for underrepresented Northeast languages."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "INDUSTRY PERSPECTIVES",
-      "title": "Corporate shifts and market trends",
+      "kicker": "SECURITY & WORKPLACE",
+      "title": "Physical AI data and cyber gaps",
       "lead": "",
       "points": [
         {
-          "title": "Sridhar Vembu Warning",
-          "desc": "Zoho co-founder warned high AI valuations could represent a speculative bubble, comparing low-cost adoption potential to India's UPI and Digi Yatra."
+          "title": "Workplace physical tracking",
+          "desc": "Companies like Urban Company and Pronto record physical labor using GoPros, sensors, and motion gloves."
         },
         {
-          "title": "M&A and Retail Moves",
-          "desc": "Persistent acquired Nagarro to expand its European footprint, while retail giant Kroger expanded headcount in Bengaluru."
+          "title": "Public portal flaws",
+          "desc": "Ethical hackers discovered basic security flaws in visa applications and national exam portals like CBSE, NEET, and JEE."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Access, open-source projects, and regional models",
+      "title": "Valuation warnings and stock shifts",
       "lead": "",
       "points": [
         {
-          "title": "AIKosh & Hugging Face",
-          "desc": "MWire Labs' open-source contributions placed them 18th on AIKosh, alongside public listings on Hugging Face."
+          "title": "Zoho's warning",
+          "desc": "Co-founder Sridhar Vembu warned high AI valuations could be a speculative bubble, comparing low-cost adoption to UPI."
         },
         {
-          "title": "Developer Tool Reliance",
-          "desc": "Millions of Indian developers rely on daily coding assistance from tools like Claude and ChatGPT, raising concerns over analytical thinking."
+          "title": "IT sector performance",
+          "desc": "Indian IT stocks surged over 22% despite muted earnings, while Persistent acquired Nagarro to expand in Europe."
         }
       ]
     },
@@ -146,29 +142,29 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Private space innovations demonstrate strong native manufacturing skills.",
-        "Regional speech initiatives bring underrepresented Indian languages into AI research.",
-        "Industry-specific applications optimize complex supply chains and logistics."
+        "Native manufacturing capability shown via private space launches",
+        "Regional speech initiatives preserve underrepresented Indian languages",
+        "AeroMach successfully optimizes complex aviation supply chains"
       ],
       "limits": [
-        "Sovereign compute capacity remains severely constrained in India.",
-        "Basic security vulnerabilities persist across critical public education and visa databases.",
-        "Over-reliance on automated coding tools risks eroding core analytical skills."
+        "Severe sovereign compute constraints remain across India",
+        "Basic security vulnerabilities persist in critical public portals",
+        "Over-reliance on coding tools risks eroding analytical skills"
       ],
-      "verdict": "AIM's 25-story compilation highlights India's rapid tech growth alongside critical sovereign compute bottlenecks, data privacy hurdles, and regional infrastructure challenges."
+      "verdict": "AIM's compilation captures India's complex 2026 tech shift, balancing impressive aerospace and regional AI strides against compute bottlenecks and ground-level livelihood disputes."
     },
     {
       "type": "cta"
     }
   ],
   "seo_title": "AIM Highlights 25 Key Stories Defining India's 2026 AI and Tech Shift",
-  "description": "Analytics India Magazine published 25 key stories covering India's developments in AI, space, and tech across 2026, featuring Skyroot, sovereign AI, and Bengaluru GCCs.",
-  "caption": "Analytics India Magazine released a retrospective of 25 key stories defining India's 2026 AI, space, and deep tech shifts!\n\n✅ Skyroot Aerospace completed its Vikram-1 rocket launch with a 3D-printed engine\n✅ Bidadi farmers protest land acquisition for a planned AI township\n✅ Bengaluru hosts nearly 1,000 global capability centers employing over 6 lakh people\n✅ MWire Labs builds open-source speech AI for Northeast Indian languages\n\nSave this post and share with tech enthusiasts!\n\nRead full details: https://deekoyaai.in/posts/aim-highlights-25-key-stories-defining-india-s-2026-ai-and-tech-shift\nExplore more AI gear: https://shop.deekoyaai.in\nSource: Analytics India Magazine\n\nFollow @deekoya_ai for daily AI updates!",
+  "description": "Analytics India Magazine published 25 pivotal stories covering India's AI, space, and tech developments in 2026, featuring space milestones, sovereign AI, and local disputes.",
+  "caption": "Analytics India Magazine released a retrospective of 25 key stories covering India's AI, space, and tech developments across 2026.\n\n✅ Skyroot Aerospace completed its Vikram-1 launch with a 3D-printed engine\n✅ Bidadi farmers protest land acquisition for Karnataka's AI township\n✅ Bengaluru hosts nearly 1,000 GCCs employing over 6 lakh people\n✅ MWire Labs compiled 1,000+ hours of Northeast language audio\n\nSave this post, share with tech enthusiasts, and follow @deekoya_ai for more updates!\n\nVisit https://deekoyaai.in and check out our store at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/aim-highlights-25-key-stories-defining-india-s-2026-ai-and-tech-shift",
   "hashtags": [
     "#IndiaAI",
     "#AI2026",
-    "#Skyroot",
     "#AnalyticsIndiaMagazine",
+    "#Skyroot",
     "#SovereignAI",
     "#TechNews",
     "#ArtificialIntelligence",

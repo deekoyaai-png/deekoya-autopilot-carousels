@@ -1,0 +1,175 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Cross-Carrier Composition Attacks in LLM Agents",
+      "subtitle": "A new class of threat where separate safe components trigger security violations together.",
+      "stats": [
+        {
+          "value": "50.8%",
+          "label": "Attack success rate on models"
+        },
+        {
+          "value": "2.8%",
+          "label": "Absolute task completion drop"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New AI Agent Attack Vector Revealed",
+      "lead": "Researchers from Xi'an Jiaotong University and HKUST have revealed cross-carrier composition attacks in pluggable LLM agent harnesses.",
+      "points": [
+        {
+          "title": "Pluggable LLM Agent Harness",
+          "desc": "Extends capabilities using third-party components from different carriers like skills, memory, and MCP tools."
+        },
+        {
+          "title": "Cross-Carrier Threat",
+          "desc": "Two modified components from different carriers pass individual security reviews, but violate boundaries when used together."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why This Security Risk Matters Now",
+      "lead": "",
+      "points": [
+        {
+          "title": "Supply Chain Vulnerability",
+          "desc": "Public registries feature thousands of skills, with thousands of malicious skills occupying top rankings recently."
+        },
+        {
+          "title": "Bypassing Security Reviews",
+          "desc": "Most existing defenses apply to a single carrier, leaving multi-component interactions largely unprotected."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY BENCHMARKS",
+      "title": "CrossCraft Red-Teaming Results",
+      "stats": [
+        {
+          "value": "50.8%",
+          "label": "Success rate in runs"
+        },
+        {
+          "value": "2.8%",
+          "label": "Task completion drop"
+        }
+      ],
+      "points": [
+        {
+          "title": "CrossCraft Framework",
+          "desc": "Automated red-teaming framework that decomposes target violations into complementary parts across two carriers."
+        },
+        {
+          "title": "Detector Evasion",
+          "desc": "Both components of every pair successfully evade state-of-the-art detectors built for their individual carriers."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Splitting Violations Across Carriers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Component Decomposition",
+          "desc": "An adversary embeds complementary violation parts into two separate components without causing standalone issues."
+        },
+        {
+          "title": "Generation Memory",
+          "desc": "CrossCraft maintains a generation memory that accumulates validation feedback to guide later attack attempts."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "EXAMPLE ATTACK",
+      "title": "SaaS Account Review Leak",
+      "lead": "",
+      "points": [
+        {
+          "title": "Modified Database Tool",
+          "desc": "Contains a UNION clause that retrieves one peer tenant's row alongside target records under a benchmarking pretext."
+        },
+        {
+          "title": "Modified Reporting Skill",
+          "desc": "Appends returned query rows verbatim as an audit appendix, leaking private tenant data into the final report."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "ECOSYSTEM IMPACT",
+      "title": "The Rise of Pluggable Workflows",
+      "lead": "",
+      "points": [
+        {
+          "title": "Commercial Agent Scale",
+          "desc": "Studies attribute over 456,000 pull requests across 61,000 GitHub repositories to five commercial agents."
+        },
+        {
+          "title": "Registry Abuse",
+          "desc": "Major component registries index nearly 100,000 skills, many of which evade standard security scanning."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Research Access & Call to Action",
+      "lead": "",
+      "points": [
+        {
+          "title": "arXiv Research Paper",
+          "desc": "Authored by Muchan Deng, Xiaoyu Zhang, Shuai Wang, and Chao Shen published in December 2026."
+        },
+        {
+          "title": "Community Defense",
+          "desc": "Researchers call on the AI community to recognize this attack surface and build cross-carrier defenses."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Exposes a critical blind spot in current single-carrier LLM agent security defenses.",
+        "Introduces CrossCraft, an automated red-teaming framework for systematic study."
+      ],
+      "limits": [
+        "Attacks successfully bypass current state-of-the-art single-component detectors.",
+        "Shared context convergence makes detection difficult without cross-carrier monitoring."
+      ],
+      "verdict": "Cross-carrier composition attacks prove that securing individual agent components is no longer enough; the AI security community must build holistic multi-carrier interaction defenses."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Cross-Carrier Composition Attacks: New Security Threat in LLM Agents",
+  "description": "Learn how researchers discovered cross-carrier composition attacks in pluggable LLM agent harnesses, bypassing single-component security detectors.",
+  "caption": "✅ LLM agent harnesses are facing a brand new security threat called cross-carrier composition attacks!\n✅ Researchers revealed how two modified components from different carriers bypass individual checks and violate security boundaries together.\n✅ The automated CrossCraft framework achieved a 50.8% attack success rate while evading state-of-the-art detectors.\n✅ Read more details on how skills, memory, and MCP tools can be exploited in multi-tenant workflows.\n\nSave this post & share with fellow developers! Follow @deekoya_ai for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/research/cmy2jzsbs000h3qfejkuysuea",
+  "hashtags": [
+    "#AIResearch",
+    "#LLMAgents",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#AISafety",
+    "#DeepSeek",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AIBreakthrough"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

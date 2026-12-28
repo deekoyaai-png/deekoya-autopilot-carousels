@@ -1,0 +1,33 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+  "source_url": "https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag",
+  "official_sources": [
+    "https://cybersecuritynews.com/hugging-face-ai-models-attacks/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Hugging Face AI Models Target Cloud Servers and Credentials in Security Threat",
+  "description": "Security researchers discover 40+ malicious Hugging Face repositories targeting cloud servers and credentials. Read details and safety steps.",
+  "caption": "🚨 Hugging Face AI Models ko use karke cloud servers aur sensitive credentials ko target karne ka mamla samne aaya hai!\n\n✅ JFrog researchers ne 40+ malicious repositories discover kiye jo AI model loaders ko target kar rahe the.\n✅ Attackers ne Python pickle objects aur SSRF probes ke zariye cloud settings read karne ki koshish ki.\n✅ AI development teams ke liye zaroori hai ki woh downloads pin karein aur unverified pickle files reject karein.\n✅ Defenders ke liye repository aur network indicators publish kiye gaye hain logs check karne ke liye.\n\n💾 Save this post for security awareness!\n🔄 Share with fellow developers and AI engineers!\n📌 Follow @deekoya_ai for more AI updates!\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n🔗 Source: https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag",
+  "hashtags": [
+    "#HuggingFace",
+    "#CyberSecurity",
+    "#AIModels",
+    "#CloudSecurity",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#Infosec",
+    "#CloudComputing",
+    "#DeekoyaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-f2521c5bf9-Attackers-Use-Hugging-Face-AI-Models-to-Target-Cloud-Servers-and-Sensitive-Credentials.webp/Featuredimage",
+    "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+    "https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag"
+  ],
+  "qa_issues": {},
+  "caption_long": "🚨 Hugging Face AI Models ko use karke cloud servers aur sensitive credentials ko target karne ka mamla samne aaya hai!\n\n✅ JFrog researchers ne 40+ malicious repositories discover kiye jo AI model loaders ko target kar rahe the.\n✅ Attackers ne Python pickle objects aur SSRF probes ke zariye cloud settings read karne ki koshish ki.\n✅ AI development teams ke liye zaroori hai ki woh downloads pin karein aur unverified pickle files reject karein.\n✅ Defenders ke liye repository aur network indicators publish kiye gaye hain logs check karne ke liye.\n\n💾 Save this post for security awareness!\n🔄 Share with fellow developers and AI engineers!\n📌 Follow @deekoya_ai for more AI updates!\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n🔗 Source: https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#HuggingFace #CyberSecurity #AIModels #CloudSecurity #ArtificialIntelligence #AINews #Infosec #CloudComputing #DeekoyaAI #TechNews",
+  "caption_short": "Hugging Face AI Models Target Cloud Servers and Credentials in Security Threat\n\n#HuggingFace #CyberSecurity #AIModels\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

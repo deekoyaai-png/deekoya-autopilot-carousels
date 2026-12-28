@@ -1,171 +1,166 @@
 {
-  "category": "AI NEWS",
+  "category": "AI UPDATE",
   "slides": [
     {
       "type": "cover",
-      "title": "ChatGPT Security Settings You Must Use",
-      "subtitle": "Turn off memory, personalized ads, location tracking & app connections in minutes!",
+      "title": "Apne ChatGPT ko secure kaise karein?",
+      "subtitle": "Turn off memory, ads, and location tracking in minutes with this step-by-step guide.",
       "stats": [
         {
           "value": "1.2B+",
-          "label": "Weekly active users"
+          "label": "Weekly active users on ChatGPT"
         },
         {
           "value": "7",
-          "label": "Key privacy toggles"
+          "label": "Key privacy toggles to check"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "ChatGPT data privacy guide",
-      "lead": "ChatGPT conversations, memories and location data ko quietly hoover karta hai. Settings mein 7 chhupe hue toggles hain jo data wapas aapke haath mein de sakte hain.",
+      "title": "ChatGPT security settings guide",
+      "lead": "ChatGPT conversations, memories, and location data hoover up ho rahe hain. Yeh settings change karke data wapas control mein lo.",
       "points": [
         {
-          "title": "Privacy settings that matter",
-          "desc": "Daily use karne wale users ke liye khud ko safe rakhna zaroori hai."
+          "title": "Privacy concerns",
+          "desc": "AI tools 100 percent secure nahi hain, daily usage mein safety zaroori hai."
         },
         {
-          "title": "Not 100% secure",
-          "desc": "AI bots ko kabhi bhi 100 percent reliable ya secure nahi maanna chahiye."
+          "title": "Hidden settings",
+          "desc": "Settings mein 7 toggles hain jo aapka data hand back kar sakte hain."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Kyun zaroori hai yeh settings?",
+      "title": "Aapka data kahan use hota hai?",
       "lead": "",
       "points": [
         {
-          "title": "Massive usage",
-          "desc": "OpenAI ke mutabiq, ChatGPT ko har hafte 1.2 billion se zyada log use karte hain."
+          "title": "Conversations retain",
+          "desc": "ChatGPT aapki baatein aur information save karta hai future chats ke liye."
         },
         {
-          "title": "Privacy concerns",
-          "desc": "Personal thoughts aur information AI chatbot ke paas retain ho jaati hai."
+          "title": "Personalized ads",
+          "desc": "Aapki baaton ko use karke ads target kiye jaate hain, jo privacy invasion lag sakta hai."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "DATA CONTROL",
-      "title": "Temporary chats aur memory control",
+      "kicker": "KEY PRIVACY CONTROLS",
+      "title": "Temporary chats and memory",
       "stats": [
         {
           "value": "30 days",
-          "label": "Safety purposes retention"
+          "label": "OpenAI safety retention limit"
         }
       ],
       "points": [
         {
-          "title": "Temporary chats",
-          "desc": "Temporary chat on karne par AI kuch yaad nahi rakhta aur history se drop ho jata hai."
+          "title": "Temporary chat",
+          "desc": "Start new chat and click temporary chat icon so nothing sensitive stays behind."
         },
         {
-          "title": "Manage memory",
-          "desc": "Settings mein jaakar Personalization aur Memory se saved memories review, update ya delete karein."
+          "title": "Memory control",
+          "desc": "Settings > Personalization > Memory mein jaakar saved memories review ya delete karein."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "ADS AUR LOCATION",
-      "title": "Ads aur location tracking ko rokein",
+      "kicker": "SETTINGS GUIDE",
+      "title": "Ads aur location off kaise karein?",
       "lead": "",
       "points": [
         {
           "title": "Personalize ads off",
-          "desc": "Settings mein Ads controls par jaakar Personalize ads off karein taaki data ads ke liye use na ho."
+          "desc": "Go to Settings, Ads controls, aur Personalize ads turn off kardein."
         },
         {
-          "title": "Location access",
-          "desc": "ChatGPT IP address se general location leta hai. Exact location Data controls aur Location mein jaakar off rakhein."
+          "title": "Location data",
+          "desc": "Settings > Data controls > Location se exact location access off rakhna behtar hai."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "MODEL TRAINING",
-      "title": "Improve model aur app connections",
+      "title": "Improve model for everyone off",
       "lead": "",
       "points": [
         {
-          "title": "Opt out training",
-          "desc": "Data controls mein jaakar 'Improve the model for everyone' toggle off karein agar aap data share nahi karna chahte."
-        },
-        {
-          "title": "Revoke app permissions",
-          "desc": "Settings mein Plugins ya Permissions mein jaakar connected apps ki access revoke karein."
+          "title": "Opt out of training",
+          "desc": "OpenAI interactions use karta hai model improve karne ke liye, aap data controls se toggle off kar sakte hain."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "HISTORY CLEANUP",
-      "title": "Chats aur history kaise delete karein",
+      "kicker": "APP CONNECTIONS",
+      "title": "Connected apps ko revoke karein",
       "lead": "",
       "points": [
         {
-          "title": "Delete individual chats",
-          "desc": "Jis chat ko delete karna hai, uske paas three dots par click karke Delete select karein."
+          "title": "Risky integrations",
+          "desc": "Finances ya medical records wale apps prompt se expose ho sakte hain."
         },
         {
-          "title": "Clear entire history",
-          "desc": "Web par Delete All ya iOS/Android par Clear Chat History use karke apni puri history hata sakte hain."
+          "title": "Plugins permissions",
+          "desc": "Settings > Plugins > Permissions mein jakar connected apps ka access revoke karein."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Kaise access karein ye settings",
+      "title": "Chat history delete karna",
       "lead": "",
       "points": [
         {
-          "title": "Directly in app & web",
-          "desc": "Ye saari privacy settings aap apne ChatGPT account ki Settings mein jaakar turant access aur change kar sakte hain."
+          "title": "Delete single chats",
+          "desc": "Three dots select karke individual chat delete kar sakte hain."
         },
         {
-          "title": "Free for all users",
-          "desc": "In toggles ko use karne ke liye koi extra cost nahi lagti, yeh sabhi users ke liye available hain."
+          "title": "Clear entire history",
+          "desc": "Settings > Data Controls mein web par Delete All, aur iOS/Android par Clear Chat History use karein."
         }
       ]
     },
     {
-      "verdict": "ChatGPT daily use ke liye badhiya hai, par privacy risks bachane ke liye memory, ads, location aur app connections turant off karna smart step hai.",
-      "kicker": "PROS · LIMITS · VERDICT",
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERdict",
       "title": "Quick verdict",
       "pros": [
-        "Temporary chats se sensitive data nahi rehta",
-        "Memory aur location control aapke haath mein hai",
-        "Model training se opt out kar sakte hain"
+        "Complete control over memory and location",
+        "Easy to turn off personalized ads and training data",
+        "Temporary chats keep sensitive topics private"
       ],
       "limits": [
-        "OpenAI safety ke liye 30 din tak copy rakh sakta hai",
-        "Default settings mein data collect hota hai"
+        "OpenAI may retain temporary chat copies for up to 30 days for safety"
       ],
-      "type": "verdict"
+      "verdict": "ChatGPT daily use karte ho toh privacy settings turant check karo. Temporary chats, memory off, aur app permissions control karke apne data ko secure rakho."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Important ChatGPT Security Settings You Should Be Using | AI Privacy Guide",
-  "description": "Learn how to turn off ChatGPT memory, personalized ads, location tracking, and app connections with this simple step-by-step privacy guide.",
-  "caption": "ChatGPT ko daily use karte ho? Yeh 7 privacy settings turant change karo taaki aapka data safe rahe! 🛡️\n\n✅ Turn off memory & personalized ads\n✅ Control location tracking & temporary chats\n✅ Opt out of model training data sharing\n✅ Revoke risky app and plugin connections\n\nSave this post and share with your friends!\n\nRead more on https://deekoyaai.in\nShop AI gear on https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy66oj7j00013qze27dp9wm1\n\nFollow handle @ai_by_arjun_dayaveer for more updates.",
+  "seo_title": "Important ChatGPT Security Settings You Should Be Using | AI by Arjun Dayaveer",
+  "description": "Learn how to turn off ChatGPT memory, personalized ads, location tracking, and app connections with this step-by-step privacy guide.",
+  "caption": "ChatGPT privacy settings jo aapko abhi check karni chahiye! 🔒\n\n✅ Turn off memory and personalized ads in minutes\n✅ Control location tracking and app connections\n✅ Use temporary chats so sensitive info doesn't stay behind\n✅ Clear your entire chat history safely\n\nSave this post and share with your friends!\n\nWebsite: https://deekoyaai.in\nMerch: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy66oj7j00013qze27dp9wm1\n\nFollow @ai_by_arjun_dayaveer for more AI updates!",
   "hashtags": [
     "#ChatGPT",
-    "#AISafety",
-    "#DataPrivacy",
+    "#AISecurity",
+    "#AIPrivacy",
     "#ArtificialIntelligence",
     "#TechNews",
     "#OpenAI",
     "#CyberSecurity",
-    "#AIUpdates",
-    "#TechTips",
-    "#DeekoyaAI"
+    "#AITools",
+    "#IndiaAI",
+    "#TechTips"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

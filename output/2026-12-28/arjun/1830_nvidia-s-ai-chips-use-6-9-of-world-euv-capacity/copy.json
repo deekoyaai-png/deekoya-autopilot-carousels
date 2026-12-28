@@ -1,0 +1,177 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Nvidia AI Chips Use Up To 9% Of World EUV Capacity",
+      "subtitle": "Kitna global lithography share Nvidia consume kar raha hai? Let's check the numbers!",
+      "stats": [
+        {
+          "value": "6-9%",
+          "label": "World EUV capacity in 2026"
+        },
+        {
+          "value": "1%",
+          "label": "Share back in 2023"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Nvidia's Massive EUV Chip Footprint",
+      "lead": "Nvidia ke AI chips global Extreme Ultraviolet (EUV) capacity ka kitna hissa use kar rahe hain? New data insights reveal massive growth!",
+      "points": [
+        {
+          "title": "ASML Monopoly",
+          "desc": "EUV lithography machines are made exclusively by the Dutch company ASML, essential for printing advanced chip features."
+        },
+        {
+          "title": "Rapid Jump",
+          "desc": "Nvidia chips used 6-9% of world EUV capacity in 2026, massive jump from just about 1% in 2023."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Chip Production Depends On EUV Growth",
+      "lead": "",
+      "points": [
+        {
+          "title": "Production Dependency",
+          "desc": "The larger Nvidia's share becomes, the more AI chip production depends on how fast global EUV capacity can grow."
+        },
+        {
+          "title": "Wafer Exposures",
+          "desc": "Making Nvidia chips took about 0.7 million exposures in 2023, shooting up to 13 million exposures in 2026."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS & BENCHMARKS",
+      "title": "The Numbers Behind The Growth",
+      "stats": [
+        {
+          "value": "13 Million",
+          "label": "Total exposures in 2026"
+        },
+        {
+          "value": "1.25x",
+          "label": "World EUV capacity growth"
+        }
+      ],
+      "points": [
+        {
+          "title": "Capacity Doubled",
+          "desc": "The world's EUV capacity roughly doubled based on ASML shipment figures."
+        },
+        {
+          "title": "Growth Slowing Down",
+          "desc": "Growth in Nvidia's EUV use slowed from over 4x in 2024 to an estimated 1.7x in 2026."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HIGH-BANDWIDTH MEMORY",
+      "title": "Role Of HBM In EUV Usage",
+      "lead": "High-bandwidth memory (HBM) plays a major role in driving up these exposures.",
+      "points": [
+        {
+          "title": "60% From HBM",
+          "desc": "About 60% of the increase in exposures came from HBM because newer chips carry more of it and use EUV."
+        },
+        {
+          "title": "Supplier Differences",
+          "desc": "Micron patterns HBM with deep-ultraviolet (DUV) alone, while SK hynix and Samsung use EUV layers."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CHIP SPECIFICS",
+      "title": "Exposures Per Chip Breakdown",
+      "lead": "Different chips require varying numbers of wafer passes through EUV machines.",
+      "points": [
+        {
+          "title": "A100 Chips",
+          "desc": "The A100 uses zero EUV exposures in both its logic and memory."
+        },
+        {
+          "title": "Rubin & B300",
+          "desc": "The Rubin chip reaches an estimated 2.64 exposures per chip, leading the pack."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "GLOBAL IMPACT",
+      "title": "What This Means For The Future",
+      "lead": "",
+      "points": [
+        {
+          "title": "Supply Chain Pressure",
+          "desc": "With Nvidia's use growing faster than global capacity, manufacturing bottlenecks remain a critical factor."
+        },
+        {
+          "title": "Future Projections",
+          "desc": "Analysts project Nvidia's share of world EUV capacity to reach 6.3-11.0% in the first half of 2027."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Data Insights & Methodology",
+      "lead": "",
+      "points": [
+        {
+          "title": "Monte Carlo Simulation",
+          "desc": "Analysis is done via a Monte Carlo simulation with 20,000 draws using company data and analyst estimates."
+        },
+        {
+          "title": "Open Access",
+          "desc": "Epoch's work is free to use and distribute under the Creative Commons BY license."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Clear data tracking on Nvidia EUV consumption",
+        "Detailed breakdown of logic dies and HBM memory"
+      ],
+      "limits": [
+        "Depends on sales forecasts and supplier choices",
+        "Memory yields and exact defect rates are unverified estimates"
+      ],
+      "verdict": "Nvidia is consuming nearly 10% of global EUV capacity, showing massive AI hardware demand while straining semiconductor manufacturing limits."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Nvidia AI Chips Consume Up To 9% of World EUV Capacity in 2026",
+  "description": "Discover how Nvidia's AI chips grew to use 6-9% of global EUV lithography capacity in 2026, driven by advanced logic and high-bandwidth memory (HBM).",
+  "caption": "Nvidia ke AI chips kitna global semiconductor resource use kar rahe hain? Let's check out these crazy stats!\n\n✅ Nvidia used 6-9% of world EUV capacity in 2026, up from 1% in 2023.\n✅ About 60% of this increase came from high-bandwidth memory (HBM).\n✅ World EUV capacity roughly doubled, but Nvidia's usage grew much faster.\n✅ Rubin chips lead with an estimated 2.64 EUV exposures per chip.\n\nSave this post if you love deep AI hardware insights! Share it with your tech developer friends.\n\nFollow @ai_by_arjun_dayaveer for daily updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\n\nSource: https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "hashtags": [
+    "#Nvidia",
+    "#AIChips",
+    "#Semiconductors",
+    "#EUV",
+    "#Hardware",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#ASML",
+    "#DeepTech",
+    "#AIUpdates",
+    "#TechTrends",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,175 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Zoho Founder Sridhar Vembu Stops Hand Coding",
+      "subtitle": "Zoho's leader shifts to AI tools like Gemini and Claude for daily software creation.",
+      "stats": [
+        {
+          "value": "Gemini",
+          "label": "Praised for coding"
+        },
+        {
+          "value": "Claude",
+          "label": "Used in workflow"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Sridhar Vembu drops manual coding",
+      "lead": "In a major shift, Zoho founder Sridhar Vembu revealed he no longer writes code by hand, relying entirely on AI models now.",
+      "points": [
+        {
+          "title": "No manual code",
+          "desc": "Vembu stated he currently does not write any code by hand, a stage he never imagined reaching."
+        },
+        {
+          "title": "Core stack",
+          "desc": "He now puts systems developed by Google and Anthropic at the core of his personal workflow."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Vembu's AI shift is going viral",
+      "lead": "",
+      "points": [
+        {
+          "title": "Executive AI adoption",
+          "desc": "A prominent tech entrepreneur openly abandoning manual code writing marks a huge industry milestone."
+        },
+        {
+          "title": "Industry debate",
+          "desc": "It has sparked massive discussions about the future role of human programmers in software development."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "TOOLS & TECH",
+      "title": "Gemini & Claude in Vembu's workflow",
+      "stats": [
+        {
+          "value": "Google",
+          "label": "Gemini tool creator"
+        },
+        {
+          "value": "Anthropic",
+          "label": "Claude tool creator"
+        }
+      ],
+      "points": [
+        {
+          "title": "Gemini praised",
+          "desc": "Vembu highlighted that Google's Gemini has become extremely good at handling coding tasks."
+        },
+        {
+          "title": "Multiple AI tools",
+          "desc": "He uses a combination of multiple AI tools with Gemini and Claude stacked on top."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "What AI handles in coding now",
+      "lead": "",
+      "points": [
+        {
+          "title": "Routine assignments",
+          "desc": "Automated models take care of structured tasks like writing boilerplate code and fixing basic bugs."
+        },
+        {
+          "title": "Fast component building",
+          "desc": "AI handles function documentation and simple software components without manual keying."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CAUTION & LIMITS",
+      "title": "The danger of over-reliance",
+      "lead": "",
+      "points": [
+        {
+          "title": "Driving too fast",
+          "desc": "Vembu previously warned that adopting tech blindly is like driving a fancy car we barely understand."
+        },
+        {
+          "title": "Zoho guidelines",
+          "desc": "He encourages his engineers to use AI tools, but strictly within safe, understood limits."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on junior developers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Junior tasks automated",
+          "desc": "Work assigned to junior devs like boilerplate creation is increasingly performed by AI."
+        },
+        {
+          "title": "Entry-level concerns",
+          "desc": "This evolution raises questions about how newcomers will enter and adapt in the software industry."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Roadmap for Indian tech",
+      "lead": "",
+      "points": [
+        {
+          "title": "Managed AI usage",
+          "desc": "Indian enterprises should encourage managed AI usage among developers following Vembu's lead."
+        },
+        {
+          "title": "Essential human skills",
+          "desc": "Professionals must prioritize software architecture, system engineering, and design aesthetics."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Gemini and Claude streamline complex programming and handle boilerplate code efficiently.",
+        "Offers a practical roadmap for tech leaders adopting AI-assisted workflows."
+      ],
+      "limits": [
+        "AI cannot replace deep technical comprehension or high-level design principles.",
+        "Risks creating challenges for junior developer entry-level career paths."
+      ],
+      "verdict": "Zoho founder Sridhar Vembu abandoning manual coding for Gemini and Claude shows foundation models are changing software creation, but human judgment remains irreplaceable."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Zoho Founder Sridhar Vembu Stops Hand Coding, Adopts Gemini and Claude",
+  "description": "Zoho founder Sridhar Vembu revealed he no longer writes code by hand, relying on Google's Gemini and Anthropic's Claude while emphasizing human judgment.",
+  "caption": "Zoho founder Sridhar Vembu has shocked the tech world by revealing he no longer writes code by hand!\n\n✅ Vembu relies on Google's Gemini and Anthropic's Claude for his daily workflow.\n✅ He praised Gemini's coding capabilities while using multiple AI tools.\n✅ Stressed that human judgment, architecture, and aesthetics remain essential.\n✅ Cautioned engineers against over-reliance without understanding fundamentals.\n\nSave this post and share with fellow tech enthusiasts!\n\nVisit https://deekoyaai.in and store at https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/sridhar-vembu-stops-hand-coding-adopts-ai-tools-gemini-and-claude",
+  "hashtags": [
+    "#SridharVembu",
+    "#Zoho",
+    "#GeminiAI",
+    "#AnthropicClaude",
+    "#AICoding",
+    "#SoftwareDevelopment",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#IndiaAI",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

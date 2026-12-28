@@ -1,0 +1,35 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+  "source_url": "https://deekoyaai.in/research/cmy2jzsbs000h3qfejkuysuea",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.41397v1",
+    "https://arxiv.org/pdf/2612.41397v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Cross-Carrier Composition Attacks: New Security Threat in LLM Agents",
+  "description": "Learn how researchers discovered cross-carrier composition attacks in pluggable LLM agent harnesses, bypassing single-component security detectors.",
+  "caption": "✅ LLM agent harnesses are facing a brand new security threat called cross-carrier composition attacks!\n✅ Researchers revealed how two modified components from different carriers bypass individual checks and violate security boundaries together.\n✅ The automated CrossCraft framework achieved a 50.8% attack success rate while evading state-of-the-art detectors.\n✅ Read more details on how skills, memory, and MCP tools can be exploited in multi-tenant workflows.\n\nSave this post & share with fellow developers! Follow @deekoya_ai for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/research/cmy2jzsbs000h3qfejkuysuea",
+  "hashtags": [
+    "#AIResearch",
+    "#LLMAgents",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#AISafety",
+    "#DeepSeek",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AIBreakthrough"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.41397v1",
+    "https://arxiv.org/pdf/2612.41397v1",
+    "https://arxiv.org/pdf/2612.41397v1",
+    "https://arxiv.org/pdf/2612.41397v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "✅ LLM agent harnesses are facing a brand new security threat called cross-carrier composition attacks!\n✅ Researchers revealed how two modified components from different carriers bypass individual checks and violate security boundaries together.\n✅ The automated CrossCraft framework achieved a 50.8% attack success rate while evading state-of-the-art detectors.\n✅ Read more details on how skills, memory, and MCP tools can be exploited in multi-tenant workflows.\n\nSave this post & share with fellow developers! Follow @deekoya_ai for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/research/cmy2jzsbs000h3qfejkuysuea\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#AIResearch #LLMAgents #CyberSecurity #ArtificialIntelligence #MachineLearning #AISafety #DeepSeek #TechNews #DeekoyaAI #AIBreakthrough",
+  "caption_short": "Cross-Carrier Composition Attacks: New Security Threat in LLM Agents\n\n#AIResearch #LLMAgents #CyberSecurity\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

@@ -1,0 +1,178 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+      "subtitle": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering…",
+      "stats": []
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the guardrails are designed…",
+      "points": [
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Google DeepMind is restricting Gemini cryptanalysis help while preserving defensive security and academic cryptography work."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "They are intended to prevent",
+          "desc": "They are intended to prevent assistance with breaking widely used schemes, weakening hardness assumptions underlying cryptography, or reducing gaps between computational complexity classes in ways…"
+        },
+        {
+          "title": "The update to Google’s Generative",
+          "desc": "The update to Google’s Generative AI Prohibited Use Policy remains planned rather than complete."
+        },
+        {
+          "title": "It will sit alongside existing",
+          "desc": "It will sit alongside existing restrictions on cyberattacks and chemical, biological, radiological or nuclear misuse."
+        },
+        {
+          "title": "The move follows extensive discussions",
+          "desc": "The move follows extensive discussions with defenders and engagement with the U.S. government."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
+      "points": [
+        {
+          "title": "Google and seven other companies",
+          "desc": "Google and seven other companies endorsed federal guidance to accelerate migration to post-quantum cryptography standards."
+        },
+        {
+          "title": "Google's Fairwind Program keeps vetted",
+          "desc": "Google's Fairwind Program keeps vetted defensive security access separate from the new cryptanalysis restrictions."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "The December 27, 2026 announcement",
+          "desc": "The December 27, 2026 announcement says the guardrails are designed to preserve defensive security, education and other scientific work, while a planned policy update will explicitly prohibit using…"
+        },
+        {
+          "title": "The restrictions target cryptanalysis",
+          "desc": "The restrictions target cryptanalysis, the study of attacks on cryptographic schemes."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "They are intended to prevent",
+          "desc": "They are intended to prevent assistance with breaking widely used schemes, weakening hardness assumptions underlying cryptography, or reducing gaps between computational complexity classes in ways…"
+        },
+        {
+          "title": "The update to Google’s Generative",
+          "desc": "The update to Google’s Generative AI Prohibited Use Policy remains planned rather than complete."
+        },
+        {
+          "title": "They are intended to prevent",
+          "desc": "They are intended to prevent assistance with breaking widely used schemes, weakening hardness assumptions underlying cryptography, or reducing gaps between computational complexity classes in ways…"
+        },
+        {
+          "title": "The update to Google’s Generative",
+          "desc": "The update to Google’s Generative AI Prohibited Use Policy remains planned rather than complete."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "They are intended to prevent",
+          "desc": "They are intended to prevent assistance with breaking widely used schemes, weakening hardness assumptions underlying cryptography, or reducing gaps between computational complexity classes in ways…"
+        },
+        {
+          "title": "The update to Google’s Generative",
+          "desc": "The update to Google’s Generative AI Prohibited Use Policy remains planned rather than complete."
+        },
+        {
+          "title": "It will sit alongside existing",
+          "desc": "It will sit alongside existing restrictions on cyberattacks and chemical, biological, radiological or nuclear misuse."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "They are intended to prevent",
+          "desc": "They are intended to prevent assistance with breaking widely used schemes, weakening hardness assumptions underlying cryptography, or reducing gaps between computational complexity classes in ways…"
+        },
+        {
+          "title": "The update to Google’s Generative",
+          "desc": "The update to Google’s Generative AI Prohibited Use Policy remains planned rather than complete."
+        },
+        {
+          "title": "It will sit alongside existing",
+          "desc": "It will sit alongside existing restrictions on cyberattacks and chemical, biological, radiological or nuclear misuse."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being…",
+        "The December 27, 2026 announcement says the guardrails are designed to preserve defensive…",
+        "SOURCE ARTICLE: Google DeepMind is restricting Gemini cryptanalysis help while preserving…",
+        "Google and seven other companies endorsed federal guidance to accelerate migration to…"
+      ],
+      "limits": [
+        "With a technical and investigative perspective, Miles analyzes security research…",
+        "He pays particular attention to model exploitation, data poisoning, attack automation…",
+        "Articles authored by Miles Okada are AI-generated and reviewed by Unite.AI’s editorial…"
+      ],
+      "verdict": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+  "description": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the guardrails are designed to preserve defensive AI tools…",
+  "caption": "🔥 Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks\n\nGoogle DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the guardrails are designed to preserve defensive AI tools mentioned: Gemini AI.\n\n✅ Google and seven other companies endorsed federal guidance to accelerate migration to post-quantum cryptography standards.\n✅ Google's Fairwind Program keeps vetted defensive security access separate from the new cryptanalysis restrictions.\n✅ The December 27, 2026 announcement says the guardrails are designed to preserve defensive security, education and other scientific work, while a planned policy…\n✅ The restrictions target cryptanalysis, the study of attacks on cryptographic schemes.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy6092ii00023q7ptri2waa7\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

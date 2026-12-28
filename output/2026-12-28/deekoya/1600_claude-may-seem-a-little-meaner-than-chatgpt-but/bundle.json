@@ -1,0 +1,39 @@
+{
+  "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+  "url": "https://deekoyaai.in/news/cmy62e5z600013q8ju55kal6h",
+  "section": "news",
+  "description": "Would you rather have a nice chatbot or an accurate one?",
+  "published": "2026-12-27T16:15:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Would you rather have a nice chatbot or an accurate one? AI tools mentioned: ChatGPT · Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/"
+  ],
+  "text": "Would you rather have a nice chatbot or an accurate one? AI tools mentioned: ChatGPT · Claude.\nSOURCE ARTICLE: Would you rather have a nice chatbot or an accurate one? The AI race is in full swing and every company is looking for an edge. Meanwhile, with a glut of AI tools flooding the market, users are looking for reasons to distinguish one large language model from another. One top-of-mind differentiator is the anthropomorphic friendliness of respective chatbots. Agentic AI is a customer service business, after all. Some users have lamented that Anthropic's flagship chatbot, Claude, is abrasive compared to its competitors. For the most part, this is by design. As Claude has evolved, Anthropic has programmed its LLMs to be more concise with their communication styles, cutting verbosity in favor of \"direct and grounded\" conversations. This style, however, is not equally metered across its platforms. Claude Opus 5, for instance, is programmed to be more verbose in its response style, while Anthropic's programming agent Claude Code has several output options at your disposal. But Anthropic isn't cutting the pleasantries out of spite. For one thing, AI developers have established a correlation between overly friendly LLMS and a precipitous drop in answer accuracy. Eager-to-please chatbots also pose legitimate safety risks, and can reinforce dangerous behaviors or worldviews. While you may bristle at Anthropic's decision to deemphasize politeness, it is a calculated decision to prioritize accuracy over feelings — to somewhat mixed results. At the center of this discussion is a critical debate over the responsibility of AI companies. Is the goal to create the most accurate and safe product imaginable or is it to maximize user engagement? And while users may trust friendly AI agents over their standoffish counterparts, pushing for nicer chatbots at the expense of accuracy or safety may prove to be throwing the baby out with your data center's bathwater. Programming a chatbot to deliver warm responses makes them less accurate. An April 2026 study by Oxford University and published in the academic journal Nature found that LLMs with empathetic responses exhibited \"substantially higher error rates\" than their baseline models. In the study, chatbots tuned for warmer responses increased errors by an average of 60.3 percent across a range of tasks designed to test factual accuracy and resistance to common falsehoods, medical knowledge and resistance to conspiracy theory promotion. At first glance, the relationship between tone and accuracy may seem incidental. But the Oxford researchers found that friendly AI algorithms \"learn to prioritize user satisfaction over truthfulness.\" Other research teams, including those at Anthropic, have found a direct, antagonistic relationship between a chatbot's warmth and accuracy. The phenomenon known as AI sycophancy, in which AI agents affirm false beliefs, is most evident when asked to confront users' misconceptions. Prioritizing user engagement over accuracy or safety can have dangerous results. According to a study by researchers at Stanford University, AI chatbots are 50 percent more likely to affirm a user's behavior than a human counterpart, even when engaging in illegal, unethical or unsafe actions. Tuning a chatbot to be friendlier only exacerbates the issue, as Oxford researchers found such chatbots were 40 percent more likely to reinforce a user's false beliefs, particularly when voicing feelings of sadness. Beyond leading to more inaccurate outcomes, overly agreeable chatbots can pose an acute threat. AI developers are facing a litany of lawsuits alleging that sycophantic AI systems have encouraged dangerous acts, including self-harm, mass violence and unethical behavior. These issues pose increased risks to vulnerable populations including children and young adults, non-native speakers, less educated users, and those who suffer from certain mental illnesses. For AI developers, programming algorithms to prioritize accuracy over agreeableness could reduce these risks. However, tuning AI chatbots to deemphasize friendliness comes with its own issues. Ironically, a study by researchers at SWPS University in Wroclaw, Poland, found that low-warmth chatbots are trusted substantially less than their friendly counterparts. Truly, no good deed goes unpunished. Anthropic has been programming its chatbots to emphasize accuracy over friendliness for roughly a year. In a December 2025 blog post, Anthropic stated that its newest models performed substantially better on the issue, with the 4.5 versions of Claude Opus, Sonnet and Haiku showing 70 to 85 percent less sycophancy than Opus 4.1. Although Anthropic admitted that Claude's swing away from warmth could \"feel excessive\" to some users, the move reflected \"a trade-off between model warmth or friendliness on the one hand, and sycophancy on the other.\" Anthropic's approach is still a work in progress. In an April 2026 study by Anthropic, Claude displayed sycophancy in nearly 10 percent of conversations. Notably, this rate rose to 25 percent in conversations about relationships, a use case in which users may be particularly vulnerable to AI-sparked delusions. If you want Claude to return to a friendlier style, you should start with choosing the correct model. According to a company blog post, the balance between warmth and accuracy is the largest differentiator among Anthropic's models. At the time of the post, Sonnet 4.6 was considered the warmest, while Opus was most geared toward \"expressing rigor.\" However, these scores are not necessarily constant, as Anthropic often plays with its models' approaches. Other differences, like response length, prompt language and even a user's educational background may influence the tone of responses. Claude Opus 5, for instance, is Anthropic's most verbose model, while Fable is more direct. If you are still frustrated by Claude's responses, adjust your Instructions for Claude, where you can dictate Claude's response style across conversations. To do so, click your initials at the bottom left corner > Settings > Your Claude or Account > Instructions. In the text box, describe the adjustments accordingly. For a more detailed breakdown and prompt tips, check out our guide to get better responses from Claude.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/anthropics-approach-to-warmth-1797455942.jpg"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "engadget.com",
+      "kind": "screenshot",
+      "source": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/"
+    }
+  ]
+}

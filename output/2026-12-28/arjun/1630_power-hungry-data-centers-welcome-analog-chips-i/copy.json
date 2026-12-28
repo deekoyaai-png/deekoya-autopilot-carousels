@@ -1,0 +1,179 @@
+{
+  "category": "HARDWARE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Analog Chips Arrive in 2027",
+      "subtitle": "Power-hungry data centers welcome new analog chips to run LLMs efficiently.",
+      "stats": [
+        {
+          "value": "2027",
+          "label": "Vanguard launch year"
+        },
+        {
+          "value": "120",
+          "label": "TOPS per watt by Mythic"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Mythic AI ka Vanguard chip",
+      "lead": "Chipmaker Mythic AI 2027 mein Vanguard launch karne wala hai, jo large language models ke heavy workloads handle karega.",
+      "points": [
+        {
+          "title": "Analog Computation",
+          "desc": "Computations directly memory mein perform honge using analog tech."
+        },
+        {
+          "title": "Bypass Bottleneck",
+          "desc": "Traditional GPUs ke power-draining von Neumann bottleneck ko bypass karega."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Data centers ki power hunger",
+      "lead": "",
+      "points": [
+        {
+          "title": "Rising Energy Demands",
+          "desc": "Data centers face mounting pressure due to surging energy demands for LLMs."
+        },
+        {
+          "title": "Idle GPU Problem",
+          "desc": "Traditional GPUs spend over half their time idling waiting for data movement."
+        },
+        {
+          "title": "Power Efficiency",
+          "desc": "Power efficiency across the board has become the binding constraint for AI."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "Efficiency numbers dekho",
+      "stats": [
+        {
+          "value": "120",
+          "label": "Vanguard TOPS per watt"
+        },
+        {
+          "value": "40",
+          "label": "EN100 TOPS per watt"
+        }
+      ],
+      "points": [
+        {
+          "title": "Mythic Vanguard",
+          "desc": "Mythic claims the Vanguard chip reaches 120 tera operations per second per watt."
+        },
+        {
+          "title": "EnCharge EN100",
+          "desc": "EnCharge claims the EN100 reaches 40 tera operations per second per watt."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "In-memory computing magic",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Data Movement",
+          "desc": "Calculations move directly to memory, eliminating energy-consuming data transit."
+        },
+        {
+          "title": "Electrical Conductance",
+          "desc": "Values are stored as electrical conductance in flash memory or resistive RAM."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ARCHITECTURE SHIFT",
+      "title": "Hybrid analog-digital design",
+      "lead": "",
+      "points": [
+        {
+          "title": "EnCharge EN100",
+          "desc": "Uses a network of switched capacitors mated to RAM holding network weights."
+        },
+        {
+          "title": "Mythic Vanguard",
+          "desc": "Combines analog flash memory with digital logic and on-chip SRAM."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on global AI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Diversification",
+          "desc": "Commercial exploration signals a potential diversification away from pure GPU dominance."
+        },
+        {
+          "title": "India Data Centers",
+          "desc": "Indian enterprises scaling AI infrastructure face similar power and cooling challenges."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Timeline and limits",
+      "lead": "",
+      "points": [
+        {
+          "title": "Vanguard Timeline",
+          "desc": "Mythic plans to finalize design in Q1 2027 and produce samples near end of 2027."
+        },
+        {
+          "title": "Inference Only",
+          "desc": "Vanguard is built strictly as an inference machine and cannot train LLMs."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Significantly lower power consumption for LLMs",
+        "Bypasses the traditional von Neumann bottleneck"
+      ],
+      "limits": [
+        "Vulnerable to manufacturing variations and temperature noise",
+        "Cannot perform LLM training tasks"
+      ],
+      "verdict": "Analog chips like Mythic's Vanguard offer a promising, power-efficient alternative to GPUs for running LLMs in 2027, despite hardware limitations."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+  "description": "Explore how Mythic AI and EnCharge AI are bringing analog chips in 2027 to solve data center power challenges for LLMs.",
+  "caption": "✅ Chipmaker Mythic AI is launching the Vanguard analog chip in 2027.\n✅ Designed to handle heavy LLM workloads and bypass the von Neumann bottleneck.\n✅ Hybrid analog-digital architectures achieve high tera operations per second per watt.\n✅ Important for sustainable data center scaling globally and in India.\n\nSave this post, share with tech friends, and follow @ai_by_arjun_dayaveer for more updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/power-hungry-data-centers-welcome-analog-chips-in-2027",
+  "hashtags": [
+    "#AnalogChips",
+    "#MythicAI",
+    "#DataCenters",
+    "#ArtificialIntelligence",
+    "#AIHardware",
+    "#TechNews",
+    "#Inference",
+    "#FutureTech",
+    "#DeepTech",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

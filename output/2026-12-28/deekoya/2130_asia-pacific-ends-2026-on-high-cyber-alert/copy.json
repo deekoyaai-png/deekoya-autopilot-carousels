@@ -1,0 +1,147 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Asia ends 2026 on high cyber alert",
+      "subtitle": "Suspected AI-assisted attack hits China payment sector",
+      "stats": [
+        {
+          "value": "2026",
+          "label": "Year ending with alerts"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Major cyber incidents in Asia",
+      "lead": "Asia-Pacific ends 2026 on high cyber alert following major security incidents.",
+      "points": [
+        {
+          "title": "Suspected AI attack",
+          "desc": "A suspected AI-assisted attack hits China's payment sector."
+        },
+        {
+          "title": "Data breaches",
+          "desc": "A string of data breaches puts millions of people's personal info at risk."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Millions at risk across region",
+      "lead": "",
+      "points": [
+        {
+          "title": "Personal info risk",
+          "desc": "Millions of people's personal information is put at risk across the region."
+        },
+        {
+          "title": "Payment sector hit",
+          "desc": "China's payment sector targeted in suspected AI-assisted attack."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Cyber alert status",
+      "stats": [
+        {
+          "value": "Millions",
+          "label": "People's info at risk"
+        }
+      ],
+      "points": [
+        {
+          "title": "Region wide impact",
+          "desc": "Data breaches affect multiple areas across the Asia-Pacific region."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SECURITY UPDATE",
+      "title": "AI-assisted threats grow",
+      "lead": "",
+      "points": [
+        {
+          "title": "New attack vectors",
+          "desc": "Suspected AI-assisted attacks pose fresh challenges to financial sectors."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DATA SAFETY",
+      "title": "Massive data breaches",
+      "lead": "",
+      "points": [
+        {
+          "title": "Millions affected",
+          "desc": "String of data breaches puts personal data in danger."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "High alert across Asia",
+      "lead": "",
+      "points": [
+        {
+          "title": "Regional security",
+          "desc": "Asia ends the year on high cyber alert as threats escalate."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Report details",
+      "lead": "",
+      "points": [
+        {
+          "title": "TechCrunch AI report",
+          "desc": "Reported on December 27, 2026 regarding Asia-Pacific cyber alerts."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Highlights growing AI-assisted threats"
+      ],
+      "limits": [
+        "Millions of people's data at risk",
+        "Payment sector targeted"
+      ],
+      "verdict": "Asia ends 2026 on high cyber alert with suspected AI attacks hitting China's payment sector and data breaches risking millions."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Asia Ends 2026 on High Cyber Alert with AI Attack on China Payment Sector",
+  "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China's payment sector and data breaches risk millions.",
+  "caption": "Asia ends 2026 on high cyber alert! 🚨\n\n✅ Suspected AI-assisted attack hits China's payment sector\n✅ String of data breaches puts millions at risk\n✅ Reported by TechCrunch AI on Dec 27, 2026\n✅ Stay updated with latest AI security news\n\nSave and share this post with your tech friends! Follow @deekoya_ai for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy64ivoj00013qddfm7c86p3",
+  "hashtags": [
+    "#AINews",
+    "#CyberSecurity",
+    "#China",
+    "#DataBreach",
+    "#TechNews",
+    "#AI",
+    "#DeekoyaAI",
+    "#AsiaNews",
+    "#SecurityAlert",
+    "#TechCrunch",
+    "#2026"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

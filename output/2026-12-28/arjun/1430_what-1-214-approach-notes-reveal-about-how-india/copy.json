@@ -1,0 +1,180 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "What 1,214 AI Approach Notes Reveal",
+      "subtitle": "Analysis of Code Kitchen 2026 auditions shows how developers design AI apps.",
+      "stats": [
+        {
+          "value": "1,214",
+          "label": "Analyzed notes"
+        },
+        {
+          "value": "63%",
+          "label": "Firestore choice"
+        },
+        {
+          "value": "5%",
+          "label": "Used agents"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Code Kitchen 2026 Auditions Analyzed",
+      "lead": "DEEKOYA AI examined 1,214 passing approach notes that achieved a score of 40 or higher out of 100.",
+      "points": [
+        {
+          "title": "Three Tracks",
+          "desc": "Evaluated across an AI code reviewer, a job application tracker, and a startup pitch builder."
+        },
+        {
+          "title": "114 Working Codes",
+          "desc": "Out of the total evaluated designs, 114 entrants proceeded to submit working code."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Pragmatic Architecture Choices",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cloud Stack Defaults",
+          "desc": "Gemini appeared in 93% of notes, Cloud Run in 94%, and Vertex AI in 70%."
+        },
+        {
+          "title": "Reliable Workflows",
+          "desc": "Developers prioritized foundational reliability and deterministic checks over complex setups."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DATABASE & TASKS",
+      "title": "Firestore Leads Database Picks",
+      "stats": [
+        {
+          "value": "63%",
+          "label": "Firestore usage"
+        },
+        {
+          "value": "50%",
+          "label": "Scheduled jobs"
+        }
+      ],
+      "points": [
+        {
+          "title": "Database Breakdown",
+          "desc": "Firestore led at 63% (766 notes), BigQuery followed at 15%, and Cloud SQL represented 12%."
+        },
+        {
+          "title": "Background Tasks",
+          "desc": "627 notes utilized scheduled or event-driven jobs like Pub/Sub or Cloud Functions."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "RETRIEVAL & PARSING",
+      "title": "How Retrieval & Parsing Are Used",
+      "lead": "",
+      "points": [
+        {
+          "title": "RAG Adoption",
+          "desc": "Retrieval over embeddings appeared in 24% of all notes and reached 39% on the pitch-builder track."
+        },
+        {
+          "title": "PDF Parsing",
+          "desc": "Nearly a third of pitch-builder notes planned to parse PDFs using Document AI or OCR."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "AGENT PREVALENCE",
+      "title": "True Multi-Agent Systems Are Rare",
+      "lead": "",
+      "points": [
+        {
+          "title": "Only 5% Mentioned Agents",
+          "desc": "Only 63 notes, or about 5%, mentioned agents in their designs."
+        },
+        {
+          "title": "Single Model Pipelines",
+          "desc": "Most participants designed pipelines featuring a single model call at the center."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "What This Means For Developers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Focus On Reliability",
+          "desc": "Highest-scoring notes showed restraint through deterministic checks preceding model calls."
+        },
+        {
+          "title": "Indian Developer Ecosystem",
+          "desc": "Widespread adoption of Google Cloud services and Firestore offers clear production-ready templates."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Design Planning & Next Steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cost Blind Spots",
+          "desc": "Fewer than one in five notes discussed cost, quotas, or rate limits."
+        },
+        {
+          "title": "Upcoming Seasons",
+          "desc": "Code Kitchen Season 01 episodes will test these design instincts on camera."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Pragmatic cloud stack choices",
+        "Strong focus on deterministic checks",
+        "Clear structured database usage"
+      ],
+      "limits": [
+        "Low discussion around cost and quotas",
+        "Minimal use of multi-agent systems"
+      ],
+      "verdict": "Indian developers favor reliable, single-model cloud architectures over speculative multi-agent setups during early prototyping."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+  "description": "Analysis of 1,214 Code Kitchen 2026 audition notes reveals insights into how Indian developers design AI applications, featuring Firestore, Gemini, and RAG patterns.",
+  "caption": "✅ Analysis of 1,214 Code Kitchen 2026 audition notes reveals how Indian developers build AI apps.\n✅ Firestore is the leading database choice, named in 63% of notes.\n✅ Gemini appeared in 93% of notes and Cloud Run in 94%.\n✅ True multi-agent systems appeared in only 5% of submissions.\n\nSave and share this post if you found it useful! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nExplore more at https://deekoyaai.in and shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/what-1-214-approach-notes-reveal-about-how-indian-developers-build-ai-apps",
+  "hashtags": [
+    "#AIDevelopers",
+    "#CodeKitchen",
+    "#Firestore",
+    "#GoogleCloud",
+    "#VertexAI",
+    "#ArtificialIntelligence",
+    "#TechNewsIndia",
+    "#AIApp",
+    "#MachineLearning",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

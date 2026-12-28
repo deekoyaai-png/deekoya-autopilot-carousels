@@ -1,0 +1,167 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Hugging Face AI Models Ko Use Karke Cloud Servers Par Attack!",
+      "subtitle": "Security researchers ne discover kiye 40+ malicious repos jo target kar rahe the cloud servers aur credentials.",
+      "stats": [
+        {
+          "value": "40+",
+          "label": "Malicious repositories found by JFrog"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Security Threat on AI Platforms",
+      "lead": "JFrog researchers ne Dec 23, 2026 ki report me expose kiya ki attackers AI models ke through cloud servers ko target kar rahe hain.",
+      "points": [
+        {
+          "title": "40+ Repositories",
+          "desc": "Set up ki gayi thi yeh test karne ke liye ki AI models import karne wale servers malicious code run kar sakte hain ya nahi."
+        },
+        {
+          "title": "Target fal.ai",
+          "desc": "Report ke mutabiq, kai clues point karte hain ki fal.ai iska likely target ho sakta hai, halanki breach confirm nahi hua."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "LoRA Adapters Aur Pickle Files Ka Khatra",
+      "lead": "",
+      "points": [
+        {
+          "title": "LoRA Adapters Target",
+          "desc": "Yeh activity un smaller files par focused thi jo existing AI model ko fine-tune karne ke liye use hote hain."
+        },
+        {
+          "title": "Python Pickle Objects",
+          "desc": "Kuch files ordinary weights jaise dikh rahe the par unme pickle objects the jo code run kar sakte hain jab trusted software load kare."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "ATTACK DETAILS",
+      "title": "Accounts Aur Uploads Ki Jankari",
+      "stats": [
+        {
+          "value": "17 sec",
+          "label": "Between SafeTensors & pickle switch"
+        }
+      ],
+      "points": [
+        {
+          "title": "Two Accounts Used",
+          "desc": "Naya account 'reyaelora7976' ne 40 repos post kiye, aur purana account 'introvoyz041' bhi use hua."
+        },
+        {
+          "title": "Rapid Changes",
+          "desc": "Ek repository ne valid SafeTensors aur malicious pickle content ke beech me sirf 17 seconds me switch kiya."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAISE KAAM KARTA HAI",
+      "title": "Sensitive Credentials Aur SSRF Probes",
+      "lead": "",
+      "points": [
+        {
+          "title": "Environment Variables",
+          "desc": "Ek malicious file ko design kiya gaya tha 15 environment variables read karne ke liye, jisme cloud credentials aur API keys ho sakte hain."
+        },
+        {
+          "title": "SSRF Testing",
+          "desc": "Servers ko trick karke internal services aur AWS/Google Cloud metadata par private requests bhejne ki koshish ki gayi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BROWSER PROBES",
+      "title": "Hidden Scripts In Hugging Face Space",
+      "lead": "",
+      "points": [
+        {
+          "title": "Branding Agency Disguise",
+          "desc": "Ek related Hugging Face Space branding agency website jaisa dikh raha tha."
+        },
+        {
+          "title": "Browser Scripts",
+          "desc": "Uss Space ke 4 pages me scripts the jo browser se internal services ko probe kar rahe the."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Cloud Workloads Aur AI Teams Ke Liye Risk",
+      "lead": "",
+      "points": [
+        {
+          "title": "Pre-Prompt Risk",
+          "desc": "Risk model ke prompt answer karne se pehle hi shuru ho jata hai jab software files download aur check karta hai."
+        },
+        {
+          "title": "Backend Software Testing",
+          "desc": "Attackers ne malformed files aur descriptions se test kiya ki backend software unexpected inputs ko kaise handle karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Defenders Aur Developers Ke Liye Safe Steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "Pin Downloads",
+          "desc": "Ensure karein ki loader exact file use kare jo inspection pass kar chuki hai, aur hash verify karein."
+        },
+        {
+          "title": "Isolated Workers",
+          "desc": "Model imports ko limited permissions wale isolated workers me run karein aur untrusted pickle files reject karein."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "JFrog ne timely indicators publish kiye defenders ke liye",
+        "Security teams logs check karke protect kar sakti hain"
+      ],
+      "limits": [
+        "Attackers AI model loader vulnerabilities ko target kar rahe hain",
+        "Credentials aur cloud metadata leak hone ka khatra hai"
+      ],
+      "verdict": "Cloud AI workloads run karne wali teams ko turant apne loaders secure karne chahiye, unverified pickle files block karni chahiye, aur credentials rotate karne chahiye."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Hugging Face AI Models Target Cloud Servers and Credentials in Security Threat",
+  "description": "Security researchers discover 40+ malicious Hugging Face repositories targeting cloud servers and credentials. Read details and safety steps.",
+  "caption": "🚨 Hugging Face AI Models ko use karke cloud servers aur sensitive credentials ko target karne ka mamla samne aaya hai!\n\n✅ JFrog researchers ne 40+ malicious repositories discover kiye jo AI model loaders ko target kar rahe the.\n✅ Attackers ne Python pickle objects aur SSRF probes ke zariye cloud settings read karne ki koshish ki.\n✅ AI development teams ke liye zaroori hai ki woh downloads pin karein aur unverified pickle files reject karein.\n✅ Defenders ke liye repository aur network indicators publish kiye gaye hain logs check karne ke liye.\n\n💾 Save this post for security awareness!\n🔄 Share with fellow developers and AI engineers!\n📌 Follow @deekoya_ai for more AI updates!\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n🔗 Source: https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag",
+  "hashtags": [
+    "#HuggingFace",
+    "#CyberSecurity",
+    "#AIModels",
+    "#CloudSecurity",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#Infosec",
+    "#CloudComputing",
+    "#DeekoyaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

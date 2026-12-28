@@ -1,0 +1,168 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "subtitle": "Gemini models ab nahi tod sakenge widespread cryptographic schemes.",
+      "stats": [
+        {
+          "value": "8",
+          "label": "AI labs and companies"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Gemini models ke liye nayi cryptanalysis safeguards",
+      "lead": "Modern cryptography internet ki security protect karti hai, par AI ke use se cryptanalysis ka risk accelerate ho raha hai.",
+      "points": [
+        {
+          "title": "Prohibited Use Policy update",
+          "desc": "Models ko use karke widely used cryptography ki security reduce karna ab prohibited hai."
+        },
+        {
+          "title": "Latest models par roll out",
+          "desc": "Safeguards ab Carbon aur Neon models par roll out ho rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Post-quantum encryption ki taraf transition",
+      "lead": "",
+      "points": [
+        {
+          "title": "December 2 advisory",
+          "desc": "NSA, CISA, aur Office of the National Cyber Director ne post-quantum encryption par migration accelerate karne ko kaha hai."
+        },
+        {
+          "title": "Industry pledge",
+          "desc": "Is critical transition ko support karne ke liye eight AI labs aur internet companies ne pledge kiya hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Safeguards aur unka scope",
+      "stats": [
+        {
+          "value": "8",
+          "label": "Labs and companies joined"
+        }
+      ],
+      "points": [
+        {
+          "title": "Hardness assumptions",
+          "desc": "Cryptography ke hardness assumptions ko weaken karne se rokna."
+        },
+        {
+          "title": "Complexity classes",
+          "desc": "Computational complexity classes ke gap ko reduce karne se rokna."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Defenders aur research ke liye access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Post-quantum migration",
+          "desc": "Cybersecurity defenders code ko post-quantum cryptography par port kar sakte hain."
+        },
+        {
+          "title": "Software security",
+          "desc": "Cryptographic libraries se software secure karna aur security reviews karna continue rahega."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Academic research aur education",
+      "lead": "",
+      "points": [
+        {
+          "title": "Textbook study",
+          "desc": "Cryptography aur cryptanalysis algorithms ki educational study support hoti rahegi."
+        },
+        {
+          "title": "Mathematical proofs",
+          "desc": "Mathematical proofs generate aur check karna jaise Signal protocol verification AlphaProof Code ke sath."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT",
+      "title": "Cybersecurity aur false positives",
+      "lead": "",
+      "points": [
+        {
+          "title": "Fairwind Program",
+          "desc": "Cyberdefenders ke sath kaam karke robust defenses promote kiye ja rahe hain."
+        },
+        {
+          "title": "False positives",
+          "desc": "Dual-use operations me unnecessary refusals kam karne ke liye safeguards refine ho rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Gemini availability aur restrictions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Limited impact",
+          "desc": "Guardrails se sirf kuch very specific requests affect honi chahiye."
+        },
+        {
+          "title": "Uninterrupted access",
+          "desc": "Developers aur researchers ke liye defensive security aur science parts me access maintain kiya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Post-quantum encryption transition me help",
+        "Defenders ke liye code porting aur security reviews chalu",
+        "Academic research aur math proofs support"
+      ],
+      "limits": [
+        "Dual-use operations me occasional false positives",
+        "Widespread cryptographic schemes todne par strict ban"
+      ],
+      "verdict": "Gemini ke naye cryptanalysis safeguards internet security ko strong banate hain bina developers ka essential work roke."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Dedicated cryptanalysis safeguards for Gemini by Google AI",
+  "description": "Google AI introduces cryptanalysis safeguards for Gemini models (Carbon and Neon) to prevent breaking widely used cryptography and support post-quantum encryption.",
+  "caption": "✅ Gemini models ko cryptanalysis risks se bachane ke liye nayi safeguards roll out ho rahi hain!\n✅ NSA aur CISA ki advisory ke baad post-quantum encryption par focus badh gaya hai.\n✅ Cybersecurity defenders ke liye code porting aur post-quantum transition chalu rahega.\n✅ Academic research aur mathematical proofs ke liye Gemini ka support bana rahega.\n\nSave this post, share with tech friends, and follow @deekoya_ai for more AI updates!\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy5z62r300013qbpkspv121b",
+  "hashtags": [
+    "#Gemini",
+    "#AI",
+    "#Cybersecurity",
+    "#Cryptography",
+    "#PostQuantum",
+    "#GoogleAI",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AIUpdates",
+    "#InformationSecurity"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

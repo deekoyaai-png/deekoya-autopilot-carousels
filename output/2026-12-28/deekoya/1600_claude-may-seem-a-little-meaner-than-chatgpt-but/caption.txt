@@ -1,0 +1,23 @@
+Kya aapko friendly chatbot chahiye ya accurate? 🤔 Anthropic ne Claude ko direct aur grounded banaya hai, lekin iske peeche ek bada scientific reason hai!
+
+✅ Oxford study kehti hai ki warm LLMs mein 60.3% higher error rates hote hain
+✅ AI sycophancy user ke false beliefs aur dangerous acts ko affirm kar sakti hai
+✅ Anthropic ke version 4.5 models mein 70-85% kam sycophancy dekhi gayi
+✅ Aap settings mein jaakar Claude ke instructions customize kar sakte hain
+
+Save this post agar aapko AI models ke hidden trade-offs samajhne hain! Share karo apne tech friends ke saath.
+
+Read more on https://deekoyaai.in
+Shop AI gear on https://shop.deekoyaai.in
+Source: https://deekoyaai.in/news/cmy62e5z600013q8ju55kal6h
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#ClaudeAI #ChatGPT #Anthropic #ArtificialIntelligence #AINews #TechNews #DeekoyaAI #MachineLearning #AIEthics #TechHinglish

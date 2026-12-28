@@ -1,0 +1,35 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+  "source_url": "https://deekoyaai.in/research/cmy2jzscz000s3qfeur4g6ln8",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.41317v1",
+    "https://arxiv.org/pdf/2612.41317v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Disconnected AI Agents & Policy Leases: New Research Paper Breakdown",
+  "description": "Explore the new research paper on offline AI agent authorization using budgeted policy leases and safe abstention under stale state.",
+  "caption": "AI agents working offline often face stale policy states and lack fresh authorization to execute tools securely.\n\nA new research paper by Muralidhar Kurni and Ramesh Krishnamaneni introduces budgeted policy leases and adaptive channel-factored inference (ACFI) to solve this.\n\n✅ Studies sound offline authorization using time-bounded predicate commitments\n✅ Achieves zero false authorizations in scripted tool simulations\n✅ Uses ACFI to compute exact messages efficiently\n✅ Authored by researchers from India and IBM USA\n\nSave this post to stay updated on AI research! Share with your tech network and follow @ai_by_arjun_dayaveer for more.\n\nRead more at https://deekoyaai.in/research/cmy2jzscz000s3qfeur4g6ln8\nExplore our shop: https://shop.deekoyaai.in\nSource: arXiv:2612.41317v1",
+  "hashtags": [
+    "#AIAgents",
+    "#AIResearch",
+    "#MachineLearning",
+    "#ArXiv",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AISafety",
+    "#CyberSecurity",
+    "#DeepLearning",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.41317v1",
+    "https://arxiv.org/pdf/2612.41317v1",
+    "https://arxiv.org/pdf/2612.41317v1",
+    "https://arxiv.org/pdf/2612.41317v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "AI agents working offline often face stale policy states and lack fresh authorization to execute tools securely.\n\nA new research paper by Muralidhar Kurni and Ramesh Krishnamaneni introduces budgeted policy leases and adaptive channel-factored inference (ACFI) to solve this.\n\n✅ Studies sound offline authorization using time-bounded predicate commitments\n✅ Achieves zero false authorizations in scripted tool simulations\n✅ Uses ACFI to compute exact messages efficiently\n✅ Authored by researchers from India and IBM USA\n\nSave this post to stay updated on AI research! Share with your tech network and follow @ai_by_arjun_dayaveer for more.\n\nRead more at https://deekoyaai.in/research/cmy2jzscz000s3qfeur4g6ln8\nExplore our shop: https://shop.deekoyaai.in\nSource: arXiv:2612.41317v1\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#AIAgents #AIResearch #MachineLearning #ArXiv #ArtificialIntelligence #TechNews #AISafety #CyberSecurity #DeepLearning #IndiaAI",
+  "caption_short": "Disconnected AI Agents & Policy Leases: New Research Paper Breakdown\n\n#AIAgents #AIResearch #MachineLearning\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}
