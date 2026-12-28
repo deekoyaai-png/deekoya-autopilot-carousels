@@ -1450,6 +1450,45 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T17:35:51.791417+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmy2jzsbs000h3qfejkuysuea",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "tokens": [
+        "2026",
+        "agent",
+        "arxiv",
+        "attack",
+        "attacks",
+        "chao",
+        "composition",
+        "cross-carrier",
+        "dec",
+        "deng",
+        "harnesses",
+        "llm",
+        "muchan",
+        "novel",
+        "pluggable",
+        "shen",
+        "shuai",
+        "surface",
+        "wang",
+        "xiaoyu",
+        "zhang"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
