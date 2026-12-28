@@ -1349,6 +1349,66 @@
       "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-28T19:30:23.469597+05:30"
+    },
+    "2026-12-28|deekoya|20:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "HqfHfhe-bP8",
+      "url": "https://www.youtube.com/shorts/HqfHfhe-bP8",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Dedicated cryptanalysis safeguards for Gemini by Google AI | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
+    },
+    "2026-12-28|deekoya|20:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "k6dVogoep6k",
+      "url": "https://www.youtube.com/shorts/k6dVogoep6k",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Dedicated cryptanalysis safeguards for Gemini by Google AI | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
+    },
+    "2026-12-28|deekoya|21:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "f9dRUD3E2iM",
+      "url": "https://www.youtube.com/shorts/f9dRUD3E2iM",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Asia Ends 2026 on High Cyber Alert with AI Attack on China Payment Sector | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
+    },
+    "2026-12-28|deekoya|21:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "bfOX71_MfjI",
+      "url": "https://www.youtube.com/shorts/bfOX71_MfjI",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Asia Ends 2026 on High Cyber Alert with AI Attack on China Payment Sector | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
+    },
+    "2026-12-28|arjun|21:00|arjun": {
+      "status": "posted",
+      "video_id": "-lPWBrjNw4M",
+      "url": "https://www.youtube.com/shorts/-lPWBrjNw4M",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Why AI Video Credits Run Out Fast: Higgsfield Costs & How to Save | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
+    },
+    "2026-12-28|arjun|22:00|arjun": {
+      "status": "posted",
+      "video_id": "oJyELIG9rYU",
+      "url": "https://www.youtube.com/shorts/oJyELIG9rYU",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Awesome Llm On Anything | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
     }
   },
   "telegram_reel": {
@@ -1646,6 +1706,16 @@
       "status": "posted",
       "message_id": 510,
       "recorded_at": "2026-12-28T19:30:23.469597+05:30"
+    },
+    "2026-12-28|deekoya|21:30": {
+      "status": "posted",
+      "message_id": 505,
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
+    },
+    "2026-12-28|arjun|22:00": {
+      "status": "posted",
+      "message_id": 521,
+      "recorded_at": "2026-12-28T22:40:39.720050+05:30"
     }
   }
 }

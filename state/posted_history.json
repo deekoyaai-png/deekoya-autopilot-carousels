@@ -1405,6 +1405,51 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T17:10:35.416974+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy64ivoj00013qddfm7c86p3",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "tokens": [
+        "2026",
+        "alert",
+        "asia-pacific",
+        "cyber",
+        "ends",
+        "high"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-28T17:10:39.600999+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/awesome-llm-on-anything",
+      "title": "Awesome Llm On Anything: Gaming AI tool & alternatives",
+      "tokens": [
+        "anything",
+        "awesome",
+        "llm"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
