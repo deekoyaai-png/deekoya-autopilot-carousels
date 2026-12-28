@@ -1429,6 +1429,16 @@
       "title": "Cross-Carrier Composition Attacks: New Security Threat in LLM Agents | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-28T23:05:51.899509+05:30"
+    },
+    "2026-12-28|arjun|23:30|arjun": {
+      "status": "posted",
+      "video_id": "HNJva0orVvU",
+      "url": "https://www.youtube.com/shorts/HNJva0orVvU",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Disconnected AI Agents & Policy Leases: New Research Paper Breakdown | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T00:50:23.201124+05:30"
     }
   },
   "telegram_reel": {
@@ -1741,6 +1751,11 @@
       "status": "posted",
       "message_id": 516,
       "recorded_at": "2026-12-28T23:08:45.638461+05:30"
+    },
+    "2026-12-28|arjun|23:30": {
+      "status": "posted",
+      "message_id": 522,
+      "recorded_at": "2026-12-29T00:50:23.201124+05:30"
     }
   }
 }
