@@ -1299,6 +1299,33 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T10:32:24.884872+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy62e5z600013q8ju55kal6h",
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "tokens": [
+        "but",
+        "chatgpt",
+        "claude",
+        "good",
+        "little",
+        "meaner",
+        "own",
+        "seem",
+        "your"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

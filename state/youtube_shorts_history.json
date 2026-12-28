@@ -1259,6 +1259,26 @@
       "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build A… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-28T15:37:30.209290+05:30"
+    },
+    "2026-12-28|deekoya|16:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "okHDXqKUiok",
+      "url": "https://www.youtube.com/shorts/okHDXqKUiok",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Claude vs ChatGPT: Why Anthropic Made Claude Less Friendly and More Accurate | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T16:02:25.026173+05:30"
+    },
+    "2026-12-28|deekoya|16:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "BgfLoBpZzrU",
+      "url": "https://www.youtube.com/shorts/BgfLoBpZzrU",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Claude vs ChatGPT: Why Anthropic Made Claude Less Friendly and More Accurate | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T16:02:25.026173+05:30"
     }
   },
   "telegram_reel": {
@@ -1536,6 +1556,11 @@
       "status": "posted",
       "message_id": 488,
       "recorded_at": "2026-12-28T15:37:30.209290+05:30"
+    },
+    "2026-12-28|deekoya|16:00": {
+      "status": "posted",
+      "message_id": 483,
+      "recorded_at": "2026-12-28T16:02:25.026173+05:30"
     }
   }
 }
