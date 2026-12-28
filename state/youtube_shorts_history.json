@@ -1279,6 +1279,66 @@
       "title": "Claude vs ChatGPT: Why Anthropic Made Claude Less Friendly and More Accurate | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-28T16:02:25.026173+05:30"
+    },
+    "2026-12-28|deekoya|17:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "wkLqPmCmsxI",
+      "url": "https://www.youtube.com/shorts/wkLqPmCmsxI",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Alibaba HappyShrimp 2.0 AI Music Model: Voice Cloning, Pricing & Features | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|deekoya|17:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "LtL0Ht27Kgk",
+      "url": "https://www.youtube.com/shorts/LtL0Ht27Kgk",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Alibaba HappyShrimp 2.0 AI Music Model: Voice Cloning, Pricing & Features | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|deekoya|19:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "2zvUZHAz_KQ",
+      "url": "https://www.youtube.com/shorts/2zvUZHAz_KQ",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Hugging Face AI Models Target Cloud Servers and Credentials in Security Threat | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|deekoya|19:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "UjumcYb2Nic",
+      "url": "https://www.youtube.com/shorts/UjumcYb2Nic",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Hugging Face AI Models Target Cloud Servers and Credentials in Security Threat | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "_zXVLzqpFqw",
+      "url": "https://www.youtube.com/shorts/_zXVLzqpFqw",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027 | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|arjun|18:30|arjun": {
+      "status": "posted",
+      "video_id": "K5IrSj2SGOk",
+      "url": "https://www.youtube.com/shorts/K5IrSj2SGOk",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Nvidia AI Chips Consume Up To 9% of World EUV Capacity in 2026 | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
     }
   },
   "telegram_reel": {
@@ -1561,6 +1621,16 @@
       "status": "posted",
       "message_id": 483,
       "recorded_at": "2026-12-28T16:02:25.026173+05:30"
+    },
+    "2026-12-28|deekoya|19:00": {
+      "status": "posted",
+      "message_id": 494,
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|arjun|18:30": {
+      "status": "posted",
+      "message_id": 499,
+      "recorded_at": "2026-12-28T19:01:57.784322+05:30"
     }
   }
 }

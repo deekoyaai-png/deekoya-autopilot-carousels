@@ -1326,6 +1326,59 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T13:31:53.329255+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy5fwtvb00053q7ak82kd2ag",
+      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+      "tokens": [
+        "attackers",
+        "cloud",
+        "credentials",
+        "face",
+        "hugging",
+        "models",
+        "sensitive",
+        "servers",
+        "target",
+        "use"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-28T13:31:57.676854+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy62qa8b00013q3zvx7lynj0",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "tokens": [
+        "2023",
+        "capacity",
+        "chips",
+        "euv",
+        "nvidia",
+        "use",
+        "world"
+      ],
+      "slot_ist": "18:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
