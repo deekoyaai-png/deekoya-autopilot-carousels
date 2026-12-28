@@ -1379,6 +1379,32 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T14:00:23.361104+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy6092ii00023q7ptri2waa7",
+      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+      "tokens": [
+        "attacks",
+        "cryptographic",
+        "deepmind",
+        "gemini",
+        "google",
+        "help",
+        "limiting",
+        "starts"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

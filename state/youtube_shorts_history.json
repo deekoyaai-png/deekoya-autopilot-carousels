@@ -1339,6 +1339,16 @@
       "title": "Nvidia AI Chips Consume Up To 9% of World EUV Capacity in 2026 | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|arjun|19:30|arjun": {
+      "status": "posted",
+      "video_id": "vb5f57AdB5c",
+      "url": "https://www.youtube.com/shorts/vb5f57AdB5c",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-28T19:30:23.469597+05:30"
     }
   },
   "telegram_reel": {
@@ -1631,6 +1641,11 @@
       "status": "posted",
       "message_id": 499,
       "recorded_at": "2026-12-28T19:01:57.784322+05:30"
+    },
+    "2026-12-28|arjun|19:30": {
+      "status": "posted",
+      "message_id": 510,
+      "recorded_at": "2026-12-28T19:30:23.469597+05:30"
     }
   }
 }
