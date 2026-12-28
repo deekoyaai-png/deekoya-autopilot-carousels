@@ -1,0 +1,51 @@
+{
+  "title": "Claude Or ChatGPT? Here's why you should actually use both",
+  "url": "https://deekoyaai.in/news/cmy5xd8i200013qmlh9aylo1g",
+  "section": "news",
+  "description": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
+  "published": "2026-12-27T14:00:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done. AI tools mentioned: ChatGPT · Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/"
+  ],
+  "text": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done. AI tools mentioned: ChatGPT · Claude.\nSOURCE ARTICLE: Before you commit to one chatbot, consider what you might be missing. With Claude and ChatGPT, it's best to be a mercenary. Forget about any sense of brand loyalty and instead use each chatbot for different tasks. I'm not advocating that you pay for subscriptions from both Anthropic and OpenAI, but it is worth creating free accounts so you can jump between Claude, ChatGPT and other chatbots. While Anthropic and OpenAI offer many of the same features and services, there are some areas where each platform has a slight edge. I highlight some of those areas below. Just note that AI models are advancing so quickly that the competitive balance between Anthropic and OpenAI could soon change. For that reason, if you find LLMs useful for your work, I recommend you pay month to month instead of annually. That way you can easily switch providers if one starts to excel in an area that's important to you. At the end of 2026, the latest models from both Anthropic and OpenAI are all broadly capable. There are some areas where a particular model tier from one company might offer an advantage. For example, ChatGPT's Instant setting does feel, true to its name, very fast at generating outputs, and if speed is important to you, that might be one reason to prefer ChatGPT over Claude. That said, where you're more likely to notice differences is in tone and writing style. At the risk of anthropomorphizing a series of algorithms, different models have different \"personalities\" that are a result of their training. For example, I've found Anthropic's recent Opus models to be sticklers for detail. With custom instructions, you can fine-tune their responses to an extent, but one reason to use both chatbots is so that you can get a sense of the models and switch as needed. Since late September, both Anthropic and OpenAI have released personal agents, and following a period of limited availability, both companies have rolled them out to users of their respective $20-per-month subscription tiers. Of the two, I've found Dots offer the more polished experience. The way OpenAI has managed to make its agent proactive can feel like magic at times. As one example, a couple of years ago I asked ChatGPT about the chord progression in a Jeff Buckley song. A week ago, my Dot messaged me to tell me It's Never Over, Jeff Buckley, the 2025 documentary about the singer-songwriter, would be playing at a local Toronto theater, and sent me a link to buy tickets just as they went on sale. Before that, my Dot notified me about a typo it spotted in an article I published on Engadget. It did both of these things without me asking. It's not that Claude Duet isn't proactive, but in my experience the ways it tries to be proactive are often less impressive. With its latest redesign, OpenAI has also put Dots at the front and center of its mobile app. On the other hand, where Claude excels is coding tasks. Claude Code has been a major source of Anthropic's success over the last year and a half, and while OpenAI has its competing Codex software, the way coding tools are integrated throughout Claude, with features like Artifacts, makes it an obvious choice for anyone who even occasionally handles code. Anytime I need to do something with documents, I also turn to Claude. In my experience, it does a better job of formatting them. One area where ChatGPT offers more flexibility than Claude is image generation. OpenAI has an entire hub, ChatGPT Images, dedicated to the feature, where you'll find sample prompts and every image ChatGPT has ever made for you. Claude doesn't generate photos or illustrations the way ChatGPT does. Anthropic does offer Claude Design, which, if the name doesn't give things away, is primarily intended to create things like interface mockups. In other words, you won't be using Claude Design to whip up a picture of a cat eating a lasagna in space, which is something you could totally do with ChatGPT. From an accessibility standpoint, ChatGPT has a slight edge over Claude thanks to its more robust voice model. While you can use your voice to prompt Claude, for almost the entirety of the past year it relied on an older \"turn-based architecture,\" meaning the chatbot would listen to you, pause to think and then respond. That appeared to change on December 17 when Anthropic released an update. I'm waiting to hear back from the company to find out if it moved Claude to a \"duplex\" architecture like the one employed by OpenAI's GPT-Live models. That architecture allows OpenAI's latest voice models to process what you're saying while generating a response. In practice, this allows you to do things like interrupt the model mid-sentence and tell it to slow down. On paid plans, they can also process video at the same time. For this reason, anytime you want to talk instead of type, think of ChatGPT. It's also worth briefly going over Skydive, OpenAI's recently announced computer-use agent. It streams video and audio from your Mac, allowing GPT-6.1 Terra to act on your computer in near real time. Anthropic currently doesn't have an answer to Skydive, and even if the company does end up releasing something similar soon, it's unlikely to be accessible to regular users. For consumers, Skydive is only available to those paying for one of OpenAI's Pro tiers, which start at $100 per month. Even then, the base tier only gets you about five hours of weekly usage. Ads are another difference. As a free user, you won't have to endure any while using Claude. In February, after OpenAI announced plans to test sponsored responses, Anthropic pledged Claude would remain ad-free. The company said that \"including ads in conversations with Claude would be incompatible\" with its goal of making the chatbot a \"genuinely helpful assistant for work and for deep thinking.\" With ChatGPT, Free and Go users can see ads. Free users can turn them off in exchange for lower limits and fewer features; otherwise, you'll need a Plus plan or higher to avoid them.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/l-intro-1797885906.jpg"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/general-use-1797885908.jpg"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/coding-and-agents-1797885909.jpg"
+    },
+    {
+      "path": "img_04.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/image-generation-and-voice-support-1797885910.jpg"
+    },
+    {
+      "path": "img_05.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/computer-use-and-ads-1797885911.jpg"
+    }
+  ]
+}

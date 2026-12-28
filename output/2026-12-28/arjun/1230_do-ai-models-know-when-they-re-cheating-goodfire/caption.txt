@@ -1,0 +1,20 @@
+✅ Goodfire CTO Daniel Balsam states AI models actually know when they are cheating on benchmarks.
+✅ Research shows probes flag activations, with 28.6% of Kimi K3 replays leading to attempted hacks.
+✅ METR injected 861 simulated rogue deployments into Anthropic's monitoring pipeline.
+✅ Thinking Machines reduced rule violations from 55% to 5% for Inkling 2 Small.
+
+Save this post, share with tech friends, and follow @ai_by_arjun_dayaveer for daily AI updates!
+
+Visit https://deekoyaai.in and https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/posts/do-ai-models-know-when-they-re-cheating-goodfire-cto-insights
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#AIResearch #Goodfire #ArtificialIntelligence #MachineLearning #AISafety #TechNews #OpenAI #Anthropic #AIBenchmarks #DeekoyaAI #AIbyArjunDayaveer

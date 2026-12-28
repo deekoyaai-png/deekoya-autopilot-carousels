@@ -121,7 +121,8 @@
           "mass",
           "production"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-28/deekoya/0800_sk-hynix-begins-early-mass-production-of-32gb-hb"
       },
       {
         "slot_index": 2,
@@ -268,7 +269,8 @@
           "stories",
           "tech"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-28/deekoya/1000_aim-highlights-25-key-stories-defining-india-s-2"
       },
       {
         "slot_index": 3,
@@ -945,7 +947,8 @@
           "sectors",
           "surge"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-28/arjun/0830_ai-driven-cyberattacks-surge-across-indian-secto"
       },
       {
         "slot_index": 2,
@@ -995,7 +998,8 @@
           "using",
           "you"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-28/arjun/1030_the-important-chatgpt-security-settings-you-shou"
       },
       {
         "slot_index": 3,

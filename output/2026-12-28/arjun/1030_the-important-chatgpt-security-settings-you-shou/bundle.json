@@ -1,0 +1,45 @@
+{
+  "title": "The important ChatGPT security settings you should be using",
+  "url": "https://deekoyaai.in/news/cmy66oj7j00013qze27dp9wm1",
+  "section": "news",
+  "description": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+  "published": "2026-12-27T18:15:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter. AI tools mentioned: ChatGPT."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/"
+  ],
+  "text": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter. AI tools mentioned: ChatGPT.\nSOURCE ARTICLE: ChatGPT quietly hoovers up your conversations, memories and location. Seven toggles buried in Settings hand the data back ChatGPT competes with the likes of Gemini and Meta AI on the daily. The rise of AI has created genuine cause for concern on an environmental and accuracy grounds, but these tools are clearly here to stay. Though it has its own flaws and has drawn plenty of criticism, the AI bot known as ChatGPT is used by more than 1.2 billion people every week, according to OpenAI. But ChatGPT and its competitors should never be seen as 100 percent reliable or, perhaps more pertinent, secure. Using ChatGPT to ask basic questions should always be backed up by doing your own research. If you're using ChatGPT on the daily, or even a couple times a week, it's important to keep yourself safe and secure. Here are the key privacy settings you should be taking advantage of on ChatGPT. Use temporary chats to make sure nothing sensitive stays behind When you have a conversation with ChatGPT, it will retain the things you say and information you give it. Future chats will use that information to build out the next conversation, but an AI chatbot probably isn't something you want knowing your most personal thoughts or information. When you start a temporary chat, the AI won't remember anything you've told it, and the conversation drops out of your history when you leave — though OpenAI says it may retain a copy for up to 30 days for safety purposes. You can turn it on by starting a new chat, then clicking the temporary chat icon, which is usually located in the top right. Make sure you also select Unpersonalized, which stops ChatGPT from using your saved memories and custom instructions. When you use ChatGPT, it tends to take what you say and figure out ways to use it for your benefit. It may remember something you said and fold that into the conversation, but it also uses what you say to personalize and target ads towards you. It can feel like an invasion of privacy, so you may want to turn it off. To do so, go to Settings, then Ads controls and turn off Personalize ads. You can give ChatGPT your exact location, but you may not want to When you connect to ChatGPT, it uses your IP address to narrow down a general location. It doesn't know your street address or where your apartment building may be, but it does use general location data to give you information on local establishments or nearby places. If, for some reason, you want ChatGPT to have your exact location, you can do so by going to Settings, then finding Data controls and then Location to grant it access, but unless you want something incredibly specific to your area, it's best to leave this off. ChatGPT also saves memories — useful details pulled from your conversations to make future replies more personal. You control all of it. Go to Settings, then Personalization, then Memory to review, update or delete saved memories, or turn memory off entirely. With it off, every conversation starts fresh. Improving ChatGPT's efficiency and accuracy is a good thing, but it comes at the expense of your privacy: with this setting turned on, OpenAI uses your interactions and data to improve the model for everyone. If you have no interest in this, you can opt out by going to Settings, then finding Data controls and toggling off Improve the model for everyone. ChatGPT also lets connect to it and work alongside each other — a risky proposition. Any apps that contain potentially sensitive information, such as finances or medical records, could be at risk of being exposed or unintentionally modified by a ChatGPT prompt. To turn off this integration, you'll need to go to Settings and find Plugins. Open up Permissions, then find the apps that are connected to ChatGPT. From here, you can revoke access to whichever app you want. Of course, even once you've done all these things and made ChatGPT feel more secure, it may come down to you just wanting to delete certain chats or your entire chat history. You can delete individual chats by finding the one you want, selecting the three dots next to it and selecting Delete. It's entirely possible to also delete your entire chat history, and you'll want to start by going to Settings, then Data Controls. On the web version, it's listed under Delete All, while iOS and Android devices label it as Clear Chat History or Archive Chat History.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/use-temporary-chats-to-make-sure-nothing-sensitive-stays-behind-1797502306.jpg"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/you-can-give-chatgpt-your-exact-location-but-you-may-not-want-to-1797502307.jpg"
+    },
+    {
+      "path": "img_04.jpg",
+      "caption": "engadget.com",
+      "kind": "photo",
+      "source": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/disconnect-third-party-app-access-1797502309.jpg"
+    }
+  ]
+}

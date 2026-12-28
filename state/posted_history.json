@@ -1194,6 +1194,58 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-28T07:00:46.970326+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy5xd8i200013qmlh9aylo1g",
+      "title": "Claude Or ChatGPT? Here's why you should actually use both",
+      "tokens": [
+        "actually",
+        "both",
+        "chatgpt",
+        "claude",
+        "here",
+        "should",
+        "use",
+        "you"
+      ],
+      "slot_ist": "12:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-28T07:01:07.121255+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/do-ai-models-know-when-they-re-cheating-goodfire-cto-insights",
+      "title": "Do AI Models Know When They're Cheating? Goodfire CTO Insights",
+      "tokens": [
+        "cheating",
+        "cto",
+        "goodfire",
+        "insights",
+        "know",
+        "models",
+        "they",
+        "when"
+      ],
+      "slot_ist": "12:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
