@@ -1718,6 +1718,31 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T15:40:44.197012+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/sk-hynix-begins-early-mass-production-of-32gb-hbm4e-for-ai",
+      "title": "SK Hynix Begins Early Mass Production of 32GB HBM4E for AI",
+      "tokens": [
+        "32gb",
+        "begins",
+        "early",
+        "hbm4e",
+        "hynix",
+        "mass",
+        "production"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
