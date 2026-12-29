@@ -1,0 +1,176 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Remove text from any video using AI",
+      "subtitle": "Erase captions, subtitles, titles and stickers without blur bars or crops!",
+      "stats": [
+        {
+          "value": "15 sec",
+          "label": "Max clip length"
+        },
+        {
+          "value": "50 MB",
+          "label": "Max file size"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AI Video Text Remover",
+      "lead": "Picsart aur AI video models ki madad se ab aap kisi bhi video se unwanted text, captions aur stickers ko easily erase kar sakte hain.",
+      "points": [
+        {
+          "title": "Background Rebuild",
+          "desc": "AI automatically text erase karke background ko frame by frame rebuild kar deta hai."
+        },
+        {
+          "title": "No Blur Or Crops",
+          "desc": "Bina kisi blurry patch ya crop ke original motion aur audio intact rehte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why creators are loving this tool",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Reshoots Needed",
+          "desc": "Pehle burned-in text ke liye reshoot ya blur patch lagana padta tha, ab ek sentence sab theek kar deta hai."
+        },
+        {
+          "title": "Browser Based",
+          "desc": "Ye tool AI Playground mein browser ke andar run hota hai, koi app install karne ki zaroorat nahi."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY SPECS & LIMITS",
+      "title": "Important file limits",
+      "stats": [
+        {
+          "value": "720p",
+          "label": "FLUX Video Edit"
+        },
+        {
+          "value": "4K",
+          "label": "Seedance 2.5 support"
+        }
+      ],
+      "points": [
+        {
+          "title": "MP4 Clips Only",
+          "desc": "Video text removal 15 seconds aur 50 MB tak ke MP4 clips par kaam karta hai."
+        },
+        {
+          "title": "Split Long Videos",
+          "desc": "Lande videos ke liye clip ko parts mein trim karke text remove kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Simple steps to clean video",
+      "lead": "",
+      "points": [
+        {
+          "title": "1. Upload Clip",
+          "desc": "Open the tool and upload an MP4 clip up to 15 seconds long in your browser."
+        },
+        {
+          "title": "2. Describe Text",
+          "desc": "Type what to erase, jaise 'the yellow captions at the bottom' ya 'title in top corner'."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Run and download",
+      "lead": "",
+      "points": [
+        {
+          "title": "3. Run Removal",
+          "desc": "AI text ko har frame mein erase karke background rebuild kar deta hai."
+        },
+        {
+          "title": "4. Download Clean Clip",
+          "desc": "Save the clean video, ya agar koi line reh gayi ho toh dobara run karein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHAT CAN BE REMOVED",
+      "title": "Types of elements you can erase",
+      "lead": "",
+      "points": [
+        {
+          "title": "Captions & Subtitles",
+          "desc": "Burned-in hardcoded subtitles aur captions ko hata kar naye subtitles add karein."
+        },
+        {
+          "title": "Overlays & Stickers",
+          "desc": "Price tags, title cards, stickers aur emojis ko hata kar footage reuse karein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "AI models and pricing access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Available AI Models",
+          "desc": "FLUX Video Edit, Seedance 2.5 Video Edit, Luma Ray 3.2 Edit aur Seedance 2.0 Mini ka use kar sakte hain."
+        },
+        {
+          "title": "Credits & Plans",
+          "desc": "Ye tool AI Playground par credits use karta hai, apne plan ke liye pricing page check karein."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "No app installation required, runs directly in browser",
+        "Rebuilds background smoothly without blur bars",
+        "Supports multiple AI models up to 4K resolution"
+      ],
+      "limits": [
+        "Limited to 15 seconds and 50 MB per clip",
+        "Fast motion or fine patterns may need a second run"
+      ],
+      "verdict": "Agar aapko apne videos se unwanted text, captions ya stickers hatane hain bina blur kiye, toh ye AI video text remover ek kamaal ka browser tool hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "How to Remove Text from a Video with AI | AI Video Text Remover Guide",
+  "description": "Learn how to remove text, captions, subtitles, and stickers from videos using AI tools like FLUX and Picsart without blur or crops. Follow simple steps.",
+  "caption": "Videos se unwanted text, captions ya stickers hatana ab hua super easy! 🎬✨\n\nAb AI models ki madad se aap bina kisi blur bar ya crop ke apne videos ko clean kar sakte hain.\n\n✅ 15 second aur 50 MB tak ke MP4 clips ke liye best\n✅ Background ko frame by frame automatically rebuild karta hai\n✅ FLUX Video Edit aur Seedance 2.5 jaise models support karta hai\n✅ Browser mein direct run hota hai, no app needed\n\nSave this post agar aapko bhi apne reels ya shorts clean karne hain, aur share karein apne creator doston ke saath!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy7fdmpe00013qyiiqqbf99j",
+  "hashtags": [
+    "#AITools",
+    "#VideoEditing",
+    "#ArtificialIntelligence",
+    "#Picsart",
+    "#ContentCreators",
+    "#TechNews",
+    "#VideoAITool",
+    "#AIbyArjunDayaveer",
+    "#HinglishTech",
+    "#AIUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,182 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "OpenAI Skydive Launch",
+      "subtitle": "A co-pilot seat, not an autopilot for your desktop.",
+      "stats": [
+        {
+          "value": "17x",
+          "label": "Faster than existing feature"
+        },
+        {
+          "value": "2 mins",
+          "label": "For tasks taking 11 mins"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "OpenAI launches Skydive agent",
+      "lead": "OpenAI Group PBC has launched Skydive, a new AI agent interface in the ChatGPT desktop app designed to monitor screens and perform actions as you speak.",
+      "points": [
+        {
+          "title": "Desktop App Interface",
+          "desc": "Launched on Mac first, and added Windows support on Dec. 18."
+        },
+        {
+          "title": "Live Video Feed",
+          "desc": "Watches live screen feed and accepts voice as a continuous stream."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Skydive is grabbing headlines",
+      "lead": "",
+      "points": [
+        {
+          "title": "Runs on GPT-6.1 Terra",
+          "desc": "Powered by the same model as existing computer use features."
+        },
+        {
+          "title": "Faster Plumbing",
+          "desc": "Starts the first step while you are still describing the rest."
+        },
+        {
+          "title": "Human in the Loop",
+          "desc": "Acts as a co-pilot where you sit next to it and direct it."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "SPEED & ACCURACY",
+      "title": "Speed upgrade with similar accuracy",
+      "stats": [
+        {
+          "value": "17x",
+          "label": "Faster reaction speed"
+        },
+        {
+          "value": "2 min",
+          "label": "Benchmark task completion"
+        }
+      ],
+      "points": [
+        {
+          "title": "Same Accuracy",
+          "desc": "OpenAI states accuracy was similar to the older feature."
+        },
+        {
+          "title": "Not A Better Decision-Maker",
+          "desc": "It operates faster to keep users in the loop without frustration."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAISE KAAM KARTA HAI?",
+      "title": "How Skydive handles tasks",
+      "lead": "",
+      "points": [
+        {
+          "title": "Manual Work Long Tail",
+          "desc": "Suited for tasks spanning apps that lack APIs or connectors."
+        },
+        {
+          "title": "Rekeying Info",
+          "desc": "Helps move data from emails to CRM or ERP systems easily."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "USE CASES",
+      "title": "Teaching software and accessibility",
+      "lead": "",
+      "points": [
+        {
+          "title": "Drawing on Screen",
+          "desc": "Can circle buttons or make changes when asked where settings are."
+        },
+        {
+          "title": "Assistive Voice Control",
+          "desc": "Helps people who have trouble controlling a mouse or keyboard."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "LIMITATIONS",
+      "title": "Where Skydive falls short",
+      "lead": "",
+      "points": [
+        {
+          "title": "Not for Unattended Automation",
+          "desc": "Takes control of your pointer and is built to be watched."
+        },
+        {
+          "title": "Privacy Concerns",
+          "desc": "Sees everything an employee sees with no way to exclude apps."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Usage allowances and plans",
+      "lead": "",
+      "points": [
+        {
+          "title": "$100-a-month plan",
+          "desc": "Provides about five hours a week of usage allowance."
+        },
+        {
+          "title": "Holiday Promotion",
+          "desc": "Plus and Business Standard plans get up to an hour of free time per week until Jan. 2."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "17x faster screen reaction speed",
+        "Great for manual chores and teaching software",
+        "Helpful voice accessibility tool"
+      ],
+      "limits": [
+        "Consumes usage limits fast",
+        "Lacks enterprise isolation controls",
+        "Speed shrinks human review window"
+      ],
+      "verdict": "Skydive is a fast, capable co-pilot for supervised tasks, but treat it as an assistant needing a person in the next seat rather than full automation."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "OpenAI Skydive AI Agent: Features, Speed, Pricing & Limits Explained",
+  "description": "Understand OpenAI Skydive, a desktop AI agent interface running on GPT-6.1 Terra. Learn about its 17x speed boost, use cases, pricing, and enterprise limits.",
+  "caption": "OpenAI has launched Skydive, a new AI agent interface for the ChatGPT desktop app that watches your screen and performs actions via voice.\n\n✅ Powered by GPT-6.1 Terra with a 17x speed increase\n✅ Ideal for manual tasks, teaching software, and accessibility\n✅ Consumes usage limits quickly on subscription plans\n✅ Enterprise controls and app exclusions are still missing\n\nSave this post to remember these details and share with your team! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nVisit https://deekoyaai.in and check out merch at https://shop.deekoyaai.in\n\nSource: SiliconANGLE AI\nhttps://deekoyaai.in/news/cmy7n734x00013qdthy44xwb6",
+  "hashtags": [
+    "#OpenAI",
+    "#SkydiveAI",
+    "#ChatGPT",
+    "#AIAgents",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#OpenAISkydive",
+    "#AIUpdates",
+    "#MachineLearning",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

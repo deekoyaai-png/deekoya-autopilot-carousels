@@ -1,0 +1,187 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "25 Key Stories Defining India's 2026 AI Shift",
+      "subtitle": "Analytics India Magazine highlights major developments in AI, space, and tech across India",
+      "stats": [
+        {
+          "value": "25",
+          "label": "Pivotal Stories"
+        },
+        {
+          "value": "1,000+",
+          "label": "GCCs in Bengaluru"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AIM releases 25-story tech retrospective",
+      "lead": "Analytics India Magazine published a comprehensive compilation covering India's technological advances and societal tensions across AI, space, and deep tech.",
+      "points": [
+        {
+          "title": "Space & Tech Milestones",
+          "desc": "Features ground-level coverage of private space achievements and sovereign AI challenges."
+        },
+        {
+          "title": "Societal Tensions",
+          "desc": "Documents the friction as AI transitions into everyday enterprise workflows and public systems."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Key developments shaping India's tech landscape",
+      "lead": "",
+      "points": [
+        {
+          "title": "Skyroot Vikram-1 Launch",
+          "desc": "Completed a launch featuring an all-carbon composite airframe and a fully 3D-printed engine."
+        },
+        {
+          "title": "Bidadi Land Protests",
+          "desc": "Farmers are protesting against land acquisition of 518 acres for Karnataka's planned AI township."
+        },
+        {
+          "title": "Bengaluru Tech Hub",
+          "desc": "Remains India's primary tech hub, hosting nearly 1,000 global capability centers employing over 6 lakh people."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "Scale of India's tech ecosystem in the report",
+      "stats": [
+        {
+          "value": "$22B+",
+          "label": "Bengaluru GCC Annual Revenue"
+        },
+        {
+          "value": "1,000+",
+          "label": "Hours of Northeast Audio"
+        }
+      ],
+      "points": [
+        {
+          "title": "Compute Bottlenecks",
+          "desc": "Compute shortages remain the central constraint hindering India's push for sovereign AI independent of global platforms."
+        },
+        {
+          "title": "IT Stocks Surge",
+          "desc": "Indian IT stocks surged over 22% despite muted earnings."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SPACE & AVIATION",
+      "title": "Private aerospace and commercial aviation updates",
+      "lead": "",
+      "points": [
+        {
+          "title": "Skyroot Aerospace",
+          "desc": "Achieved a key milestone for India's private space industry with the Vikram-1 rocket launch from Sriharikota."
+        },
+        {
+          "title": "AeroMach Platform",
+          "desc": "RayMach Technologies introduced AeroMach to solve data fragmentation across Indian airlines using AI and automation."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DATA & SECURITY",
+      "title": "Speech models and cybersecurity gaps",
+      "lead": "",
+      "points": [
+        {
+          "title": "MWire Labs Speech AI",
+          "desc": "Compiled over 1,000 hours of consent-backed field audio for Northeast Indian languages, ranking 18th on AIKosh."
+        },
+        {
+          "title": "Public Portal Vulnerabilities",
+          "desc": "Ethical hackers discovered basic security flaws in national exam portals like CBSE, NEET, and JEE over a two-month period."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WORKPLACE & ECONOMY",
+      "title": "Shifts in labor, corporate moves, and warnings",
+      "lead": "",
+      "points": [
+        {
+          "title": "Physical AI Training",
+          "desc": "Companies like Urban Company and Pronto have recorded physical labor using GoPros, motion-tracking gloves, and sensors."
+        },
+        {
+          "title": "Sridhar Vembu's Warning",
+          "desc": "Zoho co-founder warned that high AI valuations could represent a speculative bubble, comparing AI adoption to UPI."
+        },
+        {
+          "title": "Corporate Expansion",
+          "desc": "Persistent acquired Nagarro to expand its European footprint, while retail giant Kroger expanded headcount in Bengaluru."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Infrastructure constraints and local adaptations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sovereign Compute Limits",
+          "desc": "Financial and research constraints make direct competition with US and Chinese tech giants impractical, driving domain-specific models."
+        },
+        {
+          "title": "Coding Assistant Reliance",
+          "desc": "Millions of Indian developers rely on daily coding assistance from tools like Claude and ChatGPT."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Strong native manufacturing skills shown in private space innovations",
+        "Regional speech initiatives bring underrepresented languages into AI research",
+        "Industry-specific tools optimize complex supply chains and logistics"
+      ],
+      "limits": [
+        "Sovereign compute capacity remains severely constrained in India",
+        "Basic security vulnerabilities persist across critical public education and visa databases",
+        "Over-reliance on automated coding tools risks eroding core analytical skills"
+      ],
+      "verdict": "AIM's 25 stories capture India's 2026 tech shift, balancing impressive aerospace and regional AI progress with real challenges in compute bottlenecks, data ethics, and security."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "AIM Highlights 25 Key Stories Defining India's 2026 AI and Tech Shift",
+  "description": "Analytics India Magazine published 25 pivotal stories on India's 2026 AI, space, and tech developments, covering Skyroot, sovereign AI, and more.",
+  "caption": "✅ AIM published a compilation of 25 pivotal stories covering India's tech developments across 2026.\n✅ Skyroot Aerospace completed its Vikram-1 rocket launch with a 3D-printed engine.\n✅ Bidadi farmers are protesting against land acquisition for Karnataka's AI-driven township.\n✅ Compute shortages remain the central constraint for India's sovereign AI push.\n\nSave this post and share with tech enthusiasts!\n\nRead full details: https://deekoyaai.in/posts/aim-highlights-25-key-stories-defining-india-s-2026-ai-and-tech-shift\nExplore our shop: https://shop.deekoyaai.in\nSource: Analytics India Magazine",
+  "hashtags": [
+    "#IndiaAI",
+    "#AI2026",
+    "#AnalyticsIndiaMagazine",
+    "#Skyroot",
+    "#SovereignAI",
+    "#DeepTech",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#BengaluruTech",
+    "#DeekoyaAI",
+    "#AITrends",
+    "#IndianTech"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

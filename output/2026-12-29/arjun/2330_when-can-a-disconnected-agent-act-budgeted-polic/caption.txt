@@ -1,0 +1,23 @@
+🤖 Disconnected AI agents ke liye nayi research aayi hai! Jaaniye policy leases aur stale state authorization ke baare mein.
+
+✅ Study by Muralidhar Kurni & Ramesh Krishnamaneni on policy leases
+✅ Semantic ACFI takes 50.25 ms versus 477.39 ms for explicit quotient
+✅ Budgeted leases certify 92 ALLOW and 183 DENY with zero false auths
+✅ Focuses on conditional authorization gates, not end-to-end agent safety
+
+💾 Save this post for your AI research notes!
+🔄 Share with tech and AI enthusiast friends!
+📌 Follow @ai_by_arjun_dayaveer for daily AI updates!
+
+🌐 Visit https://deekoyaai.in and https://shop.deekoyaai.in
+🔗 Source: arXiv:2612.41317v1
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#AIAgents #ArtificialIntelligence #AISafety #ResearchPaper #MachineLearning #TechNews #arXiv #AIBot #IndiaAI #DeepLearning #TechUpdates #DeekoyaAI

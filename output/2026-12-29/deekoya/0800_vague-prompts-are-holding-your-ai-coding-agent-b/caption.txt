@@ -1,0 +1,26 @@
+🤖 Vague prompts aur AI coding agents ka sach aaya saamne new Senior SWE-bench benchmark mein!
+
+✅ Claude Fable 5 aur Opus 5 jaise 18 leading models par testing ki gayi
+✅ Code quality aur functional correctness ke beech ka bada gap dikha
+✅ Hints aur zyaada computing power se correctness toh badhi par code quality nahi
+✅ Fable 5 ne 34.6 percent top overall score banaya par cost bhi high thi
+
+Save karo is post ko aur share karo fellow developers ke saath!
+Follow @deekoya_ai for daily AI updates.
+
+🔗 https://deekoyaai.in/news/cmy7mn37h00013q450trdr0wj
+🛒 Shop AI gear at https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/news/cmy7mn37h00013q450trdr0wj
+
+🔗 Follow / visit us everywhere:
+🌐 Website: https://deekoyaai.in
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#SeniorSWEbench #AICoding #ClaudeAI #OpenAI #DeveloperTools #AIBenchmark #TechNewsIndia #CodingAgents #DeekoyaAI #MachineLearning #SoftwareEngineering

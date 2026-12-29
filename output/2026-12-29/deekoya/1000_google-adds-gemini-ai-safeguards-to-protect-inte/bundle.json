@@ -1,0 +1,122 @@
+{
+  "title": "Google Adds Gemini AI Safeguards to Protect Internet Encryption",
+  "url": "https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption",
+  "section": "posts",
+  "description": "Google DeepMind has introduced new safeguards in its Gemini Carbon and Neon models to prevent the AI from breaking cryptographic systems and internet security.",
+  "published": "2026-12-28T03:48:00+00:00",
+  "tags": [
+    "Google DeepMind",
+    "Gemini",
+    "Cybersecurity",
+    "Encryption",
+    "AI Safeguards"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: On December 27, 2026, Google DeepMind introduced new security safeguards for its Gemini Carbon and Neon AI models to stop them from being used to break cryptographic systems. Google is also updating its Generative AI Prohibited Use Policy to explicitly forbid actions that compromise cryptographic security."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "Google DeepMind added technical guardrails to Gemini Carbon and Neon to protect internet encryption. Google updated its Generative AI Prohibited Use Policy to ban cryptographic security compromises. The updates were informed by discussions with the US government and cybersecurity defenders. Legitimate security research and post-quantum cryptography migration will remain supported."
+    },
+    {
+      "heading": "What happened",
+      "text": "Google DeepMind announced on December 27, 2026, that it has introduced new security guardrails across its latest artificial intelligence models, Gemini Carbon and Gemini Neon. The new protections are designed to prevent the models from being misused to crack or weaken cryptographic systems that safeguard internet security. In addition to technical restrictions built into the models, Google is updating its Generative AI Prohibited Use Policy. The revised policy will explicitly prohibit activities that compromise cryptographic security, undermine the mathematical foundations of cryptography, or reveal vulnerabilities in popular encryption software."
+    },
+    {
+      "heading": "Background and context",
+      "text": "The announcement follows weeks of heightened concern from government entities regarding vulnerabilities in digital infrastructure. On December 8, 2026, government bodies issued a joint call for accelerated upgrades to cybersecurity systems. The US National Security Agency and other organizations have voiced worries over emerging risks to digital networks. Following these warnings, a coalition of major technology companies—including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle —declared an urgent requirement to move away from quantum cryptography. Meanwhile, research studies conducted by Anthropic and OpenAI identified weaknesses in some encryption systems used across the internet, though both companies stated that these findings did not pose an immediate danger to the public."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "Google DeepMind: The artificial intelligence research lab responsible for developing and deploying the safeguards in Gemini Carbon and Gemini Neon. US Government and Cybersecurity Defenders: Consulted by Google during the development of the new model guardrails. Technology Coalition: Industry peers including Amazon, Anthropic, Apple, Cloudflare, Meta, Microsoft, OpenAI, and Oracle who share concerns regarding digital infrastructure security."
+    },
+    {
+      "heading": "Technical Guardrails in Gemini Carbon and Neon",
+      "text": "Google DeepMind implemented technical measures in its Gemini Carbon and Neon models to identify and block prompts intended to undermine cryptographic schemes. The guardrails actively prevent the models from assisting in attempts to break cryptographic protections or expose flaws in widely used encryption tools."
+    },
+    {
+      "heading": "Generative AI Prohibited Use Policy Revision",
+      "text": "To complement the technical restrictions, Google is formalizing a ban on cryptographic compromises within its Generative AI Prohibited Use Policy. The policy change aims to set a clear boundary against using Google's AI technologies for breaking security protocols."
+    },
+    {
+      "heading": "Exemptions for Defensive Cybersecurity",
+      "text": "Google emphasized that the guardrails will not prevent legitimate defensive security operations. Developers and security researchers can continue using Gemini to transition existing codebases to post-quantum cryptography and build secure software using standard cryptographic libraries."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "Google stated that the new restrictions are expected to affect only a small volume of highly specific requests. However, the company acknowledged that the safeguards might occasionally block valid queries by mistake. Google indicated it plans to continuously refine the system to lower false refusal rates while maintaining protections over sensitive cryptographic mechanisms. 1. User submits a cryptographic query or prompt to Gemini Carbon or Neon → 2. System evaluates prompt against security guardrails and Prohibited Use Policy → 3. Defensive security and post-quantum migration tasks are approved; exploit attempts are blocked Diagram: DEEKOYA AI, based on the sources below."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "As artificial intelligence models gain advanced reasoning and code analysis capabilities, maintaining strict boundaries around core digital infrastructure becomes critical. Cryptographic protocols serve as the backbone for secure internet transactions and communications. Restricting AI models from generating targeted cryptographic exploits helps mitigate potential systemic security risks."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "In DEEKOYA AI's view, Google DeepMind's decision reflects a broader industry movement toward proactive restriction of high-risk AI capabilities. By setting clear policy rules and technical controls around cryptographic integrity, AI developers are attempting to balance advanced model features with cybersecurity standards."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "In DEEKOYA AI's view, Indian enterprises and software developers leveraging Gemini Carbon and Neon can expect uninterrupted access for standard development and cybersecurity tasks. Organizations working on software security upgrades or post-quantum cryptography transitions in India can continue relying on Gemini tools, provided their workflows align with defensive research definitions."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Google DeepMind plans to enhance and update these encryption safeguards over time as AI capabilities evolve. While the company announced the policy addition and technical guardrails, it has not disclosed specific details regarding the consequences or penalties for users who violate the new terms."
+    },
+    {
+      "heading": "Which Google AI models are affected by the new safeguards?",
+      "text": "The new cryptography safeguards have been added to Google DeepMind's Gemini Carbon and Gemini Neon models."
+    },
+    {
+      "heading": "Will these restrictions affect legitimate cybersecurity researchers?",
+      "text": "Google stated that legitimate cybersecurity research and defensive actions, such as transitioning code to post-quantum cryptography, will not be blocked."
+    },
+    {
+      "heading": "What penalties will users face if they violate the new policy?",
+      "text": "Google has not disclosed what actions or penalties will be applied to users who violate the updated policy."
+    },
+    {
+      "heading": "Sources",
+      "text": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption — Livemint AI (28 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which Google AI models are affected by the new safeguards?",
+      "a": "The new cryptography safeguards have been added to Google DeepMind's Gemini Carbon and Gemini Neon models."
+    },
+    {
+      "q": "Will these restrictions affect legitimate cybersecurity researchers?",
+      "a": "Google stated that legitimate cybersecurity research and defensive actions, such as transitioning code to post-quantum cryptography, will not be blocked."
+    },
+    {
+      "q": "What penalties will users face if they violate the new policy?",
+      "a": "Google has not disclosed what actions or penalties will be applied to users who violate the updated policy."
+    }
+  ],
+  "sources": [
+    "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html"
+  ],
+  "text": "Quick answer: On December 27, 2026, Google DeepMind introduced new security safeguards for its Gemini Carbon and Neon AI models to stop them from being used to break cryptographic systems. Google is also updating its Generative AI Prohibited Use Policy to explicitly forbid actions that compromise cryptographic security.\nKey takeaways: Google DeepMind added technical guardrails to Gemini Carbon and Neon to protect internet encryption. Google updated its Generative AI Prohibited Use Policy to ban cryptographic security compromises. The updates were informed by discussions with the US government and cybersecurity defenders. Legitimate security research and post-quantum cryptography migration will remain supported.\nWhat happened: Google DeepMind announced on December 27, 2026, that it has introduced new security guardrails across its latest artificial intelligence models, Gemini Carbon and Gemini Neon. The new protections are designed to prevent the models from being misused to crack or weaken cryptographic systems that safeguard internet security. In addition to technical restrictions built into the models, Google is updating its Generative AI Prohibited Use Policy. The revised policy will explicitly prohibit activities that compromise cryptographic security, undermine the mathematical foundations of cryptography, or reveal vulnerabilities in popular encryption software.\nBackground and context: The announcement follows weeks of heightened concern from government entities regarding vulnerabilities in digital infrastructure. On December 8, 2026, government bodies issued a joint call for accelerated upgrades to cybersecurity systems. The US National Security Agency and other organizations have voiced worries over emerging risks to digital networks. Following these warnings, a coalition of major technology companies—including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle —declared an urgent requirement to move away from quantum cryptography. Meanwhile, research studies conducted by Anthropic and OpenAI identified weaknesses in some encryption systems used across the internet, though both companies stated that these findings did not pose an immediate danger to the public.\nWho is involved: Google DeepMind: The artificial intelligence research lab responsible for developing and deploying the safeguards in Gemini Carbon and Gemini Neon. US Government and Cybersecurity Defenders: Consulted by Google during the development of the new model guardrails. Technology Coalition: Industry peers including Amazon, Anthropic, Apple, Cloudflare, Meta, Microsoft, OpenAI, and Oracle who share concerns regarding digital infrastructure security.\nTechnical Guardrails in Gemini Carbon and Neon: Google DeepMind implemented technical measures in its Gemini Carbon and Neon models to identify and block prompts intended to undermine cryptographic schemes. The guardrails actively prevent the models from assisting in attempts to break cryptographic protections or expose flaws in widely used encryption tools.\nGenerative AI Prohibited Use Policy Revision: To complement the technical restrictions, Google is formalizing a ban on cryptographic compromises within its Generative AI Prohibited Use Policy. The policy change aims to set a clear boundary against using Google's AI technologies for breaking security protocols.\nExemptions for Defensive Cybersecurity: Google emphasized that the guardrails will not prevent legitimate defensive security operations. Developers and security researchers can continue using Gemini to transition existing codebases to post-quantum cryptography and build secure software using standard cryptographic libraries.\nBenefits and limitations: Google stated that the new restrictions are expected to affect only a small volume of highly specific requests. However, the company acknowledged that the safeguards might occasionally block valid queries by mistake. Google indicated it plans to continuously refine the system to lower false refusal rates while maintaining protections over sensitive cryptographic mechanisms. 1. User submits a cryptographic query or prompt to Gemini Carbon or Neon → 2. System evaluates prompt against security guardrails and Prohibited Use Policy → 3. Defensive security and post-quantum migration tasks are approved; exploit attempts are blocked Diagram: DEEKOYA AI, based on the sources below.\nWhy it matters: As artificial intelligence models gain advanced reasoning and code analysis capabilities, maintaining strict boundaries around core digital infrastructure becomes critical. Cryptographic protocols serve as the backbone for secure internet transactions and communications. Restricting AI models from generating targeted cryptographic exploits helps mitigate potential systemic security risks.\nImpact on the global AI industry: In DEEKOYA AI's view, Google DeepMind's decision reflects a broader industry movement toward proactive restriction of high-risk AI capabilities. By setting clear policy rules and technical controls around cryptographic integrity, AI developers are attempting to balance advanced model features with cybersecurity standards.\nWhat it means for users and businesses in India: In DEEKOYA AI's view, Indian enterprises and software developers leveraging Gemini Carbon and Neon can expect uninterrupted access for standard development and cybersecurity tasks. Organizations working on software security upgrades or post-quantum cryptography transitions in India can continue relying on Gemini tools, provided their workflows align with defensive research definitions.\nWhat happens next: Google DeepMind plans to enhance and update these encryption safeguards over time as AI capabilities evolve. While the company announced the policy addition and technical guardrails, it has not disclosed specific details regarding the consequences or penalties for users who violate the new terms.\nWhich Google AI models are affected by the new safeguards?: The new cryptography safeguards have been added to Google DeepMind's Gemini Carbon and Gemini Neon models.\nWill these restrictions affect legitimate cybersecurity researchers?: Google stated that legitimate cybersecurity research and defensive actions, such as transitioning code to post-quantum cryptography, will not be blocked.\nWhat penalties will users face if they violate the new policy?: Google has not disclosed what actions or penalties will be applied to users who violate the updated policy.\nSources: Google adds new Gemini AI safeguards to prevent models from breaking internet encryption — Livemint AI (28 Dec 2026)\nSOURCE (livemint.com): Google DeepMind has launched new security measures for its latest AI models, Carbon and Neon, to prevent them from being misused to break widely used cryptographic systems. The announcement was made on December 27, 2026, amid growing concerns about the potential risks posed by advanced artificial intelligence modelsto internet security and encryption technologies.The actions are meant to prevent requests that might compromise existing encryption protections or reveal weaknesses in popular encryption programmes, the Google-backed artificial intelligence research firm said. Google will also be adding a new prohibition on cryptographic security compromises to its Generative AI Prohibited Use Policy, along with the technical changes.Google updates Gemini models with new cryptography safeguardsGoogle DeepMind is adding more guardrails to help ensure that Gemini is not used to compromise cryptographic schemes, weaken the mathematical underpinnings of cryptography, or find any other means of breaking cryptographic protections, in a blog post on December 27.The safeguards are being added in the Gemini Carbon and Neon and will be enhanced in the future. The changes have been made based on discussions with cybersecurity defenders and interactions with the US government, Google said.The company hasn't said what it would do to users who break the new policy. However, it said the restrictions are expected to affect only a limited number of highly specific requests.Developers can still use Gemini for cybersecurity workGoogle explained that the new protections won't block people from doing legitimate cybersecurity research and defensive actions. Developers and security researchers will be free to move their existing code to post-quantum cryptography and make software more secure with cryptographic libraries through Gemini.The company admitted it can sometimes prevent valid requests. It said it would continue refining the system to reduce unnecessary refusals while protecting sensitive cryptographic technologies.Growing concerns over AI threats to internet encryptionThe announcement follows weeks of worries, expressed by the US National Security Agency and other government bodies, regarding new threats to digital infrastructure. Government agencies released a statement on December 8, 2026, calling for more speedy cybersecurity system upgrades.This was followed by a coalition of Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle declaring an urgent need to move away from quantum cryptography.The concerns also coincided with a series of research studies by Anthropic and OpenAI that found vulnerabilities in some of the cryptographic systems that secure the internet. However, both companies indicated that the findings did not represent an immediate threat to the public.Google's recent action underscores the importance of protecting AI systems as they become more powerful, especially in domains that may affect the encryption methods that safeguard sensitive online data.",
+  "images": [
+    {
+      "path": "img_03.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption/opengraph-image"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "livemint.com",
+      "kind": "screenshot",
+      "source": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption"
+    }
+  ]
+}

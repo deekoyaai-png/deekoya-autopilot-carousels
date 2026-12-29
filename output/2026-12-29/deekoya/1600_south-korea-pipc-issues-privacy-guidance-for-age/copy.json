@@ -1,0 +1,188 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "South Korea's New AI Privacy Rules",
+      "subtitle": "PIPC issues official guidance making businesses legally responsible for agentic AI actions.",
+      "stats": [
+        {
+          "value": "36",
+          "label": "Experts in advisory council"
+        },
+        {
+          "value": "16",
+          "label": "Organizations interviewed"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Agentic AI Privacy Guide Released",
+      "lead": "South Korea's PIPC released the Agentic AI Personal Information Processing Guide on December 28, 2026, setting strict privacy rules.",
+      "points": [
+        {
+          "title": "Existing Law Applied",
+          "desc": "Applies South Korea's Personal Information Protection Act to autonomous AI deployments instead of passing new laws."
+        },
+        {
+          "title": "Risk-Management Model",
+          "desc": "Released alongside a revised AI privacy risk-management model for developers and system operators."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Legal Accountability Defined",
+      "lead": "",
+      "points": [
+        {
+          "title": "Business Responsibility",
+          "desc": "Businesses remain legally accountable for personal data even when AI agents act autonomously on their behalf."
+        },
+        {
+          "title": "Technical Tool Only",
+          "desc": "An AI agent is treated as a technical processing mechanism, not an independent legal entity."
+        },
+        {
+          "title": "Model Provider Status",
+          "desc": "Providers training proprietary models on conversational data become separate data controllers."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY FRAMEWORK STATS",
+      "title": "Governance & Expert Input",
+      "stats": [
+        {
+          "value": "36",
+          "label": "Council Experts"
+        },
+        {
+          "value": "16",
+          "label": "Organisations Interviewed"
+        }
+      ],
+      "points": [
+        {
+          "title": "Public-Private Council",
+          "desc": "The framework was informed by a council comprising 36 diverse industry and legal experts."
+        },
+        {
+          "title": "Domestic & Global Input",
+          "desc": "Detailed interviews were conducted with 16 domestic and overseas institutions."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ACCESS & PERMISSIONS",
+      "title": "Strict Data Minimization",
+      "lead": "Controllers must map out data flows and restrict agents strictly to permissions needed for specific tasks.",
+      "points": [
+        {
+          "title": "Task-Specific Limits",
+          "desc": "An agent calculating shipping fees may access regional delivery details but must not access a detailed street address."
+        },
+        {
+          "title": "Technical Controls",
+          "desc": "Recommended mechanisms include temporary permissions, separate read/write privileges, and system-level restrictions."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MEMORY & USER RIGHTS",
+      "title": "Managing Agent Memory",
+      "lead": "The guide mandates strict separation between temporary task memory and long-term personalization memory.",
+      "points": [
+        {
+          "title": "Data Deletion Rights",
+          "desc": "Data must be deleted once retention periods expire or purposes are fulfilled, with full user rights to edit or delete."
+        },
+        {
+          "title": "Training Restrictions",
+          "desc": "Using stored memory records for proprietary AI model training requires a distinct legal basis assessment."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "TASK RISK CLASSIFICATION",
+      "title": "Autonomy vs Human Oversight",
+      "lead": "",
+      "points": [
+        {
+          "title": "Low-Risk Autonomy",
+          "desc": "Lookups, summaries, and initial drafts can run fully autonomously within preset parameters."
+        },
+        {
+          "title": "High-Impact Review",
+          "desc": "High-impact or difficult-to-reverse actions require prior human review and genuine oversight."
+        },
+        {
+          "title": "No Liability Shifting",
+          "desc": "Review mechanisms cannot be structured to shift system failure liability onto end users."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Technical Vulnerabilities & Mitigation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Prompt Injection Defense",
+          "desc": "Mitigates security exploits where malicious instructions in external content trigger unauthorized data exposure."
+        },
+        {
+          "title": "Execution Logging",
+          "desc": "Recommends issuing distinct system identities for agents and enforcing traceable execution logs."
+        },
+        {
+          "title": "AI Red Teaming",
+          "desc": "Operators should run privacy-focused AI red teaming through structured adversarial testing."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Establishes operational clarity for businesses deploying agentic AI systems",
+        "Protects user data rights and mandates clear memory deletion controls"
+      ],
+      "limits": [
+        "Voluntary risk models rely heavily on self-regulation by system operators",
+        "Does not shield businesses from statutory protection duties if flaws occur"
+      ],
+      "verdict": "South Korea's PIPC sets a major regulatory precedent, establishing that software autonomy does not diminish corporate legal liability over personal data."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "South Korea PIPC Issues Privacy Guidance for Agentic AI Systems | Deekoya AI",
+  "description": "South Korea's PIPC issues privacy guidance for agentic AI systems, mandating that businesses remain legally responsible for autonomous data handling.",
+  "caption": "South Korea's privacy regulator has issued official guidance making businesses legally responsible for personal data handled by agentic AI systems.\n\n✅ Businesses remain accountable as personal data controllers even when AI agents act autonomously.\n✅ Strict separation required between temporary task memory and long-term personalization memory.\n✅ High-impact or difficult-to-reverse actions require prior human review.\n✅ Data minimization rules restrict agents to only necessary permissions.\n\nSave this post and follow @deekoya_ai for more AI updates!\n\nVisit https://deekoyaai.in and check out https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/south-korea-pipc-issues-privacy-guidance-for-agentic-ai-systems",
+  "hashtags": [
+    "#AgenticAI",
+    "#AIprivacy",
+    "#SouthKoreaAI",
+    "#AIGovernance",
+    "#ArtificialIntelligence",
+    "#DataProtection",
+    "#AIRegulation",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#MachineLearning",
+    "#PrivacyLaw"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

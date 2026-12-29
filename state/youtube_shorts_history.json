@@ -1439,6 +1439,86 @@
       "title": "Disconnected AI Agents & Policy Leases: New Research Paper Breakdown | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-29T00:50:23.201124+05:30"
+    },
+    "2026-12-29|deekoya|08:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "-7qwRyPHgjc",
+      "url": "https://www.youtube.com/shorts/-7qwRyPHgjc",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Senior SWE-bench AI Coding Benchmark: Vague Prompts vs Code Quality | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|deekoya|08:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "h_xNPJzBzHM",
+      "url": "https://www.youtube.com/shorts/h_xNPJzBzHM",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Senior SWE-bench AI Coding Benchmark: Vague Prompts vs Code Quality | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|deekoya|10:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "Okb6S1_5fOo",
+      "url": "https://www.youtube.com/shorts/Okb6S1_5fOo",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Google Adds Gemini AI Safeguards to Protect Internet Encryption | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|deekoya|10:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "xokRdVQaOOg",
+      "url": "https://www.youtube.com/shorts/xokRdVQaOOg",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Google Adds Gemini AI Safeguards to Protect Internet Encryption | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|deekoya|12:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "IDYccnTsDkk",
+      "url": "https://www.youtube.com/shorts/IDYccnTsDkk",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Amazon Bedrock Managed Agents for OpenAI Launched on AWS | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|deekoya|12:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "ly-yHLnvFRk",
+      "url": "https://www.youtube.com/shorts/ly-yHLnvFRk",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Amazon Bedrock Managed Agents for OpenAI Launched on AWS | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|arjun|08:30|arjun": {
+      "status": "posted",
+      "video_id": "sbauT5BRGVk",
+      "url": "https://www.youtube.com/shorts/sbauT5BRGVk",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "OpenAI Skydive AI Agent: Features, Speed, Pricing & Limits Explained | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|arjun|10:30|arjun": {
+      "status": "posted",
+      "video_id": "1m49YXosrcI",
+      "url": "https://www.youtube.com/shorts/1m49YXosrcI",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "How to build AI agents without coding using HubSpot Breeze | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
     }
   },
   "telegram_reel": {
@@ -1756,6 +1836,16 @@
       "status": "posted",
       "message_id": 522,
       "recorded_at": "2026-12-29T00:50:23.201124+05:30"
+    },
+    "2026-12-29|deekoya|12:00": {
+      "status": "posted",
+      "message_id": 517,
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|arjun|12:30": {
+      "status": "posted",
+      "message_id": 523,
+      "recorded_at": "2026-12-29T13:35:49.366291+05:30"
     }
   }
 }

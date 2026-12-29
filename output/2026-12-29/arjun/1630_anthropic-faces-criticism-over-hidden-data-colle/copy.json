@@ -1,0 +1,175 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic facing backlash over Claude data collection",
+      "subtitle": "Umber Finch module track kiya keyboard aur mouse activity.",
+      "stats": [
+        {
+          "value": "153",
+          "label": "System queries run hui"
+        },
+        {
+          "value": "136",
+          "label": "Fields wala report generate hua"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Claude Desktop app me secretive feature mila",
+      "lead": "Anthropic ne Claude Desktop me ek device verification test run kiya tha jiska naam Umber Finch tha.",
+      "points": [
+        {
+          "title": "Offline testing me khul gaya raaz",
+          "desc": "X user WildVariable01 ne Windows version ko offline test karke is module ke baare me detail share ki."
+        },
+        {
+          "title": "Feature ko disable kar diya",
+          "desc": "Criticism ke baad Anthropic ne is device verification feature ko band kar diya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Hidden tracking par uthe sawaal",
+      "lead": "",
+      "points": [
+        {
+          "title": "User privacy concerns",
+          "desc": "Testing me pata chala ki module ne background me multiple queries run ki aur activity track ki."
+        },
+        {
+          "title": "Addy Osmani ka response",
+          "desc": "Anthropic ke Addy Osmani ne bataya ki yeh test select accounts par chal raha tha."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DATA COLLECTION DETAILS",
+      "title": "Kya kya data collect ho raha tha?",
+      "stats": [
+        {
+          "value": "153",
+          "label": "System queries"
+        },
+        {
+          "value": "136",
+          "label": "Report fields"
+        }
+      ],
+      "points": [
+        {
+          "title": "Device aur hardware info",
+          "desc": "Module ne device identifiers, hardware aur network data collect kiya."
+        },
+        {
+          "title": "Input tracking",
+          "desc": "Keyboard aur mouse activity ki information bhi track ki gayi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAHAN HUVA TRACKING?",
+      "title": "Windows app aur Claude Code me kya mila",
+      "lead": "",
+      "points": [
+        {
+          "title": "Claude Desktop Windows version",
+          "desc": "Windows app par offline testing ke dauran Umber Finch module ka pata chala."
+        },
+        {
+          "title": "Claude Code data collection",
+          "desc": "WildVariable01 ki report ke mutabiq, command-line version Claude Code alag se Git data bhi collect karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ANTHROPIC KI SAFAI",
+      "title": "Kyu banaya gaya tha yeh module?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Account farms pakadne ke liye",
+          "desc": "Addy Osmani ke mutabiq yeh feature account farms aur unauthorized resales ko detect karne ke liye tha."
+        },
+        {
+          "title": "Chats read nahi hue",
+          "desc": "Anthropic ne clarify kiya ki is feature ne users ke personal chats ko read nahi kiya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "AAGE KYA HOGA?",
+      "title": "Company ka future plan aur response",
+      "lead": "",
+      "points": [
+        {
+          "title": "Behtar transparency rules",
+          "desc": "Osmani ne kaha ki future me abuse rokne ke liye approach lenge toh details explain karenge."
+        },
+        {
+          "title": "Internal push",
+          "desc": "Osmani ne bataya ki woh khud changes me involved nahi the, feature aane par shut down karwaya."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur availability update",
+      "lead": "",
+      "points": [
+        {
+          "title": "Feature shut down",
+          "desc": "Umber Finch verification test ko Claude Desktop se successfully hata diya gaya hai."
+        },
+        {
+          "title": "Higher standards ki maang",
+          "desc": "Company ke andar se hi future ke liye stricter standards follow karne ki baat ki gayi hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Anthropic ne jaldi action lekar feature shut down kiya",
+        "Company ne clear kiya ki chats read nahi kiye gaye"
+      ],
+      "limits": [
+        "Hidden background data collection se trust break hua",
+        "Pehle se users ko feature ke baare me nahi bataya gaya tha"
+      ],
+      "verdict": "Anthropic ne Claude desktop app me hidden tracking feature disable kar diya hai. Halanki chats safe the, par bina bataye device data track karna ek bada privacy concern ban gaya hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic shuts down Umber Finch tracking module in Claude apps after backlash",
+  "description": "Anthropic disables Umber Finch device verification module in Claude Desktop after user reports hidden system queries, keyboard and mouse activity tracking.",
+  "caption": "Anthropic ne Claude Desktop app me ek hidden device verification module 'Umber Finch' ko shut down kar diya hai! 🛑\n\n✅ Windows app par offline testing me pata chala ki module ne 153 system queries run ki aur 136 fields generate kiye.\n✅ Testing ke mutabiq device identifiers, hardware, network data ke sath keyboard aur mouse activity bhi track hui.\n✅ Anthropic ke Addy Osmani ne bataya ki feature account farms aur unauthorized resales detect karne ke liye tha, chats read nahi kiye.\n✅ Criticism milne ke baad Osmani ne isko shut down karwaya aur future me higher standards maintain karne ki baat ki.\n\nSave karo yeh post agar info useful lagi, aur share karo doston ke sath!\n\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy7g7m5i00023qlnm74l5x9c",
+  "hashtags": [
+    "#Anthropic",
+    "#ClaudeAI",
+    "#AIprivacy",
+    "#AINews",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#ClaudeDesktop",
+    "#AITools",
+    "#TechUpdates",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,178 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Disconnected AI Agents & Policy Leases",
+      "subtitle": "New research studies sound authorization under stale policy state using time-bounded predicate commitments.",
+      "stats": [
+        {
+          "value": "50.25 ms",
+          "label": "Semantic ACFI speed"
+        },
+        {
+          "value": "92 ALLOW",
+          "label": "Certified via budgeted leases"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New Research On Disconnected AI Agents",
+      "lead": "Muralidhar Kurni aur Ramesh Krishnamaneni ki nayi research paper offline ya disconnected AI agents ke liye sound authorization study karti hai.",
+      "points": [
+        {
+          "title": "Authors & Affiliation",
+          "desc": "Muralidhar Kurni (Anantha Lakshmi Institute of Tech & Sciences, India) aur Ramesh Krishnamaneni (IBM, USA)."
+        },
+        {
+          "title": "Stale State Problem",
+          "desc": "AI agent offline plan kar sakta hai bina current authority ke, jahan cached approval valid nahi rehta."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Stale State Authorization Matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Fresh Authority Ki Kami",
+          "desc": "Field-service agent local record inspect kar sakta hai par enterprise identity and policy services se disconnected hota hai."
+        },
+        {
+          "title": "Not Prompt Injection",
+          "desc": "Yeh problem planning errors ya prompt injection se alag hai; ek perfectly reasoned action bhi current authorization miss kar sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY BENCHMARKS",
+      "title": "Performance And Simulation Numbers",
+      "stats": [
+        {
+          "value": "9.50x",
+          "label": "Speedup over explicit quotient"
+        },
+        {
+          "value": "136",
+          "label": "Stale-cache false allows"
+        }
+      ],
+      "points": [
+        {
+          "title": "Semantic ACFI Speed",
+          "desc": "Semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient."
+        },
+        {
+          "title": "Zero False Authorizations",
+          "desc": "Budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Policy Leases & ACFI Explained",
+      "lead": "",
+      "points": [
+        {
+          "title": "Policy Leases",
+          "desc": "Time-bounded, authority-enforced predicate commitments jo cache verdicts ke bajaye use hoti hain."
+        },
+        {
+          "title": "Adaptive Channel-Factored Inference",
+          "desc": "ACFI independent policy modules ke liye exact messages compute karta hai jab task interactions tree-shaped ho."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TWO-PHASE DESIGN",
+      "title": "Connected Authority & Policy Gate",
+      "lead": "",
+      "points": [
+        {
+          "title": "Connected Authority Phase",
+          "desc": "Connected authority lease-selection problem solve karti hai aur valid commitments issue karti hai."
+        },
+        {
+          "title": "Independent Policy Gate",
+          "desc": "Disconnection ke dauran, gate candidate actions ko evaluate karta hai aur certified allow, deny, ya abstain deta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & SCOPE",
+      "title": "What This Research Covers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Conditional Authorization Gate",
+          "desc": "Yeh research ek conditional authorization gate ko characterize karti hai, end-to-end agent safety nahi."
+        },
+        {
+          "title": "No LLM Evaluation",
+          "desc": "Paper mein koi LLM, production agent, real tool execution ya physical device evaluate nahi kiya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Paper Access & Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Research Publication",
+          "desc": "Published on arXiv on 24 Dec 2026 by researchers from India and USA (arXiv:2612.41317v1)."
+        },
+        {
+          "title": "Synthetic Configurations",
+          "desc": "Nine synthetic configurations aur 108 timed runs par tested, jahan four exact solvers agree karte hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Provides sound authorization under stale policy state using time-bounded policy leases.",
+        "Achieves 9.50-fold speedup with semantic ACFI over explicit direct interface quotient.",
+        "Eliminates false authorizations compared to stale-cache authorization methods."
+      ],
+      "limits": [
+        "Does not evaluate LLMs, production agents, real tool execution, or physical devices.",
+        "Applies strictly to conditional authorization gates rather than end-to-end agent safety."
+      ],
+      "verdict": "A solid theoretical framework utilizing policy leases and ACFI for secure offline AI agent authorization under stale states, backed by robust synthetic benchmarks."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Disconnected AI Agents & Policy Leases: New Research Paper Breakdown",
+  "description": "Explore the new research paper on disconnected AI agents, policy leases, and safe abstention under stale state by Muralidhar Kurni and Ramesh Krishnamaneni.",
+  "caption": "🤖 Disconnected AI agents ke liye nayi research aayi hai! Jaaniye policy leases aur stale state authorization ke baare mein.\n\n✅ Study by Muralidhar Kurni & Ramesh Krishnamaneni on policy leases\n✅ Semantic ACFI takes 50.25 ms versus 477.39 ms for explicit quotient\n✅ Budgeted leases certify 92 ALLOW and 183 DENY with zero false auths\n✅ Focuses on conditional authorization gates, not end-to-end agent safety\n\n💾 Save this post for your AI research notes!\n🔄 Share with tech and AI enthusiast friends!\n📌 Follow @ai_by_arjun_dayaveer for daily AI updates!\n\n🌐 Visit https://deekoyaai.in and https://shop.deekoyaai.in\n🔗 Source: arXiv:2612.41317v1",
+  "hashtags": [
+    "#AIAgents",
+    "#ArtificialIntelligence",
+    "#AISafety",
+    "#ResearchPaper",
+    "#MachineLearning",
+    "#TechNews",
+    "#arXiv",
+    "#AIBot",
+    "#IndiaAI",
+    "#DeepLearning",
+    "#TechUpdates",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

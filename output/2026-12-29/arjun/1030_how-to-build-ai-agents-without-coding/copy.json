@@ -1,0 +1,150 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Build AI Agents Bina Coding Ke",
+      "subtitle": "Kya AI agent banana sirf developers ka kaam hai?",
+      "stats": [
+        {
+          "value": "2026",
+          "label": "Breeze update"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "HubSpot Breeze se AI agents banana",
+      "lead": "Agar aapko lagta hai ki AI agent banana sirf ek developer ka kaam hai, toh yeh soch badalne ka samay aa gaya hai.",
+      "points": [
+        {
+          "title": "Code Editors Ki Zaroorat Nahi",
+          "subtitle": "",
+          "desc": "AI agent banane ke liye ab complex code editors ya API keys ki zaroorat nahi padti."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Coding skills ke bina AI banana",
+      "lead": "",
+      "points": [
+        {
+          "title": "Non-Developers Ke Liye",
+          "subtitle": "",
+          "desc": "Ab har koi bina coding knowledge ke AI agents build kar sakta hai."
+        },
+        {
+          "title": "Easy Workflow",
+          "subtitle": "",
+          "desc": "Process ab content calendars aur support tickets jaisa aasan lagne laga hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "No-code AI agents ki shuruat",
+      "stats": [
+        {
+          "value": "Zero",
+          "label": "Coding required"
+        }
+      ],
+      "points": [
+        {
+          "title": "Simple Approach",
+          "subtitle": "",
+          "desc": "HubSpot Breeze ke sath AI agent banana ab technical barrier nahi raha."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Content aur support ke liye AI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Content Calendars",
+          "subtitle": "",
+          "desc": "Apne daily marketing tasks aur content planning ko AI ke sath automate karein."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Support tickets aur automation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Support Tickets",
+          "subtitle": "",
+          "desc": "Customer support ko handle karne ke liye bina code likhe agents taiyar karein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Non-tech logon ke liye bada badlaav",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Technical Barrier",
+          "subtitle": "",
+          "desc": "Ab kisi bhi business ya creator ke liye AI agents banana bilkul aasan ho gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "HubSpot Breeze access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Platform Access",
+          "subtitle": "",
+          "desc": "HubSpot Breeze par jakar bina coding ke apne AI agents setup karna shuru karein."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Bina coding ke AI agents banana possible",
+        "Content aur support tasks ke liye helpful"
+      ],
+      "limits": [
+        "Source mein advanced technical details nahi di gayi hain"
+      ],
+      "verdict": "HubSpot Breeze un sabhi logon ke liye ek bada tool hai jo bina coding seekhe apne business mein AI agents integrate karna chahte hain."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "How to build AI agents without coding using HubSpot Breeze",
+  "description": "Jaaniye kaise aap bina coding ke HubSpot Breeze ki madad se AI agents bana sakte hain. Non-developers ke liye AI ab hua aasan.",
+  "caption": "Bina coding ke AI agents banana ab hua aur bhi aasan! HubSpot Breeze ke sath aap bina kisi complex code ke agents build kar sakte hain.\n\n✅ Bina coding ke AI agents banayein\n✅ Content calendars aur support tickets automate karein\n✅ Non-developers ke liye best tool\n✅ HubSpot Breeze par karein access\n\nSave this post, share with your friends, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy7fdo4c00043qyid9r3as97",
+  "hashtags": [
+    "#AIAgents",
+    "#HubSpotBreeze",
+    "#NoCodeAI",
+    "#ArtificialIntelligence",
+    "#AIForBusiness",
+    "#TechNews",
+    "#Automation",
+    "#AIByArjunDayaveer",
+    "#ContentCreation",
+    "#FutureOfWork"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

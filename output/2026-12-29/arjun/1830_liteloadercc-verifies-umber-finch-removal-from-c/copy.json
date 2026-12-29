@@ -1,0 +1,171 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude Desktop update removes Umber Finch module",
+      "subtitle": "LiteLoaderCC confirms official macOS and Windows packages no longer ship the device-check module.",
+      "stats": [
+        {
+          "value": "20.3155.2",
+          "label": "Stable release version"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Umber Finch removed from stable Claude Desktop",
+      "lead": "LiteLoaderCC investigation update confirms official packages dropped the device-check module.",
+      "points": [
+        {
+          "title": "Packages checked",
+          "desc": "Official macOS arm64 and Windows x64 packages verified by LiteLoaderCC."
+        },
+        {
+          "title": "Verification date",
+          "desc": "December 28, 2026 update details the removal of the component."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Investigation into Claude desktop security module",
+      "lead": "",
+      "points": [
+        {
+          "title": "Payload gone",
+          "desc": "Neither macOS disk image nor Windows installer contained resources/umber-finch.bin."
+        },
+        {
+          "title": "Zero identifiers",
+          "desc": "Searches for Umber Finch identifiers returned zero results in application archives."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "What the offline harness found",
+      "stats": [
+        {
+          "value": "153",
+          "label": "Native system queries"
+        },
+        {
+          "value": "136",
+          "label": "Field report output"
+        }
+      ],
+      "points": [
+        {
+          "title": "System queries",
+          "desc": "Offline harness produced queries covering hardware, OS, and network details."
+        },
+        {
+          "title": "Input feature",
+          "desc": "Counted keyboard and mouse events in the main window without reading typed chars."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKED",
+      "title": "Inside the earlier release structure",
+      "lead": "",
+      "points": [
+        {
+          "title": "Previous package",
+          "desc": "Release 20.3155.1 contained the payload, identifiers, and worker call."
+        },
+        {
+          "title": "Grant decryption",
+          "desc": "First 32 bytes decrypted a local payload into a descriptor and WebAssembly program."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "REMNANTS",
+      "title": "Strings left in the code",
+      "lead": "",
+      "points": [
+        {
+          "title": "Session report",
+          "desc": "A device_check_token reference remains in bundled ion-dist.asar code."
+        },
+        {
+          "title": "Error string",
+          "desc": "A device_check_unavailable error string stays in the main app.asar archive."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "CONTEXT",
+      "title": "Addy Osmani's statement on the test",
+      "lead": "",
+      "points": [
+        {
+          "title": "Account protection",
+          "desc": "Described as a test to catch account farms and people reselling Claude access."
+        },
+        {
+          "title": "No chat reading",
+          "desc": "Osmani stated it did not read chats and that the test has been turned off."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access and replacement status",
+      "lead": "",
+      "points": [
+        {
+          "title": "Unknown replacement",
+          "desc": "Whether Anthropic substituted another device-check mechanism remains unknown."
+        },
+        {
+          "title": "Constraint limits",
+          "desc": "Limited to first-party sign-in, remote gates, and organization eligibility."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Umber Finch payload removed from stable desktop packages",
+        "Offline harness demonstrated query limits clearly"
+      ],
+      "limits": [
+        "Exact replacement mechanism remains unverified",
+        "No server code access to verify storage or reporting"
+      ],
+      "verdict": "LiteLoaderCC confirmed Umber Finch is gone from Claude Desktop 20.3155.2 packages, while broader privacy questions remain open."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop",
+  "description": "LiteLoaderCC confirms stable Claude Desktop 20.3155.2 packages no longer ship the Umber Finch device-check module on macOS and Windows.",
+  "caption": "✅ LiteLoaderCC investigation confirms Umber Finch device-check module is removed from stable Claude Desktop packages.\n✅ Official macOS arm64 and Windows x64 packages no longer ship resources/umber-finch.bin.\n✅ Addy Osmani noted the test aimed to catch account farms and reselling without reading chats.\n✅ Future reporting channels and potential replacements remain unknown.\n\nSave this post and follow @ai_by_arjun_dayaveer for more AI updates!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy7bx4qt00013q8cwlslfw9m",
+  "hashtags": [
+    "#ClaudeDesktop",
+    "#Anthropic",
+    "#AIUpdateAINews",
+    "#LiteLoaderCC",
+    "#CyberSecurity",
+    "#TechNews",
+    "#MacOs",
+    "#Windows",
+    "#ArtificialIntelligence",
+    "#AIBoyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

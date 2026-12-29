@@ -1,0 +1,175 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude Desktop Se spyware module remove hua!",
+      "subtitle": "Public backlash ke baad Anthropic ne hidden module ko hata diya hai.",
+      "stats": [
+        {
+          "value": "153",
+          "label": "Native system queries run"
+        },
+        {
+          "value": "136",
+          "label": "Fields in generated report"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Claude Desktop se umber-finch.bin hata",
+      "lead": "Anthropic ne Claude Desktop ke Windows aur macOS versions se ek hidden module remove kar diya hai jise critics 'spyware' bol rahe the.",
+      "points": [
+        {
+          "title": "Version update",
+          "desc": "Ye module aur related code version 20.3155.2 me remove kiya gaya jo Monday ko release hua."
+        },
+        {
+          "title": "Module name",
+          "desc": "Is encrypted file ka naam umber-finch.bin tha jo login ke baad servers se decrypt hoti thi."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Spyware allegations aur public backlash",
+      "lead": "",
+      "points": [
+        {
+          "title": "Developer investigation",
+          "desc": "Pseudonymous developer WJZ_P ne Christmas Day par Windows client aur network traffic inspect kiya tha."
+        },
+        {
+          "title": "Account bans",
+          "desc": "WJZ_P ke multiple Claude accounts ban hone ke baad ye code GitHub par expose kiya gaya."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DATA COLLECTION DETAILS",
+      "title": "System queries aur hardware check",
+      "stats": [
+        {
+          "value": "5 sec",
+          "label": "Keyboard mouse events count"
+        },
+        {
+          "value": "30 sec",
+          "label": "Decryption time after login"
+        }
+      ],
+      "points": [
+        {
+          "title": "Hardware aur security check",
+          "desc": "Offline run par module ne hardware identifiers, TPM keys, antivirus status aur BitLocker check kiya."
+        },
+        {
+          "title": "Network aur environment",
+          "desc": "Module ne listening TCP ports, virtual machines, proxies aur hooks ko bhi check kiya."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ANTHROPIC KA RESPONSE",
+      "title": "Engineer Addy Osmani ka clarification",
+      "lead": "",
+      "points": [
+        {
+          "title": "Test for account farms",
+          "desc": "Anthropic engineer Addy Osmani ne confirm kiya ki ye ek test tha jiska goal account farms aur resellers ko catch karna tha."
+        },
+        {
+          "title": "Chats read nahi hue",
+          "desc": "Osmani ne kaha ki is test ne user ke chats ko read nahi kiya aur test ko ab turn off kar diya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "EXPERTS KA REACTION",
+      "title": "Critics ne module ko 'spyware' kaha",
+      "lead": "",
+      "points": [
+        {
+          "title": "Nadim Kobeissi",
+          "desc": "Symbolic Software director ne kaha ki chats read na karna defense nahi ho sakta jab underlying device details access ho rahi hain."
+        },
+        {
+          "title": "Gary Marcus",
+          "desc": "AI researcher ne bhi module ko spyware bataya jo mouse clicks aur keystrokes collect kar sakta tha."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BROADER PRIVACY CONCERNS",
+      "title": "AI companies aur device access par debate",
+      "lead": "",
+      "points": [
+        {
+          "title": "Device control",
+          "desc": "Ye controversy AI companies dwara user devices par badhte control aur privacy concerns ko highlight karti hai."
+        },
+        {
+          "title": "Edward Snowden warning",
+          "desc": "Snowden jaise figures ne pehle hi warn kiya hai ki AI companies devices me deeper access gain kar rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Latest update aur availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Version 20.3155.2",
+          "desc": "Users Windows aur macOS par latest Claude Desktop update install karke is change ko apply kar sakte hain."
+        },
+        {
+          "title": "Policy enforcement",
+          "desc": "Anthropic unauthorized use aur account reselling ke khilaf apni policies enforce karna jaari rakhega."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Anthropic ne public backlash ke baad umber-finch.bin module ko turant remove kar diya.",
+        "Company ne clarify kiya ki user chats ko read nahi kiya gaya tha."
+      ],
+      "limits": [
+        "Hidden modules ki wajah se users ke beech privacy aur device control ko lekar trust kam hua hai.",
+        "AI companies ka devices me deep integration ek bada privacy risk ban gaya hai."
+      ],
+      "verdict": "Claude Desktop se spyware module ka hatna AI software privacy par ek badi jeet hai, par users ko abhi bhi AI tools ke device access par dhyan rakhna hoga."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Removes Spyware Module From Claude Desktop After Backlash",
+  "description": "Anthropic has removed the umber-finch.bin module from Claude Desktop following user backlash and privacy concerns over device data collection.",
+  "caption": "Claude Desktop se remove hua controversial hidden module! Public backlash ke baad Anthropic ne ye step liya.\n\n✅ Umber-finch.bin module Windows aur macOS se version 20.3155.2 me remove kiya gaya\n✅ Module ne hardware identifiers, TPM keys, aur system status check kiya tha\n✅ Engineer Addy Osmani ne confirm kiya ki ye account farms pakadne ke liye ek test tha\n✅ Critics aur experts ne is module ko spyware keh kar privacy par sawaal uthaye\n\nSave this post to stay updated on AI privacy! Share with tech friends and follow @deekoya_ai for daily AI news.\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy7n80j100033qdt22zj8v5e",
+  "hashtags": [
+    "#ClaudeAI",
+    "#Anthropic",
+    "#AISafety",
+    "#DataPrivacy",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#CyberSecurity",
+    "#DeekoyaAI",
+    "#AINews",
+    "#SoftwareUpdate"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Vague Prompts AI Coding Ko Rokein!",
+      "subtitle": "New Senior SWE-bench benchmark ke tests mein AI models ka sach aaya saamne.",
+      "stats": [
+        {
+          "value": "34.6%",
+          "label": "Top score with quality"
+        },
+        {
+          "value": "18",
+          "label": "Leading AI models tested"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Senior SWE-bench Benchmark Aaya",
+      "lead": "Published at ICLR 2027, ye naya benchmark 18 leading AI models ko brief instructions deta hai programming tasks ke liye instead of detailed hints.",
+      "points": [
+        {
+          "title": "Terse Requirements",
+          "desc": "Median task description sirf 26 percent hai SWE-Bench Pro ke mukable, jo ki realistic senior developer tasks hain."
+        },
+        {
+          "title": "Strict Testing",
+          "desc": "Team ne 46 configurations test kiye 18 leading models par 95 tasks ke saath, har task ke liye 3 independent runs."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Vibe Coding vs Real Challenge",
+      "lead": "",
+      "points": [
+        {
+          "title": "Ideal Conditions Khatam",
+          "desc": "Popular benchmarks mein file names, function names, aur bugs ke hints milte hain jo AI ke liye easy conditions banate hain."
+        },
+        {
+          "title": "Senior Level Tasks",
+          "desc": "Senior SWE-bench agents ko waisa kaam deta hai jaisa experienced developers routinely karte hain with sparse instructions."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARK NUMBERS",
+      "title": "Performance aur Code Quality",
+      "stats": [
+        {
+          "value": "60.7%",
+          "label": "Claude Opus 5 correctness"
+        },
+        {
+          "value": "34.6%",
+          "label": "Top overall combined score"
+        }
+      ],
+      "points": [
+        {
+          "title": "Correctness vs Quality",
+          "desc": "Claude Opus 5 ne functional correctness mein lead kiya at 60.7 percent, par factor in code quality toh top score drop ho kar 34.6 percent ho gaya."
+        },
+        {
+          "title": "Fable 5 Edge",
+          "desc": "Claude Fable 5 ne 54.1 percent tasks solve kiye par iska quality score 64.0 percent raha, jo field mein best hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Hints aur Computing Power ka Asar",
+      "lead": "",
+      "points": [
+        {
+          "title": "Precise Instructions",
+          "desc": "Software design aur diagnostics ke hints add karne par functional correctness 24.6 percentage points badhi, par code quality sirf 2.3 percentage points improve hui."
+        },
+        {
+          "title": "Reasoning Settings",
+          "desc": "Lowest se highest reasoning jaane par correctness 11.6 percentage points badhi, par code quality 0.9 percentage points slip ho gayi."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MODEL COMPARISON",
+      "title": "Different Models, Different Tradeoffs",
+      "lead": "",
+      "points": [
+        {
+          "title": "GPT-5.6 Terra",
+          "desc": "Isne sirf 38.9 percent tasks solve kiye, lekin iske working solutions ne Fable 5 ke 64.0 percent quality score ko match kiya."
+        },
+        {
+          "title": "Gemini 3.7 Flash",
+          "desc": "Yeh model correctness mein 47.0 percent par raha lekin quality mein considerably peeche 41.5 percent par tha."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "COST & RELIABILITY",
+      "title": "Kharcha aur Repeatability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Output Token Costs",
+          "desc": "Fable 5 ne $3.80 per task kharcha kiya, jabki GPT-5.6 Sol ne $0.98 per task mein 28.3 percent overall score diya (jo ki quarter cost hai)."
+        },
+        {
+          "title": "Consistency Drop",
+          "desc": "Jab sirf un tasks ko count kiya jo model ne 3 baar लगातार solve kiye, toh highest overall score bhi gir kar 23.3 percent reh gaya."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Prices aur Future Limits",
+      "lead": "",
+      "points": [
+        {
+          "title": "USD Pricing",
+          "desc": "Prices USD mein hain before tax, aur aapko local currency mein charge kiya ja sakta hai."
+        },
+        {
+          "title": "What's Missing",
+          "desc": "Benchmark abhi ye nahi dekhta ki agents unclear requirements par follow-up questions kaise poochte hain ya multi-session projects kaise handle karte hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Tests AI coding agents on realistic senior developer tasks",
+        "Highlights crucial tradeoffs between functional correctness and clean code quality"
+      ],
+      "limits": [
+        "Code quality judging relies on AI models which might share biases",
+        "High output token costs for top-performing models like Fable 5"
+      ],
+      "verdict": "Vague prompts aur zyaada compute se code quality nahi sudharती; code quality model par depend karti hai aur professional judgment abhi bhi developers ke paas hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Senior SWE-bench AI Coding Benchmark: Vague Prompts vs Code Quality",
+  "description": "New Senior SWE-bench benchmark tests 18 AI models with vague coding prompts. Check scores for Claude, GPT, and Gemini, plus costs and code quality tradeoffs.",
+  "caption": "🤖 Vague prompts aur AI coding agents ka sach aaya saamne new Senior SWE-bench benchmark mein!\n\n✅ Claude Fable 5 aur Opus 5 jaise 18 leading models par testing ki gayi\n✅ Code quality aur functional correctness ke beech ka bada gap dikha\n✅ Hints aur zyaada computing power se correctness toh badhi par code quality nahi\n✅ Fable 5 ne 34.6 percent top overall score banaya par cost bhi high thi\n\nSave karo is post ko aur share karo fellow developers ke saath!\nFollow @deekoya_ai for daily AI updates.\n\n🔗 https://deekoyaai.in/news/cmy7mn37h00013q450trdr0wj\n🛒 Shop AI gear at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy7mn37h00013q450trdr0wj",
+  "hashtags": [
+    "#SeniorSWEbench",
+    "#AICoding",
+    "#ClaudeAI",
+    "#OpenAI",
+    "#DeveloperTools",
+    "#AIBenchmark",
+    "#TechNewsIndia",
+    "#CodingAgents",
+    "#DeekoyaAI",
+    "#MachineLearning",
+    "#SoftwareEngineering"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

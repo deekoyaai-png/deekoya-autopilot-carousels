@@ -1,0 +1,176 @@
+{
+  "category": "INDIA AI",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Indian AI in 2026: 26 Defining Moments",
+      "subtitle": "Analytics India Magazine outlined the massive changes that shaped the Indian AI landscape.",
+      "stats": [
+        {
+          "value": "$17B",
+          "label": "Reliance AI cluster investment"
+        },
+        {
+          "value": "$3.1B+",
+          "label": "TCS AI business revenue"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "26 defining moments shaped Indian AI",
+      "lead": "Analytics India Magazine published a retrospective detailing 26 developments across enterprise adoption, physical infrastructure, and government policy.",
+      "points": [
+        {
+          "title": "Transformative Impact",
+          "desc": "Events were selected for structural impact rather than readership metrics."
+        },
+        {
+          "title": "Three Core Themes",
+          "desc": "Involved billing model restructuring, capital allocation, and sovereign AI contracts."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Data mismatch & SaaSpocalypse pressures",
+      "lead": "",
+      "points": [
+        {
+          "title": "Data Mismatch",
+          "desc": "India generates nearly 20% of global data but hosts about 3% of data centres."
+        },
+        {
+          "title": "Nifty IT Pressure",
+          "desc": "Anthropic's Claude plug-ins and automated tools contributed to index declines."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "INFRASTRUCTURE & FINANCE",
+      "title": "Massive capital into data centres",
+      "stats": [
+        {
+          "value": "$13B",
+          "label": "Amazon investment commitment"
+        },
+        {
+          "value": "2047",
+          "label": "Tax holiday for data centres"
+        }
+      ],
+      "points": [
+        {
+          "title": "Reliance Cluster",
+          "desc": "Reliance committed $17 billion toward an AI data centre cluster in Andhra Pradesh."
+        },
+        {
+          "title": "Mumbai Growth",
+          "desc": "Mumbai hosted over half of the new data centre build-out."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SOVEREIGN AI & DEFENCE",
+      "title": "Domestic models enter active service",
+      "lead": "",
+      "points": [
+        {
+          "title": "Defence Deployments",
+          "desc": "Sovereign models achieved strict operational status across the Army, Navy, and Air Force."
+        },
+        {
+          "title": "105B Parameter Model",
+          "desc": "A flagship base model served as the foundational layer for defence and enterprise workloads."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "IT SERVICES SHIFT",
+      "title": "IT majors adapt to AI automation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Tooling Integration",
+          "desc": "Providers incorporated Cursor, Devin, and Factory directly into client delivery operations."
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "desc": "The industry introduced this new role to preserve value delivery."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BY THE NUMBERS",
+      "title": "TCS revenue and future projections",
+      "lead": "",
+      "points": [
+        {
+          "title": "TCS AI Revenue",
+          "desc": "TCS AI business revenue passed $3.1 billion in October."
+        },
+        {
+          "title": "FY27 Forecast",
+          "desc": "AI could touch up to 75% of Indian IT services work by the end of FY27."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Hardware expansion and tax incentives",
+      "lead": "",
+      "points": [
+        {
+          "title": "Semicon 2.0",
+          "desc": "Execution of the second phase of the national chip mission."
+        },
+        {
+          "title": "Bengaluru Research Park",
+          "desc": "Establishment of a 140-acre research park supported by equipment industry."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Enhanced local computing capacity and reduced foreign dependencies",
+        "Strategic AI sovereignty in critical defence and enterprise sectors",
+        "Strong commercial performance with TCS crossing $3.1 billion in AI revenue"
+      ],
+      "limits": [
+        "Market volatility and repricing affecting the Nifty IT index",
+        "Operational disruptions from regulatory blocking orders"
+      ],
+      "verdict": "India's 2026 AI milestones marked a vital transition from external disruption to core operational infrastructure, balancing sovereign model deployments with massive capital investments."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Indian AI in 2026: 26 Moments That Defined the Landscape",
+  "description": "Explore the 26 defining Indian AI moments of 2026, from Reliance and Amazon investments to sovereign defence models and IT services transformation.",
+  "caption": "🇮🇳 2026 was a massive turning point for Indian AI! Analytics India Magazine outlined 26 defining moments that shaped the ecosystem.\n\n✅ Reliance committed $17 billion to an AI data centre cluster in Andhra Pradesh.\n✅ TCS AI revenue crossed $3.1 billion in October.\n✅ Sovereign 105B parameter models deployed across defence.\n✅ IT services integrated automated developer tools like Cursor and Devin.\n\nSave this post and follow @ai_by_arjun_dayaveer for daily AI updates!\n\nRead more: https://deekoyaai.in/posts/indian-ai-in-2026-26-moments-that-defined-the-landscape\nShop AI gear: https://shop.deekoyaai.in\nSource: Analytics India Magazine",
+  "hashtags": [
+    "#IndianAI",
+    "#AIin2026",
+    "#RelianceAI",
+    "#TCS",
+    "#SovereignAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#DataCentre",
+    "#AIIndia",
+    "#DeepTech"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

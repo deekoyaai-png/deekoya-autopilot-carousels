@@ -52,7 +52,8 @@
           "vague",
           "your"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/0800_vague-prompts-are-holding-your-ai-coding-agent-b"
       },
       {
         "slot_index": 2,
@@ -172,7 +173,8 @@
           "protect",
           "safeguards"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/1000_google-adds-gemini-ai-safeguards-to-protect-inte"
       },
       {
         "slot_index": 3,
@@ -224,7 +226,8 @@
           "openai",
           "preview"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/1200_introducing-amazon-bedrock-managed-agents-for-op"
       },
       {
         "slot_index": 4,
@@ -345,7 +348,8 @@
           "submits",
           "top"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/1400_china-submits-draft-ai-law-to-top-legislature-am"
       },
       {
         "slot_index": 5,
@@ -491,7 +495,8 @@
           "south",
           "systems"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/1600_south-korea-pipc-issues-privacy-guidance-for-age"
       },
       {
         "slot_index": 6,
@@ -542,7 +547,8 @@
           "spyware",
           "usa"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/1730_anthropic-removes-a-module-accused-of-being-spyw"
       },
       {
         "slot_index": 7,
@@ -671,7 +677,8 @@
           "sectors",
           "surge"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/1900_ai-driven-cyberattacks-surge-across-indian-secto"
       },
       {
         "slot_index": 8,
@@ -818,7 +825,8 @@
           "stories",
           "tech"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/2030_aim-highlights-25-key-stories-defining-india-s-2"
       },
       {
         "slot_index": 9,
@@ -938,7 +946,8 @@
           "power-hungry",
           "welcome"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/2130_power-hungry-data-centers-welcome-analog-chips-i"
       },
       {
         "slot_index": 10,
@@ -1000,7 +1009,8 @@
           "free",
           "model"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/deekoya/2300_free-model-aggregator"
       }
     ],
     "arjun": [
@@ -1047,7 +1057,8 @@
           "skydive",
           "understanding"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/0830_understanding-openai-s-skydive-it-s-a-co-pilot-s"
       },
       {
         "slot_index": 2,
@@ -1089,7 +1100,8 @@
           "coding",
           "without"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/1030_how-to-build-ai-agents-without-coding"
       },
       {
         "slot_index": 3,
@@ -1212,7 +1224,8 @@
           "landscape",
           "moments"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/1230_indian-ai-in-2026-26-moments-that-defined-the-la"
       },
       {
         "slot_index": 4,
@@ -1256,7 +1269,8 @@
           "text",
           "video"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/1430_how-to-remove-text-from-a-video-with-ai"
       },
       {
         "slot_index": 5,
@@ -1302,7 +1316,8 @@
           "faces",
           "hidden"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/1630_anthropic-faces-criticism-over-hidden-data-colle"
       },
       {
         "slot_index": 6,
@@ -1349,7 +1364,8 @@
           "umber",
           "verifies"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/1830_liteloadercc-verifies-umber-finch-removal-from-c"
       },
       {
         "slot_index": 7,
@@ -1396,7 +1412,8 @@
           "video",
           "workspace"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/1930_meta-s-muse-video-2-arrives-in-higgsfield-s-crea"
       },
       {
         "slot_index": 8,
@@ -1516,7 +1533,8 @@
           "mass",
           "production"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/2100_sk-hynix-begins-early-mass-production-of-32gb-hb"
       },
       {
         "slot_index": 9,
@@ -1626,7 +1644,8 @@
           "browser",
           "use"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/2200_browser-use-review"
       },
       {
         "slot_index": 10,
@@ -1688,7 +1707,8 @@
           "under",
           "when"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2026-12-29/arjun/2330_when-can-a-disconnected-agent-act-budgeted-polic"
       }
     ]
   }

@@ -1,0 +1,27 @@
+🔥 Free Model Aggregator
+
+Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory. The code is on GitHub at AryanPatelx/free-model-aggregator, where it had 33 stars when we last checked.
+
+✅ Free Model Aggregator pricing: Listed as Free.
+✅ Detailed prices haven't been checked from the official site yet; see Free Model Aggregator.
+✅ Free Model Aggregator is an open-source AI tool in the Coding category: Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires…
+✅ Free Model Aggregator is listed as free.
+
+📌 Save karo aur apne dost ko share karo!
+🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai
+
+🌐 AI tools, news & research: https://deekoyaai.in
+🛒 AI products & deals: https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/tools/free-model-aggregator
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia

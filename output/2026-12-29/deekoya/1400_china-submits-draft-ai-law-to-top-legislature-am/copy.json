@@ -1,0 +1,183 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "China Submits Draft AI Law",
+      "subtitle": "Proposed bill introduces tiered regulatory framework and legal liabilities amid global security risks.",
+      "stats": [
+        {
+          "value": "50+",
+          "label": "Payment firms breached"
+        },
+        {
+          "value": "1st",
+          "label": "Review by legislature"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Draft AI Law Submitted to Legislature",
+      "lead": "China has submitted its draft artificial intelligence law to the country's top legislature for an initial review, reported Xinhua news agency.",
+      "points": [
+        {
+          "title": "Tiered Regulatory System",
+          "desc": "The proposed bill introduces a tiered and classified regulatory framework for artificial intelligence."
+        },
+        {
+          "title": "Legal Liabilities",
+          "desc": "Establishes legal liability for entities failing to meet mandatory safety obligations."
+        },
+        {
+          "title": "Global Governance",
+          "desc": "The law also calls for fair and inclusive global AI governance rules."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Rising AI Security Concerns",
+      "lead": "The legislative move arrives as cybersecurity concerns grow globally regarding AI-assisted hacks.",
+      "points": [
+        {
+          "title": "AI-Powered Hacks",
+          "desc": "Hackers utilizing artificial intelligence breached settlement accounts at over 50 third-party payment firms in China."
+        },
+        {
+          "title": "Financial Losses",
+          "desc": "One company reportedly lost millions of yuan, translating to hundreds of thousands of dollars."
+        },
+        {
+          "title": "Global Surge",
+          "desc": "Represents the first such case in mainland China since a global surge in AI attacks began in late September."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "ATTACK DETAILS",
+      "title": "How the Hacks Were Executed",
+      "stats": [
+        {
+          "value": "50+",
+          "label": "Firms affected"
+        },
+        {
+          "value": "Thursday",
+          "label": "Night attack wave"
+        }
+      ],
+      "points": [
+        {
+          "title": "System Vulnerabilities",
+          "desc": "Attackers exploited weaknesses in companies' internal management systems."
+        },
+        {
+          "title": "Code Alteration",
+          "desc": "The hackers changed codes and dispatched unauthorized transfer orders directly to banks."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SOFTWARE LINKS",
+      "title": "Business Software Exploited",
+      "lead": "Most links connecting companies and online banking systems use specific management software.",
+      "points": [
+        {
+          "title": "Kingdee Software",
+          "desc": "Business management software provided by Kingdee International Software Group was utilized."
+        },
+        {
+          "title": "Yonyou Network",
+          "desc": "Software from Yonyou Network Technology Co. was also among the providers used."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "INDUSTRY WARNING",
+      "title": "Regulators Issue Defences Alert",
+      "lead": "Financial regulators responded quickly to the growing cybersecurity threats.",
+      "points": [
+        {
+          "title": "Regulatory Warning",
+          "desc": "Financial regulators issued a warning instructing institutions to strengthen their defences."
+        },
+        {
+          "title": "Further Threats Expected",
+          "desc": "Payment industry sources told Caixin that an internal team expected another attack over the weekend."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "GLOBAL IMPACT",
+      "title": "Broader Industry Reactions",
+      "lead": "Leaders across the global tech and aviation sectors are sounding alarms on AI agent risks.",
+      "points": [
+        {
+          "title": "Southwest Airlines Warning",
+          "desc": "CEO Bob Jordan stated he expects another 12 to 18 months of AI agent-triggered software outages."
+        },
+        {
+          "title": "Stricter Compliance",
+          "desc": "Global technology developers and financial institutions may need to adapt to stricter compliance standards."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "AI Regulation Consultation in India",
+      "lead": "India is advancing its own domestic consultation process for artificial intelligence governance.",
+      "points": [
+        {
+          "title": "Consultation Paper",
+          "desc": "The Centre started a consultation process titled 'Regulatory Framework for Artificial Intelligence in India'."
+        },
+        {
+          "title": "Public Submissions",
+          "desc": "Comments and submissions on the paper can be submitted by January 31, 2027."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Introduces tiered regulatory frameworks for AI safety",
+        "Establishes legal liability for failing safety obligations"
+      ],
+      "limits": [
+        "Practical efficacy depends on enforcement details",
+        "Software providers unreachable outside business hours"
+      ],
+      "verdict": "China's draft AI law and India's consultation paper mark crucial steps as governments worldwide tackle rapid AI adoption and emerging cyber risks."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "China Submits Draft AI Law Amid Security Risks and AI Hacks",
+  "description": "China submits its draft AI law featuring tiered regulation and legal liabilities following AI-assisted hacks on payment firms. Plus India AI updates.",
+  "caption": "China has submitted its draft artificial intelligence law to its top legislature for review, featuring tiered regulations and legal liabilities.\n\n✅ Draft bill proposes tiered regulatory system and legal liability for safety failures\n✅ Hackers using AI breached settlement accounts at over 50 third-party payment firms in China\n✅ Financial regulators issued warnings telling institutions to strengthen cybersecurity defences\n✅ India has also started a consultation process for its own AI regulatory framework\n\nSave and share this post to stay updated on global AI news!\nFollow @deekoya_ai for more updates.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/china-submits-draft-ai-law-to-top-legislature-amid-security-risks",
+  "hashtags": [
+    "#ChinaAILaw",
+    "#ArtificialIntelligence",
+    "#AIRegulation",
+    "#CyberSecurity",
+    "#AIHacks",
+    "#TechNews",
+    "#IndiaAI",
+    "#AIGovernance",
+    "#DeekoyaAI",
+    "#TechPolicy"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

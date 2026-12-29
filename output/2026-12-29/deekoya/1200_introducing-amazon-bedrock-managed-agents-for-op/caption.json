@@ -1,0 +1,36 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "source_url": "https://deekoyaai.in/news/cmy7jf84e00023qgfxum2xrm6",
+  "official_sources": [
+    "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Amazon Bedrock Managed Agents for OpenAI Launched on AWS",
+  "description": "Discover Amazon Bedrock Managed Agents for OpenAI (BMA), enabling stateful, long-running agents with managed orchestration and secure tool execution on AWS.",
+  "caption": "Amazon Bedrock Managed Agents for OpenAI (BMA) is here!\n\n✅ Runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock\n✅ Keep inference and session state on AWS while retaining tool control\n✅ Durable sessions let agents pick up where they stopped hours or days later\n✅ Familiar OpenAI Agents API patterns with IAM security and CloudTrail\n\nSave this post and share with your tech team!\n\nRead more: https://deekoyaai.in/news/cmy7jf84e00023qgfxum2xrm6\nExplore our shop: https://shop.deekoyaai.in\nSource: AWS Machine Learning Blog",
+  "hashtags": [
+    "#AmazonBedrock",
+    "#OpenAI",
+    "#AWS",
+    "#AI Agents",
+    "#Artificial Intelligence",
+    "#MachineLearning",
+    "#CloudComputing",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#Codex"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-featured-image-1-1121x630.png",
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-1.png",
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-2.png",
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-3.png",
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-4.png",
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-5.png"
+  ],
+  "qa_issues": {},
+  "caption_long": "Amazon Bedrock Managed Agents for OpenAI (BMA) is here!\n\n✅ Runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock\n✅ Keep inference and session state on AWS while retaining tool control\n✅ Durable sessions let agents pick up where they stopped hours or days later\n✅ Familiar OpenAI Agents API patterns with IAM security and CloudTrail\n\nSave this post and share with your tech team!\n\nRead more: https://deekoyaai.in/news/cmy7jf84e00023qgfxum2xrm6\nExplore our shop: https://shop.deekoyaai.in\nSource: AWS Machine Learning Blog\n\n#AmazonBedrock #OpenAI #AWS #AI Agents #Artificial Intelligence #MachineLearning #CloudComputing #TechNews #DeekoyaAI #Codex\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai",
+  "caption_short": "Amazon Bedrock Managed Agents for OpenAI Launched on AWS\n\n#AmazonBedrock #OpenAI #AWS\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

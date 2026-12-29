@@ -1,0 +1,39 @@
+{
+  "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+  "url": "https://deekoyaai.in/news/cmy7n80j100033qdt22zj8v5e",
+  "section": "news",
+  "description": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop”",
+  "published": "2026-12-28T18:45:08.000Z",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop”. AI tools mentioned: Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+  ],
+  "text": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop”. AI tools mentioned: Claude.\nSOURCE ARTICLE: After public backlash, an engineer at Anthropic says the company has removed a hidden module from its Claude Desktop software that was used to identify specific characteristics of the device on which it was running. Critics have referred to the module as âspyware,â while Anthropic says it was used to deter unauthorized use of Claude. The controversy comes as Anthropic and its competitors face increased criticism over the perception that frontier AI companies are exerting far too much control over how their models can be used, especially when it comes to cryptography research. The most detailed look at the module came from pseudonymous developer WJZ_P, who works on the unofficial LiteLoaderCC project for Claude Desktop. After WJZ_P had multiple Claude accounts banned earlier this month, the developer inspected the Windows client and its network traffic on Christmas Day. That inspection unpacked an encrypted file, named umber-finch.bin, which was decrypted via Anthropicâs servers roughly 30 seconds after a user logged into the software. WJZ_P published a breakdown of the module on GitHub over the weekend. According to the report, an offline run on Windows executed 153 native system queries and produced a report with 136 fields, covering hardware identifiers, TPM keys, antivirus and Windows Defender status, BitLocker, and listening TCP ports. Additionally, the module checked for virtual machines, proxies, and hooks, while also counting keyboard and mouse events over five seconds without recording which keys were pressed. Anthropic removed umber-finch.bin and related code from the Windows and macOS versions of Claude Desktop in version 20.3155.2, which was released on Monday. Addy Osmani, an engineer who works on Claude Code at Anthropic, confirmed the âtestâ in a post on X. âThis was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didnât read your chats and weâve turned off the test,â Osmani wrote. In a follow-up post, Osmani added that he had not been involved in the changes and had pushed to turn them off. Symbolic Software director Nadim Kobeissi was among the critics who described the module as spyware. Kobeissi also argued that defending the module by saying it didnât read usersâ chats was strange, because the chats are the one thing Anthropic would seemingly be allowed to read, rather than details about the underlying device. âWhat started with Claude secretly undermining work that it deemed counter to its moral framework (see the protein analysis study) has progressed to Anthropic employees now admitting to shipping actual spyware,â Kobeissi wrote on X. AI researcher and critic Gary Marcus also called the module spyware while describing what it collected in broader terms than the developerâs report. âThe company put spyware in the Windows version of Claude Desktop called umber-finch that was able to collect mouse clicks, keystrokes, internet activity and more,â Marcus wrote on X. The backlash has added to privacy concerns about how much control people are giving AI software over their personal devices. Last month, Apple began warning Mac users in the macOS 27.3 beta about granting apps Full Disk Access, after saying some developers were using that permission in ways that could expose files, mail, messages, and browsing history. you can be excited about the age of agents and still think it's OK to give users a heads up before they hand full control of their laptop to Anthropic https://t.co/DB1uze6mEs Signal President Meredith Whittaker has similarly warned that AI agents built into operating systems could undermine the privacy of encrypted messages. Signal has added protections meant to keep those agents from capturing private conversations, while Whittaker has said blocking screenshots does not address other ways an agent could reach data already stored on a device. This latest issue ties into broader concerns about the large amount of power AI companies, most notably Anthropic and OpenAI, are gaining in the real world. These companies not only have control over who is allowed to use the most advanced AI models, but they are also increasingly embedding themselves deeper into the devices people use every day, with unprecedented levels of backdoor access that many users may not fully comprehend. NSA whistleblower Edward Snowden hit on this point in a conversation with Square CEO Jack Dorsey at the Festival of the Sun earlier this year. âChatGPT is the enemy, right? OpenAI, Anthropic, like these guys are the bad guys,â Snowden said. Gizmodo reached out to Anthropic for comment regarding this story but had not heard back by time of publication.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "gizmodo.com",
+      "kind": "photo",
+      "source": "https://gizmodo.com/app/uploads/2026/08/Claude2-1200x675.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "gizmodo.com",
+      "kind": "screenshot",
+      "source": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy7n80j100033qdt22zj8v5e"
+    }
+  ]
+}

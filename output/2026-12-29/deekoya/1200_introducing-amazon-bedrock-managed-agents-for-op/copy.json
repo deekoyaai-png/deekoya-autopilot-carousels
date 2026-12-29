@@ -1,0 +1,172 @@
+{
+  "category": "AI UPDATE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Amazon Bedrock Managed Agents for OpenAI",
+      "subtitle": "Build stateful and long-running agents with OpenAI models on AWS infrastructure.",
+      "stats": [
+        {
+          "value": "15%",
+          "label": "Overcharge example invoice check"
+        },
+        {
+          "value": "3.12",
+          "label": "Python version required"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Amazon Bedrock Managed Agents (BMA)",
+      "lead": "AWS launched Amazon Bedrock Managed Agents for OpenAI (BMA), running OpenAI's Codex agent loop as a managed capability on Amazon Bedrock.",
+      "points": [
+        {
+          "title": "Stateful and Long-Running",
+          "desc": "Build and run stateful, long-running agents while inference and session state stay on Amazon Bedrock."
+        },
+        {
+          "title": "Controlled Execution",
+          "desc": "Tool execution stays on compute that you control, keeping your existing identity and permissions applied."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving agent plumbing challenges",
+      "lead": "Teams often spend time rebuilding the same plumbing for production agents. BMA provides the agent loop as a managed offering.",
+      "points": [
+        {
+          "title": "Managed Loop",
+          "desc": "AWS runs the Codex harness, saving you from hosting loops, storing sessions, and trimming context."
+        },
+        {
+          "title": "Durable Sessions",
+          "desc": "Sessions are durable so an agent can pick up where it stopped, even hours or days later."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "ARCHITECTURAL DETAILS",
+      "title": "How BMA works under the hood",
+      "stats": [
+        {
+          "value": "SigV4",
+          "label": "AWS Signature Version 4"
+        }
+      ],
+      "points": [
+        {
+          "title": "Exec Server Connection",
+          "desc": "A small process called the exec server connects your environment to BMA using an outbound connection."
+        },
+        {
+          "title": "IAM and CloudTrail",
+          "desc": "Requests are authorized with IAM, signed with SigV4 instead of API keys, and recordable in CloudTrail."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CORE COMPONENTS",
+      "title": "Skills, tools, and environments",
+      "lead": "BMA separates the managed orchestration from your custom environment components.",
+      "points": [
+        {
+          "title": "Skills and Instructions",
+          "desc": "Reusable instructions the agent loads when tasks require them, placed under capability directories."
+        },
+        {
+          "title": "MCP Tools",
+          "desc": "Run local Model Context Protocol servers over standard input and output in your execution environment."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "REAL-WORLD USE CASE",
+      "title": "Invoice processing example",
+      "lead": "A representative invoice arrives 15% over its approved purchase order, and an agent checks and holds it.",
+      "points": [
+        {
+          "title": "Discrepancy Flagging",
+          "desc": "The agent checks the invoice against purchase orders and delivery, then places a hold for human review."
+        },
+        {
+          "title": "Continued Session",
+          "desc": "When the supplier corrects the invoice later, the agent checks it again in the same session."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BUSINESS IMPACT",
+      "title": "Built for multi-step tasks",
+      "lead": "BMA fits complex agent workflows that take many steps over extended periods.",
+      "points": [
+        {
+          "title": "Multi-Step Workflows",
+          "desc": "Ideal for code investigations, document processing, claims processing, and contract checks."
+        },
+        {
+          "title": "Familiar OpenAI API",
+          "desc": "The API follows OpenAI's Agents API so teams can bring existing patterns."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Prerequisites and getting started",
+      "lead": "Ensure you meet the required setup configuration to begin using BMA.",
+      "points": [
+        {
+          "title": "Model Inference Profile ID",
+          "desc": "Provide an inference profile ID such as global.openai.gpt-5.6-luna instead of a foundation model ID."
+        },
+        {
+          "title": "Required Tech Stack",
+          "desc": "Requires Python 3.12+, AWS CLI v2, openai[bedrock], and boto3, plus two IAM identities."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Managed agent loop and durable sessions by AWS",
+        "Control over tools, environment, and data",
+        "Familiar OpenAI Agents API patterns"
+      ],
+      "limits": [
+        "Requires AWS account and supported Region",
+        "Requires specific IAM roles and Python 3.12+"
+      ],
+      "verdict": "Amazon Bedrock Managed Agents for OpenAI simplifies building long-running, stateful agents by handling infrastructure orchestration while keeping tool execution and data securely controlled."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Amazon Bedrock Managed Agents for OpenAI Launched on AWS",
+  "description": "Discover Amazon Bedrock Managed Agents for OpenAI (BMA), enabling stateful, long-running agents with managed orchestration and secure tool execution on AWS.",
+  "caption": "Amazon Bedrock Managed Agents for OpenAI (BMA) is here!\n\n✅ Runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock\n✅ Keep inference and session state on AWS while retaining tool control\n✅ Durable sessions let agents pick up where they stopped hours or days later\n✅ Familiar OpenAI Agents API patterns with IAM security and CloudTrail\n\nSave this post and share with your tech team!\n\nRead more: https://deekoyaai.in/news/cmy7jf84e00023qgfxum2xrm6\nExplore our shop: https://shop.deekoyaai.in\nSource: AWS Machine Learning Blog",
+  "hashtags": [
+    "#AmazonBedrock",
+    "#OpenAI",
+    "#AWS",
+    "#AI Agents",
+    "#Artificial Intelligence",
+    "#MachineLearning",
+    "#CloudComputing",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#Codex"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

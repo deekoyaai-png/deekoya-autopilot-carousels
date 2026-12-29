@@ -1,0 +1,173 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Gemini Ke Naye AI Safeguards!",
+      "subtitle": "Internet encryption ko protect karne ke liye Google DeepMind ne laye naye security guardrails.",
+      "stats": [
+        {
+          "value": "27 Dec",
+          "label": "Launch Date"
+        },
+        {
+          "value": "Carbon",
+          "label": "& Neon Models"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google Ne Diye Naye Encryption Safeguards",
+      "lead": "Google DeepMind ne December 27, 2026 ko apne Gemini models ke liye naye security guardrails announce kiye hain.",
+      "points": [
+        {
+          "title": "Gemini Carbon & Neon",
+          "desc": "Naye technical guardrails specifically Gemini Carbon aur Neon models mein add kiye gaye hain."
+        },
+        {
+          "title": "Prohibited Use Policy",
+          "desc": "Google apni Generative AI Prohibited Use Policy ko bhi update kar raha hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Kyun Zaroori Ho Gaye Ye Guardrails?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Government Warnings",
+          "desc": "US National Security Agency aur doosri bodies ne digital infrastructure par badhte risks par chinta जताई."
+        },
+        {
+          "title": "Tech Coalition Action",
+          "desc": "Amazon, Apple, Google, Microsoft, OpenAI aur doosri major tech companies ne quantum cryptography se move karne ki urgency declare ki."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "SECURITY UPDATE",
+      "title": "Cryptographic Protection",
+      "stats": [
+        {
+          "value": "9+ Tech",
+          "label": "Companies in Coalition"
+        }
+      ],
+      "points": [
+        {
+          "title": "Exploit Prevention",
+          "desc": "Ye guardrails models ko cryptographic systems ko break karne ya weaken karne se rokte hain."
+        },
+        {
+          "title": "Vulnerability Block",
+          "desc": "Popular encryption software ki vulnerabilities reveal karne wale prompts block honge."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KAREGA?",
+      "title": "Prompt Evaluation System",
+      "lead": "Google ka naya system user ke prompts ko evaluate karke decide karta hai ki request safe hai ya nahi.",
+      "points": [
+        {
+          "title": "Prompt Check",
+          "desc": "User ka cryptographic query ya prompt Gemini Carbon ya Neon par evaluate hota hai."
+        },
+        {
+          "title": "Smart Filtering",
+          "desc": "Defensive tasks approve hote hain jabki exploit attempts turant block kar diye jaate hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "RESEARCHERS KE LIYE",
+      "title": "Legitimate Security Research Safe",
+      "lead": "Google ne clear kiya hai ki naye rules se real cybersecurity research par koi asar nahi padega.",
+      "points": [
+        {
+          "title": "Post-Quantum Migration",
+          "desc": "Developers apne code ko post-quantum cryptography par safely migrate kar sakte hain."
+        },
+        {
+          "title": "Standard Libraries",
+          "desc": "Standard cryptographic libraries use karke secure software banana continue rahega."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA IMPACT",
+      "title": "Kya Hoga Indian Devs & Businesses Par?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Uninterrupted Access",
+          "desc": "Indian enterprises aur software developers ko standard development aur cybersecurity tasks ke liye uninterrupted access milega."
+        },
+        {
+          "title": "Secure Upgrades",
+          "desc": "India mein software security upgrades aur post-quantum transitions par kaam karne wale log Gemini tools use kar sakenge."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access & Future Plans",
+      "lead": "",
+      "points": [
+        {
+          "title": "Limited Volume Impact",
+          "desc": "Google ke mutabiq ye restrictions sirf kuch highly specific requests ko hi affect karengi."
+        },
+        {
+          "title": "Continuous Refinement",
+          "desc": "Google false refusals ko kam karne aur safeguards ko enhance karne ke liye system ko continuously refine karega."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Internet encryption ko protect karne ke liye strong technical guardrails.",
+        "Legitimate security research aur post-quantum migration पुरी tarah allowed hai.",
+        "Indian developers ke liye standard tools ka access unhindered rahega."
+      ],
+      "limits": [
+        "Kuch valid queries galti se block ho sakti hain.",
+        "Policy violate karne par penalties kya hongi, Google ne abhi disclose nahi kiya hai."
+      ],
+      "verdict": "Google ka ye step AI models ko high-risk cybersecurity misuses se bachane ki taraf ek bada aur zaroori kadam hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Adds Gemini AI Safeguards to Protect Internet Encryption",
+  "description": "Google DeepMind introduces new security guardrails for Gemini Carbon and Neon AI models to prevent internet encryption compromises and support defensive cybersecurity.",
+  "caption": "Google DeepMind ne Gemini Carbon aur Neon AI models ke liye naye security safeguards announce kar diye hain! 🛡️\n\n✅ Naye guardrails internet encryption ko break hone se bachayenge.\n✅ Generative AI Prohibited Use Policy me cryptographic security compromise ban kiya gaya hai.\n✅ Legitimate cybersecurity research aur post-quantum cryptography migration fully allowed hai.\n✅ Indian developers aur enterprises ko standard dev tasks ke liye uninterrupted access milega.\n✅ Google false refusals ko kam karne ke liye system ko continuously refine karega.\n\nSave this post aur apne developer friends ke sath share karo! Follow @deekoya_ai for more AI updates.\n\n🔗 Read full details: https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption\n🛍️ Check out: https://shop.deekoyaai.in\n\nSource: Livemint AI\n\n#GoogleGemini #AISafety #CyberSecurity #ArtificialIntelligence #GeminiAI #TechNewsIndia #DeekoyaAI #AIPolicy #Encryption #DeepMind #FutureTech #AIUpdates",
+  "hashtags": [
+    "#GoogleGemini",
+    "#AISafety",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#GeminiAI",
+    "#TechNewsIndia",
+    "#DeekoyaAI",
+    "#AIPolicy",
+    "#Encryption",
+    "#DeepMind",
+    "#AIUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

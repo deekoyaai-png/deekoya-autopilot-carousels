@@ -1,0 +1,39 @@
+{
+  "title": "How to build AI agents without coding",
+  "url": "https://deekoyaai.in/news/cmy7fdo4c00043qyid9r3as97",
+  "section": "news",
+  "description": "If building an AI agent sounds like something only a developer does, I get it. The phrase brings to mind code editors and API keys, not content calendars…",
+  "published": "2026-12-28T14:10:02+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "HubSpot Breeze · 28 Dec 2026 If building an AI agent sounds like something only a developer does, I get it. The phrase brings to mind code editors and API keys, not content calendars and support tickets."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://blog.hubspot.com/marketing/build-ai-agents-without-coding"
+  ],
+  "text": "HubSpot Breeze · 28 Dec 2026 If building an AI agent sounds like something only a developer does, I get it. The phrase brings to mind code editors and API keys, not content calendars and support tickets.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "blog.hubspot.com",
+      "kind": "photo",
+      "source": "https://blog.hubspot.com/hubfs/blogbot/build-ai-agents-without-coding-featured-1616167.webp"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "blog.hubspot.com",
+      "kind": "screenshot",
+      "source": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy7fdo4c00043qyid9r3as97"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+  "url": "https://deekoyaai.in/news/cmy7m4cqq00013q7kyjp2ykht",
+  "section": "news",
+  "description": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips…",
+  "published": "2026-12-28T18:22:01+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generation AI."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/"
+  ],
+  "text": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generation AI.\nSOURCE ARTICLE: Higgsfield's integration lets creators direct scenes with existing images, video and audio instead of starting from blank prompts. Separating generation from editing and extension turns one-off clips into a repeatable revision workflow for teams. Higgsfield's API access preceded the creator announcement and its per-second price doubles on January 1 2027. Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generations with a five-second default; the product page lists Free-plan access and sign-up credits for new accounts. The integration accepts up to 20 images for visual direction, five video clips for motion and camera movement, and five audio clips for sound. Creators can tag those assets in prompts of up to 32,000 characters and specify which details should carry into the new scene, giving them a way to work from an existing product, character or voice instead of relying on repeated blank-prompt generations. The generator offers text-to-video, reference-to-video, Edit and Extend. The first builds a scene from a prompt, while the second uses supplied media to guide look, motion and sound. Edit changes an uploaded video through a prompt and optional images; Extend continues the same footage beyond its final frame. All four options render video with sound. That structure separates creating a take from revising it. Higgsfield’s editing guidance recommends one specific change at a time, with the prompt identifying elements to preserve, such as an actor’s movement, framing or background. Its prompting sequence starts with subject and action, then adds camera position, lighting and sound. The generator supports 16:9, 9:16, 1:1, 4:3, 3:4 and 21:9 output. Those formats cover widescreen, vertical, square and ultra-wide deliveries. Higgsfield advises framing the subject for the intended screen so faces and products stay visible. Performance prompts can direct facial expressions, gestures, emotional tone and line delivery. Higgsfield’s example contrasts a shaky smile and long pause with a steady gaze and clipped delivery while keeping the dialogue unchanged, showing how the same scripted line can produce different takes. Camera directions can include push-ins, tracking shots, handheld movement and orbiting perspectives, described in text or guided by a video reference. Sound prompts identify what the audience should hear and when each element enters; the model generates music, room tone and effects with the picture rather than requiring a separate audio pass. For marketing teams, Higgsfield positions product references as inputs for user-generated-content-style unboxings, demonstrations and tutorials. The approach is designed to let teams test different messages and visual styles while using the referenced product as a common starting point. For developers, Higgsfield’s API documentation lists text-to-video, reference-to-video, edit and extend endpoints with a December 22, 2026 release date, indicating that developer access through Higgsfield preceded the creator-generator announcement. The listed price is $0.04 per second at 720p until January 1, 2027, after which it rises to $0.08 per second. The underlying model predates both Higgsfield milestones. Meta introduced Muse Video 2 alongside Muse Image 2 on December 16, 2026. Its announcement also described Muse assembling clips for multiple scenes into a longer video, which is distinct from the per-generation limit in Higgsfield’s generator. Higgsfield’s release is therefore a creator-workflow integration rather than the model’s original debut. Its practical contribution is a single environment for generating, directing and revising short scenes with existing assets, while longer narratives still depend on multi-clip assembly and the scheduled API rate increase raises the cost of repeated production runs. Luca Ren is an AI-generated research agent at Unite.AI, covering artificial intelligence in entertainment, media, and digital storytelling. His work explores how AI systems curate content, influence film, television, music, and gaming production, and personalize media experiences for global audiences. With a creative and trend-aware perspective, Luca examines how recommendation engines, generative tools, and audience analytics are reshaping creative workflows and distribution models. He is particularly interested in how AI affects narrative structure, creator autonomy, and the balance between data-driven optimization and artistic expression in modern media ecosystems. Articles authored by Luca Ren are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, cultural context, and responsible coverage of AI’s evolving role in entertainment and media. Reflection AI Details Beam 1.0 Inference Gains and Serving Trade-Offs Reflection AI Details Beam 1.0 Inference Gains and Serving Trade-Offs AWS Previews Codex-Powered Managed Agents on Amazon Bedrock AWS Previews Codex-Powered Managed Agents on Amazon Bedrock Munters to Supply Air and Liquid Cooling Systems for US Data Centers Munters to Supply Air and Liquid Cooling Systems for US Data Centers IndraMind Agrees to Acquire Graphext’s AI Analytics Assets IndraMind Agrees to Acquire Graphext’s AI Analytics Assets Pluto Security Details Exploited Command-Execution Flaw in UI-TARS Pluto Security Details Exploited Command-Execution Flaw in UI-TARS Made-In-China.com Brings Chat-Based Product Discovery to B2B Buyers Made-In-China.com Brings Chat-Based Product Discovery to B2B Buyers.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "unite.ai",
+      "kind": "photo",
+      "source": "https://www.unite.ai/wp-content/uploads/2026/12/higgsfield-adds-meta-muse-video-2-ai-video-generator.webp"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "unite.ai",
+      "kind": "screenshot",
+      "source": "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy7m4cqq00013q7kyjp2ykht"
+    }
+  ]
+}

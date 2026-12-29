@@ -1,0 +1,188 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+      "subtitle": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into…",
+      "stats": [
+        {
+          "value": "$0.04",
+          "label": "The listed price is per second at…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to…",
+      "points": [
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Higgsfield's integration lets creators direct scenes with existing images, video and audio instead of starting from blank prompts."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Creators can tag those assets",
+          "desc": "Creators can tag those assets in prompts of up to 32,000 characters and specify which details should carry into the new scene, giving them a way to work from an existing product, character or voice…"
+        },
+        {
+          "title": "The generator offers text-to-video, reference-to-video",
+          "desc": "The generator offers text-to-video, reference-to-video, Edit and Extend."
+        },
+        {
+          "title": "The first builds a scene",
+          "desc": "The first builds a scene from a prompt, while the second uses supplied media to guide look, motion and sound."
+        },
+        {
+          "title": "Edit changes an uploaded video",
+          "desc": "Edit changes an uploaded video through a prompt and optional images; Extend continues the same footage beyond its final frame."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "$0.04",
+          "label": "The listed price is per second at…"
+        }
+      ],
+      "points": [
+        {
+          "title": "Separating generation from editing",
+          "desc": "Separating generation from editing and extension turns one-off clips into a repeatable revision workflow for teams."
+        },
+        {
+          "title": "Higgsfield's API access preceded",
+          "desc": "Higgsfield's API access preceded the creator announcement and its per-second price doubles on January 1 2027."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Announced on December 28, 2026",
+          "desc": "Announced on December 28, 2026, the integration offers four- to 30-second generations with a five-second default; the product page lists Free-plan access and sign-up credits for new accounts."
+        },
+        {
+          "title": "The integration accepts up",
+          "desc": "The integration accepts up to 20 images for visual direction, five video clips for motion and camera movement, and five audio clips for sound."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Creators can tag those assets",
+          "desc": "Creators can tag those assets in prompts of up to 32,000 characters and specify which details should carry into the new scene, giving them a way to work from an existing product, character or voice…"
+        },
+        {
+          "title": "The generator offers text-to-video, reference-to-video",
+          "desc": "The generator offers text-to-video, reference-to-video, Edit and Extend."
+        },
+        {
+          "title": "Creators can tag those assets",
+          "desc": "Creators can tag those assets in prompts of up to 32,000 characters and specify which details should carry into the new scene, giving them a way to work from an existing product, character or voice…"
+        },
+        {
+          "title": "The generator offers text-to-video, reference-to-video",
+          "desc": "The generator offers text-to-video, reference-to-video, Edit and Extend."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Creators can tag those assets",
+          "desc": "Creators can tag those assets in prompts of up to 32,000 characters and specify which details should carry into the new scene, giving them a way to work from an existing product, character or voice…"
+        },
+        {
+          "title": "The generator offers text-to-video, reference-to-video",
+          "desc": "The generator offers text-to-video, reference-to-video, Edit and Extend."
+        },
+        {
+          "title": "The first builds a scene",
+          "desc": "The first builds a scene from a prompt, while the second uses supplied media to guide look, motion and sound."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "Creators can tag those assets",
+          "desc": "Creators can tag those assets in prompts of up to 32,000 characters and specify which details should carry into the new scene, giving them a way to work from an existing product, character or voice…"
+        },
+        {
+          "title": "The generator offers text-to-video, reference-to-video",
+          "desc": "The generator offers text-to-video, reference-to-video, Edit and Extend."
+        },
+        {
+          "title": "The first builds a scene",
+          "desc": "The first builds a scene from a prompt, while the second uses supplied media to guide look, motion and sound."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and…",
+        "Announced on December 28, 2026, the integration offers four- to 30-second generation AI.",
+        "SOURCE ARTICLE: Higgsfield's integration lets creators direct scenes with existing…",
+        "Separating generation from editing and extension turns one-off clips into a repeatable…"
+      ],
+      "limits": [
+        "With a creative and trend-aware perspective, Luca examines how recommendation engines…",
+        "He is particularly interested in how AI affects narrative structure, creator autonomy…",
+        "Articles authored by Luca Ren are AI-generated and reviewed by Unite.AI’s editorial team…"
+      ],
+      "verdict": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+  "description": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generation AI.",
+  "caption": "🔥 Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace\n\nHiggsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generation AI.\n\n✅ Separating generation from editing and extension turns one-off clips into a repeatable revision workflow for teams.\n✅ Higgsfield's API access preceded the creator announcement and its per-second price doubles on January 1 2027.\n✅ Announced on December 28, 2026, the integration offers four- to 30-second generations with a five-second default; the product page lists Free-plan access and…\n✅ The integration accepts up to 20 images for visual direction, five video clips for motion and camera movement, and five audio clips for sound.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy7m4cqq00013q7kyjp2ykht\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

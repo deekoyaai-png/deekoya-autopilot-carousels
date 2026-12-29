@@ -1,0 +1,52 @@
+{
+  "title": "Free Model Aggregator",
+  "url": "https://deekoyaai.in/tools/free-model-aggregator",
+  "section": "tools",
+  "description": "Free Model Aggregator is an AI tool for coding. Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails…",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.\nWhat is Free Model Aggregator ?: Free Model Aggregator is an open-source AI tool in the Coding category: Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory. The code is on GitHub at AryanPatelx/free-model-aggregator, where it had 33 stars when we last checked. Repository topics: ai-tools, anthropic-proxy, claude-code and cli. It is listed as free.\nFree Model Aggregator pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Free Model Aggregator.\nWhat is Free Model Aggregator? Free Model Aggregator is an open-source AI tool in the Coding category: Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.\nIs Free Model Aggregator free? Free Model Aggregator is listed as free."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Free Model Aggregator?",
+      "a": "Free Model Aggregator is an open-source AI tool in the Coding category: Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory."
+    },
+    {
+      "q": "Is Free Model Aggregator free?",
+      "a": "Free Model Aggregator is listed as free."
+    },
+    {
+      "q": "What are the best alternatives to Free Model Aggregator?",
+      "a": "Alternatives in Coding include Cursor, ECC, Rea, AutoGPT, Ponytail."
+    }
+  ],
+  "sources": [
+    "https://aryanpatelx.github.io/free-model-aggregator/"
+  ],
+  "text": "Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.\nWhat is Free Model Aggregator ?: Free Model Aggregator is an open-source AI tool in the Coding category: Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory. The code is on GitHub at AryanPatelx/free-model-aggregator, where it had 33 stars when we last checked. Repository topics: ai-tools, anthropic-proxy, claude-code and cli. It is listed as free.\nFree Model Aggregator pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Free Model Aggregator.\nWhat is Free Model Aggregator? Free Model Aggregator is an open-source AI tool in the Coding category: Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter:free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.\nIs Free Model Aggregator free? Free Model Aggregator is listed as free.\nSOURCE (aryanpatelx.github.io): Every free API key, credit and trial worth claiming - verified, in one simple feed. Pick one and tap Get. Tap the paid plans you'd otherwise buy. The free offers above cover the same ground for $0. Dead free tiers we removed from the catalog, so you don't waste a signup on them.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "aryanpatelx.github.io",
+      "kind": "photo",
+      "source": "https://raw.githubusercontent.com/AryanPatelx/free-model-aggregator/main/assets/social-preview.png"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "aryanpatelx.github.io",
+      "kind": "screenshot",
+      "source": "https://aryanpatelx.github.io/free-model-aggregator/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/tools/free-model-aggregator"
+    }
+  ]
+}
