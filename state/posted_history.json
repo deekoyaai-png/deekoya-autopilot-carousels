@@ -1641,6 +1641,31 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T13:25:22.689516+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy7bx4qt00013q8cwlslfw9m",
+      "title": "LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop",
+      "tokens": [
+        "claude",
+        "desktop",
+        "finch",
+        "liteloadercc",
+        "removal",
+        "umber",
+        "verifies"
+      ],
+      "slot_ist": "18:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

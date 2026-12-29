@@ -1609,6 +1609,16 @@
       "title": "Anthropic shuts down Umber Finch tracking module in Claude apps afte… | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|arjun|18:30|arjun": {
+      "status": "posted",
+      "video_id": "gh6RM2XFWy8",
+      "url": "https://www.youtube.com/shorts/gh6RM2XFWy8",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T18:55:22.816647+05:30"
     }
   },
   "telegram_reel": {
@@ -1956,6 +1966,11 @@
       "status": "posted",
       "message_id": 566,
       "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|arjun|18:30": {
+      "status": "posted",
+      "message_id": 577,
+      "recorded_at": "2026-12-29T18:55:22.816647+05:30"
     }
   }
 }
