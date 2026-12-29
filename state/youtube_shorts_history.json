@@ -1559,6 +1559,56 @@
       "title": "How to Remove Text from a Video with AI | AI Video Text Remover Guide | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-29T15:43:22.257787+05:30"
+    },
+    "2026-12-29|deekoya|16:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "IPOYJFH8gig",
+      "url": "https://www.youtube.com/shorts/IPOYJFH8gig",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "South Korea PIPC Issues Privacy Guidance for Agentic AI Systems | Deekoya AI | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|deekoya|16:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "BnsgyoJidXc",
+      "url": "https://www.youtube.com/shorts/BnsgyoJidXc",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "South Korea PIPC Issues Privacy Guidance for Agentic AI Systems | Deekoya AI | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|deekoya|17:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "DC6z1Lx7S_I",
+      "url": "https://www.youtube.com/shorts/DC6z1Lx7S_I",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Anthropic Removes Spyware Module From Claude Desktop After Backlash | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|deekoya|17:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "U2mR4FkfCLI",
+      "url": "https://www.youtube.com/shorts/U2mR4FkfCLI",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Anthropic Removes Spyware Module From Claude Desktop After Backlash | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "zW1UW3ju2Ss",
+      "url": "https://www.youtube.com/shorts/zW1UW3ju2Ss",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Anthropic shuts down Umber Finch tracking module in Claude apps afte… | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
     }
   },
   "telegram_reel": {
@@ -1896,6 +1946,16 @@
       "status": "posted",
       "message_id": 544,
       "recorded_at": "2026-12-29T15:43:22.257787+05:30"
+    },
+    "2026-12-29|deekoya|17:30": {
+      "status": "posted",
+      "message_id": 560,
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
+    },
+    "2026-12-29|arjun|16:30": {
+      "status": "posted",
+      "message_id": 566,
+      "recorded_at": "2026-12-29T18:24:54.263378+05:30"
     }
   }
 }

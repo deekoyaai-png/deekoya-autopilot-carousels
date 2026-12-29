@@ -1584,6 +1584,63 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T12:54:50.499947+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy7n80j100033qdt22zj8v5e",
+      "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+      "tokens": [
+        "22m",
+        "accused",
+        "ago",
+        "anthropic",
+        "being",
+        "claude",
+        "desktop",
+        "gizmodo",
+        "models",
+        "module",
+        "removes",
+        "spyware",
+        "usa"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-29T12:54:54.086112+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy7g7m5i00023qlnm74l5x9c",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "tokens": [
+        "anthropic",
+        "apps",
+        "claude",
+        "collection",
+        "criticism",
+        "data",
+        "faces",
+        "hidden"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
