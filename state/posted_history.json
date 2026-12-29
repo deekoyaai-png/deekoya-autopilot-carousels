@@ -1537,6 +1537,53 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T10:13:18.298948+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/china-submits-draft-ai-law-to-top-legislature-amid-security-risks",
+      "title": "China Submits Draft AI Law to Top Legislature Amid Security Risks",
+      "tokens": [
+        "china",
+        "draft",
+        "law",
+        "legislature",
+        "risks",
+        "security",
+        "submits",
+        "top"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-29T10:13:22.109012+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy7fdmpe00013qyiiqqbf99j",
+      "title": "How to remove text from a video with AI",
+      "tokens": [
+        "remove",
+        "text",
+        "video"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

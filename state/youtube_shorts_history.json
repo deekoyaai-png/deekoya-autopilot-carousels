@@ -1529,6 +1529,36 @@
       "title": "Indian AI in 2026: 26 Moments That Defined the Landscape | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-29T13:59:22.666024+05:30"
+    },
+    "2026-12-29|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "s32-aCBL1y8",
+      "url": "https://www.youtube.com/shorts/s32-aCBL1y8",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "China Submits Draft AI Law Amid Security Risks and AI Hacks | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T15:43:22.257787+05:30"
+    },
+    "2026-12-29|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "gOAk4XoxoGE",
+      "url": "https://www.youtube.com/shorts/gOAk4XoxoGE",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "China Submits Draft AI Law Amid Security Risks and AI Hacks | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T15:43:22.257787+05:30"
+    },
+    "2026-12-29|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "uxByovyLli8",
+      "url": "https://www.youtube.com/shorts/uxByovyLli8",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "How to Remove Text from a Video with AI | AI Video Text Remover Guide | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-29T15:43:22.257787+05:30"
     }
   },
   "telegram_reel": {
@@ -1856,6 +1886,16 @@
       "status": "posted",
       "message_id": 523,
       "recorded_at": "2026-12-29T13:35:49.366291+05:30"
+    },
+    "2026-12-29|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 538,
+      "recorded_at": "2026-12-29T15:43:22.257787+05:30"
+    },
+    "2026-12-29|arjun|14:30": {
+      "status": "posted",
+      "message_id": 544,
+      "recorded_at": "2026-12-29T15:43:22.257787+05:30"
     }
   }
 }
