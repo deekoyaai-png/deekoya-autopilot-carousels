@@ -1788,6 +1788,64 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T18:15:08.003283+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/free-model-aggregator",
+      "title": "Free Model Aggregator: Coding AI tool & alternatives",
+      "tokens": [
+        "aggregator",
+        "free",
+        "model"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-29T18:15:09.743534+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/research/cmy2jzscz000s3qfeur4g6ln8",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "tokens": [
+        "2026",
+        "abstention",
+        "act",
+        "agent",
+        "arxiv",
+        "budgeted",
+        "dec",
+        "disconnected",
+        "krishnamaneni",
+        "kurni",
+        "leases",
+        "muralidhar",
+        "policy",
+        "ramesh",
+        "safe",
+        "stale",
+        "state",
+        "under",
+        "when"
+      ],
+      "slot_ist": "23:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "error",
+        "x": "skipped"
+      }
     }
   ]
 }
