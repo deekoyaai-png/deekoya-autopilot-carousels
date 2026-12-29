@@ -1743,6 +1743,51 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T16:43:05.076722+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/power-hungry-data-centers-welcome-analog-chips-in-2027",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "tokens": [
+        "2027",
+        "analog",
+        "centers",
+        "chips",
+        "data",
+        "power-hungry",
+        "welcome"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-29T16:43:08.190177+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/browser-use",
+      "title": "Browser Use Review: Pricing, Features & Alternatives",
+      "tokens": [
+        "browser",
+        "use"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
