@@ -1666,6 +1666,58 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T15:23:16.819888+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/aim-highlights-25-key-stories-defining-india-s-2026-ai-and-tech-shift",
+      "title": "AIM Highlights 25 Key Stories Defining India's 2026 AI and Tech Shift",
+      "tokens": [
+        "2026",
+        "aim",
+        "defining",
+        "highlights",
+        "india",
+        "key",
+        "shift",
+        "stories",
+        "tech"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-29T15:23:20.254727+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy7m4cqq00013q7kyjp2ykht",
+      "title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+      "tokens": [
+        "arrives",
+        "creator",
+        "higgsfield",
+        "meta",
+        "muse",
+        "video",
+        "workspace"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
