@@ -1489,6 +1489,54 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-29T08:29:18.029178+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy7jf84e00023qgfxum2xrm6",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "tokens": [
+        "agents",
+        "amazon",
+        "bedrock",
+        "introducing",
+        "managed",
+        "openai",
+        "preview"
+      ],
+      "slot_ist": "12:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-29T08:29:22.529612+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/indian-ai-in-2026-26-moments-that-defined-the-landscape",
+      "title": "Indian AI in 2026: 26 Moments That Defined the Landscape",
+      "tokens": [
+        "2026",
+        "defined",
+        "indian",
+        "landscape",
+        "moments"
+      ],
+      "slot_ist": "12:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
