@@ -2113,6 +2113,50 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T16:23:33.039265+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/agent-interview-guide",
+      "title": "Agent Interview Guide: Coding AI tool & alternatives",
+      "tokens": [
+        "agent",
+        "guide",
+        "interview"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-30T16:23:36.013709+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy90t4aw00013qbhpnjl88c4",
+      "title": "5 things I'll stop asking ChatGPT in 2027, and why",
+      "tokens": [
+        "2027",
+        "asking",
+        "chatgpt",
+        "stop",
+        "things"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
