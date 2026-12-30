@@ -2157,6 +2157,32 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T16:41:51.837248+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/south-korea-pipc-issues-privacy-guidance-for-agentic-ai-systems",
+      "title": "South Korea PIPC Issues Privacy Guidance for Agentic AI Systems",
+      "tokens": [
+        "agentic",
+        "guidance",
+        "issues",
+        "korea",
+        "pipc",
+        "privacy",
+        "south",
+        "systems"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
