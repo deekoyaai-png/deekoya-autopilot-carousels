@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic Disables Claude PC Detective",
+      "subtitle": "Open-source developers uncovered a hidden system query tool named Umber Finch.",
+      "stats": [
+        {
+          "value": "150+",
+          "label": "System attributes checked"
+        },
+        {
+          "value": "136",
+          "label": "Report fields generated"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Umber Finch feature disabled",
+      "lead": "Anthropic turned off a device-inspection mechanism in Claude Desktop after open-source developers discovered it running system queries.",
+      "points": [
+        {
+          "title": "LiteLoaderCC discovery",
+          "desc": "Developers associated with LiteLoaderCC uncovered the tool through an investigation of the Windows client."
+        },
+        {
+          "title": "Addy Osmani confirmation",
+          "desc": "Addy Osmani confirmed the mechanism was an internal test on select accounts to catch account farms."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why the discovery went viral",
+      "lead": "",
+      "points": [
+        {
+          "title": "Deep system inspection",
+          "desc": "The tool performed 153 system queries and generated a report containing 136 fields."
+        },
+        {
+          "title": "No toggle switch",
+          "desc": "The app shipped with an encrypted module with no setting for users to turn it off."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY SPECS",
+      "title": "What the tool inspected",
+      "stats": [
+        {
+          "value": "153",
+          "label": "System queries"
+        },
+        {
+          "value": "26",
+          "label": "Live traffic checks"
+        }
+      ],
+      "points": [
+        {
+          "title": "Hardware and security",
+          "desc": "Checked processor and graphics hardware, motherboard info, TPM security keys, BitLocker, and Secure Boot."
+        },
+        {
+          "title": "Activity monitoring",
+          "desc": "Counted keyboard and mouse events within a five-second window without recording individual keystrokes."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TECH DETAILS",
+      "title": "Network and CLI telemetry",
+      "lead": "",
+      "points": [
+        {
+          "title": "Live traffic checks",
+          "desc": "Anthropic's server requested 26 checks, returning 20 readable fields and an encrypted section."
+        },
+        {
+          "title": "CLI telemetry",
+          "desc": "Claude Code command-line interface transmits device, account, and session identifiers with context."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FRAUD PREVENTION",
+      "title": "Targeting resale and abuse",
+      "lead": "",
+      "points": [
+        {
+          "title": "Catching account farms",
+          "desc": "The test was meant to identify account farms and unauthorized subscription resellers violating policies."
+        },
+        {
+          "title": "Model distillation",
+          "desc": "Anthropic linked account abuse to large-scale model distillation by third-party proxy networks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "GLOBAL MARKET",
+      "title": "Secondary market crackdown",
+      "lead": "",
+      "points": [
+        {
+          "title": "Regional intermediaries",
+          "desc": "Chinese traders recruited intermediaries in countries including India and Indonesia to register accounts."
+        },
+        {
+          "title": "Inflated pricing",
+          "desc": "Resellers charged two to four times the original subscription price to customers in unsupported regions."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact on regional users",
+      "lead": "",
+      "points": [
+        {
+          "title": "Increased scrutiny",
+          "desc": "Secondary market operations involving regional intermediaries lead to stricter enforcement actions."
+        },
+        {
+          "title": "Affected accounts",
+          "desc": "The test affected fewer than 10% of Free, Pro, Max, and Ultra accounts using Claude Desktop."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Helped catch unauthorized account resellers and subscription farms",
+        "Did not read user chats or individual keystrokes",
+        "Test has been turned off and data is being deleted"
+      ],
+      "limits": [
+        "No option for users to turn off the module within the app",
+        "Inspection code was broader than necessary for basic checks"
+      ],
+      "verdict": "Anthropic disabled the Umber Finch desktop inspection test after developer discovery, highlighting ongoing tensions between anti-fraud enforcement and user privacy."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Disables Claude Desktop PC Detective Feature After Discovery",
+  "description": "Anthropic disabled the Umber Finch device-inspection mechanism in Claude Desktop after developers discovered it performed over 150 system queries.",
+  "caption": "✅ Anthropic disabled the Umber Finch device-inspection mechanism in Claude Desktop following developer discoveries.\n✅ The internal tool performed 153 system queries and generated a report with 136 fields.\n✅ Addy Osmani confirmed the test was used to catch account farms and subscription resellers.\n✅ Officials noted the mechanism did not read user chats and has been turned off.\n\nSave this post, share with AI friends, and follow @deekoya_ai for more updates!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/anthropic-disables-claude-desktop-pc-detective-feature-after-discovery",
+  "hashtags": [
+    "#Anthropic",
+    "#Claude",
+    "#ClaudeDesktop",
+    "#AIUpdate",
+    "#AINews",
+    "#TechNews",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI",
+    "#TechUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

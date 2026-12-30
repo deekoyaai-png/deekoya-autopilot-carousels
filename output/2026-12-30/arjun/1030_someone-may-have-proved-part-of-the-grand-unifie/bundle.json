@@ -1,0 +1,39 @@
+{
+  "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+  "url": "https://deekoyaai.in/news/cmy92y78f00013qi7intelc66",
+  "section": "news",
+  "description": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100…",
+  "published": "2026-12-29T19:06:07+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+  ],
+  "text": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of.\nSOURCE ARTICLE: An anonymous author has published a proposed AI-assisted proof of part of the Langlands program. The GitHub repository contains 18 million lines of code and nearly 100 gigabytes of data. The Langlands program dates back to the 1960s and is widely regarded as the \"grand unified theory of mathematics.\" The idea is that mathematicians can translate difficult questions about numbers into questions about geometric patterns and symmetries. That could give them entirely new ways to solve centuries-old problems. The code purports to prove that this translation works in a far broader range of cases than anyone has shown before. MIT mathematician Andrew Sutherland is using AI to independently check the proof. He hasn't found any errors so far, but his review is still underway. On social media, some suspect Anthropic mathematician Levent Alpöge wrote the proof because the writing in an accompanying file sounds a lot like Alpöge's other proofs. A comment in a Lean proof also mentions him by name: Ad Alpöge–Anonymous–Claude's cheekily-named Nov. 2026 \"Number Theory of Everything\" Ad That's hardly proof of authorship, of course. Still, few mathematicians besides Alpöge are likely to have access to the AI resources needed to tackle a proof on this scale. Alpöge faced intense criticism over his last few proposed proofs, some of which he brought on himself. So he'd have a reason to keep his name off a breakthrough like this, at least at first. Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy92y78f00013qi7intelc66"
+    }
+  ]
+}

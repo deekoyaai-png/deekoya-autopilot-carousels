@@ -1,0 +1,177 @@
+{
+  "category": "AI UPDATE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Governed model access with Amazon Bedrock AgentCore",
+      "subtitle": "Unattended coding agents need secure machine identity without human browser sign-in.",
+      "stats": [
+        {
+          "value": "OAuth",
+          "label": "Machine-to-machine flow"
+        },
+        {
+          "value": "JWT",
+          "label": "Short-lived tokens"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Unattended coding agents get secure gateway access",
+      "lead": "Coding agents now run in remote environments like CI pipelines without human presence. Amazon Bedrock AgentCore introduces gateway inference targets for governed access.",
+      "points": [
+        {
+          "title": "No browser sign-in",
+          "desc": "Agents run unattended in CI pipelines, software factories, or in response to tickets."
+        },
+        {
+          "title": "Central LLM gateway",
+          "desc": "Large enterprises route model traffic through a central gateway to control costs, access, and auditing."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why unattended agents need machine identity",
+      "lead": "",
+      "points": [
+        {
+          "title": "Separate machine identity",
+          "desc": "Agents need an identity separate from any human user who might invoke them."
+        },
+        {
+          "title": "No interactive login",
+          "desc": "Nothing in the connection can depend on an interactive, browser-based sign-in since no one is present."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY ARCHITECTURE DETAILS",
+      "title": "OAuth 2.0 client credentials grant",
+      "stats": [
+        {
+          "value": "HTTPS",
+          "label": "Single token call"
+        },
+        {
+          "value": "JWT",
+          "label": "Short-lived session"
+        }
+      ],
+      "points": [
+        {
+          "title": "IdP integration",
+          "desc": "Agents exchange client ID and secret for a short-lived JSON Web Token via OAuth 2.0."
+        },
+        {
+          "title": "Single identity plane",
+          "desc": "Identity lives in the same IdP as other workloads like Okta, Ping Identity, or Amazon Cognito."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Token flow and IAM role separation",
+      "lead": "",
+      "points": [
+        {
+          "title": "No AWS model credentials",
+          "desc": "Amazon Bedrock access is granted only to the gateway's IAM role. Agents have no direct Bedrock permissions."
+        },
+        {
+          "title": "Revocable scope",
+          "desc": "If an environment has inadvertent access, disable the OAuth client at the IdP without touching IAM."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "GATEWAY FEATURES",
+      "title": "AgentCore gateway inference targets",
+      "lead": "",
+      "points": [
+        {
+          "title": "Managed LLM gateway",
+          "desc": "AgentCore gateway acts as a managed gateway with no software for you to operate."
+        },
+        {
+          "title": "Anthropic Messages API",
+          "desc": "The gateway serves the Anthropic Messages API, supporting Claude Code endpoints."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Capabilities supported by the gateway",
+      "lead": "",
+      "points": [
+        {
+          "title": "Advanced model features",
+          "desc": "Use prompt caching, extended thinking, image input, and tool use for agentic coding."
+        },
+        {
+          "title": "Enterprise control",
+          "desc": "Operations teams get a single place to observe usage, control costs, and handle auditing."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Deployable sample requirements",
+      "lead": "",
+      "points": [
+        {
+          "title": "Prerequisites",
+          "desc": "Requires an AWS account with Bedrock AgentCore access, AWS CLI, Python 3.10+, and Docker."
+        },
+        {
+          "title": "Sample resources",
+          "desc": "Automated script creates a Cognito user pool, app client, gateway IAM role, and mantle inference target."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "No human intervention required for authentication",
+        "Centralized audit, scopes, and revocation in IdP",
+        "Supports prompt caching, image input, and tool use"
+      ],
+      "limits": [
+        "Requires proper IAM role and IdP configuration",
+        "Docker required for ARM64 container runtime builds"
+      ],
+      "verdict": "Amazon Bedrock AgentCore gateway inference targets provide a secure, scalable way to give unattended coding agents governed model access using standard OAuth 2.0 machine identities."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Amazon Bedrock AgentCore Gateway: Governed Model Access for Unattended Agents",
+  "description": "Learn how Amazon Bedrock AgentCore gateway inference targets provide secure, governed model access for unattended coding agents using OAuth 2.0 machine identity.",
+  "caption": "✅ Secure unattended coding agents with Amazon Bedrock AgentCore gateway inference targets\n✅ Use OAuth 2.0 client credentials grant for short-lived machine-to-machine JWT authentication\n✅ Route model traffic through a central gateway for cost control, access control, and auditing\n✅ Support prompt caching, extended thinking, image input, and tool use without human sign-in\n\nSave and share this post if you found it useful! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🌐 Read more: https://deekoyaai.in\n🛍️ Shop AI gear: https://shop.deekoyaai.in\n🔗 Source: AWS Machine Learning Blog",
+  "hashtags": [
+    "#AmazonBedrock",
+    "#AgentCore",
+    "#AIAgents",
+    "#AWS",
+    "#MachineLearning",
+    "#CloudComputing",
+    "#LLM",
+    "#ArtificialIntelligence",
+    "#DevOps",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

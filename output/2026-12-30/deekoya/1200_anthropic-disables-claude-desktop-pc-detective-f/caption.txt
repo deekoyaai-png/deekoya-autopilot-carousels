@@ -1,0 +1,21 @@
+✅ Anthropic disabled the Umber Finch device-inspection mechanism in Claude Desktop following developer discoveries.
+✅ The internal tool performed 153 system queries and generated a report with 136 fields.
+✅ Addy Osmani confirmed the test was used to catch account farms and subscription resellers.
+✅ Officials noted the mechanism did not read user chats and has been turned off.
+
+Save this post, share with AI friends, and follow @deekoya_ai for more updates!
+
+Website: https://deekoyaai.in
+Shop: https://shop.deekoyaai.in
+Source: https://deekoyaai.in/posts/anthropic-disables-claude-desktop-pc-detective-feature-after-discovery
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#Anthropic #Claude #ClaudeDesktop #AIUpdate #AINews #TechNews #CyberSecurity #ArtificialIntelligence #DeekoyaAI #TechUpdates

@@ -1,0 +1,185 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "OpenAI Launches Skydive Desktop Agent",
+      "subtitle": "Powered by GPT-6.1 Terra for Mac and Windows desktop app",
+      "stats": [
+        {
+          "value": "17x",
+          "label": "Faster execution speed"
+        },
+        {
+          "value": "2 mins",
+          "label": "Benchmark task time"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "OpenAI Introduces Skydive Desktop Agent",
+      "lead": "OpenAI Group PBC has launched Skydive, a real-time desktop AI agent interface integrated directly into the ChatGPT desktop app for Mac and Windows.",
+      "points": [
+        {
+          "title": "Live Video Feed",
+          "desc": "Monitors a user's continuous computer display instead of taking static screenshots."
+        },
+        {
+          "title": "Voice and Text",
+          "desc": "Executes clicks, typing, and app navigation in response to continuous spoken or typed instructions."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Moving From Autopilot to Copilot",
+      "lead": "",
+      "points": [
+        {
+          "title": "Supervised Framework",
+          "desc": "Requires continuous human supervision rather than operating as an unattended background process."
+        },
+        {
+          "title": "Real-Time Guidance",
+          "desc": "Allows users to actively watch and direct movements while stepping in whenever necessary."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "SPEED & PERFORMANCE",
+      "title": "Underlying Infrastructure Upgrade",
+      "stats": [
+        {
+          "value": "17x",
+          "label": "Faster than previous tools"
+        },
+        {
+          "value": "31",
+          "label": "Red team security findings"
+        }
+      ],
+      "points": [
+        {
+          "title": "Task Time Cut",
+          "desc": "Benchmark tasks that previously took about 11 minutes now complete in roughly 2 minutes."
+        },
+        {
+          "title": "Baseline Accuracy",
+          "desc": "Decision-making accuracy remains similar to the older computer-use feature."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Streaming Video & Voice Processing",
+      "lead": "",
+      "points": [
+        {
+          "title": "Continuous Video Streaming",
+          "desc": "Replaces static image processing with live video feeds to react instantly to on-screen activity."
+        },
+        {
+          "title": "Streaming Voice Input",
+          "desc": "Accepts streaming voice alongside text so it can start executing steps while you speak."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Visual Aids & Human Controls",
+      "lead": "",
+      "points": [
+        {
+          "title": "On-Screen Drawing",
+          "desc": "Can draw directly on your screen to circle buttons or settings when asked where they are located."
+        },
+        {
+          "title": "Input Prioritization",
+          "desc": "Prioritizes human input over agent input so users retain control during execution."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "USE CASES",
+      "title": "Benefits for Workflows & Training",
+      "lead": "",
+      "points": [
+        {
+          "title": "Long-Tail Manual Workflows",
+          "desc": "Ideal for unintegrated tasks like rekeying email data into CRM or ERP systems."
+        },
+        {
+          "title": "Software Onboarding",
+          "desc": "Circles buttons and walks new hires through navigation to reduce training overlay costs."
+        },
+        {
+          "title": "Accessibility Support",
+          "desc": "Provides intent-based voice control for individuals with motor skill challenges."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access & Enterprise Eligibility",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mac and Windows",
+          "desc": "Launched on Mac and subsequently expanded to Windows on Dec. 18 inside the ChatGPT desktop app."
+        },
+        {
+          "title": "Enterprise Plans",
+          "desc": "OpenAI has not yet listed its Enterprise plan as eligible for Skydive."
+        },
+        {
+          "title": "India Potential",
+          "desc": "Holds practical potential for Indian businesses in service delivery, call centers, and administrative processing."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "17x faster execution speed on live video feeds",
+        "Helpful visual on-screen drawing for training",
+        "Great assistive voice control for accessibility"
+      ],
+      "limits": [
+        "Unsuitable for unattended high-volume automation",
+        "Lacks credential isolation and app exclusion filters",
+        "Security vulnerabilities found during red team testing"
+      ],
+      "verdict": "Skydive delivers impressive speed and real-time copilot capabilities via GPT-6.1 Terra, but requires active human supervision and careful consideration of security limits."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "OpenAI Launches Skydive Desktop Agent Powered by GPT-6.1 Terra",
+  "description": "Discover OpenAI's Skydive desktop agent running on GPT-6.1 Terra. Learn about its 17x speed boost, Mac and Windows availability, features, and security limits.",
+  "caption": "OpenAI has launched Skydive, a real-time desktop AI agent interface within the ChatGPT desktop app for Mac and Windows!\n\n✅ Powered by GPT-6.1 Terra using live desktop video feeds\n✅ Operates 17 times faster, cutting 11-minute tasks to 2 minutes\n✅ Features on-screen drawing to guide users through software\n✅ Ideal for supervised administrative chores and accessibility support\n\nSave this post and share with your tech network!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/openai-launches-skydive-desktop-agent-powered-by-gpt-6-1-terra",
+  "hashtags": [
+    "#OpenAI",
+    "#SkydiveAI",
+    "#GPT61Terra",
+    "#DesktopAgent",
+    "#AIUpdate",
+    "#ArtificialIntelligence",
+    "#ChatGPT",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AIAgent"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

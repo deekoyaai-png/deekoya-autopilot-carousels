@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Laye Gemini AI Safeguards",
+      "subtitle": "New guardrails introduced to protect internet encryption from AI misuse.",
+      "stats": [
+        {
+          "value": "Dec 27",
+          "label": "Launch date in 2026"
+        },
+        {
+          "value": "2 Models",
+          "label": "Carbon and Neon updated"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google DeepMind Security Update",
+      "lead": "Google has introduced new security guardrails across its latest AI models to stop them from being used to break cryptographic systems.",
+      "points": [
+        {
+          "title": "Gemini Carbon & Neon",
+          "desc": "Technical guardrails added to Gemini Carbon and Neon models to protect internet encryption."
+        },
+        {
+          "title": "Policy Update",
+          "desc": "Generative AI Prohibited Use Policy updated to explicitly ban cryptographic security compromises."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Government & Industry Warnings",
+      "lead": "",
+      "points": [
+        {
+          "title": "US Government Call",
+          "desc": "On December 8, 2026, government bodies issued a joint call for accelerated cybersecurity upgrades."
+        },
+        {
+          "title": "Tech Coalition Concerns",
+          "desc": "Major tech companies declared an urgent requirement to move away from quantum cryptography."
+        },
+        {
+          "title": "Research Findings",
+          "desc": "Studies by Anthropic and OpenAI identified vulnerabilities in some existing internet encryption systems."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DETAILS & PARTNERS",
+      "title": "Involved Organizations",
+      "stats": [
+        {
+          "value": "9 Giants",
+          "label": "Tech coalition members"
+        },
+        {
+          "value": "US Gov",
+          "label": "Consulted during development"
+        }
+      ],
+      "points": [
+        {
+          "title": "Major Tech Coalition",
+          "desc": "Includes Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Technical Guardrails & Policy",
+      "lead": "",
+      "points": [
+        {
+          "title": "Prompt Blocking",
+          "desc": "Measures implemented to identify and block prompts intended to undermine cryptographic schemes."
+        },
+        {
+          "title": "Clear Boundaries",
+          "desc": "Policy changes set a clear boundary against using Google AI technologies for breaking security."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Workflow & Evaluation",
+      "lead": "",
+      "points": [
+        {
+          "title": "Prompt Evaluation",
+          "desc": "System evaluates user prompts against security guardrails and the Prohibited Use Policy."
+        },
+        {
+          "title": "Exploit Prevention",
+          "desc": "Actively prevents models from assisting in breaking cryptographic protections or exposing flaws."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "KYUN ZAROORI HAI?",
+      "title": "Impact & India Context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Secure Transactions",
+          "desc": "Cryptographic protocols serve as the backbone for secure internet transactions and communications."
+        },
+        {
+          "title": "Impact in India",
+          "desc": "Indian enterprises and developers can expect uninterrupted access for standard development and cybersecurity tasks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access & Research Exemptions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Defensive Security Safe",
+          "desc": "Legitimate cybersecurity research and post-quantum cryptography migration remain fully supported."
+        },
+        {
+          "title": "No Penalty Details",
+          "desc": "Google has not disclosed specific details regarding consequences for users who violate the new terms."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Protects core internet encryption and digital infrastructure",
+        "Allows legitimate post-quantum cryptography migration",
+        "Informed by US government and cybersecurity defenders"
+      ],
+      "limits": [
+        "May occasionally block valid queries by mistake",
+        "Penalties for policy violations not yet disclosed"
+      ],
+      "verdict": "Google's new Gemini safeguards strike a vital balance by blocking malicious cryptographic exploits while keeping post-quantum research open for developers."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Adds Gemini AI Safeguards to Protect Internet Encryption",
+  "description": "Google DeepMind introduces new security guardrails for Gemini Carbon and Neon AI models to prevent internet encryption compromises, backed by policy updates.",
+  "caption": "Google DeepMind has rolled out critical security updates for its Gemini AI models to keep internet encryption safe! 🔒✨\n\n✅ New guardrails added to Gemini Carbon and Neon models\n✅ Generative AI Prohibited Use Policy updated explicitly\n✅ Full support retained for post-quantum cryptography migration\n✅ Developed after consultations with the US government and defenders\n\nSave this post to stay updated on AI safety, share it with fellow developers, and follow @ai_by_arjun_dayaveer for daily AI news!\n\nRead more: https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption\nShop AI gear: https://shop.deekoyaai.in\nSource: Livemint AI",
+  "hashtags": [
+    "#GoogleGemini",
+    "#AISafety",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#Encryption",
+    "#GoogleDeepMind",
+    "#QuantumCrypto",
+    "#IndiaAI",
+    "#TechUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

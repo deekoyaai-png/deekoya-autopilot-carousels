@@ -1,0 +1,34 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+  "source_url": "https://deekoyaai.in/news/cmy8yci2l00023qgm1lg4pw7l",
+  "official_sources": [
+    "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Amazon Bedrock AgentCore Gateway: Governed Model Access for Unattended Agents",
+  "description": "Learn how Amazon Bedrock AgentCore gateway inference targets provide secure, governed model access for unattended coding agents using OAuth 2.0 machine identity.",
+  "caption": "✅ Secure unattended coding agents with Amazon Bedrock AgentCore gateway inference targets\n✅ Use OAuth 2.0 client credentials grant for short-lived machine-to-machine JWT authentication\n✅ Route model traffic through a central gateway for cost control, access control, and auditing\n✅ Support prompt caching, extended thinking, image input, and tool use without human sign-in\n\nSave and share this post if you found it useful! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🌐 Read more: https://deekoyaai.in\n🛍️ Shop AI gear: https://shop.deekoyaai.in\n🔗 Source: AWS Machine Learning Blog",
+  "hashtags": [
+    "#AmazonBedrock",
+    "#AgentCore",
+    "#AIAgents",
+    "#AWS",
+    "#MachineLearning",
+    "#CloudComputing",
+    "#LLM",
+    "#ArtificialIntelligence",
+    "#DevOps",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21862-featured-image-1121x630.png",
+    "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-21862-figure1.png",
+    "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+  ],
+  "qa_issues": {},
+  "caption_long": "✅ Secure unattended coding agents with Amazon Bedrock AgentCore gateway inference targets\n✅ Use OAuth 2.0 client credentials grant for short-lived machine-to-machine JWT authentication\n✅ Route model traffic through a central gateway for cost control, access control, and auditing\n✅ Support prompt caching, extended thinking, image input, and tool use without human sign-in\n\nSave and share this post if you found it useful! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\n🌐 Read more: https://deekoyaai.in\n🛍️ Shop AI gear: https://shop.deekoyaai.in\n🔗 Source: AWS Machine Learning Blog\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#AmazonBedrock #AgentCore #AIAgents #AWS #MachineLearning #CloudComputing #LLM #ArtificialIntelligence #DevOps #TechNews #AIbyArjunDayaveer",
+  "caption_short": "Amazon Bedrock AgentCore Gateway: Governed Model Access for Unattended Agents\n\n#AmazonBedrock #AgentCore #AIAgents\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

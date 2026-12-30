@@ -1,0 +1,188 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
+      "subtitle": "DeepSeek beat OpenAI and Anthropic in a $1,000 test.",
+      "stats": [
+        {
+          "value": "$1,000",
+          "label": "DeepSeek beat OpenAI and…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”",
+      "points": [
+        {
+          "title": "Here's what one economist says",
+          "desc": "Here's what one economist says that means for the AI trade.” SOURCE ARTICLE: A new experiment found that spending the most on AI may not always produce the best results."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "\"You actually can get pretty",
+          "desc": "\"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget…"
+        },
+        {
+          "title": "He added that most companies",
+          "desc": "He added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on…"
+        },
+        {
+          "title": "That would turn the open-source",
+          "desc": "That would turn the open-source models into a \"sort of competitive cap\" on how much OpenAI and Anthropic can charge for access to their models, Kharazian said."
+        },
+        {
+          "title": "\"Where it really matters",
+          "desc": "\"Where it really matters for the AI trade is that cybersecurity is not this silver bullet to solving the slowing revenue problem faced by OpenAI and Anthropic,\" Kharazian told Bosa."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "$1,000",
+          "label": "DeepSeek beat OpenAI and…"
+        }
+      ],
+      "points": [
+        {
+          "title": "Ramp lead economist Ara Kharazian",
+          "desc": "Ramp lead economist Ara Kharazian told Deirdre Bosa on Yahoo Finance that the surprising takeaway from a recent test the fintech company ran on leading AI models was that return on investment was the…"
+        },
+        {
+          "title": "Ramp allocated $1,000 each",
+          "desc": "Ramp allocated $1,000 each to ChatGPT Astra from OpenAI ( OPAI.PVT ), Anthropic's ( ANT ) Claude Mythos, and DeepSeek, the Chinese AI startup that rocked the industry in 2025, to scan one of the…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "While Astra found 10 vulnerabilities",
+          "desc": "While Astra found 10 vulnerabilities and Mythos found eight, both models hit the budget limit before completing the task."
+        },
+        {
+          "title": "DeepSeek, meanwhile, found 34 vulnerabilities",
+          "desc": "DeepSeek, meanwhile, found 34 vulnerabilities and discovered more \"high severity\" vulnerabilities in the code, the company said."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "\"You actually can get pretty",
+          "desc": "\"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget…"
+        },
+        {
+          "title": "He added that most companies",
+          "desc": "He added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on…"
+        },
+        {
+          "title": "\"You actually can get pretty",
+          "desc": "\"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget…"
+        },
+        {
+          "title": "He added that most companies",
+          "desc": "He added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "\"You actually can get pretty",
+          "desc": "\"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget…"
+        },
+        {
+          "title": "He added that most companies",
+          "desc": "He added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on…"
+        },
+        {
+          "title": "That would turn the open-source",
+          "desc": "That would turn the open-source models into a \"sort of competitive cap\" on how much OpenAI and Anthropic can charge for access to their models, Kharazian said."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "\"You actually can get pretty",
+          "desc": "\"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget…"
+        },
+        {
+          "title": "He added that most companies",
+          "desc": "He added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on…"
+        },
+        {
+          "title": "That would turn the open-source",
+          "desc": "That would turn the open-source models into a \"sort of competitive cap\" on how much OpenAI and Anthropic can charge for access to their models, Kharazian said."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "DeepSeek beat OpenAI and Anthropic in a $1,000 test.",
+        "Here's what one economist says that means for the AI trade.” SOURCE ARTICLE: A new…",
+        "Ramp lead economist Ara Kharazian told Deirdre Bosa on Yahoo Finance that the surprising…",
+        "Ramp allocated $1,000 each to ChatGPT Astra from OpenAI ( OPAI.PVT ), Anthropic's ( ANT )…"
+      ],
+      "limits": [
+        "\"Where it really matters for the AI trade is that cybersecurity is not this silver bullet…",
+        "Recent reports about OpenAI falling short of some revenue targets and how quickly the…",
+        "Read more: Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism."
+      ],
+      "verdict": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means…",
+  "description": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”",
+  "caption": "🔥 DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.\n\nDeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”\n\n✅ Ramp lead economist Ara Kharazian told Deirdre Bosa on Yahoo Finance that the surprising takeaway from a recent test the fintech company ran on leading AI…\n✅ Ramp allocated $1,000 each to ChatGPT Astra from OpenAI ( OPAI.PVT ), Anthropic's ( ANT ) Claude Mythos, and DeepSeek, the Chinese AI startup that rocked the…\n✅ While Astra found 10 vulnerabilities and Mythos found eight, both models hit the budget limit before completing the task.\n✅ DeepSeek, meanwhile, found 34 vulnerabilities and discovered more \"high severity\" vulnerabilities in the code, the company said.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy93pvcz00053qs47jvxyq4p\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

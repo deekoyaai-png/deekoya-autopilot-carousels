@@ -1,0 +1,134 @@
+{
+  "title": "Anthropic Disables Claude Desktop PC Detective Feature After Discovery",
+  "url": "https://deekoyaai.in/posts/anthropic-disables-claude-desktop-pc-detective-feature-after-discovery",
+  "section": "posts",
+  "description": "Anthropic has disabled an internal device-inspection mechanism in Claude Desktop named Umber Finch after open-source developers uncovered system queries.",
+  "published": "2026-12-29T03:12:30+00:00",
+  "tags": [
+    "Anthropic",
+    "Claude Desktop",
+    "Umber Finch",
+    "Addy Osmani",
+    "LiteLoaderCC"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: Anthropic disabled a device-inspection mechanism named Umber Finch in Claude Desktop after open-source developers uncovered system queries checking over 150 system attributes. Addy Osmani confirmed the mechanism was an internal test on select accounts to catch account farms and subscription resellers, noting that it did not read chats and has since been turned off."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "Anthropic disabled a device-inspection mechanism named Umber Finch in Claude Desktop. Developers associated with LiteLoaderCC discovered the tool through an investigation of the Windows client. The tool performed 153 system queries and generated a report with 136 fields, checking hardware, security settings, and user activity indicators. Addy Osmani confirmed the test was meant to catch account farms and subscription resellers. Anthropic has not disclosed how long data was stored or which accounts were tested."
+    },
+    {
+      "heading": "What happened",
+      "text": "Anthropic has disabled a device-inspection mechanism embedded within Claude Desktop following discoveries by open-source developers. The mechanism, which could query more than 150 system attributes, was brought to light after developers associated with LiteLoaderCC investigated the application. Addy Osmani, who works on Claude Code at Anthropic, confirmed the test on X, stating that the mechanism was used to identify account farms and unauthorized subscription resellers."
+    },
+    {
+      "heading": "Background and context",
+      "text": "According to the source material, the discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop application. The crackdown on account farms and unauthorized resellers by Anthropic coincides with a growing secondary market for Claude subscriptions, particularly in regions where the service remains unavailable. A recent Financial Times report detailed that Chinese traders recruited intermediaries in countries such as India, Indonesia, Thailand, and Vietnam to register Claude accounts using local identity documents before reselling access to Chinese customers. Resellers reportedly charged two to four times the original subscription price, with one Indonesia-based operator claiming to have opened 155 accounts in November. Furthermore, Anthropic has linked account abuse to large-scale model distillation, alleging that Chinese AI companies utilized third-party proxy networks to harvest Claude conversations to train competing models. Its September threat intelligence report specifically named SenseTime and MiniMax during investigations into these practices."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "Anthropic: The creator of Claude Desktop and Claude Code. Addy Osmani: An engineer working on Claude Code at Anthropic who confirmed the test on X. LiteLoaderCC: An open-source project whose associated developers reverse-engineered and investigated the desktop application. Financial Times: Published a report detailing secondary market activities for Claude subscriptions. SenseTime and MiniMax: Companies named in Anthropic's September threat intelligence report regarding model distillation investigations."
+    },
+    {
+      "heading": "Umber Finch Discovery",
+      "text": "Researchers conducting an offline examination of the Windows client found that the internal module, named Umber Finch, performed 153 system queries and generated a report containing 136 fields. The application shipped with an encrypted module that inspects the PC, with Anthropic's servers deciding when it runs and with no setting to turn it off."
+    },
+    {
+      "heading": "Inspected Attributes",
+      "text": "The inspected attributes spanned several categories, covering Windows machine identifiers, processor and graphics hardware, motherboard and BIOS information, TPM security keys, IP addresses, DNS configurations, proxy settings, and listening network ports. The module also checked Windows Defender, BitLocker, Secure Boot, administrator privileges, virtual machine environments, and the presence of debugging or code-injection tools. Additionally, it checked the number of keyboard and mouse events within a five-second window, which measured activity rather than recording individual keystrokes or mouse movements."
+    },
+    {
+      "heading": "Live Traffic and CLI Telemetry",
+      "text": "In a separate examination of live network traffic, researchers found that Anthropic's server requested 26 checks, with the response containing 20 readable fields and an encrypted section. Additionally, the investigation identified a separate telemetry mechanism in Claude Code's command-line interface, which transmits device, account, and session identifiers alongside contextual information such as the working directory, Git branch, repository details, and process statistics."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "During offline examination, researchers reconstructed the component in a testing environment using placeholder values. The offline report generated 136 fields from 153 system checks. Live traffic examination revealed server requests for 26 checks, returning 20 readable fields and an encrypted section. The tool counted keystrokes and mouse clicks within a five-second window without recording individual keystrokes, and ran exclusively during normal Claude sign-ins."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "According to Addy Osmani, the test helped catch account farms and people reselling access to Claude in violation of company policy, and the mechanism did not read chats. However, developers noted that there was no setting to turn the module off within the app, and Anthropic has not yet published a detailed technical explanation of the device-inspection mechanism, nor clarified what information it retained, how long it stored it, or which accounts were subjected to the test."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The revelation brings attention to the methods AI companies utilize for abuse prevention and fraud detection on desktop clients. It highlights the tension between user privacy, local system inspection mechanisms, and corporate enforcement policies against account reselling and unauthorized API or model distillation access."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "As stated in the source coverage, unauthorized reselling and large-scale model distillation from unsupported regions remain significant concerns for AI developers. Mechanisms like Umber Finch demonstrate how companies attempt to police account integrity across international borders, though uncovering such modules raises broader questions regarding transparency and telemetry practices in desktop AI applications."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "With secondary market operations involving intermediaries in countries including India registering accounts for overseas resale, developers and everyday users alike face increased scrutiny. While Anthropic has not specified individual regional impacts, enforcement actions against unauthorized subscriptions and account sharing directly affect regional users navigating availability restrictions and subscription compliance."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Addy Osmani stated that Anthropic has turned off the test and will share more about how the mechanism works if the company decides to make it part of its abuse prevention systems. The source material notes that Anthropic did not respond to inquiries from AIM by the time of publication, and no further details regarding data retention or tested accounts have been announced."
+    },
+    {
+      "heading": "What is Umber Finch?",
+      "text": "Umber Finch is an internal device-inspection mechanism embedded in Claude Desktop that was used in a test to identify account farms and subscription resellers."
+    },
+    {
+      "heading": "Who discovered the Umber Finch mechanism?",
+      "text": "The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop application."
+    },
+    {
+      "heading": "Did the mechanism read user chats?",
+      "text": "No, Addy Osmani confirmed on X that the mechanism did not read user chats."
+    },
+    {
+      "heading": "What attributes could the mechanism inspect?",
+      "text": "It could query more than 150 system attributes, including hardware identifiers, network configurations, security settings, TPM security keys, IP addresses, proxy settings, and keyboard/mouse event counts within a five-second window."
+    },
+    {
+      "heading": "Sources",
+      "text": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work — Analytics India Magazine (28 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Umber Finch?",
+      "a": "Umber Finch is an internal device-inspection mechanism embedded in Claude Desktop that was used in a test to identify account farms and subscription resellers."
+    },
+    {
+      "q": "Who discovered the Umber Finch mechanism?",
+      "a": "The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop application."
+    },
+    {
+      "q": "Did the mechanism read user chats?",
+      "a": "No, Addy Osmani confirmed on X that the mechanism did not read user chats."
+    },
+    {
+      "q": "What attributes could the mechanism inspect?",
+      "a": "It could query more than 150 system attributes, including hardware identifiers, network configurations, security settings, TPM security keys, IP addresses, proxy settings, and keyboard/mouse event counts within a five-second window."
+    }
+  ],
+  "sources": [
+    "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work"
+  ],
+  "text": "Quick answer: Anthropic disabled a device-inspection mechanism named Umber Finch in Claude Desktop after open-source developers uncovered system queries checking over 150 system attributes. Addy Osmani confirmed the mechanism was an internal test on select accounts to catch account farms and subscription resellers, noting that it did not read chats and has since been turned off.\nKey takeaways: Anthropic disabled a device-inspection mechanism named Umber Finch in Claude Desktop. Developers associated with LiteLoaderCC discovered the tool through an investigation of the Windows client. The tool performed 153 system queries and generated a report with 136 fields, checking hardware, security settings, and user activity indicators. Addy Osmani confirmed the test was meant to catch account farms and subscription resellers. Anthropic has not disclosed how long data was stored or which accounts were tested.\nWhat happened: Anthropic has disabled a device-inspection mechanism embedded within Claude Desktop following discoveries by open-source developers. The mechanism, which could query more than 150 system attributes, was brought to light after developers associated with LiteLoaderCC investigated the application. Addy Osmani, who works on Claude Code at Anthropic, confirmed the test on X, stating that the mechanism was used to identify account farms and unauthorized subscription resellers.\nBackground and context: According to the source material, the discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop application. The crackdown on account farms and unauthorized resellers by Anthropic coincides with a growing secondary market for Claude subscriptions, particularly in regions where the service remains unavailable. A recent Financial Times report detailed that Chinese traders recruited intermediaries in countries such as India, Indonesia, Thailand, and Vietnam to register Claude accounts using local identity documents before reselling access to Chinese customers. Resellers reportedly charged two to four times the original subscription price, with one Indonesia-based operator claiming to have opened 155 accounts in November. Furthermore, Anthropic has linked account abuse to large-scale model distillation, alleging that Chinese AI companies utilized third-party proxy networks to harvest Claude conversations to train competing models. Its September threat intelligence report specifically named SenseTime and MiniMax during investigations into these practices.\nWho is involved: Anthropic: The creator of Claude Desktop and Claude Code. Addy Osmani: An engineer working on Claude Code at Anthropic who confirmed the test on X. LiteLoaderCC: An open-source project whose associated developers reverse-engineered and investigated the desktop application. Financial Times: Published a report detailing secondary market activities for Claude subscriptions. SenseTime and MiniMax: Companies named in Anthropic's September threat intelligence report regarding model distillation investigations.\nUmber Finch Discovery: Researchers conducting an offline examination of the Windows client found that the internal module, named Umber Finch, performed 153 system queries and generated a report containing 136 fields. The application shipped with an encrypted module that inspects the PC, with Anthropic's servers deciding when it runs and with no setting to turn it off.\nInspected Attributes: The inspected attributes spanned several categories, covering Windows machine identifiers, processor and graphics hardware, motherboard and BIOS information, TPM security keys, IP addresses, DNS configurations, proxy settings, and listening network ports. The module also checked Windows Defender, BitLocker, Secure Boot, administrator privileges, virtual machine environments, and the presence of debugging or code-injection tools. Additionally, it checked the number of keyboard and mouse events within a five-second window, which measured activity rather than recording individual keystrokes or mouse movements.\nLive Traffic and CLI Telemetry: In a separate examination of live network traffic, researchers found that Anthropic's server requested 26 checks, with the response containing 20 readable fields and an encrypted section. Additionally, the investigation identified a separate telemetry mechanism in Claude Code's command-line interface, which transmits device, account, and session identifiers alongside contextual information such as the working directory, Git branch, repository details, and process statistics.\nTechnical breakdown: During offline examination, researchers reconstructed the component in a testing environment using placeholder values. The offline report generated 136 fields from 153 system checks. Live traffic examination revealed server requests for 26 checks, returning 20 readable fields and an encrypted section. The tool counted keystrokes and mouse clicks within a five-second window without recording individual keystrokes, and ran exclusively during normal Claude sign-ins.\nBenefits and limitations: According to Addy Osmani, the test helped catch account farms and people reselling access to Claude in violation of company policy, and the mechanism did not read chats. However, developers noted that there was no setting to turn the module off within the app, and Anthropic has not yet published a detailed technical explanation of the device-inspection mechanism, nor clarified what information it retained, how long it stored it, or which accounts were subjected to the test.\nWhy it matters: The revelation brings attention to the methods AI companies utilize for abuse prevention and fraud detection on desktop clients. It highlights the tension between user privacy, local system inspection mechanisms, and corporate enforcement policies against account reselling and unauthorized API or model distillation access.\nImpact on the global AI industry: As stated in the source coverage, unauthorized reselling and large-scale model distillation from unsupported regions remain significant concerns for AI developers. Mechanisms like Umber Finch demonstrate how companies attempt to police account integrity across international borders, though uncovering such modules raises broader questions regarding transparency and telemetry practices in desktop AI applications.\nWhat it means for users and businesses in India: With secondary market operations involving intermediaries in countries including India registering accounts for overseas resale, developers and everyday users alike face increased scrutiny. While Anthropic has not specified individual regional impacts, enforcement actions against unauthorized subscriptions and account sharing directly affect regional users navigating availability restrictions and subscription compliance.\nWhat happens next: Addy Osmani stated that Anthropic has turned off the test and will share more about how the mechanism works if the company decides to make it part of its abuse prevention systems. The source material notes that Anthropic did not respond to inquiries from AIM by the time of publication, and no further details regarding data retention or tested accounts have been announced.\nWhat is Umber Finch?: Umber Finch is an internal device-inspection mechanism embedded in Claude Desktop that was used in a test to identify account farms and subscription resellers.\nWho discovered the Umber Finch mechanism?: The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop application.\nDid the mechanism read user chats?: No, Addy Osmani confirmed on X that the mechanism did not read user chats.\nWhat attributes could the mechanism inspect?: It could query more than 150 system attributes, including hardware identifiers, network configurations, security settings, TPM security keys, IP addresses, proxy settings, and keyboard/mouse event counts within a five-second window.\nSources: Anthropic Engineer Admits Company Put Claude's PC Detective to Work — Analytics India Magazine (28 Dec 2026)\nSOURCE (analyticsindiamag.com): Anthropic has disabled a device-inspection mechanism embedded in Claude Desktop after developers discovered that it could query more than 150 system attributes, including hardware identifiers, network configurations, security settings, and user activity indicators. Addy Osmani, who works on Claude Code at Anthropic, confirmed in a post on X on December 27 that the mechanism, internally named Umber Finch, was part of a test conducted on some Claude Desktop accounts. The company used it to identify account farms and people reselling Claude subscriptions, which violate its usage policies. “This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude,” Osmani said on X. He added that the mechanism “didn’t read your chats” and that Anthropic had turned off the test. This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention. — Addy Osmani (@addyosmani) December 27, 2026 AIM wrote to Anthropic but did not receive a response by the time of publication. The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop application. In an offline examination of the Windows client, researchers found that Umber Finch performed 153 system queries and generated a report containing 136 fields. The inspected attributes covered several categories, including Windows machine identifiers, processor and graphics hardware, motherboard and BIOS information, TPM security keys, IP addresses, DNS configurations, proxy settings, and listening network ports. The module could also check Windows Defender, BitLocker, Secure Boot, administrator privileges, virtual machine environments, and the presence of debugging or code-injection tools. It additionally checked the number of keyboard and mouse events within a five-second window. The researchers said this measured activity rather than recording individual keystrokes or mouse movements. Claude Desktop ships with an encrypted module that inspects your PC, and Anthropic's servers decide when it runs. Developers who took the Windows app apart found the module, called Umber Finch, and no setting to turn it off. In their offline test it ran 153 system checks and built a 136-field report: machine ID, TPM, BitLocker, Secure Boot, VMs, proxies, injection tools, user names, and how many keys and mouse clicks happened in 5 seconds. It counts keystrokes but doesn't read them, and it only runs on normal Claude sign-ins. The researchers say that offline report isn't necessarily what Claude actually sent. Anthropic hasn't said what it does with the report. — sysxplore (@sysxplore) December 27, 2026 The researchers reconstructed the component in an offline testing environment using placeholder values. In a separate examination of live network traffic, they found that Anthropic's server requested 26 checks, with the response containing 20 readable fields and an encrypted section. The investigation also identified a separate telemetry mechanism in Claude Code's command-line interface. According to the researchers, the CLI transmits device, account, and session identifiers alongside contextual information such as the current working directory, Git branch, repository details, and process statistics. Anthropic has not yet published a detailed technical explanation of the device-inspection mechanism or clarified what information it retained, how long it stored it, or which accounts were subjected to the test. Osmani said the company would provide further details if it decided to incorporate the mechanism into its abuse-prevention systems. Anthropic's crackdown on account farms and unauthorised resellers comes amid a growing secondary market for Claude subscriptions, particularly in countries where the service is unavailable. A recent Financial Times report found that Chinese traders were recruiting intermediaries in countries including India, Indonesia, Thailand, and Vietnam to register Claude accounts using local identity documents before reselling access to Chinese customers. Some resellers reportedly charged 2–4x the original subscription price, with one Indonesia-based operator claiming to have opened 155 accounts in November. Anthropic has also linked account abuse to large-scale model distillation, alleging that Chinese AI companies have used third-party proxy networks to harvest Claude conversations and train competing models. Its September threat intelligence report named SenseTime and MiniMax in investigations into these practices. The company said it has strengthened detection systems and bans accounts associated with unauthorised resale and access from unsupported regions. Anthropic later published a detailed explanation of its device-inspection test, confirming that it affected fewer than 10% of Free, Pro, Max, and Ultra accounts using Claude Desktop between December 15 and 27. Team and Enterprise accounts were excluded. The company also disclosed that its iOS and Android apps contained code for a similar test, which has now been disabled. Anthropic said it is deleting the information collected, including hashed device identifiers, hardware specifications, security settings, and network information. The company acknowledged that the inspection code was broader than necessary and could have allowed access to information it did not actually collect. It said the test was designed to identify fake accounts created in bulk and subscriptions resold to users in banned or unsupported regions. Anthropic has advised desktop users to update their applications to remove the inactive code, while updates to remove the corresponding mobile code will follow.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "analyticsindiamag.com",
+      "kind": "photo",
+      "source": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1787916785299-2ai6du.webp&v=2"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/anthropic-disables-claude-desktop-pc-detective-feature-after-discovery/opengraph-image"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "analyticsindiamag.com",
+      "kind": "screenshot",
+      "source": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work"
+    }
+  ]
+}

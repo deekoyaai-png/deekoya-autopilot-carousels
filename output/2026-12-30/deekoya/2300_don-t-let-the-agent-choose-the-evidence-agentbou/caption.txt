@@ -1,0 +1,23 @@
+🤖 Stop LLM agents from bypassing security rules by letting them choose their own evidence!
+
+✅ Researchers from Lancaster University introduced AgentBounds to prevent out-of-scope actions.
+✅ In studies, 36% of refund calls in honest-customer sessions were unauthorized.
+✅ AgentBounds reduced unauthorized refund executions from 9/144 down to 0/144.
+✅ Operates with millisecond-scale evidence acquisition latency.
+
+Save this post and share with fellow AI developers! Follow @deekoya_ai for more research updates.
+
+Explore more at https://deekoyaai.in and check out our tech shop at https://shop.deekoyaai.in
+
+Source: arXiv:2612.45306v1
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#AgentBounds #LLMAgents #AISecurity #ArtificialIntelligence #MachineLearning #TechResearch #CyberSecurity #DeekoyaAI #AINEWS #AIResearch

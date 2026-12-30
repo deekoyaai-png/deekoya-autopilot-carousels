@@ -1,0 +1,26 @@
+🔥 Microsoft AI Agents Rebuild Windows 11 Photos Gallery in 5 Weeks
+
+Microsoft revealed that AI coding agents helped rebuild the Windows 11 Photos app front end, generating 1,021 code commits in just five weeks. The company is now applying this human-led AI coding method to enhance services like OneDrive and SharePoint across desktop, web, and mobile platforms.
+
+✅ AI coding agents helped rebuild the Windows 11 Photos Gallery through 1,021 code commits in five weeks.
+✅ Microsoft utilized Anthropic's Claude Code initially before switching to GitHub Copilot in May, employing models from both Anthropic and OpenAI.
+✅ The new Gallery integrates photos stored locally, on OneDrive, and via iCloud.
+✅ Human developers retain ultimate control, approving final changes and managing the software development process.
+
+📌 Save karo aur apne dost ko share karo!
+🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer
+
+🌐 AI tools, news & research: https://deekoyaai.in
+🛒 AI products & deals: https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/posts/microsoft-ai-agents-rebuild-windows-11-photos-gallery-in-5-weeks
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#Microsoft #AIagents #Windows11 #OneDrive #GitHubCopilot #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia

@@ -1,0 +1,33 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Claude Desktop Removes Umber Finch Device Check Component",
+  "source_url": "https://deekoyaai.in/posts/claude-desktop-removes-umber-finch-device-check-component",
+  "official_sources": [
+    "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Claude Desktop Removes Umber Finch Device Check Component | AI News",
+  "description": "LiteLoaderCC confirms Anthropic removed the Umber Finch device-check component from Claude Desktop 20.3155.2 for macOS and Windows.",
+  "caption": "Claude Desktop has officially removed the Umber Finch device-check component in stable release 20.3155.2 for macOS arm64 and Windows x64!\n\n✅ LiteLoaderCC confirmed resources/umber-finch.bin is gone from official packages.\n✅ Addy Osmani clarified the module was a temporary test targeting account farms and resellers.\n✅ Technical analysis showed the test did not read user chat messages.\n✅ Two generic error-handling strings remain in the desktop codebase.\n\nSave this post and share with your tech network! Follow @ai_by_arjun_dayaveer for more AI updates.\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/claude-desktop-removes-umber-finch-device-check-component",
+  "hashtags": [
+    "#ClaudeDesktop",
+    "#Anthropic",
+    "#AIUpdates",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#MachineLearning",
+    "#SoftwareUpdate",
+    "#AICommunity"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://www.unite.ai/wp-content/uploads/2026/12/liteloadercc-verifies-umber-finch-removal-from-claude-desktop.webp",
+    "https://deekoyaai.in/posts/claude-desktop-removes-umber-finch-device-check-component/opengraph-image",
+    "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/"
+  ],
+  "qa_issues": {},
+  "caption_long": "Claude Desktop has officially removed the Umber Finch device-check component in stable release 20.3155.2 for macOS arm64 and Windows x64!\n\n✅ LiteLoaderCC confirmed resources/umber-finch.bin is gone from official packages.\n✅ Addy Osmani clarified the module was a temporary test targeting account farms and resellers.\n✅ Technical analysis showed the test did not read user chat messages.\n✅ Two generic error-handling strings remain in the desktop codebase.\n\nSave this post and share with your tech network! Follow @ai_by_arjun_dayaveer for more AI updates.\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/claude-desktop-removes-umber-finch-device-check-component\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#ClaudeDesktop #Anthropic #AIUpdates #CyberSecurity #ArtificialIntelligence #TechNews #DeekoyaAI #MachineLearning #SoftwareUpdate #AICommunity",
+  "caption_short": "Claude Desktop Removes Umber Finch Device Check Component | AI News\n\n#ClaudeDesktop #Anthropic #AIUpdates\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

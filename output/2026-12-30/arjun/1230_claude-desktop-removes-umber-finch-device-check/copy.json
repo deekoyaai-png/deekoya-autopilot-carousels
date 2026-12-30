@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude Desktop Removes Umber Finch Check",
+      "subtitle": "Anthropic removes the device-check component in stable release 20.3155.2.",
+      "stats": [
+        {
+          "value": "20.3155.2",
+          "label": "New stable version"
+        },
+        {
+          "value": "153",
+          "label": "Max offline queries"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Umber Finch Module Removed",
+      "lead": "LiteLoaderCC verified that Anthropic removed the Umber Finch device-check module from the stable Claude Desktop release 20.3155.2.",
+      "points": [
+        {
+          "title": "macOS and Windows Packages Checked",
+          "desc": "Official macOS arm64 and Windows x64 packages were examined by security researchers."
+        },
+        {
+          "title": "Binary Missing",
+          "desc": "The resources/umber-finch.bin file is completely absent from the new installation packages."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Background Verification Disclosures",
+      "lead": "",
+      "points": [
+        {
+          "title": "Initial Disclosure",
+          "desc": "Repository history published the initial presence of the Umber Finch module across platforms."
+        },
+        {
+          "title": "Addy Osmani Clarification",
+          "desc": "Addy Osmani stated the integration was a temporary test targeting policy-violating account farms and resellers."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "TECHNICAL BREAKDOWN",
+      "title": "What The Module Could Do",
+      "stats": [
+        {
+          "value": "26",
+          "label": "Requested check parameters"
+        },
+        {
+          "value": "136",
+          "label": "Fields in offline report"
+        }
+      ],
+      "points": [
+        {
+          "title": "System Query Scope",
+          "desc": "An offline test harness executed 153 native system queries targeting hardware, OS data, and security states."
+        },
+        {
+          "title": "Input Event Counter",
+          "desc": "Monitored mouse and keyboard event counts in 5-second intervals without capturing typed characters."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CODE REMNANTS",
+      "title": "What Remains In The Codebase",
+      "lead": "",
+      "points": [
+        {
+          "title": "Device Check Token",
+          "desc": "A device_check_token reference remains located in bundled session-report code."
+        },
+        {
+          "title": "Error-Handling Text",
+          "desc": "A device_check_unavailable error string remains in the main app archive as generic error text."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PRIVACY & SCOPE",
+      "title": "Did It Read Chats?",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Chat Reading",
+          "desc": "Addy Osmani confirmed that the testing mechanism operated independently of conversation content and did not access user chat logs."
+        },
+        {
+          "title": "Execution Gates",
+          "desc": "Restricted to first-party sign-ins, server-controlled remote gates, and organization eligibility rules."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact For Developers & Industry",
+      "lead": "",
+      "points": [
+        {
+          "title": "Independent Audits",
+          "desc": "Demonstrates the speed with which client-side desktop software can be audited by security researchers."
+        },
+        {
+          "title": "Transparency Balance",
+          "desc": "Highlights the balance AI developers must strike between terms of service enforcement and desktop transparency."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "What It Means For India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Release Clarity",
+          "desc": "Indian enterprise teams and developers using Claude Desktop on macOS arm64 or Windows x64 gain clarity on release 20.3155.2."
+        },
+        {
+          "title": "Compliance Monitoring",
+          "desc": "Organizations with strict software deployment compliance can verify the binary is absent, though IT should monitor future notes."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Umber Finch binary successfully removed from official packages",
+        "Addy Osmani confirmed test did not read user chat messages",
+        "Quick verification by independent security researchers"
+      ],
+      "limits": [
+        "Unknown if Anthropic substituted another verification mechanism",
+        "Server-side data collection details remain unverified"
+      ],
+      "verdict": "Anthropic removed the Umber Finch device-check module from Claude Desktop 20.3155.2 following disclosures, bringing clarity to desktop users while the status of future verification remains unknown."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Claude Desktop Removes Umber Finch Device Check Component | AI News",
+  "description": "LiteLoaderCC confirms Anthropic removed the Umber Finch device-check component from Claude Desktop 20.3155.2 for macOS and Windows.",
+  "caption": "Claude Desktop has officially removed the Umber Finch device-check component in stable release 20.3155.2 for macOS arm64 and Windows x64!\n\n✅ LiteLoaderCC confirmed resources/umber-finch.bin is gone from official packages.\n✅ Addy Osmani clarified the module was a temporary test targeting account farms and resellers.\n✅ Technical analysis showed the test did not read user chat messages.\n✅ Two generic error-handling strings remain in the desktop codebase.\n\nSave this post and share with your tech network! Follow @ai_by_arjun_dayaveer for more AI updates.\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/claude-desktop-removes-umber-finch-device-check-component",
+  "hashtags": [
+    "#ClaudeDesktop",
+    "#Anthropic",
+    "#AIUpdates",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#MachineLearning",
+    "#SoftwareUpdate",
+    "#AICommunity"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

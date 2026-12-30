@@ -1,0 +1,184 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Microsoft AI Agents Rebuild Windows 11 Photos Gallery in 5 Weeks",
+      "subtitle": "Microsoft revealed that AI coding agents helped rebuild the Windows 11 Photos app front end, generating 1,021 code commits in just five weeks.",
+      "stats": [
+        {
+          "value": "$285M",
+          "label": "Microsoft is now taking the same…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Microsoft revealed that AI coding agents helped rebuild the Windows 11 Photos app front end, generating 1,021 code commits in just five weeks. The company is now applying this human-led AI coding method to enhance services like OneDrive and SharePoint across…",
+      "points": [
+        {
+          "title": "AI coding agents helped rebuild",
+          "desc": "AI coding agents helped rebuild the Windows 11 Photos Gallery through 1,021 code commits in five weeks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Microsoft's engineering teams began experimenting",
+          "desc": "Microsoft's engineering teams began experimenting with AI coding tools as early as 2024."
+        },
+        {
+          "title": "However, during those initial phases",
+          "desc": "However, during those initial phases, the technology lacked the maturity required to execute large-scale software development tasks without constant human intervention."
+        },
+        {
+          "title": "The turning point arrived",
+          "desc": "The turning point arrived in early 2026."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "$285M",
+          "label": "Microsoft is now taking the same…"
+        }
+      ],
+      "points": [
+        {
+          "title": "During the building",
+          "desc": "During the building of the Photos application, developers encountered typical hurdles associated with generative coding, such as AI agents occasionally reintroducing previously resolved bugs and…"
+        },
+        {
+          "title": "To combat these obstacles, Microsoft",
+          "desc": "To combat these obstacles, Microsoft instituted approximately 30 distinct sets of reusable operational instructions, designated as skills, to guide the AI agents on the application's design logic."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Additionally, the team integrated automated",
+          "desc": "Additionally, the team integrated automated checks alongside six specialized code reviewers to evaluate individual code modules."
+        },
+        {
+          "title": "Testing protocols also involved",
+          "desc": "Testing protocols also involved a benchmark dataset comprising approximately 47,000 photos to verify smooth scrolling performance and correct image rendering."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "From DEEKOYA AI's perspective",
+          "desc": "From DEEKOYA AI's perspective, the primary benefit highlighted by this milestone is the accelerated creation of performant software features and improved operational loops linking customer feedback…"
+        },
+        {
+          "title": "However, clear limitations and constraints",
+          "desc": "However, clear limitations and constraints remain present."
+        },
+        {
+          "title": "Human developers retain the responsibility",
+          "desc": "Human developers retain the responsibility of dictating project priorities and granting final authorization before any updates reach production environments."
+        },
+        {
+          "title": "Experimenting with early AI coding",
+          "desc": "Experimenting with early AI coding tools starting in 2024 → 2."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "This development illustrates a practical",
+          "desc": "This development illustrates a practical evolution in enterprise software engineering, where AI agents transition from auxiliary productivity assistants to core contributors in production codebases…"
+        },
+        {
+          "title": "By reducing the time required",
+          "desc": "By reducing the time required for major architectural overhauls, such methodologies could redefine software release cadences across the global technology sector."
+        },
+        {
+          "title": "In DEEKOYA AI's view, Microsoft's",
+          "desc": "In DEEKOYA AI's view, Microsoft's public confirmation of utilizing multi-provider LLMs—spanning Anthropic's Claude Code and GitHub Copilot with OpenAI integrations—underscores a pragmatic industry…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "From the viewpoint of DEEKOYA",
+          "desc": "From the viewpoint of DEEKOYA AI, Indian developers, IT service providers, and enterprise users relying on Windows 11, OneDrive, and SharePoint can expect faster feature rollouts and tighter…"
+        },
+        {
+          "title": "As global tech giants refine",
+          "desc": "As global tech giants refine human-led AI coding frameworks, similar agentic development pipelines are expected to influence enterprise software practices in India's burgeoning technology ecosystem."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "From DEEKOYA AI's perspective, the primary benefit highlighted by this milestone is the…",
+        "However, clear limitations and constraints remain present.",
+        "Microsoft has not disclosed the exact percentage of code authored by AI within OneDrive…"
+      ],
+      "limits": [
+        "Human developers retain the responsibility of dictating project priorities and granting…",
+        "Experimenting with early AI coding tools starting in 2024 → 2.",
+        "Deciding to rebuild the Photos app front end during a March 2026 hackathon → 3."
+      ],
+      "verdict": "Microsoft has successfully concluded the rollout of the updated Gallery as the default experience across Windows 11 computers. While the company continues to apply AI agents across OneDrive and SharePoint development, further specifics…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Microsoft AI Agents Rebuild Windows 11 Photos Gallery in 5 Weeks",
+  "description": "Microsoft revealed that AI coding agents helped rebuild the Windows 11 Photos app front end, generating 1,021 code commits in just five weeks. The company is now applying this human-led AI coding method to enhance services like OneDrive and SharePoint across desktop, web, and mobile platforms.",
+  "caption": "🔥 Microsoft AI Agents Rebuild Windows 11 Photos Gallery in 5 Weeks\n\nMicrosoft revealed that AI coding agents helped rebuild the Windows 11 Photos app front end, generating 1,021 code commits in just five weeks. The company is now applying this human-led AI coding method to enhance services like OneDrive and SharePoint across desktop, web, and mobile platforms.\n\n✅ AI coding agents helped rebuild the Windows 11 Photos Gallery through 1,021 code commits in five weeks.\n✅ Microsoft utilized Anthropic's Claude Code initially before switching to GitHub Copilot in May, employing models from both Anthropic and OpenAI.\n✅ The new Gallery integrates photos stored locally, on OneDrive, and via iCloud.\n✅ Human developers retain ultimate control, approving final changes and managing the software development process.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/microsoft-ai-agents-rebuild-windows-11-photos-gallery-in-5-weeks\n\n#Microsoft #AIagents #Windows11 #OneDrive #GitHubCopilot #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#Microsoft",
+    "#AIagents",
+    "#Windows11",
+    "#OneDrive",
+    "#GitHubCopilot",
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

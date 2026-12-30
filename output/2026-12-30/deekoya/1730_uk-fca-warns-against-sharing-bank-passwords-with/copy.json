@@ -1,0 +1,172 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "UK FCA Warns Against Sharing Bank Passwords With AI Agents",
+      "subtitle": "UK regulator issues warning as adoption grows among younger adults and major banks take action.",
+      "stats": [
+        {
+          "value": "16%",
+          "label": "UK adults used personal AI agents"
+        },
+        {
+          "value": "£100",
+          "label": "Invested without checking trades"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "FCA issues official banking warning",
+      "lead": "Britain's Financial Conduct Authority has advised consumers not to share banking passwords or login credentials with autonomous AI agents.",
+      "points": [
+        {
+          "title": "December 29 Alert",
+          "desc": "The regulator issued the advisory to prevent unauthorized access and fraudulent financial transactions."
+        },
+        {
+          "title": "Autonomous Risks",
+          "desc": "AI tools can independently gather data, fill forms, compare products, and initiate monetary transactions."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Growing AI adoption among youth",
+      "lead": "",
+      "points": [
+        {
+          "title": "Younger Adult Usage",
+          "desc": "Nearly a third of 18-to-24-year-olds in the UK have interacted with personal AI agents."
+        },
+        {
+          "title": "Delegating Money",
+          "desc": "One in eight UK adults surveyed would permit an AI agent to invest £100 without approving each trade."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "Financial security and cyber investments",
+      "stats": [
+        {
+          "value": "$1B",
+          "label": "Bank of America cybersecurity budget"
+        },
+        {
+          "value": "$14B",
+          "label": "Total annual technology budget"
+        }
+      ],
+      "points": [
+        {
+          "title": "Rising Cyberattacks",
+          "desc": "The financial industry is seeing a rise in cyberattacks, driving heavy investment in security."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "AI agents vs traditional chatbots",
+      "lead": "",
+      "points": [
+        {
+          "title": "Autonomous Actions",
+          "desc": "Unlike basic chatbots that only generate text, AI agents perform actions independently based on permissions."
+        },
+        {
+          "title": "Efficiency",
+          "desc": "AI agents can streamline routine money management, automated research, and financial comparisons."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BANK RESPONSES",
+      "title": "HSBC and banks blocking AI agents",
+      "lead": "",
+      "points": [
+        {
+          "title": "Strictly Prohibited",
+          "desc": "HSBC has informed customers that using AI agents to access online banking or process payments is blocked."
+        },
+        {
+          "title": "Protecting Accounts",
+          "desc": "Banks are taking direct defensive actions to prevent third-party AI integration from compromising accounts."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact for users and businesses in India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Avoid Sharing Passwords",
+          "desc": "Indian users must avoid inputting NetBanking passwords or UPI PINs into unverified third-party AI interfaces."
+        },
+        {
+          "title": "Use Approved APIs",
+          "desc": "Indian fintech startups should rely on bank-approved APIs and Account Aggregators instead of direct credentials."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Secure alternatives and safety steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "Regulated Open Banking",
+          "desc": "Open banking allows secure data sharing without requiring primary banking passwords or login details."
+        },
+        {
+          "title": "Set Firm Limits",
+          "desc": "Consumers should review all permissions, set transaction limits, and avoid direct credential sharing."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Streamlines routine money management and financial comparisons",
+        "Regulated open banking offers safe data sharing without passwords"
+      ],
+      "limits": [
+        "Direct credential sharing exposes accounts to severe security risks",
+        "Banks like HSBC explicitly prohibit AI access and block transactions"
+      ],
+      "verdict": "UK FCA warns against sharing bank passwords with AI agents. Protect your account by avoiding direct credential sharing and using regulated open banking services instead."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "UK FCA Warns Against Sharing Bank Passwords With AI Agents",
+  "description": "UK regulator FCA warns consumers against sharing bank passwords with AI agents. Learn about HSBC restrictions and safety tips for India.",
+  "caption": "UK regulator FCA has issued a warning against sharing bank passwords with AI agents!\n\n✅ 16% of UK adults and nearly a third of young adults have used personal AI agents\n✅ HSBC is actively blocking third-party AI agents from customer accounts\n✅ FCA recommends regulated open banking as a secure alternative\n✅ Indian users should avoid sharing NetBanking passwords with AI tools\n\nSave and share this post with your friends! Follow @deekoya_ai for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/uk-fca-warns-against-sharing-bank-passwords-with-ai-agents",
+  "hashtags": [
+    "#AIAgents",
+    "#BankingSecurity",
+    "#FCA",
+    "#ArtificialIntelligence",
+    "#HSBC",
+    "#OpenBanking",
+    "#CyberSecurity",
+    "#FinanceNews",
+    "#TechNews",
+    "#IndiaAI",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

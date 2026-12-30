@@ -1,0 +1,21 @@
+🚀 Reelvolve by Tencent brings self-evolving code-video agents to AI video generation!
+
+✅ Tackles collaboration challenges between 3D code programs and video foundation models
+✅ Uses dual inheritance of programs and knowledge across exploration rounds
+✅ Boosts overall scores by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5
+✅ Evaluated using the new CVRSIBench benchmark for recursive self-improvement
+
+Save this post, share with AI creators, and follow @ai_by_arjun_dayaveer for more research updates!
+
+Visit https://deekoyaai.in and https://shop.deekoyaai.in
+Source: https://deekoyaai.in/research/cmy8k1mpe00013qjmwpppyq3a
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#Reelvolve #TencentAI #AIVideo #CodeVideoAgents #MachineLearning #AIResearch #VideoGeneration #TechNews #AIbyArjunDayaveer #ArtificialIntelligence

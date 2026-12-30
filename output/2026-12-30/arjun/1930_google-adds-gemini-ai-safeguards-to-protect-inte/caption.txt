@@ -1,0 +1,23 @@
+Google DeepMind has rolled out critical security updates for its Gemini AI models to keep internet encryption safe! 🔒✨
+
+✅ New guardrails added to Gemini Carbon and Neon models
+✅ Generative AI Prohibited Use Policy updated explicitly
+✅ Full support retained for post-quantum cryptography migration
+✅ Developed after consultations with the US government and defenders
+
+Save this post to stay updated on AI safety, share it with fellow developers, and follow @ai_by_arjun_dayaveer for daily AI news!
+
+Read more: https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption
+Shop AI gear: https://shop.deekoyaai.in
+Source: Livemint AI
+
+🔗 Follow / visit us everywhere:
+🌐 Website: https://deekoyaai.in
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#GoogleGemini #AISafety #CyberSecurity #ArtificialIntelligence #TechNews #Encryption #GoogleDeepMind #QuantumCrypto #IndiaAI #TechUpdates

@@ -1,0 +1,39 @@
+{
+  "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
+  "url": "https://deekoyaai.in/news/cmy93pvcz00053qs47jvxyq4p",
+  "section": "news",
+  "description": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”…",
+  "published": "2026-12-29T19:03:48+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://finance.yahoo.com/markets/article/deepseek-beat-openai-and-anthropic-in-a-1000-test-heres-what-one-economist-says-that-means-for-the-ai-trade-190348771.html"
+  ],
+  "text": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.”\nSOURCE ARTICLE: A new experiment found that spending the most on AI may not always produce the best results. Ramp lead economist Ara Kharazian told Deirdre Bosa on Yahoo Finance that the surprising takeaway from a recent test the fintech company ran on leading AI models was that return on investment was the key differentiator. Ramp allocated $1,000 each to ChatGPT Astra from OpenAI ( OPAI.PVT ), Anthropic's ( ANT ) Claude Mythos, and DeepSeek, the Chinese AI startup that rocked the industry in 2025, to scan one of the company's key code repositories for flaws. While Astra found 10 vulnerabilities and Mythos found eight, both models hit the budget limit before completing the task. DeepSeek, meanwhile, found 34 vulnerabilities and discovered more \"high severity\" vulnerabilities in the code, the company said. \"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget, they're actually likely to do better,\" Kharazian said. He added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on open-source models like DeepSeek. That would turn the open-source models into a \"sort of competitive cap\" on how much OpenAI and Anthropic can charge for access to their models, Kharazian said. \"Where it really matters for the AI trade is that cybersecurity is not this silver bullet to solving the slowing revenue problem faced by OpenAI and Anthropic,\" Kharazian told Bosa. Recent reports about OpenAI falling short of some revenue targets and how quickly the ChatGPT maker is burning through cash have weighed on parts of the AI trade amid worries about the sustainability of the AI sector's financing. Read more: Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "finance.yahoo.com",
+      "kind": "photo",
+      "source": "https://s.yimg.com/lo/mysterio/api/1f0ce77a5be55036bde5697438af80abe5193939fdac6c7f19dd0ef13b393ccf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F03c7bbfd-290a-4fdd-ad6a-77aaeeb057ba"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "finance.yahoo.com",
+      "kind": "screenshot",
+      "source": "https://finance.yahoo.com/markets/article/deepseek-beat-openai-and-anthropic-in-a-1000-test-heres-what-one-economist-says-that-means-for-the-ai-trade-190348771.html"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy93pvcz00053qs47jvxyq4p"
+    }
+  ]
+}

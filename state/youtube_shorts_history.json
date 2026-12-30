@@ -1744,22 +1744,64 @@
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
-      "title": "Google Gemini AI Models Code Stolen in Security Breach | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T08:32:09.318747+05:30"
+      "title": "Google Gemini Code Stolen: Hacker Breaches Testing Environment | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
     },
     "2026-12-30|deekoya|08:00|deekoya_main": {
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
-      "title": "Google Gemini AI Models Code Stolen in Security Breach | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T08:32:09.318747+05:30"
+      "title": "Google Gemini Code Stolen: Hacker Breaches Testing Environment | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
     },
     "2026-12-30|arjun|08:30|arjun": {
       "status": "error",
       "step": "init",
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
-      "title": "Top Tech CEOs Scheduled for Feb 9 AI Safety Hearing | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-30T08:32:09.318747+05:30"
+      "title": "Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark… | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|deekoya|10:00|deekoya_official": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "OpenAI Launches Skydive Desktop Agent Powered by GPT-6.1 Terra | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|deekoya|10:00|deekoya_main": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "OpenAI Launches Skydive Desktop Agent Powered by GPT-6.1 Terra | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|deekoya|12:00|deekoya_official": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Anthropic Disables Claude Desktop PC Detective Feature After Discovery | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|deekoya|12:00|deekoya_main": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Anthropic Disables Claude Desktop PC Detective Feature After Discovery | DEEKOYA AI #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|arjun|10:30|arjun": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Someone may have proved part of the \"grand unified theory of mathema… | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|arjun|12:30|arjun": {
+      "status": "error",
+      "step": "init",
+      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "title": "Claude Desktop Removes Umber Finch Device Check Component | AI News | AI by Arjun Dayaveer #Shorts",
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
     }
   },
   "telegram_reel": {
@@ -2157,6 +2199,16 @@
       "status": "posted",
       "message_id": 632,
       "recorded_at": "2026-12-30T08:32:09.318747+05:30"
+    },
+    "2026-12-30|deekoya|12:00": {
+      "status": "posted",
+      "message_id": 605,
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|arjun|12:30": {
+      "status": "posted",
+      "message_id": 633,
+      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
     }
   }
 }

@@ -1,0 +1,172 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "South Korea's New Privacy Rules For Agentic AI",
+      "subtitle": "PIPC issues official guidance holding businesses legally accountable for autonomous AI agents.",
+      "stats": [
+        {
+          "value": "36",
+          "label": "Experts in advisory council"
+        },
+        {
+          "value": "16",
+          "label": "Organizations interviewed"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New PIPC Guidance Released",
+      "lead": "South Korea's Personal Information Protection Commission released the Agentic AI Personal Information Processing Guide on December 28, 2026.",
+      "points": [
+        {
+          "title": "Existing Privacy Law",
+          "desc": "The framework applies South Korea's existing Personal Information Protection Act to agentic AI deployments."
+        },
+        {
+          "title": "Risk-Management Model",
+          "desc": "Released alongside a revised AI privacy risk-management model addressing unique agentic vulnerabilities."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Regulatory Clarity Matters Now",
+      "lead": "",
+      "points": [
+        {
+          "title": "Autonomous Workflows",
+          "desc": "Agentic AI systems plan and execute complex workflows, accessing external software and databases independently."
+        },
+        {
+          "title": "Legal Responsibility",
+          "desc": "As AI takes active steps, questions have emerged regarding regulatory responsibility and corporate liability."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "CONTROLLER STATUS",
+      "title": "Who Holds Legal Responsibility?",
+      "stats": [
+        {
+          "value": "100%",
+          "label": "Business accountability"
+        }
+      ],
+      "points": [
+        {
+          "title": "Businesses Are Controllers",
+          "desc": "Entities determining processing purposes remain fully accountable even when agents make autonomous choices."
+        },
+        {
+          "title": "Model Providers",
+          "desc": "Providers training proprietary models on user conversations become separate data controllers for that processing."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ACCESS & MEMORY",
+      "title": "Data Minimization & Memory Rules",
+      "lead": "",
+      "points": [
+        {
+          "title": "Strict Access Bounds",
+          "desc": "Agents must be restricted strictly to permissions needed for a specific task using temporary privileges."
+        },
+        {
+          "title": "Memory Separation",
+          "desc": "Temporary task memory must be strictly separated from long-term personalization memory with deletion controls."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TASK RISK CONTROL",
+      "title": "Autonomous vs Human Review",
+      "lead": "",
+      "points": [
+        {
+          "title": "Low-Risk Actions",
+          "desc": "Lookups, summaries, and initial drafts can run fully autonomously within preset parameters."
+        },
+        {
+          "title": "High-Impact Actions",
+          "desc": "Difficult-to-reverse or high-impact actions require prior human review and genuine oversight."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "SECURITY VULNERABILITIES",
+      "title": "Mitigating Agentic Risks",
+      "lead": "",
+      "points": [
+        {
+          "title": "Excessive Permissions",
+          "desc": "Addresses risks when agents operate with broader permissions than necessary for a designated task."
+        },
+        {
+          "title": "Indirect Prompt Injection",
+          "desc": "Guards against malicious instructions embedded in external content triggering unauthorized data disclosure."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Compliance & Global Blueprint",
+      "lead": "",
+      "points": [
+        {
+          "title": "Compliance Mandate",
+          "desc": "Applies to companies and public institutions developing, deploying, or operating agentic AI systems."
+        },
+        {
+          "title": "Global Blueprint",
+          "desc": "Offers a potential regulatory blueprint for international regulators examining autonomous AI accountability."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Establishes operational clarity for businesses deploying agentic workflows",
+        "Introduces concrete security practices against indirect prompt injection"
+      ],
+      "limits": [
+        "Voluntary risk models rely heavily on self-regulation by system operators",
+        "User approvals cannot shield businesses from statutory protection duties"
+      ],
+      "verdict": "South Korea's PIPC guidance sets a crucial global precedent by firmly assigning legal accountability to operating businesses for autonomous AI actions."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "South Korea PIPC Issues Privacy Guidance for Agentic AI Systems",
+  "description": "South Korea's PIPC issued privacy guidance specifying businesses remain legally responsible for data handled by agentic AI systems.",
+  "caption": "South Korea's PIPC has released official privacy guidance for agentic AI systems, establishing clear rules on corporate accountability, data minimization, and human oversight.\n\n✅ Businesses remain legally responsible as personal information controllers for autonomous AI actions.\n✅ Temporary task memory must be strictly separated from long-term personalization memory.\n✅ High-impact actions require prior human review rather than shifting liability to users.\n✅ Guidance addresses security risks like indirect prompt injection and excessive permissions.\n\nSave and share this update with your tech network! Follow @ai_by_arjun_dayaveer for daily AI insights.\n\nRead more at https://deekoyaai.in/posts/south-korea-pipc-issues-privacy-guidance-for-agentic-ai-systems\nExplore tech gear at https://shop.deekoyaai.in",
+  "hashtags": [
+    "#AgenticAI",
+    "#AIPrivacy",
+    "#SouthKoreaAI",
+    "#ArtificialIntelligence",
+    "#AIRegulation",
+    "#TechNews",
+    "#MachineLearning",
+    "#CyberSecurity",
+    "#DataProtection",
+    "#AIUpdates",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

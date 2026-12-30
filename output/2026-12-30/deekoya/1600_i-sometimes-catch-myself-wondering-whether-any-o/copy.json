@@ -1,0 +1,168 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Nadella Raises Major AI Concerns",
+      "subtitle": "Microsoft CEO questions if AI will actually leave people better off.",
+      "stats": [
+        {
+          "value": "CEO",
+          "label": "Nadella speaks out"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Microsoft CEO questions AI future",
+      "lead": "Satya Nadella has publicly questioned whether artificial intelligence is actually good for us in a long-form X post.",
+      "points": [
+        {
+          "title": "Golden Treasures vs Reality",
+          "desc": "Referenced a book noting times of golden treasures were not necessarily golden times to be alive."
+        },
+        {
+          "title": "Daily Evolving Perception",
+          "desc": "Nadella admits that his perception of AI’s evolution changes on a daily basis."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Living standards don't match progress",
+      "lead": "",
+      "points": [
+        {
+          "title": "Better Models, Same Living Standards",
+          "desc": "Increasingly capable AI models are not necessarily translating into better living standards or economic opportunities."
+        },
+        {
+          "title": "The Renaissance Parallel",
+          "desc": "Like the Renaissance, AI could bring achievements alongside hardship, disease, conflict, and disruption."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "RISKS & IMPACTS",
+      "title": "Economic disruption and inequality",
+      "stats": [
+        {
+          "value": "Mass",
+          "label": "Economic disruption risk"
+        }
+      ],
+      "points": [
+        {
+          "title": "Job Insecurity",
+          "desc": "Immediate consequences could result in mass economic disruption, job insecurity, and widened inequality."
+        },
+        {
+          "title": "Public Influence",
+          "desc": "Nadella wants ordinary people to have greater influence over futures rather than leaving decisions to tech giants."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "LEARNINGS FROM HISTORY",
+      "title": "Applying Renaissance lessons to AI",
+      "lead": "We can take learnings from the three-century-long Renaissance period to reduce negative impacts today.",
+      "points": [
+        {
+          "title": "Shorten Invention Lag",
+          "desc": "Broaden focus from just development to associated products, skills, and processes to convert into real-world benefits."
+        },
+        {
+          "title": "Prioritize Outcomes",
+          "desc": "Focus on AI's contribution to solving actual problems rather than mere metrics and benchmarks."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HUMAN COLLABORATION",
+      "title": "Nadella's suggestions for the industry",
+      "lead": "",
+      "points": [
+        {
+          "title": "Humans in Charge",
+          "desc": "Humans must remain firmly in charge of AI development and deployment."
+        },
+        {
+          "title": "International Cooperation",
+          "desc": "Global cooperation must become a major focus while institutions learn from mistakes."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDUSTRY CALLS",
+      "title": "Tech leaders want stricter oversight",
+      "lead": "",
+      "points": [
+        {
+          "title": "Calls for Regulation",
+          "desc": "Sam Altman, Dario Amodei, and Demis Hassabis have all made similar remarks calling for stricter regulation."
+        },
+        {
+          "title": "Microsoft Warning",
+          "desc": "Microsoft warned AI capabilities are advancing faster than society can mitigate risks, urging safety legislation."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Government action and legal authority",
+      "lead": "",
+      "points": [
+        {
+          "title": "Legal Authority to Delay",
+          "desc": "Microsoft wants governments to have the legal authority to delay the release of certain frontier models."
+        },
+        {
+          "title": "Geopolitical Challenges",
+          "desc": "Global cooperation amid ongoing geopolitical tensions sounds like a far stretch."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open discussion on real-world impacts by industry leaders",
+        "Focus on solving actual problems over mere benchmarks",
+        "Push for human collaboration and safety legislation"
+      ],
+      "limits": [
+        "Immediate consequences may include economic disruption",
+        "Global cooperation is difficult amid geopolitical tensions"
+      ],
+      "verdict": "Satya Nadella highlights crucial concerns that AI capabilities are outpacing societal safety, urging human control and government oversight over pure tech metrics."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Microsoft CEO Satya Nadella Admits Major Concerns About AI Future",
+  "description": "Microsoft CEO Satya Nadella questions whether AI is good for us, warning of economic disruption, job insecurity, and inequality before benefits arrive.",
+  "caption": "Microsoft CEO Satya Nadella has raised major concerns about the future of artificial intelligence, comparing its current trajectory to the Renaissance!\n\n✅ Nadella questions whether increasingly capable AI models actually improve living standards\n✅ Warns of immediate risks including mass economic disruption, job insecurity, and inequality\n✅ Calls for broadening focus to real-world problem-solving instead of basic metrics and benchmarks\n✅ Urges governments to have legal authority and oversight over frontier model releases\n\nSave this post and share with your tech friends! Follow @deekoya_ai for more updates.\n\nRead more on https://deekoyaai.in and shop on https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy93pfn600013qs43j9nlwlz",
+  "hashtags": [
+    "#SatyaNadella",
+    "#MicrosoftAI",
+    "#ArtificialIntelligence",
+    "#AI1News",
+    "#TechNews",
+    "#AIUpdates",
+    "#DeekoyaAI",
+    "#FutureOfAI",
+    "#OpenAI",
+    "#TechTrends"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

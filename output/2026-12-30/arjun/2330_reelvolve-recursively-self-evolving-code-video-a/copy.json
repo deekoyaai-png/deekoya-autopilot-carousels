@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Meet Reelvolve: Self-Evolving Code-Video Agents",
+      "subtitle": "New research from Tencent introduces a framework for recursively self-evolving code-video agents.",
+      "stats": [
+        {
+          "value": "+7.1%",
+          "label": "Score boost with MiniMax H3"
+        },
+        {
+          "value": "+6.0%",
+          "label": "Score boost with Seedance 2.5"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Reelvolve Framework by Tencent",
+      "lead": "Researchers from Online Video BU, Tencent proposed Reelvolve, a framework for recursively self-evolving code-video agents published on 29 Dec 2026.",
+      "points": [
+        {
+          "title": "3D Program Staging",
+          "desc": "Code-video agents use 3D programs to stage scenes and render proxy videos guiding video foundation models."
+        },
+        {
+          "title": "Dual Inheritance",
+          "desc": "Reelvolve uses dual inheritance of programs and knowledge, preserving validated capabilities and insights."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving Code-Video Collaboration",
+      "lead": "",
+      "points": [
+        {
+          "title": "Under-following & Over-following",
+          "desc": "Collaboration between code and video models faces dual challenges where videos deviate from timing or reproduce crude proxies."
+        },
+        {
+          "title": "Control Division",
+          "desc": "It's difficult to handcraft strategies for what code should control and how to convey constraints to the video model."
+        },
+        {
+          "title": "Autonomous Experiments",
+          "desc": "Reelvolve extends code to support controlled experiments on video generation and encodes evolvable production strategies."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "How Much Better Is Reelvolve?",
+      "stats": [
+        {
+          "value": "7.1%",
+          "label": "MiniMax H3 overall score improvement"
+        },
+        {
+          "value": "6.0%",
+          "label": "Seedance 2.5 overall score improvement"
+        }
+      ],
+      "points": [
+        {
+          "title": "CVRSIBench Evaluation",
+          "desc": "Researchers introduced CVRSIBench to evaluate recursive self-improvement in code-video agents."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Hierarchical Program Evolution",
+      "lead": "",
+      "points": [
+        {
+          "title": "Granular Revisions",
+          "desc": "The agent uses evidence from its own experiments to choose the granularity of its revisions within a hierarchical space."
+        },
+        {
+          "title": "Refining Instructions",
+          "desc": "It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve construction."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CORE CAPABILITIES",
+      "title": "Evolution Across Rounds",
+      "lead": "",
+      "points": [
+        {
+          "title": "Knowledge Retention",
+          "desc": "Reelvolve retains knowledge from every exploration instead of discarding insights from unadopted revisions."
+        },
+        {
+          "title": "Spatiotemporal Control",
+          "desc": "Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on Controllable Video",
+      "lead": "",
+      "points": [
+        {
+          "title": "Precise Spatiotemporal Control",
+          "desc": "Addresses challenges in multi-subject interactions, complex camera movements, and event sequences."
+        },
+        {
+          "title": "Bridging Code & Video Models",
+          "desc": "Combines precise control of programmatic modeling with rich generative priors of video foundation models."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Research Access & Project Page",
+      "lead": "",
+      "points": [
+        {
+          "title": "Research Paper",
+          "desc": "Authored by Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, and Xi Chen from Tencent."
+        },
+        {
+          "title": "Project Resources",
+          "desc": "Available on arXiv (arXiv:2612.45391v1) with an official project page at reelvolve.github.io."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Improves spatiotemporal control and video quality through recursive self-evolution.",
+        "Features dual inheritance of programs and knowledge across exploration rounds.",
+        "Shows measurable score improvements with MiniMax H3 and Seedance 2.5."
+      ],
+      "limits": [
+        "Proxy videos can depict more than intended, causing representational tension.",
+        "Isolating the effect of a single change remains challenging due to generation randomness."
+      ],
+      "verdict": "Reelvolve is a strong step forward for code-video agents, successfully evolving production strategies to improve video generation control."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Reelvolve: Recursively Self-Evolving Code-Video Agents by Tencent",
+  "description": "Discover Reelvolve, a Tencent research framework for recursively self-evolving code-video agents that improves video generation control and quality.",
+  "caption": "🚀 Reelvolve by Tencent brings self-evolving code-video agents to AI video generation!\n\n✅ Tackles collaboration challenges between 3D code programs and video foundation models\n✅ Uses dual inheritance of programs and knowledge across exploration rounds\n✅ Boosts overall scores by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5\n✅ Evaluated using the new CVRSIBench benchmark for recursive self-improvement\n\nSave this post, share with AI creators, and follow @ai_by_arjun_dayaveer for more research updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/research/cmy8k1mpe00013qjmwpppyq3a",
+  "hashtags": [
+    "#Reelvolve",
+    "#TencentAI",
+    "#AIVideo",
+    "#CodeVideoAgents",
+    "#MachineLearning",
+    "#AIResearch",
+    "#VideoGeneration",
+    "#TechNews",
+    "#AIbyArjunDayaveer",
+    "#ArtificialIntelligence"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

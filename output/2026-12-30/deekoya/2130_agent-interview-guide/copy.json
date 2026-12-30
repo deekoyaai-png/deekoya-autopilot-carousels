@@ -1,0 +1,177 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Agent Interview Guide Launch",
+      "subtitle": "Nayi open-source AI tool jo Agent interviews crack karne me madad karegi!",
+      "stats": [
+        {
+          "value": "33",
+          "label": "Total questions"
+        },
+        {
+          "value": "32",
+          "label": "Detailed guides"
+        },
+        {
+          "value": "80",
+          "label": "GitHub stars"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Agent Interview Guide kya hai?",
+      "lead": "Ye ek open-source AI tool hai jo coding category ke antargat aati hai, jisme Agent high-frequency interview questions cover kiye gaye hain.",
+      "points": [
+        {
+          "title": "Source of questions",
+          "desc": "Ye sabhi questions aur detailed explanations Niuke first-hand interview experiences se compile kiye gaye hain."
+        },
+        {
+          "title": "Open source code",
+          "desc": "Iska code GitHub par smartcai87/agent-interview-guide repository par available hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Kyu search ho rahi hai ye tool?",
+      "lead": "",
+      "points": [
+        {
+          "title": "GitHub popularity",
+          "desc": "Jab check kiya gaya tab is repository par 80 stars the."
+        },
+        {
+          "title": "Targeted topics",
+          "desc": "Is repository ke main topics ai-agent, interview aur interview-questions hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS & NUMBERS",
+      "title": "Kitne resources milte hain?",
+      "stats": [
+        {
+          "value": "33",
+          "label": "High frequency questions"
+        },
+        {
+          "value": "32",
+          "label": "Detailed explanations"
+        }
+      ],
+      "points": [
+        {
+          "title": "Complete prep package",
+          "desc": "Isme 33 questions aur 32 question-wise detailed explanations shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Extra features aur tools",
+      "lead": "",
+      "points": [
+        {
+          "title": "Quick memory cards",
+          "desc": "Fast revision ke liye quick memory cards provide kiye gaye hain."
+        },
+        {
+          "title": "Resume checklist",
+          "desc": "Apni resume self-check karne ke liye checklist bhi milti hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MORE FEATURES",
+      "title": "Sample data aur resources",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sample data",
+          "desc": "Practice aur better understanding ke liye sample data bhi attached hai."
+        },
+        {
+          "title": "Coding category",
+          "desc": "Ye tool coding category ke andar AI agents par focus karti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Developers ke liye fayda",
+      "lead": "",
+      "points": [
+        {
+          "title": "Agent interviews",
+          "desc": "Jo log AI agent roles ke liye interview prepare kar rahe hain unke liye ye ek acha guide hai."
+        },
+        {
+          "related": "",
+          "title": "First-hand experience",
+          "desc": "Real interview experiences par based hone ki wajah se preparation asaan hoti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "Free access details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Listed as free",
+          "desc": "Agent Interview Guide ko completely free list kiya gaya hai."
+        },
+        {
+          "title": "GitHub access",
+          "desc": "Aap iske code ko GitHub par smartcai87/agent-interview-guide par access kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "33 high frequency interview questions",
+        "32 detailed topic-wise explanations",
+        "Includes quick memory cards and resume checklist",
+        "Open source and listed as free"
+      ],
+      "limits": [
+        "Detailed prices official site se abhi check nahi kiye gaye hain"
+      ],
+      "verdict": "Agar aap AI Agent roles ke liye prepare kar rahe hain, toh ye 33 questions aur sample data wali open-source guide ek useful resource hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Agent Interview Guide: Free Open-Source AI Tool with 33 Questions",
+  "description": "Agent Interview Guide ek free open-source AI tool hai jisme 33 high-frequency interview questions, 32 detailed explanations aur resume checklist milti hai.",
+  "caption": "Agent interviews ke liye tayari kar rahe ho? Yeh open-source tool check karo!\n\n✅ 33 high-frequency questions aur 32 detailed explanations\n✅ Quick memory cards aur resume self-check list\n✅ GitHub par 80 stars ke sath available\n✅ Completely free access coding category me\n\nAisi hi AI updates ke liye follow karo @deekoya_ai!\nSave karo is post ko aur share karo friends ke sath.\n\nWebsite: https://deekoyaai.in/tools/agent-interview-guide\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/agent-interview-guide",
+  "hashtags": [
+    "#AgentInterviewGuide",
+    "#AIAGent",
+    "#OpenSourceAI",
+    "#CodingInterviews",
+    "#AITools",
+    "#DeekoyaAI",
+    "#TechNews",
+    "#DeveloperCommunity",
+    "#AIInterviews",
+    "#GitHub"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

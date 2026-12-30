@@ -1,0 +1,172 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "US summons big tech CEOs for AI rules!",
+      "subtitle": "OpenAI, Google, Meta, SpaceX aur Anthropic ke heads bulaaye gaye hain Congress ke saamne.",
+      "stats": [
+        {
+          "value": "Feb 9",
+          "label": "Hearing date"
+        },
+        {
+          "value": "5",
+          "label": "Tech leaders summoned"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "US House summons top tech leaders",
+      "lead": "United States House of Representatives ne artificial intelligence ke potential regulations par debate shuru karne ke liye top executives ko summon kiya hai.",
+      "points": [
+        {
+          "title": "February 9 Hearing",
+          "desc": "Top executives United States House of Representatives ke saamne appear honge."
+        },
+        {
+          "title": "New Committee Chairman",
+          "desc": "Frank Pallone, jo Energy and Commerce Committee ke new Democratic chairman hain, inhone yeh summons diya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "AI needs robust, mandatory rules",
+      "lead": "",
+      "points": [
+        {
+          "title": "Public Obligations",
+          "desc": "Debate ko sirf corporate promises tak nahi balki public obligations ke realm mein rakhna chahte hain."
+        },
+        {
+          "title": "Enforceable Safeguards",
+          "desc": "Congress strong aur enforceable safeguards provide karne ke liye ready hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Kon kon bulaaya gaya hai?",
+      "stats": [
+        {
+          "value": "5",
+          "label": "Influential companies"
+        }
+      ],
+      "points": [
+        {
+          "title": "The Tech Heads",
+          "desc": "Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI), aur Elon Musk (SpaceX)."
+        },
+        {
+          "title": "Technology Update",
+          "desc": "Congress ko is technology ke state par update dene ke liye yeh meeting rakhi gayi hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Testing the sector without final rules",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Final Rules Yet",
+          "desc": "Yeh summons sector ko test karta hai, lekin filhal koi final rules finalize nahi hue hain."
+        },
+        {
+          "title": "Direct Hearings",
+          "desc": "Committee cutting-edge AI companies ke leaders se directly sunege."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "WHAT'S NEXT",
+      "title": "Legislative process aur public demand",
+      "lead": "",
+      "points": [
+        {
+          "title": "Citizens Want Rules",
+          "desc": "US citizens chahte hain ki country authorities is technology ke liye rules set karein."
+        },
+        {
+          "title": "Developing Companies",
+          "desc": "Legislative process ko un companies se directly sunne ki zarurat hai jo yeh technologies develop kar rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Big tech under strict scrutiny",
+      "lead": "",
+      "points": [
+        {
+          "title": "Scrutiny Ahead",
+          "desc": "Yeh summons big tech ko kisi bhi regulatory decision se pehle scrutiny ke under rakhta hai."
+        },
+        {
+          "title": "Formal Beginning",
+          "desc": "February 9 ki hearing House of Representatives mein is discussion ka formal beginning mark karti hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Regulation status aur future text",
+      "lead": "",
+      "points": [
+        {
+          "title": "Undefined Regulation",
+          "desc": "Future regulation ka text abhi bhi undefined hai."
+        },
+        {
+          "title": "Pending Rules",
+          "desc": "Regulations abhi bhi pending hain jabki House tech companies ki sun raha hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Big tech accountability badhegi",
+        "Public obligations par focus",
+        "Strong enforceable safeguards ki taiyari"
+      ],
+      "limits": [
+        "Filhal koi concrete legislation nahi",
+        "Future regulation text undefined hai"
+      ],
+      "verdict": "US Congress AI regulation ke liye serious ho rahi hai, aur Feb 9 ki hearing big tech ke liye strict scrutiny ki shuruat hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "US summons OpenAI, Google, Meta & SpaceX CEOs for mandatory AI rules",
+  "description": "US House of Representatives summons heads of OpenAI, Google, Meta, SpaceX and Anthropic on Feb 9 for AI regulations.",
+  "caption": "US Congress ne bada step liya hai! OpenAI, Google, Meta, SpaceX aur Anthropic ke CEOs ko February 9 ke liye summon kiya gaya hai taaki AI ke liye robust aur mandatory rules par debate shuru ho sake.\n\n✅ Top tech CEOs summon kiye gaye hain\n✅ Frank Pallone ne strong safeguards par diya zor\n✅ US citizens chahte hain AI rules\n✅ Future regulations ka text abhi undefined hai\n\nAise hi latest AI updates ke liye @deekoya_ai ko follow karein!\nSave this post and share with tech friends.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy92z95j00043qi7zkdn1d3j",
+  "hashtags": [
+    "#AINews",
+    "#OpenAI",
+    "#Google",
+    "#Meta",
+    "#SpaceX",
+    "#AIRegulation",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#ArtificialIntelligence",
+    "#Congress"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

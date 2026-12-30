@@ -8,27 +8,27 @@
       "stats": [
         {
           "value": "Dec 24-25",
-          "label": "Attack date"
+          "label": "Attack Date"
         },
         {
           "value": "2 Models",
-          "label": "Gemini code stolen"
+          "label": "Gemini Code Stolen"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Google Gemini Breach Details",
-      "lead": "Google ke according, ek attacker ne ek employee ke credentials ka vulnerability exploit karke testing environment me break-in kiya.",
+      "title": "Google Gemini Security Breach",
+      "lead": "Google ke according, ek attacker ne employee ke credentials ka vulnerability exploit karke testing environment me entry li.",
       "points": [
         {
           "title": "Standalone Testing Environment",
-          "desc": "Attack December 24 aur December 25 ko hua tha."
+          "desc": "Attack Dec 24 aur Dec 25, 2026 ko hua jab attacker ne testing environment me breach kiya."
         },
         {
-          "title": "Code Chori Hua",
-          "desc": "Attacker ne versions of two widely available models ka code copy kiya."
+          "title": "Code Stolen",
+          "desc": "Attacker ne do widely available models ka code copy kiya hai."
         }
       ]
     },
@@ -40,100 +40,100 @@
       "points": [
         {
           "title": "Gemini 4 Hydrogen",
-          "desc": "Is model ka code attacker ne copy kiya."
+          "desc": "Is widely available model ka code attack ke dauran copy kiya gaya."
         },
         {
           "title": "Gemini 4 Carbon",
-          "desc": "Gemini 4 Carbon ka code bhi chori hua hai."
+          "desc": "Gemini 4 Carbon ka code bhi attacker ne chori kiya."
         }
       ]
     },
     {
       "type": "stats_image",
       "kicker": "SECURITY UPDATE",
-      "title": "User Data Safe Hai Ya Nahi?",
+      "title": "Google Ka official statement",
       "stats": [
         {
-          "value": "0",
-          "label": "User data accessed"
+          "value": "No Data",
+          "label": "User data safe"
         },
         {
-          "value": "No",
-          "label": "Model tampering found"
+          "value": "Normal",
+          "label": "Operations status"
         }
       ],
       "points": [
         {
-          "title": "No User Data Access",
-          "desc": "Google ko koi signs nahi mile ki attacker ne customer, user, ya training data access kiya."
+          "title": "Model Weights",
+          "desc": "Google ne sirf code chori hone ki baat kahi hai, model weights liye gaye ya nahi yeh clear nahi hai."
         },
         {
-          "title": "No Model Weights Stolen",
-          "desc": "Google ne sirf code ki baat ki hai aur yeh nahi bataya ki model weights liye gaye the."
+          "title": "No Tampering",
+          "desc": "Company ko model tampering ya insider involvement ka koi sign nahi mila."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "USER SAFETY",
+      "title": "Kya User Data Safe Hai?",
+      "lead": "Google ke mutabik, user data par koi khatra nahi hai.",
+      "points": [
+        {
+          "title": "No Customer Data Access",
+          "desc": "Attacker ne customer, user, ya training data ko access nahi kiya."
+        },
+        {
+          "title": "Other Models Safe",
+          "desc": "Google ke baaki models, jisme unreleased models bhi shamil hain, safe hain."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "INVESTIGATION",
-      "title": "Google Ka Action Plan",
-      "lead": "",
+      "title": "Current Status Aur Action",
+      "lead": "Google ke products aur operations normal chal rahe hain aur investigation jaari hai.",
       "points": [
-        {
-          "title": "Access Cut Off",
-          "desc": "Google ki security teams ne access cut off karne se pehle attacker ne code copy kiya tha."
-        },
         {
           "title": "Law Enforcement",
-          "desc": "Google breach ko investigate karne ke liye law enforcement ke sath kaam kar raha hai."
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "OTHER MODELS",
-      "title": "Kya Baki Models Safe Hain?",
-      "lead": "",
-      "points": [
-        {
-          "title": "No Other Models Touched",
-          "desc": "Google ko koi indication nahi mila ki unke baki models, jisme unke unreleased models bhi shamil hain, access hue hain."
+          "desc": "Google is breach ki investigation ke liye law enforcement ke sath milkar kaam kar raha hai."
         },
         {
-          "title": "Normal Operations",
-          "desc": "Google ke products aur operations normal tarike se chal rahe hain."
+          "title": "Industry Defense",
+          "desc": "Google ka kehna hai ki AI models aur code theft ke khilaf poori industry ko collective defense banana hoga."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "INDUSTRY IMPACT",
-      "title": "AI Security Par Badi Bahas",
+      "kicker": "IMPACT & CONCERN",
+      "title": "AI Labs Ke Liye Badi Chinta",
       "lead": "",
       "points": [
         {
-          "title": "Multiple Attempts",
-          "desc": "Google ne pehle bhi AI models ko access ya distill karne ya code steal karne ke attempts dekhe hain."
+          "title": "Previous Attempts",
+          "desc": "Google ne pehle bhi AI models ko access ya distill karne ke kai attempts dekhe hain."
         },
         {
-          "title": "Collective Defense",
-          "desc": "Industry ko in attacks ke khilaf ek collective defense banani padegi."
+          "title": "Superintelligence Risk",
+          "desc": "Yeh breach tab chinta ka vishay hai jab superintelligent AI ke risks aur uske unchecked spread par debate chal rahi hai."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Current Status & Safety",
+      "title": "Access aur Operations",
       "lead": "",
       "points": [
         {
-          "title": "Insider Involvement",
-          "desc": "Google ne kaha hai ki isme koi insider involvement nahi thi."
+          "title": "Normal Operations",
+          "desc": "Google ke sabhi products aur operations bina kisi rukawat ke chal rahe hain."
         },
         {
-          "title": "Superintelligence Debate",
-          "desc": "Yeh breach superintelligent AI aur uske risk ke debate ke beech kafi troubling hai."
+          "title": "Security Cut Off",
+          "desc": "Google security teams ne turant action lete hi attacker ka access cut off kar diya tha."
         }
       ]
     },
@@ -142,34 +142,34 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "User data aur training data completely safe hain",
-        "Google ke operations aur products normal run kar rahe hain"
+        "User data aur customer data puri tarah safe hai.",
+        "Google ke baaki unreleased models secure hain.",
+        "Operations aur products normal chal rahe hain."
       ],
       "limits": [
-        "Gemini 4 Hydrogen aur Carbon ka code steal ho chuka hai",
-        "AI industry ko security aur badhane ki zarurat hai"
+        "Gemini 4 Hydrogen aur Carbon ka code steal hua.",
+        "Employee credentials ke zariye vulnerability exploit hui."
       ],
-      "verdict": "Google ke Gemini models par attack hua aur code steal hua, par user data safe hai. Industry ke liye yeh ek badi security warning hai."
+      "verdict": "Google ke Gemini models par code theft attack hua hai, jisme user data safe hai par AI security par ek bada sawal khada ho gaya hai."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Google Gemini AI Models Code Stolen in Security Breach",
-  "description": "Google reports an attacker stole code for Gemini 4 Hydrogen and Gemini 4 Carbon after exploiting employee credentials on December 24-25. User data remains safe.",
-  "caption": "Google ke Gemini 4 Hydrogen aur Gemini 4 Carbon models ka code hack ho gaya hai! Dec 24-25 ko ek attacker ne employee credentials exploit karke breach kiya.\n\n✅ User data aur training data bilkul safe hai\n✅ Koi model tampering ya insider involvement nahi mili\n✅ Google law enforcement ke sath milkar investigation kar raha hai\n✅ Industry ko AI security ke liye collective defense chahiye\n\nAisi hi AI updates ke liye follow karein aur yeh post share karein!\n\nVisit: https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy8zqdbo00013q074lnn5ofy",
+  "seo_title": "Google Gemini Code Stolen: Hacker Breaches Testing Environment",
+  "description": "Google reports a security breach where an attacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon models using employee credentials.",
+  "caption": "✅ Google ke testing environment me hua security breach\n✅ Gemini 4 Hydrogen aur Gemini 4 Carbon ka code chori\n✅ User data aur baaki models puri tarah safe\n✅ Google kar raha hai law enforcement ke sath investigation\n\nSave karo is post ko aur share karo AI tech geeks ke sath!\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy8zqdbo00013q074lnn5ofy",
   "hashtags": [
     "#GoogleGemini",
     "#AINews",
     "#CyberSecurity",
     "#ArtificialIntelligence",
     "#TechNews",
-    "#GeminiAI",
+    "#GoogleAI",
     "#DataSecurity",
-    "#GoogleUpdate",
-    "#HackingNews",
     "#DeekoyaAI",
-    "#AIUpdates"
+    "#AIUpdates",
+    "#TechHindi"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

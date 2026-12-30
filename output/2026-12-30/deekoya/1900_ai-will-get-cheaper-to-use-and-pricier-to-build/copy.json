@@ -1,0 +1,147 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI in 2027: Cheaper to use, pricier to build",
+      "subtitle": "AI investors aur founders ne 2027 ke liye naye predictions diye hain.",
+      "stats": [
+        {
+          "value": "2027",
+          "label": "Year of prediction"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "2027 ke liye AI predictions",
+      "lead": "TechCrunch AI ke mutabiq, investors aur founders ne 2027 mein AI industry ke badlav parpredictions share kiye hain.",
+      "points": [
+        {
+          "title": "Cheaper Intelligence",
+          "desc": "AI use karna aur bhi zyada sasta hone wala hai."
+        },
+        {
+          "title": "Infra Consolidation",
+          "desc": "Infrastructure consolidation dekhne ko milega 2027 mein."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Market dynamics badal rahi hain",
+      "lead": "",
+      "points": [
+        {
+          "title": "Pricing Power Pressure",
+          "desc": "Frontier labs ki pricing power par dabav badhega."
+        },
+        {
+          "title": "New Competition",
+          "desc": "AI companies ke compete karne ka tarika poori tarah reshape hoga."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "MARKET SHIFT",
+      "title": "Investments aur competition",
+      "stats": [
+        {
+          "value": "2027",
+          "label": "Future AI timeline"
+        }
+      ],
+      "points": [
+        {
+          "title": "Investor Bets",
+          "desc": "Investors apne next bets lagane ke liye naye areas dekhenge."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KEY TRENDS",
+      "title": "Intelligence sasti hogi",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cost Reduction",
+          "desc": "End users ke liye AI intelligence ka kharcha kam hoga."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "BUILDING COST",
+      "title": "Banana hoga mehanga",
+      "lead": "",
+      "points": [
+        {
+          "title": "High Build Cost",
+          "desc": "Models aur infrastructure ko build karna aur bhi pricier ho jayega."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT",
+      "title": "Industry par asar",
+      "lead": "",
+      "points": [
+        {
+          "title": "Reshaping Market",
+          "desc": "Poora AI ecosystem is naye shift ke sath adapt karega."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Pricing power par pressure",
+      "lead": "",
+      "points": [
+        {
+          "title": "Frontier Labs",
+          "desc": "Badi labs ko apni pricing par pressure face karna padega."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "AI use karna aur sasta hoga",
+        "Infrastructure consolidation hoga"
+      ],
+      "limits": [
+        "AI build karna zyada mehanga hoga",
+        "Frontier labs par pricing pressure"
+      ],
+      "verdict": "2027 mein AI use karna sasta aur banana mehanga ho jayega, jisse market competition aur investor bets dono badlenge."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "description": "TechCrunch AI report: Investors and founders predict cheaper intelligence and infrastructure consolidation in 2027.",
+  "caption": "AI in 2027: Cheaper to use, pricier to build! 🚀\n\n✅ AI investors aur founders ne 2027 ke predictions diye hain\n✅ Intelligence sasti aur banana mehanga hoga\n✅ Infrastructure consolidation dekhne ko milega\n✅ Frontier labs ki pricing power par dabav aayega\n\nSave karo aur share karo apne tech friends ke sath! Follow @deekoya_ai for more updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmy8wi9d500023qlwpe7n4i8l",
+  "hashtags": [
+    "#AINews",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AI2027",
+    "#DeekoyaAI",
+    "#TechTrends",
+    "#AIInvestors",
+    "#MachineLearning",
+    "#FutureOfAI",
+    "#TechUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
