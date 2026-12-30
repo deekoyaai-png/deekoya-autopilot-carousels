@@ -1940,6 +1940,14 @@
       "step": "container",
       "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AALq17jR4toTUjFrkHW1jGb\"}}",
       "recorded_at": "2026-12-30T22:12:28.243549+05:30"
+    },
+    "2026-12-30|deekoya|23:00|facebook_reel": {
+      "status": "error",
+      "attempts": 1,
+      "last_attempt": "2026-12-30T23:25:14.703943+05:30",
+      "step": "start",
+      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AbyScbbhPMMTaAEfI9iZgrm\"}}",
+      "recorded_at": "2026-12-30T23:25:19.280136+05:30"
     }
   }
 }
