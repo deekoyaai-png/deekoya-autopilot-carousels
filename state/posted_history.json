@@ -2183,6 +2183,44 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T17:54:41.258589+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmy8k1mub000k3qjmeufb8pum",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "tokens": [
+        "2026",
+        "actions",
+        "agent",
+        "agentbounds",
+        "arxiv",
+        "choose",
+        "daria",
+        "dec",
+        "don",
+        "ennaji",
+        "evidence",
+        "garraghan",
+        "gibbons",
+        "let",
+        "maddie",
+        "out-of-scope",
+        "peter",
+        "preventing",
+        "sabrine",
+        "smirnova"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

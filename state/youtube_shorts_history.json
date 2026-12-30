@@ -2009,6 +2009,26 @@
       "title": "South Korea PIPC Issues Privacy Guidance for Agentic AI Systems | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-30T22:11:51.954058+05:30"
+    },
+    "2026-12-30|deekoya|23:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "Zo8hvPLDOV0",
+      "url": "https://www.youtube.com/shorts/Zo8hvPLDOV0",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "AgentBounds: Preventing Out-of-Scope Actions in LLM Agents | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T23:24:41.393148+05:30"
+    },
+    "2026-12-30|deekoya|23:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "6GHRfhxiB2g",
+      "url": "https://www.youtube.com/shorts/6GHRfhxiB2g",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "AgentBounds: Preventing Out-of-Scope Actions in LLM Agents | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T23:24:41.393148+05:30"
     }
   },
   "telegram_reel": {
@@ -2461,6 +2481,11 @@
       "status": "posted",
       "message_id": 688,
       "recorded_at": "2026-12-30T22:11:51.954058+05:30"
+    },
+    "2026-12-30|deekoya|23:00": {
+      "status": "posted",
+      "message_id": 660,
+      "recorded_at": "2026-12-30T23:24:41.393148+05:30"
     }
   }
 }
