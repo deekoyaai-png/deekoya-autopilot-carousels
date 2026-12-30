@@ -1,0 +1,159 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Big Tech CEOs to appear at AI safety hearing",
+      "subtitle": "Top tech leaders are scheduled for a hearing before the House Energy & Commerce Committee.",
+      "stats": [
+        {
+          "value": "Feb 9",
+          "label": "Hearing date"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Major AI CEOs scheduled for hearing",
+      "lead": "Top industry leaders will appear before the House Energy & Commerce Committee to discuss AI safety.",
+      "points": [
+        {
+          "title": "House Energy & Commerce",
+          "desc": "The committee hosting the upcoming hearing focused on artificial intelligence."
+        },
+        {
+          "title": "Scheduled Date",
+          "desc": "The hearing is set to take place on February 9."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "High-profile lineup gathers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Industry Leaders",
+          "desc": "Multiple major tech and AI CEOs are scheduled to appear together."
+        },
+        {
+          "title": "Focus on Safety",
+          "desc": "The session is specifically focused on AI safety discussions."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Hearing schedule and focus",
+      "stats": [
+        {
+          "value": "Feb 9",
+          "label": "Scheduled date"
+        }
+      ],
+      "points": [
+        {
+          "title": "Committee Name",
+          "desc": "House Energy & Commerce Committee is leading the session."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "LEADERS INVOLVED",
+      "title": "Anthropic and Google CEOs",
+      "lead": "",
+      "points": [
+        {
+          "title": "Dario Amodei",
+          "desc": "Anthropic CEO is scheduled to appear at the hearing."
+        },
+        {
+          "title": "Sundar Pichai",
+          "desc": "Google CEO is scheduled to appear at the hearing."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MORE LEADERS",
+      "title": "Meta, OpenAI and SpaceX CEOs",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mark Zuckerberg",
+          "desc": "Meta CEO is scheduled to appear at the hearing."
+        },
+        {
+          "title": "Sam Altman & Elon Musk",
+          "desc": "OpenAI CEO Sam Altman and SpaceX CEO Elon Musk are scheduled to appear."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Focus on AI safety",
+      "lead": "",
+      "points": [
+        {
+          "title": "Safety Discussion",
+          "desc": "The hearing centers on crucial discussions surrounding AI safety."
+        },
+        {
+          "title": "Policy Oversight",
+          "desc": "Lawmakers engage directly with top industry heads on artificial intelligence."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Hearing details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Event Details",
+          "desc": "Scheduled for a Feb. 9 hearing before the House Energy & Commerce Committee."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "High-level industry representation",
+        "Direct focus on AI safety"
+      ],
+      "limits": [
+        "Specific outcomes not detailed yet"
+      ],
+      "verdict": "Top tech CEOs are scheduled for a Feb. 9 hearing before the House Energy & Commerce Committee to address AI safety."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Top Tech CEOs Scheduled for Feb 9 AI Safety Hearing",
+  "description": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs are scheduled to appear at a Feb. 9 House Energy & Commerce Committee hearing on AI safety.",
+  "caption": "Major tech and AI leaders are headed to Washington for a special hearing!\n\n✅ Anthropic CEO Dario Amodei and Google CEO Sundar Pichai scheduled to appear\n✅ Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman, and SpaceX CEO Elon Musk included\n✅ Hearing set for Feb. 9 before the House Energy & Commerce Committee\n✅ Focus entirely on artificial intelligence safety\n\nSave and share this update! Follow @ai_by_arjun_dayaveer for more.\n\nVisit https://deekoyaai.in and check out our shop at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmy92z96500053qi73art0hv6",
+  "hashtags": [
+    "#AISafety",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#OpenAI",
+    "#Google",
+    "#Meta",
+    "#Anthropic",
+    "#ElonMusk",
+    "#SamAltman",
+    "#DeekoyaAI",
+    "#AINews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

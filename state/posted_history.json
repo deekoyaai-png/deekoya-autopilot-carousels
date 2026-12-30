@@ -1883,6 +1883,82 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T03:01:39.964430+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy8zqdbo00013q074lnn5ofy",
+      "title": "Hacker steals code from two of Google s Gemini AI models",
+      "tokens": [
+        "code",
+        "gemini",
+        "google",
+        "hacker",
+        "models",
+        "steals",
+        "two"
+      ],
+      "slot_ist": "08:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-30T03:02:09.170912+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmy92z96500053qi73art0hv6",
+      "title": "Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk are scheduled to appear at a Feb. 9 hearing before the House Energy & Commerce Committee, focused on AI safety. Read more below.",
+      "tokens": [
+        "20m",
+        "ago",
+        "altman",
+        "amodei",
+        "anthropic",
+        "appear",
+        "before",
+        "below",
+        "ceo",
+        "commerce",
+        "committee",
+        "dario",
+        "elon",
+        "energy",
+        "facebook",
+        "feb",
+        "focused",
+        "google",
+        "hearing",
+        "house",
+        "mark",
+        "meta",
+        "musk",
+        "openai",
+        "pichai",
+        "read",
+        "safety",
+        "sam",
+        "scheduled",
+        "spacex",
+        "sundar",
+        "usa",
+        "zuckerberg"
+      ],
+      "slot_ist": "08:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

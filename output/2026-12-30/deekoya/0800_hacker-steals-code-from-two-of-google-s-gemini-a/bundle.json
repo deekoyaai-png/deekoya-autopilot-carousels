@@ -1,0 +1,39 @@
+{
+  "title": "Hacker steals code from two of Google s Gemini AI models",
+  "url": "https://deekoyaai.in/news/cmy8zqdbo00013q074lnn5ofy",
+  "section": "news",
+  "description": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and…",
+  "published": "2026-12-29T17:35:23+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With AI tools mentioned: Gemini."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+  ],
+  "text": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With AI tools mentioned: Gemini.\nSOURCE ARTICLE: An attacker broke into one of Google's cloud testing environments and stole code for two of its Gemini AI models. According to Google, the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026. Before Google's security teams cut off access, the attacker copied code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google mentions only code and doesn't say whether model weights were taken. The company says it found no signs of model tampering or insider involvement. It also found no indication that the attacker accessed customer, user, or training data or any of Google's other models, including those it hasn't released yet. Google's products and operations are running normally, the company says, and it's working with law enforcement to investigate the breach. Google has seen multiple attempts to access or distill AI models or steal their code, both internally and at other AI companies, it says. It argues that the industry needs to mount a collective defense against these attacks. Ad The breach is particularly troubling in light of the debate over superintelligent AI, much of which centers on the risk that such a system could spread unchecked. That prospect would be a lot more likely if someone could simply steal a hypothetical superintelligence right out from under an AI lab's nose. Ad Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmy8zqdbo00013q074lnn5ofy"
+    }
+  ]
+}
