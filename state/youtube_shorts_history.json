@@ -1859,6 +1859,56 @@
       "title": "OpenAI $1T IPO Under Threat as Growth Stalls and Costs Rise | AI by Arjun Dayaveer #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-30T15:33:33.062176+05:30"
+    },
+    "2026-12-30|deekoya|16:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "isWBCST_-2U",
+      "url": "https://www.youtube.com/shorts/isWBCST_-2U",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "Microsoft CEO Satya Nadella Admits Major Concerns About AI Future | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
+    },
+    "2026-12-30|deekoya|16:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "pTpTJ6VP2ks",
+      "url": "https://www.youtube.com/shorts/pTpTJ6VP2ks",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "Microsoft CEO Satya Nadella Admits Major Concerns About AI Future | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
+    },
+    "2026-12-30|deekoya|17:30|deekoya_official": {
+      "status": "posted",
+      "video_id": "q6AikMQ0mYo",
+      "url": "https://www.youtube.com/shorts/q6AikMQ0mYo",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "UK FCA Warns Against Sharing Bank Passwords With AI Agents | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
+    },
+    "2026-12-30|deekoya|17:30|deekoya_main": {
+      "status": "posted",
+      "video_id": "cIXOEesANAY",
+      "url": "https://www.youtube.com/shorts/cIXOEesANAY",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "UK FCA Warns Against Sharing Bank Passwords With AI Agents | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
+    },
+    "2026-12-30|arjun|16:30|arjun": {
+      "status": "posted",
+      "video_id": "sEuNRUihf_o",
+      "url": "https://www.youtube.com/shorts/sEuNRUihf_o",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Microsoft AI Agents Rebuild Windows 11 Photos Gallery in 5 Weeks | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
     }
   },
   "telegram_reel": {
@@ -2276,6 +2326,16 @@
       "status": "posted",
       "message_id": 644,
       "recorded_at": "2026-12-30T15:17:31.392370+05:30"
+    },
+    "2026-12-30|deekoya|17:30": {
+      "status": "posted",
+      "message_id": 627,
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
+    },
+    "2026-12-30|arjun|16:30": {
+      "status": "posted",
+      "message_id": 655,
+      "recorded_at": "2026-12-30T17:34:54.663885+05:30"
     }
   }
 }

@@ -2014,6 +2014,56 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T12:04:51.459596+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/uk-fca-warns-against-sharing-bank-passwords-with-ai-agents",
+      "title": "UK FCA Warns Against Sharing Bank Passwords With AI Agents",
+      "tokens": [
+        "against",
+        "agents",
+        "bank",
+        "fca",
+        "passwords",
+        "sharing",
+        "warns"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-30T12:04:54.529549+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/microsoft-ai-agents-rebuild-windows-11-photos-gallery-in-5-weeks",
+      "title": "Microsoft AI Agents Rebuild Windows 11 Photos Gallery in 5 Weeks",
+      "tokens": [
+        "agents",
+        "gallery",
+        "microsoft",
+        "photos",
+        "rebuild",
+        "weeks",
+        "windows"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
