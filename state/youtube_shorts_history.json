@@ -1741,18 +1741,24 @@
       "recorded_at": "2026-12-29T23:45:09.869408+05:30"
     },
     "2026-12-30|deekoya|08:00|deekoya_official": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "dPAn0jYRdKs",
+      "url": "https://www.youtube.com/shorts/dPAn0jYRdKs",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
       "title": "Google Gemini Code Stolen: Hacker Breaches Testing Environment | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|deekoya|08:00|deekoya_main": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "v9YZ6dhZJYw",
+      "url": "https://www.youtube.com/shorts/v9YZ6dhZJYw",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
       "title": "Google Gemini Code Stolen: Hacker Breaches Testing Environment | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|arjun|08:30|arjun": {
       "status": "error",
@@ -1762,32 +1768,44 @@
       "recorded_at": "2026-12-30T13:22:38.566199+05:30"
     },
     "2026-12-30|deekoya|10:00|deekoya_official": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "OmiJPzTqjRc",
+      "url": "https://www.youtube.com/shorts/OmiJPzTqjRc",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
       "title": "OpenAI Launches Skydive Desktop Agent Powered by GPT-6.1 Terra | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|deekoya|10:00|deekoya_main": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "xcy8RcHb2AA",
+      "url": "https://www.youtube.com/shorts/xcy8RcHb2AA",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
       "title": "OpenAI Launches Skydive Desktop Agent Powered by GPT-6.1 Terra | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|deekoya|12:00|deekoya_official": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "jI0-fJzeAOw",
+      "url": "https://www.youtube.com/shorts/jI0-fJzeAOw",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
       "title": "Anthropic Disables Claude Desktop PC Detective Feature After Discovery | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|deekoya|12:00|deekoya_main": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "boqEIfpBq00",
+      "url": "https://www.youtube.com/shorts/boqEIfpBq00",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
       "title": "Anthropic Disables Claude Desktop PC Detective Feature After Discovery | DEEKOYA AI #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|arjun|10:30|arjun": {
       "status": "error",
@@ -1802,6 +1820,26 @@
       "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
       "title": "Claude Desktop Removes Umber Finch Device Check Component | AI News | AI by Arjun Dayaveer #Shorts",
       "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|deekoya|14:00|deekoya_official": {
+      "status": "posted",
+      "video_id": "o7gfgNvFSPA",
+      "url": "https://www.youtube.com/shorts/o7gfgNvFSPA",
+      "privacy": "public",
+      "channel_id": "UCbPC9oCDKUQpcx_HZs8scZg",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist… | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
+    },
+    "2026-12-30|deekoya|14:00|deekoya_main": {
+      "status": "posted",
+      "video_id": "e5xHN0OcdF0",
+      "url": "https://www.youtube.com/shorts/e5xHN0OcdF0",
+      "privacy": "public",
+      "channel_id": "UC5I4wmQJq2qKQa4Y5ycq8Vw",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist… | DEEKOYA AI #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     }
   },
   "telegram_reel": {
@@ -2209,6 +2247,16 @@
       "status": "posted",
       "message_id": 633,
       "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+    },
+    "2026-12-30|deekoya|14:00": {
+      "status": "posted",
+      "message_id": 616,
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
+    },
+    "2026-12-30|arjun|14:30": {
+      "status": "posted",
+      "message_id": 644,
+      "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     }
   }
 }

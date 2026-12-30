@@ -1959,6 +1959,61 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T09:47:27.517647+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy93pvcz00053qs47jvxyq4p",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
+      "tokens": [
+        "000",
+        "anthropic",
+        "beat",
+        "deepseek",
+        "economist",
+        "here",
+        "means",
+        "one",
+        "openai",
+        "test",
+        "trade"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-30T09:47:31.238238+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/openai-s-1t-ipo-under-threat-as-growth-stalls-and-costs-rise",
+      "title": "OpenAI’s $1T IPO Under Threat as Growth Stalls and Costs Rise",
+      "tokens": [
+        "costs",
+        "growth",
+        "ipo",
+        "openai",
+        "rise",
+        "stalls",
+        "threat",
+        "under"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
