@@ -2064,6 +2064,55 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T14:40:44.708187+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmy8wi9d500023qlwpe7n4i8l",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "tokens": [
+        "2027",
+        "build",
+        "cheaper",
+        "get",
+        "pricier",
+        "use"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-30T14:40:49.558227+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/google-adds-gemini-ai-safeguards-to-protect-internet-encryption",
+      "title": "Google Adds Gemini AI Safeguards to Protect Internet Encryption",
+      "tokens": [
+        "adds",
+        "encryption",
+        "gemini",
+        "google",
+        "internet",
+        "protect",
+        "safeguards"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
