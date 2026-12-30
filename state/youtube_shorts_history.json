@@ -1761,11 +1761,14 @@
       "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|arjun|08:30|arjun": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "8X0ztNXVqf0",
+      "url": "https://www.youtube.com/shorts/8X0ztNXVqf0",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
       "title": "Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark… | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:33:33.062176+05:30"
     },
     "2026-12-30|deekoya|10:00|deekoya_official": {
       "status": "posted",
@@ -1808,18 +1811,24 @@
       "recorded_at": "2026-12-30T15:17:31.392370+05:30"
     },
     "2026-12-30|arjun|10:30|arjun": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "qIJ0jHWb1VE",
+      "url": "https://www.youtube.com/shorts/qIJ0jHWb1VE",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
       "title": "Someone may have proved part of the \"grand unified theory of mathema… | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:33:33.062176+05:30"
     },
     "2026-12-30|arjun|12:30|arjun": {
-      "status": "error",
-      "step": "init",
-      "detail": "HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n ",
+      "status": "posted",
+      "video_id": "4XmfvEUmsrQ",
+      "url": "https://www.youtube.com/shorts/4XmfvEUmsrQ",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
       "title": "Claude Desktop Removes Umber Finch Device Check Component | AI News | AI by Arjun Dayaveer #Shorts",
-      "recorded_at": "2026-12-30T13:22:38.566199+05:30"
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:33:33.062176+05:30"
     },
     "2026-12-30|deekoya|14:00|deekoya_official": {
       "status": "posted",
@@ -1840,6 +1849,16 @@
       "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist… | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-30T15:17:31.392370+05:30"
+    },
+    "2026-12-30|arjun|14:30|arjun": {
+      "status": "posted",
+      "video_id": "bUFhp_ACUWc",
+      "url": "https://www.youtube.com/shorts/bUFhp_ACUWc",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "OpenAI $1T IPO Under Threat as Growth Stalls and Costs Rise | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T15:33:33.062176+05:30"
     }
   },
   "telegram_reel": {
