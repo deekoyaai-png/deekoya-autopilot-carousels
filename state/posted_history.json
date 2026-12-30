@@ -2221,6 +2221,43 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-30T18:03:11.657176+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/research/cmy8k1mpe00013qjmwpppyq3a",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "tokens": [
+        "2026",
+        "agents",
+        "arxiv",
+        "chen",
+        "code-video",
+        "dec",
+        "kaifei",
+        "lei",
+        "liu",
+        "longbin",
+        "merrick",
+        "quande",
+        "recursively",
+        "reelvolve",
+        "self-evolving",
+        "wang",
+        "xiaodi",
+        "yujia",
+        "zhang"
+      ],
+      "slot_ist": "23:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

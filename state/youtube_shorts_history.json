@@ -2029,6 +2029,16 @@
       "title": "AgentBounds: Preventing Out-of-Scope Actions in LLM Agents | DEEKOYA AI #Shorts",
       "source": "autopilot",
       "recorded_at": "2026-12-30T23:24:41.393148+05:30"
+    },
+    "2026-12-30|arjun|23:30|arjun": {
+      "status": "posted",
+      "video_id": "okTuRV4SEIg",
+      "url": "https://www.youtube.com/shorts/okTuRV4SEIg",
+      "privacy": "public",
+      "channel_id": "UCx97mnHtbnlshsinHXNorLg",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents by Tencent | AI by Arjun Dayaveer #Shorts",
+      "source": "autopilot",
+      "recorded_at": "2026-12-30T23:33:11.763300+05:30"
     }
   },
   "telegram_reel": {
@@ -2486,6 +2496,11 @@
       "status": "posted",
       "message_id": 660,
       "recorded_at": "2026-12-30T23:24:41.393148+05:30"
+    },
+    "2026-12-30|arjun|23:30": {
+      "status": "posted",
+      "message_id": 699,
+      "recorded_at": "2026-12-30T23:33:11.763300+05:30"
     }
   }
 }
