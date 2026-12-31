@@ -2363,6 +2363,58 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-31T11:44:27.811806+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmyaaxqxv00033qa09qt0cau7",
+      "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+      "tokens": [
+        "2027",
+        "build",
+        "chips",
+        "expects",
+        "google",
+        "many",
+        "now",
+        "nvidia"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-31T11:49:23.046510+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmyad3bcr00043qbgbfvfetlf",
+      "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+      "tokens": [
+        "christmas",
+        "code",
+        "cyberattack",
+        "gemini",
+        "google",
+        "models",
+        "powerful",
+        "stolen"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

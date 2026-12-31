@@ -1,0 +1,33 @@
+{
+  "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+  "url": "https://deekoyaai.in/news/cmyad3bcr00043qbgbfvfetlf",
+  "section": "news",
+  "description": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”",
+  "published": "2026-12-30T15:47:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”. AI tools mentioned: Gemini."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
+  ],
+  "text": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”. AI tools mentioned: Gemini.\nSOURCE ARTICLE: Google has said that it suffered a cyberattack on Christmas Eve and Christmas Day in which an attacker gained access to a cloud-based environment where the company tests its Gemini AI models. It said that the attacker was able to “obtain copies of code” from Gemini 4 Hydrogen and Gemini 4 Carbon, two of its most advanced publicly available models. Google has not made it clear whether the models’ weights—the numerical settings that essentially constitute the essence of an AI model—were copied by the attacker, but there was widespread speculation on social media that this is the case. Alphabet, Google’s parent company, filed an 8-K report with the U.S. Securities and Exchange Commission about the incident, meaning the company itself considers the breach to have potentially material impact on the company. If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks. Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program. Other users are blocked by model guardrails from using Gemini 4 Carbon for many cyber tasks, although Google allows widespread public access to Gemini 4 Carbon for other work. Gemini 4 Hydrogen is a model that Google says is good at a variety of tasks, including coding. Google markets it as being faster than Carbon and offering value-for-money on most routine daily tasks, whereas Carbon might be preferred for particularly challenging tasks that crop up less frequently. A sophisticated attacker that had access to the models’ underlying weights could remove those guardrails and easily turn Gemini 4 Carbon into a potent hacking tool. The model is also good at many scientific tasks and there is concern an unguardrailed version could be used to help someone engineer a bioweapon or chemical weapon. A sophisticated attacker with possession of the weights could also use the AI models to help do further AI model development of their own without having to invest in nearly as much computing power or data as it would take to train the model from scratch. Heather Adkins, vice president of security engineering at Google Cloud, and Chris Betz, the chief information security officer at Google Cloud, said in a blog post they authored about the incident that “there are no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data.” They also said there was no sign that the attacker accessed any of the company’s unreleased, future generation models. They said in the blog post that the attacker had “exploited a vulnerability involving an employee credential” to gain access to the testing environment and obtain “copies of code.” Helen Toner, executive director of Georgetown University’s Center for Security and Emerging Technology and a former OpenAI board member, said in a post on X that if the weights to the two Gemini models had been stolen this would be the first known case of this happening to a leading AI company. “The possibility that adversaries (eg China) could wholesale exfiltrate cutting edge AI models has always been a gaping hole in the ‘race as fast as possible to stay ahead of China’ plan,” Toner said. “If it’s happened to Google—Google, famous for having strong security!—that’s very bad news.” In the past, Chinese AI companies have tried to bootstrap the development of their own AI models through a tactic called “distillation.” This involves sending a large volume of queries to frontier U.S. AI models—often using fake accounts—and then training a second model on those answers. American AI companies and the U.S. government have alleged that distillation is the primary way Chinese AI companies have managed to train AI models that are often just a few months behind the capabilities of the newest models from American AI companies, despite having access to less computing power to do model training and likely less data. But as Toner suggests, stealing the weights of one of the leading models in their entirety would enable a rival company to replicate that model entirely without having to engage in distillation. Dino Dai Zovi, head of security at the payments provider Adyen, echoed Toner’s last point in a post on X saying that “there is probably no organization that configures and uses Google Cloud more securely than Google. If they weren’t able to adequately protect such a high-value asset on [Google Cloud Platform], then I’m not sure any other organization on the planet can right now.”",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "fortune.com",
+      "kind": "photo",
+      "source": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2310607942-e1798644843564.jpg?resize=1200,600"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "fortune.com",
+      "kind": "screenshot",
+      "source": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
+    }
+  ]
+}

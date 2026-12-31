@@ -1,0 +1,178 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+      "subtitle": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”.",
+      "stats": []
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”.",
+      "points": [
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Google has said that it suffered a cyberattack on Christmas Eve and Christmas Day in which an attacker gained access to a cloud-based environment where the company tests its Gemini AI…"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "If Gemini 4 Carbon’s weights",
+          "desc": "If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks."
+        },
+        {
+          "title": "Google only allows access",
+          "desc": "Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program."
+        },
+        {
+          "title": "Other users are blocked",
+          "desc": "Other users are blocked by model guardrails from using Gemini 4 Carbon for many cyber tasks, although Google allows widespread public access to Gemini 4 Carbon for other work."
+        },
+        {
+          "title": "Gemini 4 Hydrogen",
+          "desc": "Gemini 4 Hydrogen is a model that Google says is good at a variety of tasks, including coding."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
+      "points": [
+        {
+          "title": "It said that the attacker",
+          "desc": "It said that the attacker was able to “obtain copies of code” from Gemini 4 Hydrogen and Gemini 4 Carbon, two of its most advanced publicly available models."
+        },
+        {
+          "title": "Google has not made it",
+          "desc": "Google has not made it clear whether the models’ weights—the numerical settings that essentially constitute the essence of an AI model—were copied by the attacker, but there was widespread…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Alphabet, Google’s parent company, filed",
+          "desc": "Alphabet, Google’s parent company, filed an 8-K report with the U.S."
+        },
+        {
+          "title": "Securities and Exchange Commission about",
+          "desc": "Securities and Exchange Commission about the incident, meaning the company itself considers the breach to have potentially material impact on the company."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "If Gemini 4 Carbon’s weights",
+          "desc": "If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks."
+        },
+        {
+          "title": "Google only allows access",
+          "desc": "Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program."
+        },
+        {
+          "title": "If Gemini 4 Carbon’s weights",
+          "desc": "If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks."
+        },
+        {
+          "title": "Google only allows access",
+          "desc": "Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "If Gemini 4 Carbon’s weights",
+          "desc": "If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks."
+        },
+        {
+          "title": "Google only allows access",
+          "desc": "Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program."
+        },
+        {
+          "title": "Other users are blocked",
+          "desc": "Other users are blocked by model guardrails from using Gemini 4 Carbon for many cyber tasks, although Google allows widespread public access to Gemini 4 Carbon for other work."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "If Gemini 4 Carbon’s weights",
+          "desc": "If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks."
+        },
+        {
+          "title": "Google only allows access",
+          "desc": "Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program."
+        },
+        {
+          "title": "Other users are blocked",
+          "desc": "Other users are blocked by model guardrails from using Gemini 4 Carbon for many cyber tasks, although Google allows widespread public access to Gemini 4 Carbon for other work."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”.",
+        "SOURCE ARTICLE: Google has said that it suffered a cyberattack on Christmas Eve and…",
+        "It said that the attacker was able to “obtain copies of code” from Gemini 4 Hydrogen and…",
+        "Google has not made it clear whether the models’ weights—the numerical settings that…"
+      ],
+      "limits": [
+        "But as Toner suggests, stealing the weights of one of the leading models in their…",
+        "Dino Dai Zovi, head of security at the payments provider Adyen, echoed Toner’s last point…",
+        "If they weren’t able to adequately protect such a high-value asset on [Google Cloud…"
+      ],
+      "verdict": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+  "description": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”.",
+  "caption": "🔥 ‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack\n\n‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack”.\n\n✅ It said that the attacker was able to “obtain copies of code” from Gemini 4 Hydrogen and Gemini 4 Carbon, two of its most advanced publicly available models.\n✅ Google has not made it clear whether the models’ weights—the numerical settings that essentially constitute the essence of an AI model—were copied by the…\n✅ Alphabet, Google’s parent company, filed an 8-K report with the U.S.\n✅ Securities and Exchange Commission about the incident, meaning the company itself considers the breach to have potentially material impact on the company.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmyad3bcr00043qbgbfvfetlf\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

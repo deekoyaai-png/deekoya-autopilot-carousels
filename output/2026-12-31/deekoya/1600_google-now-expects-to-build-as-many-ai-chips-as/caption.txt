@@ -1,14 +1,14 @@
-Google is aiming high in the AI chip race! 🚀
+Google is scaling up its custom AI chips! 🚀
 
-✅ Google expects TPU production to roughly match Nvidia in 2027.
-✅ High-end AI chip shipments are forecast to rise 134% to 8 million.
-✅ Nearly 100 customers use TPUs today, driving Google Cloud revenue.
-✅ Capital spending and inventory build continue to impact free cash flow.
+✅ Google expects TPU production to roughly match Nvidia's in 2027
+✅ Google Cloud revenue grew 103% to $30.7 billion in Q3
+✅ Meta agreed to lease most 2027 capacity for TPUs held by Crux AI
+✅ Google also plans to deploy up to 960,000 NVIDIA Rubin GPUs
 
-Save and share this post with your tech friends! Follow @deekoya_ai for daily AI updates.
+Save this post and share with tech friends! Follow @deekoya_ai for daily AI updates.
 
-Read more: https://deekoyaai.in
-Shop AI gear: https://shop.deekoyaai.in
+Website: https://deekoyaai.in
+Shop: https://shop.deekoyaai.in
 Source: https://deekoyaai.in/news/cmyaaxqxv00033qa09qt0cau7
 
 🔗 Follow / visit us everywhere:
@@ -20,4 +20,4 @@ Source: https://deekoyaai.in/news/cmyaaxqxv00033qa09qt0cau7
 ❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
 ✈️ Telegram: https://t.me/deekoyaai
 
-#Google #Nvidia #AIChips #TPU #TechNews #ArtificialIntelligence #GoogleCloud #Hardware #DeekoyaAI #AI2027
+#Google #Nvidia #AIChips #TPU #TechNews #ArtificialIntelligence #CloudComputing #DeekoyaAI #Hardware #Meta

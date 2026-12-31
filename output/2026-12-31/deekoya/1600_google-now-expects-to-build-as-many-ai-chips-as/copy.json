@@ -3,137 +3,137 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Google AI Chips in 2027",
-      "subtitle": "Google expects TPU production to roughly match Nvidia in 2027.",
+      "title": "Google AI Chips Match Nvidia in 2027",
+      "subtitle": "Google expects TPU production to roughly match Nvidia's production in 2027.",
       "stats": [
         {
           "value": "2027",
-          "label": "Target year"
+          "label": "Match year"
         },
         {
-          "value": "$50B+",
-          "label": "2027 TPU sales"
+          "value": "134%",
+          "label": "Shipments rise"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Google ka bada chip plan",
-      "lead": "Reports ke mutabiq, Google apne custom AI chips (TPUs) ki production ko 2027 mein Nvidia ke barabar laane ki ummeed kar raha hai.",
+      "title": "Google aims high for custom chips",
+      "lead": "Google owns no chip factories and designs custom tensor processing units (TPUs) ordered from contract manufacturers.",
       "points": [
         {
-          "title": "No chip factories",
-          "desc": "Google khud chip factories nahi chalata, balki contract manufacturers se chips order karta hai."
+          "title": "Contract production",
+          "desc": "Google expects its custom TPU production to roughly match Nvidia's in 2027 based on reports citing people familiar with plans."
         },
         {
-          "title": "Contract makers",
-          "desc": "Yeh comparison sirf contract makers jaise TSMC par produce hone wale chips ko count karta hai."
+          "title": "Market reaction",
+          "desc": "Alphabet fell 1.59% to $285.55 and NVIDIA slipped 1.23% to $140.11 following reports."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Market mein charcha kyun hai?",
+      "title": "Big deals and big numbers in AI hardware",
       "lead": "",
       "points": [
         {
-          "title": "Nvidia rivalry",
-          "desc": "Google aur Nvidia ke beech AI chip market mein competition tezi se badh raha hai."
+          "title": "Meta leases TPU capacity",
+          "desc": "Meta Platforms recently agreed to lease most of the 2027 capacity for TPUs held by Crux AI, a joint venture backed by Google and Blackstone."
         },
         {
-          "title": "Meta ka lease agreement",
-          "desc": "Meta ne Crux AI ke TPU capacity ka zyada tar hissa lease karne ka agreement kiya hai."
+          "title": "Massive power scale",
+          "desc": "Meta was close to a five-year lease of about 375 megawatts, or 75% of the 500 megawatts Crux aims to rent out in 2027."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "NUMBERS & STATS",
-      "title": "Shipments aur sales forecasts",
+      "kicker": "NUMBERS & FORECASTS",
+      "title": "Shipments and sales growth projections",
       "stats": [
         {
-          "value": "134%",
-          "label": "Shipment growth"
+          "value": "8 Million",
+          "label": "Google high-end chips"
         },
         {
-          "value": "$120B",
-          "label": "Bullish sales estimate"
+          "value": "9.1 Million",
+          "label": "NVIDIA high-end chips"
         }
       ],
       "points": [
         {
-          "title": "High-end shipments",
-          "desc": "Google ke high-end AI chip shipments 2027 mein 134% badhkar 8 million tak pahunch sakte hain."
+          "title": "Shipment growth",
+          "desc": "One research firm forecasts Google's high-end AI chip shipments will rise 134% to 8 million in 2027, compared to 9.1 million for NVIDIA."
         },
         {
-          "title": "Sales projection",
-          "desc": "Ek bullish estimate ke mutabiq, 2027 mein outside TPU sales $120 billion se $130 billion tak ja sakti hain."
+          "title": "Outside sales estimates",
+          "desc": "One estimate puts Google's 2027 TPU sales above $50 billion, while a more bullish estimate sees outside sales of $120 billion to $130 billion."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "GOOGLE CLOUD",
-      "title": "TPUs aur Cloud revenue growth",
-      "lead": "Google Cloud apne customers ko TPU systems bech raha hai, jisse revenue mein bada yogdan mil raha hai.",
+      "kicker": "GOOGLE CLOUD MOMENTUM",
+      "title": "TPUs driving cloud growth",
+      "lead": "",
       "points": [
         {
-          "title": "100 customers",
-          "desc": "October 28 earnings call ke mutabiq, nearly 100 customers aaj TPUs use kar rahe hain."
+          "title": "Customer adoption",
+          "desc": "Google Cloud CEO Thomas Kurian stated that nearly 100 customers use TPUs today."
         },
         {
-          "title": "Cloud revenue",
-          "desc": "Google Cloud revenue third quarter mein 103% badhkar $30.7 billion ho gaya."
+          "title": "Revenue impact",
+          "desc": "Google Cloud revenue grew 103% to $30.7 billion in the third quarter, with TPU system sales serving as a meaningful contributor."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HARDWARE MIX",
-      "title": "Google as rival and buyer",
-      "lead": "Google ek taraf apne TPUs bana raha hai, toh doosri taraf Nvidia hardware ka bhi use aur deployment kar raha hai.",
+      "kicker": "RIVALRY AND PARTNERSHIP",
+      "title": "Google is both a rival and buyer",
+      "lead": "",
       "points": [
         {
-          "title": "Nvidia Rubin platform",
-          "desc": "Google Cloud Nvidia ke newest Vera Rubin platform par systems rent out karta hai."
+          "title": "NVIDIA systems in cloud",
+          "desc": "Google Cloud rents out systems on NVIDIA's newest Vera Rubin platform and plans to deploy up to 960,000 Rubin GPUs."
         },
         {
-          "title": "960,000 GPUs",
-          "desc": "Google up to 960,000 Rubin GPUs deploy karne ki plan rakhta hai kyunki customers ko Nvidia hardware chahiye."
+          "title": "Customer demand",
+          "desc": "Google deploys NVIDIA hardware because many cloud customers still want it alongside custom TPUs."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "IMPACT & SPENDING",
-      "title": "Capital spending aur cash flow",
+      "kicker": "FINANCIAL IMPACT",
+      "title": "Capital spending and cash flow risks",
       "lead": "",
       "points": [
         {
-          "title": "Negative cash flow",
-          "desc": "Third quarter mein free cash flow negative $9.1 billion tha, jiska karan TPU inventory inventory build karna hai."
+          "title": "Negative free cash flow",
+          "desc": "Free cash flow was negative $9.1 billion in the third quarter, partly from TPU inventory built ahead of sales."
         },
         {
           "title": "Capital spending",
-          "desc": "2027 mein capital spending 2026 ke $195 billion se $205 billion range se significantly badhegi."
+          "desc": "Capital spending should rise significantly in 2027 from a 2026 range of $195 billion to $205 billion."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Timeline aur next updates",
+      "title": "Valuation and upcoming results",
       "lead": "",
       "points": [
         {
-          "title": "Fourth quarter results",
-          "desc": "Alphabet ke fourth-quarter results Wednesday, February 3, 2027 ko close ke baad aane ki ummeed hain."
+          "title": "Forward P/E",
+          "desc": "The forward P/E of about 21 is cited as a fair price for a cloud unit growing at this fast pace."
         },
         {
-          "title": "Revenue ramp",
-          "desc": "Management agar 2027 TPU revenue ramp ko reaffirm nahi karta, toh bullish case kamzor ho sakta hai."
+          "title": "Upcoming earnings",
+          "desc": "Alphabet's fourth-quarter results are expected after the close on Wednesday, February 3, 2027."
         }
       ]
     },
@@ -142,22 +142,22 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Google ke TPU shipments aur sales mein tezi se growth ki ummeed hai.",
-        "Nearly 100 customers abhi TPUs use kar rahe hain."
+        "Google expects TPU production to roughly match Nvidia in 2027",
+        "Google Cloud revenue grew 103% to $30.7 billion with TPU contributions"
       ],
       "limits": [
-        "TPU inventory sales se tezi se pile up ho rahi hai.",
-        "Free cash flow filhal negative chal raha hai."
+        "TPU inventory is piling up faster than sales keeping free cash flow negative",
+        "Uncertain outside forecasts with bullish estimates varying widely"
       ],
-      "verdict": "Google 2027 mein Nvidia ke barabar AI chip production ka target rakh raha hai, lekin cash flow aur inventory risks par nazar rakhna zaroori hoga."
+      "verdict": "Google is scaling custom TPU production rapidly to rival Nvidia in 2027, though rising inventory and capital spending pose cash flow risks."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Google Expects to Build as Many AI Chips as Nvidia in 2027",
-  "description": "Google expects TPU production to roughly match Nvidia in 2027. Read the latest facts on AI chip shipments, sales, and cloud growth.",
-  "caption": "Google is aiming high in the AI chip race! 🚀\n\n✅ Google expects TPU production to roughly match Nvidia in 2027.\n✅ High-end AI chip shipments are forecast to rise 134% to 8 million.\n✅ Nearly 100 customers use TPUs today, driving Google Cloud revenue.\n✅ Capital spending and inventory build continue to impact free cash flow.\n\nSave and share this post with your tech friends! Follow @deekoya_ai for daily AI updates.\n\nRead more: https://deekoyaai.in\nShop AI gear: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmyaaxqxv00033qa09qt0cau7",
+  "seo_title": "Google Expects AI Chip Production to Match Nvidia in 2027",
+  "description": "Google expects its custom tensor processing units (TPUs) production to roughly match Nvidia's in 2027 as cloud revenue grows.",
+  "caption": "Google is scaling up its custom AI chips! 🚀\n\n✅ Google expects TPU production to roughly match Nvidia's in 2027\n✅ Google Cloud revenue grew 103% to $30.7 billion in Q3\n✅ Meta agreed to lease most 2027 capacity for TPUs held by Crux AI\n✅ Google also plans to deploy up to 960,000 NVIDIA Rubin GPUs\n\nSave this post and share with tech friends! Follow @deekoya_ai for daily AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmyaaxqxv00033qa09qt0cau7",
   "hashtags": [
     "#Google",
     "#Nvidia",
@@ -165,10 +165,10 @@
     "#TPU",
     "#TechNews",
     "#ArtificialIntelligence",
-    "#GoogleCloud",
-    "#Hardware",
+    "#CloudComputing",
     "#DeekoyaAI",
-    "#AI2027"
+    "#Hardware",
+    "#Meta"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"
