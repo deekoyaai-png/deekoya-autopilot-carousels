@@ -2552,6 +2552,65 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-31T18:02:21.930971+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "tokens": [
+        "2026",
+        "accelerating",
+        "agents",
+        "arxiv",
+        "computer-use",
+        "dec",
+        "echocua",
+        "hong",
+        "jian",
+        "jimmy",
+        "lin",
+        "lingwei",
+        "lossless",
+        "pang",
+        "screenshots",
+        "speculation",
+        "tokens",
+        "wei",
+        "xiangru",
+        "zhang",
+        "zhiang"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-31T18:03:04.359790+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/prompt-gallery",
+      "title": "Prompt Gallery: Image Generation AI tool & alternatives",
+      "tokens": [
+        "gallery",
+        "prompt"
+      ],
+      "slot_ist": "23:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

@@ -1,18 +1,18 @@
-🤖 EchoCUA is here to accelerate computer-use agents through lossless token speculation and adaptive screenshot handling!
+🤖 EchoCUA is changing how computer-use agents operate by fixing token repetition and GPU idle times!
 
-✅ Delivers a 1.55x-3.09x decoding speedup over autoregressive baselines
-✅ Reduces end-to-end task time by 39.7% to 53.8%
-✅ Reuses earlier responses and uses a lightweight draft model for speculation
-✅ Eliminates idle GPU time during interface updates while maintaining task success rates
+✅ Achieves a 1.55x to 3.09x decoding speedup over autoregressive baselines.
+✅ Reduces end-to-end task time by 39.7% to 53.8% on OSWorld and MobileWorld.
+✅ Merges earlier responses and lightweight draft models into a verified speculation tree.
+✅ Uses adaptive visual stabilization to eliminate idle GPU wait times.
 
-💾 Save this post and share with fellow AI researchers!
-🔔 Follow @deekoya_ai for daily AI updates.
+Save this post and share with fellow AI enthusiasts! Follow @deekoya_ai for more research updates.
 
-🌐 https://deekoyaai.in
-🛒 https://shop.deekoyaai.in
-📌 Source: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij
+🔗 Read more: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij
+🛒 Check out: https://shop.deekoyaai.in
+📄 Source: https://arxiv.org/abs/2612.47105
 
 🔗 Follow / visit us everywhere:
+🌐 Website: https://deekoyaai.in
 📸 Instagram: https://www.instagram.com/deekoya_ai/
 ▶️ YouTube: https://www.youtube.com/@deekoyaai.official
 📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
@@ -21,4 +21,4 @@
 ❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
 ✈️ Telegram: https://t.me/deekoyaai
 
-#EchoCUA #ComputerUseAgents #ArtificialIntelligence #AIReporter #MachineLearning #TechNews #DeekoyaAI #ResearchPaper #LLM #Inference
+#EchoCUA #ArtificialIntelligence #AIResearch #ComputerUseAgents #MachineLearning #LLM #TechNews #DeepLearning #DeekoyaAI #AIUpdates #Automation

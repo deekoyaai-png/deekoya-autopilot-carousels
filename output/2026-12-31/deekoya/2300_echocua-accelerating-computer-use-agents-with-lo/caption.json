@@ -8,19 +8,20 @@
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
   "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation",
-  "description": "Discover EchoCUA, a lossless acceleration system for computer-use agents that achieves up to 3.09x decoding speedup and cuts task time by 53.8%.",
-  "caption": "🤖 EchoCUA is here to accelerate computer-use agents through lossless token speculation and adaptive screenshot handling!\n\n✅ Delivers a 1.55x-3.09x decoding speedup over autoregressive baselines\n✅ Reduces end-to-end task time by 39.7% to 53.8%\n✅ Reuses earlier responses and uses a lightweight draft model for speculation\n✅ Eliminates idle GPU time during interface updates while maintaining task success rates\n\n💾 Save this post and share with fellow AI researchers!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n📌 Source: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij",
+  "description": "Discover EchoCUA, a new lossless acceleration system for computer-use agents that achieves up to 3.09x decoding speedup and reduces task time by 53.8%.",
+  "caption": "🤖 EchoCUA is changing how computer-use agents operate by fixing token repetition and GPU idle times!\n\n✅ Achieves a 1.55x to 3.09x decoding speedup over autoregressive baselines.\n✅ Reduces end-to-end task time by 39.7% to 53.8% on OSWorld and MobileWorld.\n✅ Merges earlier responses and lightweight draft models into a verified speculation tree.\n✅ Uses adaptive visual stabilization to eliminate idle GPU wait times.\n\nSave this post and share with fellow AI enthusiasts! Follow @deekoya_ai for more research updates.\n\n🔗 Read more: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij\n🛒 Check out: https://shop.deekoyaai.in\n📄 Source: https://arxiv.org/abs/2612.47105",
   "hashtags": [
     "#EchoCUA",
-    "#ComputerUseAgents",
     "#ArtificialIntelligence",
-    "#AIReporter",
+    "#AIResearch",
+    "#ComputerUseAgents",
     "#MachineLearning",
-    "#TechNews",
-    "#DeekoyaAI",
-    "#ResearchPaper",
     "#LLM",
-    "#Inference"
+    "#TechNews",
+    "#DeepLearning",
+    "#DeekoyaAI",
+    "#AIUpdates",
+    "#Automation"
   ],
   "writer": "gemini",
   "images_used": [
@@ -30,6 +31,6 @@
     "https://arxiv.org/pdf/2612.47105v1"
   ],
   "qa_issues": {},
-  "caption_long": "🤖 EchoCUA is here to accelerate computer-use agents through lossless token speculation and adaptive screenshot handling!\n\n✅ Delivers a 1.55x-3.09x decoding speedup over autoregressive baselines\n✅ Reduces end-to-end task time by 39.7% to 53.8%\n✅ Reuses earlier responses and uses a lightweight draft model for speculation\n✅ Eliminates idle GPU time during interface updates while maintaining task success rates\n\n💾 Save this post and share with fellow AI researchers!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n📌 Source: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#EchoCUA #ComputerUseAgents #ArtificialIntelligence #AIReporter #MachineLearning #TechNews #DeekoyaAI #ResearchPaper #LLM #Inference",
-  "caption_short": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation\n\n#EchoCUA #ComputerUseAgents #ArtificialIntelligence\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+  "caption_long": "🤖 EchoCUA is changing how computer-use agents operate by fixing token repetition and GPU idle times!\n\n✅ Achieves a 1.55x to 3.09x decoding speedup over autoregressive baselines.\n✅ Reduces end-to-end task time by 39.7% to 53.8% on OSWorld and MobileWorld.\n✅ Merges earlier responses and lightweight draft models into a verified speculation tree.\n✅ Uses adaptive visual stabilization to eliminate idle GPU wait times.\n\nSave this post and share with fellow AI enthusiasts! Follow @deekoya_ai for more research updates.\n\n🔗 Read more: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij\n🛒 Check out: https://shop.deekoyaai.in\n📄 Source: https://arxiv.org/abs/2612.47105\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#EchoCUA #ArtificialIntelligence #AIResearch #ComputerUseAgents #MachineLearning #LLM #TechNews #DeepLearning #DeekoyaAI #AIUpdates #Automation",
+  "caption_short": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation\n\n#EchoCUA #ArtificialIntelligence #AIResearch\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
 }

@@ -1,0 +1,172 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Prompt Gallery Launch",
+      "subtitle": "Searchable zero-login static gallery & open data ke sath",
+      "stats": [
+        {
+          "value": "27,036",
+          "label": "AI image prompts"
+        },
+        {
+          "value": "14",
+          "label": "Categories"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Prompt Gallery Kya Hai?",
+      "lead": "Image Generation category ka open-source AI tool jo real previews provide karta hai.",
+      "points": [
+        {
+          "title": "Massive Collection",
+          "desc": "27,036 AI image prompts real previews ke sath available hain."
+        },
+        {
+          "title": "Categories",
+          "desc": "Ye prompts 14 categories aur 100 subcategories mein divided hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Features jo ise khaas banate hain",
+      "lead": "",
+      "points": [
+        {
+          "title": "Zero-Login Access",
+          "desc": "Searchable zero-login static gallery jise bina login ke use kar sakte hain."
+        },
+        {
+          "title": "Open Data",
+          "desc": "Open data format mein available hai jisse users ko asani hoti hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS",
+      "title": "GitHub aur Code Details",
+      "stats": [
+        {
+          "value": "478",
+          "label": "GitHub stars"
+        }
+      ],
+      "points": [
+        {
+          "title": "Source Code",
+          "desc": "Code GitHub par lukaizj/prompt-gallery par hosted hai."
+        },
+        {
+          "title": "Repository Topics",
+          "desc": "Topics mein ai-art, ai-prompts, awesome-prompts aur datase shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Kaise kaam karta hai ye tool",
+      "lead": "",
+      "points": [
+        {
+          "title": "Browse & Search",
+          "desc": "14 categories aur 100 subcategories mein asani se search karein."
+        },
+        {
+          "title": "Real Previews",
+          "desc": "Har prompt ke sath real previews milte hain taaki result pehle pata chale."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PLATFORM INFO",
+      "title": "Image Generation Tool",
+      "lead": "",
+      "points": [
+        {
+          "title": "AI Image Prompts",
+          "desc": "AI 图像提示词在线画廊 ke roop mein bhi jana jata hai."
+        },
+        {
+          "title": "Open-Source Nature",
+          "desc": "Poori tarah se open-source project hai jiska code public hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Creators aur Developers ke liye",
+      "lead": "",
+      "points": [
+        {
+          "title": "Easy Inspiration",
+          "desc": "AI artists aur creators ko naye image prompts dhundhne mein help milti hai."
+        },
+        {
+          "title": "Open Source Access",
+          "desc": "Developers code ko GitHub par dekh aur explore sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "Free Access Details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free to Use",
+          "desc": "Prompt Gallery ko free list kiya gaya hai."
+        },
+        {
+          "title": "Official Site Pricing",
+          "desc": "Detailed prices official site se abhi check nahi kiye gaye hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERdict",
+      "title": "Quick verdict",
+      "pros": [
+        "27,036 AI image prompts with real previews",
+        "Searchable zero-login static gallery",
+        "Open-source code available on GitHub"
+      ],
+      "limits": [
+        "Detailed pricing not checked from official site yet"
+      ],
+      "verdict": "Prompt Gallery ek behtareen open-source tool hai jo zero-login access aur 27,036 prompts ke sath AI creators ke liye kafi useful hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Prompt Gallery: 27,036 Free AI Image Prompts with Real Previews",
+  "description": "Discover Prompt Gallery, an open-source AI tool featuring 27,036 searchable AI image prompts across 14 categories with zero login required.",
+  "caption": "✅ Prompt Gallery hua launch with 27,036 AI image prompts\n✅ Zero-login searchable static gallery aur 14 categories\n✅ GitHub par 478 stars ke sath open-source code\n✅ Fully free to use for AI creators and developers\n\nSave this post aur apne AI friends ke sath share karo! Follow @ai_by_arjun_dayaveer for more.\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/prompt-gallery",
+  "hashtags": [
+    "#PromptGallery",
+    "#AIprompts",
+    "#AIart",
+    "#OpenSourceAI",
+    "#ImageGeneration",
+    "#AItools",
+    "#AInews",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

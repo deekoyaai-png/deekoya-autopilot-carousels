@@ -3,55 +3,8 @@
   "slides": [
     {
       "type": "cover",
-      "title": "EchoCUA: Speeding Up Computer-Use Agents",
-      "subtitle": "Lossless acceleration using token speculation and adaptive screenshot handling.",
-      "stats": [
-        {
-          "value": "1.55x-3.09x",
-          "label": "Decoding speedup achieved"
-        },
-        {
-          "value": "39.7-53.8%",
-          "label": "Reduction in task time"
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "KYA LAUNCH HUA?",
-      "title": "Introducing EchoCUA",
-      "lead": "A new lossless acceleration system designed to fix major bottlenecks in computer-use agents (CUAs).",
-      "points": [
-        {
-          "title": "Reuses Earlier Responses",
-          "desc": "Accelerates decoding by reusing previous model responses instead of generating everything from scratch."
-        },
-        {
-          "title": "Speculative Early Inference",
-          "desc": "Repurposes standard post-action waits to perform speculative early inference on candidate screenshots."
-        }
-      ]
-    },
-    {
-      "type": "points",
-      "kicker": "YE ITNA TREND KYUN?",
-      "title": "Solving CUA Inefficiencies",
-      "lead": "",
-      "points": [
-        {
-          "title": "Repetitive Outputs",
-          "desc": "Existing CUAs generate repetitive outputs during decoding, making them slow and leaving the GPU underutilized."
-        },
-        {
-          "title": "Fixed Post-Action Delays",
-          "desc": "Traditional systems rely on fixed delays after actions, causing unnecessary latency and idle GPU time."
-        }
-      ]
-    },
-    {
-      "type": "stats_image",
-      "kicker": "PERFORMANCE BENCHMARKS",
-      "title": "Massive Speed Boosts",
+      "title": "EchoCUA: Accelerating Computer-Use Agents",
+      "subtitle": "Lossless speculation on tokens and screenshots for faster AI agents.",
       "stats": [
         {
           "value": "1.55x-3.09x",
@@ -59,40 +12,87 @@
         },
         {
           "value": "39.7-53.8%",
-          "label": "End-to-end task time cut"
+          "label": "Reduced task time"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "EchoCUA: New Lossless Acceleration System",
+      "lead": "Computer-use agents (CUAs) alternate between multimodal LLM calls and GUI update waits. EchoCUA fixes inefficiencies by reusing earlier responses and repurposing post-action waits.",
+      "points": [
+        {
+          "title": "Reuses Earlier Responses",
+          "desc": "Accelerates decoding by leveraging past generations instead of starting from scratch every time."
+        },
+        {
+          "title": "Speculative Early Inference",
+          "desc": "Repurposes post-action wait times to run speculative early inference while the graphical interface updates."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Solving CUA Bottlenecks & Repetition",
+      "lead": "",
+      "points": [
+        {
+          "title": "High Repetition in Agents",
+          "desc": "OpenCUA-7B generates repetitive tokens, where 41% repeat earlier responses in the same task and 49% repeat responses from other tasks."
+        },
+        {
+          "title": "Fixed Delay Inefficiencies",
+          "desc": "Existing CUAs rely on fixed post-action delays, leaving GPUs underutilized and idle for over 44.5% of execution time."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY METRICS",
+      "title": "Massive Speedup on OSWorld & MobileWorld",
+      "stats": [
+        {
+          "value": "1.55x-3.09x",
+          "label": "Decoding speedup"
+        },
+        {
+          "value": "39.7-53.8%",
+          "label": "Lower task time"
         }
       ],
       "points": [
         {
-          "title": "OSWorld and MobileWorld",
-          "desc": "Experiments across platforms prove that EchoCUA speeds up tasks significantly while preserving success rates."
+          "title": "Maintains Accuracy",
+          "desc": "Achieves significant speedups over the autoregressive baseline while preserving task success rates."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "HOW IT WORKS",
-      "title": "Token Speculation Tree",
+      "title": "EchoTree Speculation Tree",
       "lead": "",
       "points": [
         {
-          "title": "Merging Candidate Continuations",
-          "desc": "EchoCUA merges candidate continuations from earlier responses with a lightweight draft model."
+          "title": "Merging Continuations",
+          "desc": "Merges candidate continuations from earlier responses with those from a lightweight draft model."
         },
         {
           "title": "Single Forward Pass",
-          "desc": "The combined speculation tree is verified in a single forward pass without changing final outputs."
+          "desc": "The speculation tree is verified in a single forward pass, boosting decoding efficiency."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "SMART VISUALS",
+      "kicker": "HOW IT WORKS",
       "title": "Adaptive Visual Stabilization",
       "lead": "",
       "points": [
         {
-          "title": "Prompt Screenshots",
+          "title": "Prompt Screenshot Release",
           "desc": "Releases screenshots promptly after each action using adaptive visual stabilization."
         },
         {
@@ -104,16 +104,16 @@
     {
       "type": "points",
       "kicker": "WHY IT MATTERS",
-      "title": "Overcoming Latency Blockers",
+      "title": "Overcoming Computational Constraints",
       "lead": "",
       "points": [
         {
-          "title": "High Repetition in Tasks",
-          "desc": "Analysis shows a large portion of CUA tokens repeat earlier responses within the same task or across tasks."
+          "title": "Faster Workflow Execution",
+          "desc": "Routine desktop tasks take several minutes, especially on single GPU setups; EchoCUA cuts down this end-to-end latency."
         },
         {
-          "title": "Eliminating Idle GPU Time",
-          "desc": "Replaces rigid fixed delays to ensure the GPU performs useful computation during interface updates."
+          "title": "Better GPU Utilization",
+          "desc": "Turns idle wait times into active speculative inference computations to maximize hardware performance."
         }
       ]
     },
@@ -124,12 +124,12 @@
       "lead": "",
       "points": [
         {
-          "title": "Authors from University of Waterloo",
-          "desc": "Authored by Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, Jimmy Lin, and Hong Zhang."
+          "title": "Authors & Affiliation",
+          "desc": "Authored by Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, Jimmy Lin, and Hong Zhang from the University of Waterloo."
         },
         {
           "title": "Available on arXiv",
-          "desc": "Published on arXiv in December 2026 outlining the complete technical framework and benchmarks."
+          "desc": "Introduced in research paper arXiv:2612.47105v1, published on 29 Dec 2026."
         }
       ]
     },
@@ -138,34 +138,35 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Achieves up to 3.09x decoding speedup",
-        "Reduces end-to-end task time by up to 53.8%",
-        "Preserves original task success rates"
+        "Achieves 1.55x-3.09x decoding speedup",
+        "Reduces end-to-end task time by 39.7-53.8%",
+        "Lossless acceleration preserving task success rate"
       ],
       "limits": [
-        "Depends on effective visual stabilization",
-        "Requires proper handling of draft models"
+        "Dependent on CUA framework setups",
+        "Requires proper visual stabilization tuning"
       ],
-      "verdict": "EchoCUA is a powerful lossless acceleration system that solves core CUA inefficiencies by combining token reuse with speculative visual inference."
+      "verdict": "EchoCUA is a powerful lossless acceleration system for computer-use agents, successfully eliminating GPU idle time and repetitive token bottlenecks."
     },
     {
       "type": "cta"
     }
   ],
   "seo_title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation",
-  "description": "Discover EchoCUA, a lossless acceleration system for computer-use agents that achieves up to 3.09x decoding speedup and cuts task time by 53.8%.",
-  "caption": "🤖 EchoCUA is here to accelerate computer-use agents through lossless token speculation and adaptive screenshot handling!\n\n✅ Delivers a 1.55x-3.09x decoding speedup over autoregressive baselines\n✅ Reduces end-to-end task time by 39.7% to 53.8%\n✅ Reuses earlier responses and uses a lightweight draft model for speculation\n✅ Eliminates idle GPU time during interface updates while maintaining task success rates\n\n💾 Save this post and share with fellow AI researchers!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\n📌 Source: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij",
+  "description": "Discover EchoCUA, a new lossless acceleration system for computer-use agents that achieves up to 3.09x decoding speedup and reduces task time by 53.8%.",
+  "caption": "🤖 EchoCUA is changing how computer-use agents operate by fixing token repetition and GPU idle times!\n\n✅ Achieves a 1.55x to 3.09x decoding speedup over autoregressive baselines.\n✅ Reduces end-to-end task time by 39.7% to 53.8% on OSWorld and MobileWorld.\n✅ Merges earlier responses and lightweight draft models into a verified speculation tree.\n✅ Uses adaptive visual stabilization to eliminate idle GPU wait times.\n\nSave this post and share with fellow AI enthusiasts! Follow @deekoya_ai for more research updates.\n\n🔗 Read more: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij\n🛒 Check out: https://shop.deekoyaai.in\n📄 Source: https://arxiv.org/abs/2612.47105",
   "hashtags": [
     "#EchoCUA",
-    "#ComputerUseAgents",
     "#ArtificialIntelligence",
-    "#AIReporter",
+    "#AIResearch",
+    "#ComputerUseAgents",
     "#MachineLearning",
-    "#TechNews",
-    "#DeekoyaAI",
-    "#ResearchPaper",
     "#LLM",
-    "#Inference"
+    "#TechNews",
+    "#DeepLearning",
+    "#DeekoyaAI",
+    "#AIUpdates",
+    "#Automation"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"
