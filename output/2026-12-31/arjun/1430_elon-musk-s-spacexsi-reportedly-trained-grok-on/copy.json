@@ -1,0 +1,167 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "SpaceX used Claude to train Grok?",
+      "subtitle": "New reports reveal secret AI training methods using competitor data.",
+      "stats": [
+        {
+          "value": "1 year",
+          "label": "Secret training duration"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Secret training methods revealed",
+      "lead": "SpaceX reportedly used Anthropic's models to train its own chatbot, Grok, for more than a year according to internal memos.",
+      "points": [
+        {
+          "title": "Secret usage",
+          "desc": "SpaceX secretly used Anthropic's models to train Grok for over a year."
+        },
+        {
+          "title": "Internal memos",
+          "desc": "The New York Times spoke with employees and reviewed internal documents."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why this AI training controversy is big",
+      "lead": "",
+      "points": [
+        {
+          "title": "Distillation practice",
+          "desc": "Training AI models on responses from other companies' systems is known as distillation."
+        },
+        {
+          "title": "Rivals and partners",
+          "desc": "SpaceX and Anthropic are both business partners and competitors."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "How the training was done",
+      "stats": [
+        {
+          "value": "$3 billion",
+          "label": "Monthly computing power"
+        }
+      ],
+      "points": [
+        {
+          "title": "Comparing answers",
+          "desc": "Teams spent more than a year comparing Grok's answers with Claude's models."
+        },
+        {
+          "title": "Using responses",
+          "desc": "Sometimes they used Claude's responses directly as training data for Grok."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT HAPPENED",
+      "title": "Bypassing the blocks",
+      "lead": "",
+      "points": [
+        {
+          "title": "Terms of service",
+          "desc": "Anthropic's terms of service strictly prohibit using models for that kind of training."
+        },
+        {
+          "title": "Personal accounts",
+          "desc": "When Anthropic blocked access, engineers turned to personal accounts and third-party providers."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "THE CRACKDOWN",
+      "title": "Anthropic takes action",
+      "lead": "",
+      "points": [
+        {
+          "title": "Exec complaints",
+          "desc": "After complaints, SpaceX cut off access and shut down the training projects."
+        },
+        {
+          "title": "Permanent lock",
+          "desc": "Tesla employees regained access, but the team training Grok was locked out for good."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDUSTRY IMPACT",
+      "title": "Safeguards and security",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cutting extraction",
+          "desc": "Safeguards cut the extraction of Claude's internal reasoning steps by 90 to 99 percent."
+        },
+        {
+          "title": "Classifiers used",
+          "desc": "Companies use classifiers to detect extraction attempts and automatically suspend accounts."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Business partnerships and shifts",
+      "lead": "",
+      "points": [
+        {
+          "title": "Compute payments",
+          "desc": "Anthropic expects to pay SpaceX $3 billion a month for computing power."
+        },
+        {
+          "title": "Shifting focus",
+          "desc": "Chinese AI developers are increasingly turning to Google's Gemini models due to tighter protections."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "High compute power partnerships",
+        "Stricter safety safeguards"
+      ],
+      "limits": [
+        "Distillation controversy",
+        "Account bans across platforms"
+      ],
+      "verdict": "SpaceX used Claude to train Grok secretly, leading to blocked access, policy crackdowns, and massive industry shifts."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "SpaceX Secretly Used Claude to Train Grok AI Model",
+  "description": "Reports reveal SpaceX used Anthropic's Claude to train Grok for over a year before getting blocked. Read the full details.",
+  "caption": "🚀 SpaceX secretly trained Grok using Anthropic's Claude models!\n\nHere is what went down:\n\n✅ SpaceX used Claude responses to train Grok for over a year.\n✅ Anthropic blocked access after spotting terms of service violations.\n✅ Engineers switched to personal accounts to bypass blocks.\n✅ Anthropic now audits how SpaceX uses its models.\n\nSave this post and share with tech friends!\n\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmyaf927h00013qd1oa1bupwl",
+  "hashtags": [
+    "#SpaceX",
+    "#Grok",
+    "#Claude",
+    "#Anthropic",
+    "#ElonMusk",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#MachineLearning",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

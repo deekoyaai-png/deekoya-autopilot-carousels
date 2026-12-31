@@ -1,0 +1,176 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Young Worker Hiring Drop Started Before ChatGPT",
+      "subtitle": "New research shows 77% of employment gaps happened before late 2022.",
+      "stats": [
+        {
+          "value": "77%",
+          "label": "Drop before ChatGPT"
+        },
+        {
+          "value": "294",
+          "label": "US occupations analyzed"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New Study Challenges AI Blame",
+      "lead": "Independent researcher Leonardo Camacho Peláez analyzed US labor metrics from 2014 to 2025 to study early-career employment trends.",
+      "points": [
+        {
+          "title": "The Missing First Rung",
+          "desc": "Research titled examines young workers in AI-exposed occupations before and after ChatGPT."
+        },
+        {
+          "title": "Challenging Narratives",
+          "desc": "Findings challenge the narrative that generative AI platforms are solely responsible for reduced entry-level hires."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Are Junior Roles Shrinking?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Pre-2022 Decline",
+          "desc": "Structural shifts in youth employment were already well established prior to late 2022."
+        },
+        {
+          "title": "Broader Factors",
+          "desc": "Remote work, demographic shifts, and broader trends could be driving the disparity."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "The Data Behind The Drop",
+      "stats": [
+        {
+          "value": "20%",
+          "label": "Gap reached by 2025"
+        },
+        {
+          "value": "15%",
+          "label": "Gap reached in 2022"
+        }
+      ],
+      "points": [
+        {
+          "title": "Employment Ratios",
+          "desc": "Ratio of workers aged 20-24 compared to adults aged 35-44 dropped below historical baselines."
+        },
+        {
+          "title": "Retail Sales Decline",
+          "desc": "Retail salespeople accounted for nearly three-fifths of the decline in young worker employment."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SPECIFIC ROLES",
+      "title": "Customer Service Shifts",
+      "lead": "",
+      "points": [
+        {
+          "title": "Young Workers Drop",
+          "desc": "Employment among workers aged 20-24 fell from a pre-2020 average of 394,000 down to 356,000 in 2025."
+        },
+        {
+          "title": "Older Workers Grow",
+          "desc": "Employment for workers aged 35-44 in the same role grew from 406,000 to 513,000 over the same timeline."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "STUDY LIMITATIONS",
+      "title": "What The Data Cannot Say",
+      "lead": "",
+      "points": [
+        {
+          "title": "Causal Uncertainty",
+          "desc": "Datasets do not determine if decline is caused primarily by AI, remote work, or demographics."
+        },
+        {
+          "title": "Hiring vs Retention",
+          "desc": "Data does not distinguish whether companies hire fewer young workers or young workers leave roles."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact For Career & India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Foundational Experience",
+          "desc": "Erosion of early-career positions makes it harder for younger workers to gain workplace experience."
+        },
+        {
+          "title": "Lessons for India",
+          "desc": "Indian IT and BPO sectors should evaluate if pathways shrink due to remote setups or changing criteria."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Skill Alignment For Graduates",
+      "lead": "",
+      "points": [
+        {
+          "title": "Adaptable Skills",
+          "desc": "Young professionals should build skill sets going beyond routine operational tasks."
+        },
+        {
+          "title": "Macro Factors",
+          "desc": "Organizations must distinguish automated task replacement from broader workforce trends."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Uses broad empirical data across 294 US occupations",
+        "Challenges single-cause narratives about AI disruption",
+        "Highlights long-standing structural labor shifts"
+      ],
+      "limits": [
+        "Causal uncertainty between AI and remote work",
+        "Geographic scope restricted to US market"
+      ],
+      "verdict": "Research proves youth hiring drops began before ChatGPT, reminding leaders to look at macro factors like remote work alongside AI."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Young Worker Hiring Drop Started Before ChatGPT, Research Shows",
+  "description": "New study shows 77% of employment gaps for young workers in AI-exposed fields formed before ChatGPT launched.",
+  "caption": "✅ Young worker hiring drop started well before ChatGPT launched in November 2022.\n✅ Study by Leonardo Camacho Peláez analyzed 294 US occupations from 2014 to 2025.\n✅ 77% of the relative employment drop for ages 20-24 occurred before late 2022.\n✅ Factors like remote work and demographic shifts play a major role alongside AI.\n\nSave this post and share with friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/young-worker-hiring-drop-started-before-chatgpt-research-shows",
+  "hashtags": [
+    "#AIResearch",
+    "#ChatGPT",
+    "#FutureOfWork",
+    "#TechNews",
+    "#AIIndia",
+    "#LaborMarket",
+    "#ArtificialIntelligence",
+    "#HiringTrends",
+    "#DeekoyaAI",
+    "#TechTrends"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

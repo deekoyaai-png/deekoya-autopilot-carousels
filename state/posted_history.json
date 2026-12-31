@@ -2313,6 +2313,56 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-31T09:45:07.366987+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/30-key-leaders-set-to-shape-indian-ai-ecosystem-in-2027",
+      "title": "30 Key Leaders Set to Shape Indian AI Ecosystem in 2027",
+      "tokens": [
+        "2027",
+        "ecosystem",
+        "indian",
+        "key",
+        "leaders",
+        "set",
+        "shape"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-31T09:46:14.702027+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmyaf927h00013qd1oa1bupwl",
+      "title": "Elon Musk s SpaceXSI reportedly trained Grok on Claude s answers",
+      "tokens": [
+        "answers",
+        "claude",
+        "elon",
+        "grok",
+        "musk",
+        "spacexsi",
+        "trained"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

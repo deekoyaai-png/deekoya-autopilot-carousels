@@ -4,136 +4,136 @@
     {
       "type": "cover",
       "title": "30 Key Leaders Shaping Indian AI in 2027",
-      "subtitle": "Analytics India Magazine identifies the top figures driving India's AI future.",
+      "subtitle": "Analytics India Magazine identifies the top figures driving India's AI ecosystem.",
       "stats": [
         {
           "value": "30",
-          "label": "Key leaders chosen"
+          "label": "Key leaders identified"
         },
         {
-          "value": "$150B",
-          "label": "National AI investment"
+          "value": "2027",
+          "label": "Strategic milestone year"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Analytics India Magazine's 2027 List",
-      "lead": "Analytics India Magazine compiled a definitive list of 30 key figures who will shape the future of artificial intelligence in India in 2027, selected from 2026 reporting.",
+      "title": "The 2027 AI Ecosystem Leaders List",
+      "lead": "Analytics India Magazine compiled a list of 30 key figures to shape India's AI future in 2027, selected from 2026 coverage.",
       "points": [
         {
-          "title": "Selection criteria",
-          "desc": "Chosen from a longlist of 40 candidates based on crucial 2027 milestones."
+          "title": "Diverse Sectors Covered",
+          "desc": "Spans startup founders, academic researchers, IT services leaders, Big Tech executives, investors, and government ministers."
         },
         {
-          "title": "Sovereign focus",
-          "desc": "Includes builders of indigenous models, Big Tech heads, and government officials."
+          "title": "Strict Selection Criteria",
+          "desc": "Features leaders with specific decisions, product releases, or infrastructure milestones coming due in 2027."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why These Leaders Matter in 2027",
+      "title": "Why These Leaders Matter Now",
       "lead": "",
       "points": [
         {
-          "title": "Critical milestones",
-          "desc": "Every featured leader faces strategic decisions, product releases, or infrastructure deadlines in 2027."
+          "title": "Sovereign AI Focus",
+          "desc": "Major focal points for 2027 include sovereign AI models, trillion-parameter ambitions, and enterprise deployment."
         },
         {
-          "title": "Ecosystem shifts",
-          "desc": "Covers domestic foundation models, sovereign infrastructure, and expanding enterprise deployments."
+          "title": "Domestic vs Global Shifts",
+          "desc": "Domestic firms attempt to scale independent AI offerings while global tech players deepen their footprints in India."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY SPECS & MILESTONES",
-      "title": "Powering Indian AI Infrastructure",
+      "kicker": "KEY SPECS & TARGETS",
+      "title": "Milestones Driving the 2027 Roadmap",
       "stats": [
         {
-          "value": "105B",
-          "label": "Sarvam AI model size"
+          "value": "$150B",
+          "label": "National AI infrastructure target"
         },
         {
-          "value": "216",
-          "label": "Shunya Labs languages"
+          "value": "$3.1B",
+          "label": "TCS annualized AI revenues"
         }
       ],
       "points": [
         {
-          "title": "Model scale",
-          "desc": "Sarvam AI released 30B and 105B parameter models with trillion-parameter targets."
+          "title": "Trillion-Parameter Ambitions",
+          "desc": "BharatGen and Sarvam AI are driving toward massive model architectures."
         },
         {
-          "title": "Multilingual reach",
-          "desc": "Gnani.ai Evon v3.5 supports 30 Indian languages while Shunya Labs covers 216 languages."
+          "title": "Massive Workforce Training",
+          "desc": "IT giants like Infosys and Cognizant are reskilling tens of thousands of engineers into AI roles."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "MODEL BUILDERS",
-      "title": "Founders Driving Sovereign AI",
+      "title": "Sovereign AI & Startup Innovators",
       "lead": "",
       "points": [
         {
           "title": "Sarvam AI",
-          "desc": "Pratyush Kumar and Vivek Raghavan secured a defence contract and unicorn status via HCLTech backing."
+          "desc": "Pratyush Kumar and Vivek Raghavan released 30B and 105B models and target a trillion-parameter model."
         },
         {
-          "title": "Soket AI & Gnani.ai",
-          "desc": "Abhishek Upperwal launched the 26.3B EKA-1 model while Ganesh Gopalan released an open-weight 30B model."
+          "title": "Gnani.ai & Soket AI",
+          "desc": "Ganesh Gopalan released an open-weight 30B model; Abhishek Upperwal introduced the 26.3B EKA-1 model."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "BIG TECH & IT SERVICES",
-      "title": "Enterprise Scaling and Global Players",
+      "kicker": "IT & BIG TECH",
+      "title": "Enterprise Scaling & Global Players",
       "lead": "",
       "points": [
         {
-          "title": "TCS & Infosys",
-          "desc": "TCS annualized AI revenues passed $3.1 billion while Infosys plans for 6,000 frontier engineers."
+          "title": "OpenAI & Anthropic India",
+          "desc": "Prabhjeet Singh appointed OpenAI India MD; Irina Ghose named Anthropic India MD for local inference."
         },
         {
-          "title": "OpenAI & Anthropic India",
-          "desc": "Prabhjeet Singh leads OpenAI India and Irina Ghose leads Anthropic India with local inference."
+          "title": "IT Services Scaling",
+          "desc": "TCS, Infosys, and Cognizant scale AI workforce strategies with thousands of specialized frontier engineers."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "RESEARCH & POLICY",
-      "title": "Academic Research & Government Policy",
+      "kicker": "POLICY & RESEARCH",
+      "title": "Government, Research & Infrastructure",
       "lead": "",
       "points": [
         {
-          "title": "BharatGen",
-          "desc": "Ganesh Ramakrishnan delivered Param2 and Patram models with a trillion-parameter roadmap by March 2027."
+          "title": "Government & Policy",
+          "desc": "Union IT Minister Ashwini Vaishnaw projected up to $150 billion in national AI infrastructure investments."
         },
         {
-          "title": "Union IT Ministry",
-          "desc": "Ashwini Vaishnaw projects up to $150 billion in national AI infrastructure investments."
+          "title": "BharatGen & Academic Labs",
+          "desc": "Ganesh Ramakrishnan delivered Param2 and Patram models with larger versions scheduled before March 2027."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Ecosystem Access & Investments",
+      "title": "Regional Language & Access Focus",
       "lead": "",
       "points": [
         {
-          "title": "IndiaAI Mission",
-          "desc": "Public model development and frontier fund structures overseen by UIDAI CEO Vijay."
+          "title": "Indic Language Support",
+          "desc": "Gnani.ai's Evon v3.5 supports 30 Indian languages, while Shunya Labs processes 216 languages and dialecs."
         },
         {
-          "title": "Data center growth",
-          "desc": "Sunna Gupta's Yotta Data Services constructed a GPU cloud footprint larger than the IndiaAI Mission."
+          "title": "Infrastructure Expansion",
+          "desc": "Yotta Data Services built a massive GPU cloud footprint, and Microsoft opened a cloud region in Hyderabad."
         }
       ]
     },
@@ -142,34 +142,34 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Comprehensive mapping of 30 vital Indian AI leaders for 2027",
-        "Highlights indigenous sovereign AI models and massive investments",
-        "Covers a diverse mix of startups, Big Tech, and policy makers"
+        "Strong push for sovereign AI and indigenous foundation models",
+        "Broad support for regional Indian languages and code-mixed speech",
+        "Massive enterprise workforce reskilling and heavy infrastructure investments"
       ],
       "limits": [
-        "Global leaders like Sam Altman and Jensen Huang were excluded",
-        "Focuses strictly on leaders with mandates operating in India"
+        "Global leaders like Sam Altman and Jensen Huang were intentionally excluded",
+        "Focus restricted strictly to those with tangible 2027 deadlines in the Indian market"
       ],
-      "verdict": "Analytics India Magazine's list of 30 leaders provides a clear roadmap of the people, infrastructure, and policies set to define India's trillion-parameter AI ambitions in 2027."
+      "verdict": "The 30 leaders identified by Analytics India Magazine hold critical mandates that will dictate whether India's sovereign AI and infrastructure ambitions succeed in 2027."
     },
     {
       "type": "cta"
     }
   ],
   "seo_title": "30 Key Leaders Set to Shape Indian AI Ecosystem in 2027",
-  "description": "Analytics India Magazine identifies 30 key figures shaping India's artificial intelligence future in 2027, spanning model builders, Big Tech, and government ministers.",
-  "caption": "Analytics India Magazine has identified 30 key figures shaping India's AI future in 2027!\n\n✅ 30 top startup founders, researchers, IT leaders, and ministers selected\n✅ Focus on sovereign AI models, trillion-parameter ambitions, and infrastructure\n✅ Major players include Sarvam AI, BharatGen, OpenAI India, and TCS\n✅ Union IT Minister projects up to $150B in national AI infrastructure investments\n\nSave this post to stay updated on Indian AI! Share with tech enthusiasts and follow @deekoya_ai for daily updates.\n\n🌐 https://deekoyaai.in\n🛍️ https://shop.deekoyaai.in\nSource: Analytics India Magazine\n\nhttps://deekoyaai.in/posts/30-key-leaders-set-to-shape-indian-ai-ecosystem-in-2027",
+  "description": "Analytics India Magazine identifies 30 key figures shaping India's artificial intelligence future in 2027, spanning model builders, Big Tech, IT leaders, and government ministers.",
+  "caption": "Analytics India Magazine has identified 30 key figures who will shape the future of artificial intelligence in India in 2027!\n✅ Selected from 2026 reporting, the list spans startup founders, academic researchers, IT services leaders, Big Tech executives, investors, and government ministers.\n✅ Key figures include Sarvam AI founders, BharatGen's Ganesh Ramakrishnan, TCS COO Aarthi Subramanian, and Union IT Minister Ashwini Vaishnaw.\n✅ Major 2027 focal points include sovereign AI models, trillion-parameter ambitions, and massive infrastructure investments.\n✅ Discover all the key details and leaders driving the Indian AI ecosystem forward.\n💾 Save this post for later, share with your tech network, and follow @deekoya_ai for daily AI updates!\n🔗 in/posts/30-key-leaders-set-to-shape-indian-ai-ecosystem-in-2027.\n🛍️ Shop AI gear: https://shop.deekoyaai.in.\nSource: Analytics India Magazine.",
   "hashtags": [
     "#IndiaAI",
-    "#AILeaders2027",
     "#ArtificialIntelligence",
+    "#AILeaders",
     "#SarvamAI",
-    "#BharatGen",
-    "#OpenAIIndia",
     "#TechNews",
-    "#AIInIndia",
-    "#DeepTech",
-    "#DeekoyaAI"
+    "#AIModels",
+    "#MachineLearning",
+    "#DeekoyaAI",
+    "#TechTrends2027",
+    "#DigitalIndia"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

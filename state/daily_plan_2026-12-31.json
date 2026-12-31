@@ -1268,7 +1268,8 @@
           "worker",
           "young"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-31/arjun/1230_young-worker-hiring-drop-started-before-chatgpt"
       },
       {
         "slot_index": 4,
