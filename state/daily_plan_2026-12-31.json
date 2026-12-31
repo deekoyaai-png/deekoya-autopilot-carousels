@@ -1407,7 +1407,8 @@
           "google",
           "investigated"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-31/arjun/1830_google-s-gemini-ai-code-breach-is-being-investig"
       },
       {
         "slot_index": 7,

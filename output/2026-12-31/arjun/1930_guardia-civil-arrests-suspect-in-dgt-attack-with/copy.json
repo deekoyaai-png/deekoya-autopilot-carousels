@@ -1,0 +1,168 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI-Powered Cyberattack Arrest in Spain",
+      "subtitle": "Guardia Civil arrests suspect in DGT attack involving alleged AI automation.",
+      "stats": [
+        {
+          "value": "Dec 2026",
+          "label": "Announcement date"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Major Cyberattack on DGT Services",
+      "lead": "Spain’s Guardia Civil arrested a man in Barcelona linked to a cyberattack against the Dirección General de Tráfico (DGT).",
+      "points": [
+        {
+          "title": "Digital Services Blocked",
+          "desc": "The attack forced severe restrictions on digital services and administrative procedures."
+        },
+        {
+          "title": "Operation GRIDLOCK",
+          "desc": "The arrest on December 29, 2026, followed a house search in Barcelona yielding evidence."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Alleged Use of AI in Cyberattack",
+      "lead": "",
+      "points": [
+        {
+          "title": "AI Automation",
+          "desc": "Investigators found indications that AI was used to automate parts of the attack."
+        },
+        {
+          "title": "Beyond Human Scale",
+          "desc": "An offensive AI tool executed operations at a speed and volume far beyond human capability."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Impact on DGT and Services",
+      "stats": [
+        {
+          "value": "Dec 30",
+          "label": "2026 force announcement"
+        }
+      ],
+      "points": [
+        {
+          "title": "Affected Services",
+          "desc": "Vehicle registrations, ownership transfers, and miDGT application services were restricted."
+        },
+        {
+          "title": "Time-Sensitive Disruption",
+          "desc": "Transactions for individuals, dealerships, and transport companies were heavily interrupted."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT UNFOLDED",
+      "title": "Exceptional Measures & Extensions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Deadline Extensions",
+          "desc": "DGT introduced exceptional measures, extending administrative deadlines for vehicles, drivers, and sanctions."
+        },
+        {
+          "title": "New Lines of Inquiry",
+          "desc": "Investigators are exploring if the detainee is linked to other recent attacks on public bodies or strategic companies."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "INVESTIGATION",
+      "title": "Rapid Response & Evidence",
+      "lead": "",
+      "points": [
+        {
+          "title": "Quick Data Extraction",
+          "desc": "DGT rapidly extracted system information and supplied it to the Guardia Civil to locate the suspect."
+        },
+        {
+          "title": "Data Protection",
+          "desc": "Early response was decisive in preventing stolen information from being disseminated."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "SECURITY SUPPORT",
+      "title": "Collaborative Defense Effort",
+      "lead": "",
+      "points": [
+        {
+          "title": "CCN-CERT Support",
+          "desc": "Spain’s Centro Criptológico Nacional provided specialist technical support to align incident management."
+        },
+        {
+          "title": "Prosecutor Involvement",
+          "desc": "The delegated cybercrime prosecutor at the Madrid Provincial Prosecutor’s Office expedited procedures."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Case Status & Next Steps",
+      "lead": "",
+      "points": [
+        {
+          "title": "Pending Evidence",
+          "desc": "The case now hinges on whether preserved evidence confirms the suspect's role and links to other attacks."
+        },
+        {
+          "title": "Ongoing Inquiries",
+          "desc": "Authorities continue to evaluate the broader implications of automated offensive AI tools."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Rapid law enforcement response",
+        "Effective preservation of stolen data",
+        "Strong cross-agency collaboration"
+      ],
+      "limits": [
+        "AI used to scale attacks beyond human limits",
+        "Disrupted public administrative services"
+      ],
+      "verdict": "The arrest marks a critical step in addressing AI-automated cyberattacks, highlighting new challenges in securing public administration infrastructure."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Spain Guardia Civil Arrests Suspect in AI-Driven DGT Cyberattack",
+  "description": "Spain’s Guardia Civil arrests a Barcelona resident over an AI-automated cyberattack on DGT services, restricting administrative procedures.",
+  "caption": "Spain's Guardia Civil has arrested a suspect in Barcelona following an AI-automated cyberattack on the Dirección General de Tráfico (DGT).\n\n✅ Suspect arrested on December 29, 2026, under Operation GRIDLOCK.\n✅ Investigators found AI was used to automate attacks beyond human capability.\n✅ DGT services like vehicle registrations and miDGT app were restricted.\n✅ Exceptional measures extended administrative deadlines for drivers and businesses.\n\nSave and share this update! Follow @ai_by_arjun_dayaveer for more tech news.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmyadsjjt00023quc33mvw66m",
+  "hashtags": [
+    "#AINews",
+    "#Cybersecurity",
+    "#GuardiaCivil",
+    "#Spain",
+    "#DGT",
+    "#ArtificialIntelligence",
+    "#CyberAttack",
+    "#TechNews",
+    "#AIAutomation",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

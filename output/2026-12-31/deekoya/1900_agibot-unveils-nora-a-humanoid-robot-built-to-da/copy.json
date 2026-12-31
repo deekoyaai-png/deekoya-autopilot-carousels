@@ -1,178 +1,188 @@
 {
+  "writer": "extractive",
   "category": "AI NEWS",
   "slides": [
     {
       "type": "cover",
-      "title": "AGIBOT introduces NORA humanoid robot",
-      "subtitle": "World's first embodied AI idol designed to dance and entertain crowds.",
+      "kicker": "",
+      "title": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+      "subtitle": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”",
       "stats": [
         {
-          "value": "5.7 ft",
-          "label": "Robot height"
-        },
-        {
-          "value": "108 lbs",
-          "label": "Robot weight"
+          "value": "97.31%",
+          "label": "The firm claims  accuracy in…"
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "KYA LAUNCH HUA?",
-      "title": "AGIBOT ne launch ki NORA",
-      "lead": "AGIBOT ne December 29 ko NORA naam ka humanoid robot unveil kiya hai jo live entertainment aur brand promotions ke liye banaya gaya hai.",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”",
       "points": [
         {
-          "title": "First hyper-humanoid",
-          "desc": "Isse company ka pehla hyper-humanoid aur world ka pehla embodied AI idol bataya gaya hai."
-        },
-        {
-          "title": "Virtual idol experience",
-          "desc": "Yeh virtual idol experience ko real world mein lane ke liye design kiya gaya concept robot hai."
+          "title": "AGIBOT unveils NORA, a humanoid",
+          "desc": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds” SOURCE ARTICLE: AGIBOT unveiled NORA, a 5.7-foot (1.74-meter) humanoid robot designed for live entertainment and brand…"
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "YE ITNA TREND KYUN?",
-      "title": "Dance aur expressions mein dum",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
       "lead": "",
       "points": [
         {
-          "title": "Advanced facial expressions",
-          "desc": "Head mein 29 degrees of freedom aur 40 groups se zyada artificial facial muscles hain."
+          "title": "The firm claims 97.31 percent",
+          "desc": "The firm claims 97.31 percent accuracy in sound direction recognition and 99.33 percent accuracy in recognizing Chinese wake words."
         },
         {
-          "title": "Quick response time",
-          "desc": "Yeh 30 se zyada facial expressions generate kar sakti hai jiska response time 200 milliseconds se kam hai."
+          "title": "Six cameras and LiDAR provide",
+          "desc": "Six cameras and LiDAR provide environmental awareness.NORA can also remember details from earlier conversations."
+        },
+        {
+          "title": "However, the robotics firm has",
+          "desc": "However, the robotics firm has not explained how it will remember old users or how it deals with the information it stores.Lightweight construction of humanoid robot supports complex movementsNORA…"
+        },
+        {
+          "title": "Its BioForm architecture combines",
+          "desc": "Its BioForm architecture combines a titanium-magnesium alloy skeleton, 3D microlattice artificial muscles and flexible textile skin.Its actuators provide a peak thrust of 1,800 pounds-force (8,000…"
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY SPECS & NUMBERS",
-      "title": "Technical capabilities aur accuracy",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
       "stats": [
         {
           "value": "97.31%",
-          "label": "Sound direction accuracy"
-        },
-        {
-          "value": "99.33%",
-          "label": "Chinese wake words accuracy"
+          "label": "The firm claims  accuracy in…"
         }
       ],
       "points": [
         {
-          "title": "WITA-Omni AI model",
-          "desc": "Yeh AI model speech, gaze, gesture aur facial expressions ko manage karta hai."
+          "title": "The company plans to introduce",
+          "desc": "The company plans to introduce a commercial version in 2027 and is already inviting businesses to discuss potential partnerships.Described as its first “hyper-humanoid” and the “world’s first…"
         },
         {
-          "title": "Full-duplex communication",
-          "desc": "NORA ek sath sun aur respond kar sakti hai, jiska average response time November mein around 600ms tha."
+          "title": "It’s a concept robot capable",
+          "desc": "It’s a concept robot capable of dancing, interacting with audiences and representing brands at events.Facial expressions bring NORA closer to human interactionNORA’s head has 29 degrees of freedom…"
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "DESIGN & MOVEMENTS",
-      "title": "Lightweight body aur complex stunts",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
       "lead": "",
       "points": [
         {
-          "title": "BioForm architecture",
-          "desc": "Isme titanium-magnesium alloy skeleton, 3D microlattice artificial muscles aur flexible textile skin shamil hai."
+          "title": "AGIBOT stated this enables over",
+          "desc": "AGIBOT stated this enables over 30 facial expressions to be generated with a response time of less than 200 milliseconds.The robot utilizes WITA-Omni (an AI model), which manages speech, gaze…"
         },
         {
-          "title": "Dual-rotation waist",
-          "desc": "Yeh feature deep backbends aur torso movement ko support karta hai."
+          "title": "It was introduced at AGIBOT’s",
+          "desc": "It was introduced at AGIBOT’s Innovation Day in October."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "The firm claims 97.31 percent",
+          "desc": "The firm claims 97.31 percent accuracy in sound direction recognition and 99.33 percent accuracy in recognizing Chinese wake words."
+        },
+        {
+          "title": "Six cameras and LiDAR provide",
+          "desc": "Six cameras and LiDAR provide environmental awareness.NORA can also remember details from earlier conversations."
+        },
+        {
+          "title": "The firm claims 97.31 percent",
+          "desc": "The firm claims 97.31 percent accuracy in sound direction recognition and 99.33 percent accuracy in recognizing Chinese wake words."
+        },
+        {
+          "title": "Six cameras and LiDAR provide",
+          "desc": "Six cameras and LiDAR provide environmental awareness.NORA can also remember details from earlier conversations."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "DANCE & GESTURES",
-      "title": "Ballet se lekar piano tak",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
       "lead": "",
       "points": [
         {
-          "title": "Dance repertoire",
-          "desc": "NORA ke dances mein ballet, flamenco, waltz, Latin aur pop shamil hain."
+          "title": "The firm claims 97.31 percent",
+          "desc": "The firm claims 97.31 percent accuracy in sound direction recognition and 99.33 percent accuracy in recognizing Chinese wake words."
         },
         {
-          "title": "Dexterous hands",
-          "desc": "GO-3 Preview powered hands se yeh 40 se zyada gestures kar sakti hai jisme handshakes aur piano bajana shamil hai."
+          "title": "Six cameras and LiDAR provide",
+          "desc": "Six cameras and LiDAR provide environmental awareness.NORA can also remember details from earlier conversations."
+        },
+        {
+          "title": "However, the robotics firm has",
+          "desc": "However, the robotics firm has not explained how it will remember old users or how it deals with the information it stores.Lightweight construction of humanoid robot supports complex movementsNORA…"
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "TARGET MARKETS",
-      "title": "Kahan use hogi NORA?",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
       "lead": "",
       "points": [
         {
-          "title": "Theme parks & malls",
-          "desc": "AGIBOT ise theme parks, shopping malls aur brand showrooms mein use karne ka soch raha hai."
+          "title": "The firm claims 97.31 percent",
+          "desc": "The firm claims 97.31 percent accuracy in sound direction recognition and 99.33 percent accuracy in recognizing Chinese wake words."
         },
         {
-          "title": "Visitor engagement",
-          "desc": "Yeh visitors ke sath individual interact karegi aur promotional events mein company representative banegi."
-        }
-      ]
-    },
-    {
-      "type": "points",
-      "kicker": "PRICING · ACCESS · INDIA",
-      "title": "Commercial launch aur competitors",
-      "lead": "",
-      "points": [
-        {
-          "title": "Commercial version in 2027",
-          "desc": "Company 2027 mein commercial version laane ki plan kar rahi hai aur partnerships ke liye baat kar rahi hai."
+          "title": "Six cameras and LiDAR provide",
+          "desc": "Six cameras and LiDAR provide environmental awareness.NORA can also remember details from earlier conversations."
         },
         {
-          "title": "Market competition",
-          "desc": "Iska muqabla UBTECH aur LimX Dynamics jaise players se hoga jinke products already market mein hain."
+          "title": "However, the robotics firm has",
+          "desc": "However, the robotics firm has not explained how it will remember old users or how it deals with the information it stores.Lightweight construction of humanoid robot supports complex movementsNORA…"
         }
       ]
     },
     {
       "type": "verdict",
-      "kicker": "PROS · LIMITS · VERDICT",
+      "kicker": "QUICK VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Advanced facial expressions aur 200ms se kam response time",
-        "WITA-Omni model ke sath full-duplex communication",
-        "Ballet aur pop jese dance forms aur dexterous hands"
+        "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds” SOURCE…",
+        "The company plans to introduce a commercial version in 2027 and is already inviting…",
+        "It’s a concept robot capable of dancing, interacting with audiences and representing…",
+        "AGIBOT stated this enables over 30 facial expressions to be generated with a response…"
       ],
       "limits": [
-        "NORA abhi ek concept model hai",
-        "Commercial price aur delivery schedule announce nahi hua hai",
-        "Memory storage aur user tracking details abhi clear nahi hain"
+        "In September, it began deploying over 300 robots at Chimelong Spaceship Park in Zhuhai.",
+        "LimX Dynamics launched Luna, a 5.2-foot (1.6-meter) humanoid designed for shopping malls…",
+        "AGIBOT has yet to announce its commercial price, delivery schedule, or intended markets."
       ],
-      "verdict": "AGIBOT ki NORA entertainment aur brand promotions ke liye ek shandar embodied AI idol concept hai, jiska commercial success 2027 launch ke baad hi pata chalega."
+      "verdict": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”"
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "AGIBOT Unveils NORA Humanoid Robot Built to Dance And Entertain",
-  "description": "AGIBOT unveiled NORA, a 5.7-foot humanoid robot designed for live entertainment, dancing, and brand promotions, with a commercial version planned for 2027.",
-  "caption": "AGIBOT ne unveil kiya hai NORA ek naya humanoid robot jo dance aur entertainment ke liye banaya gaya hai!\n\n✅ NORA ki height 5.7 feet aur weight 108 pounds hai\n✅ Isme WITA-Omni AI model aur 20-microphone array hai\n✅ Yeh ballet, flamenco aur pop jaise dance forms perform kar sakti hai\n✅ Commercial version 2027 mein aane ki ummeed hai\n\nSave karo yeh post aur share karo tech lovers ke sath!\nFollow @deekoya_ai for more AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmya9ipbg00043qfotqcvjg6p",
+  "seo_title": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+  "description": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”",
+  "caption": "🔥 AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds\n\nAGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”\n\n✅ The company plans to introduce a commercial version in 2027 and is already inviting businesses to discuss potential partnerships.Described as its first…\n✅ It’s a concept robot capable of dancing, interacting with audiences and representing brands at events.Facial expressions bring NORA closer to human…\n✅ AGIBOT stated this enables over 30 facial expressions to be generated with a response time of less than 200 milliseconds.The robot utilizes WITA-Omni (an AI…\n✅ It was introduced at AGIBOT’s Innovation Day in October.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmya9ipbg00043qfotqcvjg6p\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
   "hashtags": [
-    "#AGIBOT",
-    "#NORA",
-    "#HumanoidRobot",
-    "#EmbodiedAI",
-    "#Robotics",
-    "#AIInnovation",
-    "#TechNews",
-    "#AIIDol",
-    "#FutureTech",
     "#DeekoyaAI",
-    "#AINews"
-  ],
-  "writer": "gemini",
-  "model": "gemini-flash-lite-latest"
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ]
 }

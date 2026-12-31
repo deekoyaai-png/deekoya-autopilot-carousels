@@ -1,0 +1,176 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Gemini code breach FBI investigation",
+      "subtitle": "FBI investigated cyberattack against Google stealing code from Gemini models.",
+      "stats": [
+        {
+          "value": "Dec 24-25",
+          "label": "Attack date"
+        },
+        {
+          "value": "2 models",
+          "label": "Gemini code stolen"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google par cyberattack aur FBI probe",
+      "lead": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+      "points": [
+        {
+          "title": "FBI Investigation",
+          "desc": "Google is working with the agency to resolve the incident, reported by Financial Times citing a person familiar with the matter."
+        },
+        {
+          "title": "SEC Filing",
+          "desc": "Google described the attack as material cybersecurity incidents in its SEC filing."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Code stolen from Gemini models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Targeted Models",
+          "desc": "Copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator."
+        },
+        {
+          "title": "Vulnerability Exploit",
+          "desc": "The infiltrator exploited a vulnerability using Google employee credentials during a cyber intrusion into a standalone cloud testing environment."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DETAILS AND TIMELINE",
+      "title": "Attack timing aur models affected",
+      "stats": [
+        {
+          "value": "Nov 2026",
+          "label": "Models release"
+        },
+        {
+          "value": "Standalone",
+          "label": "Cloud testing env"
+        }
+      ],
+      "points": [
+        {
+          "title": "Attack Date",
+          "desc": "The attack took place on December 24th and 25th, according to a blog post published by Google."
+        },
+        {
+          "title": "Model Release",
+          "desc": "Gemini 4 Hydrogen and Carbon were both released in November 2026."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MODELS KI KHAASIYAT",
+      "title": "Hydrogen aur Carbon models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Gemini Hydrogen",
+          "desc": "Pitched as a workhorse AI model for Search and everyday tasks."
+        },
+        {
+          "title": "Gemini Carbon",
+          "desc": "Provides Google's strongest cybersecurity capabilities to date."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SECURITY STATUS",
+      "title": "Kya data safe hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Model Tampering",
+          "desc": "Our security teams blocked the attacker's access and there are no signs of model tampering or insider involvement."
+        },
+        {
+          "title": "User Data Safe",
+          "desc": "No unauthorized access to customer, user, or training data, and no indication that other models were accessed."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Speculation and industry impact",
+      "lead": "",
+      "points": [
+        {
+          "title": "Model Weights Speculation",
+          "desc": "Speculation on X and Reddit spread that the hack could be as serious as the theft of Gemini model weights, though extent remains unconfirmed."
+        },
+        {
+          "title": "Industry Threats",
+          "desc": "Google noted multiple attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Google ka response aur action plan",
+      "lead": "",
+      "points": [
+        {
+          "title": "Law Enforcement",
+          "desc": "Google is working with law enforcement to identify the hacker."
+        },
+        {
+          "title": "Collective Defense",
+          "desc": "Countering fast-moving adversaries requires sharing threat intelligence, coordinating with partners, and raising industry bar."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Security teams blocked attacker access quickly",
+        "No unauthorized access to user or training data",
+        "No signs of model tampering reported"
+      ],
+      "limits": [
+        "Extent of stolen code remains unconfirmed",
+        "Cyberattack targeted standalone cloud testing environment"
+      ],
+      "verdict": "FBI is investigating the cyberattack on Google where code from Gemini 4 Hydrogen and Carbon models was stolen using employee credentials, though user data remains safe."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Gemini AI Code Breach Investigated by FBI",
+  "description": "FBI is investigating a cyberattack on Google where code from Gemini 4 Hydrogen and Carbon models was stolen. Read full details on the security incident.",
+  "caption": "✅ FBI is reportedly investigating the cyberattack against Google that stole code from two Gemini AI models.\n✅ The attack happened on December 24 and 25 by exploiting a vulnerability using employee credentials.\n✅ Google stated there are no signs of model tampering or unauthorized access to user data.\n✅ Gemini 4 Hydrogen and Carbon models were released in November 2026.\n\nSave this post, share with friends, and follow @ai_by_arjun_dayaveer for more updates!\n\nVisit https://deekoyaai.in and https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmya8f20000013qw0y3v9mhea",
+  "hashtags": [
+    "#GoogleGemini",
+    "#AI1News",
+    "#CyberSecurity",
+    "#FBI",
+    "#ArtificialIntelligence",
+    "#GeminiAI",
+    "#TechNews",
+    "#AIUpdates",
+    "#DeekoyaAI",
+    "#Google"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

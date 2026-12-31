@@ -2439,6 +2439,59 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-31T14:59:29.465712+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmya9ipbg00043qfotqcvjg6p",
+      "title": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+      "tokens": [
+        "agibot",
+        "built",
+        "crowds",
+        "dance",
+        "entertain",
+        "humanoid",
+        "nora",
+        "robot",
+        "unveils"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-31T15:07:52.984090+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmyadsjjt00023quc33mvw66m",
+      "title": "Guardia Civil Arrests Suspect in DGT Attack With Alleged AI Use",
+      "tokens": [
+        "alleged",
+        "arrests",
+        "attack",
+        "civil",
+        "dgt",
+        "guardia",
+        "suspect",
+        "use"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

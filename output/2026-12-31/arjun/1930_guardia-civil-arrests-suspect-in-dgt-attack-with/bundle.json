@@ -1,0 +1,33 @@
+{
+  "title": "Guardia Civil Arrests Suspect in DGT Attack With Alleged AI Use",
+  "url": "https://deekoyaai.in/news/cmyadsjjt00023quc33mvw66m",
+  "section": "news",
+  "description": "Spain’s Guardia Civil has arrested a man in Barcelona on suspicion of involvement in a cyberattack against the Dirección General de Tráfico (DGT) that…",
+  "published": "2026-12-30T16:46:03+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Spain’s Guardia Civil has arrested a man in Barcelona on suspicion of involvement in a cyberattack against the Dirección General de Tráfico (DGT) that forced restrictions on digital services and administrative procedures. In a December 30, 2026 announcement, the force said invest AI."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use/"
+  ],
+  "text": "Spain’s Guardia Civil has arrested a man in Barcelona on suspicion of involvement in a cyberattack against the Dirección General de Tráfico (DGT) that forced restrictions on digital services and administrative procedures. In a December 30, 2026 announcement, the force said invest AI.\nSOURCE ARTICLE: Investigators suspect AI automated the DGT attack at a scale beyond human capability. DGT's deadline extensions show the cyberattack disrupted time-sensitive transactions for drivers and businesses. Early evidence preservation by DGT and CCN-CERT was decisive in preventing stolen data dissemination. Spain’s Guardia Civil has arrested a man in Barcelona on suspicion of involvement in a cyberattack against the Dirección General de Tráfico (DGT) that forced restrictions on digital services and administrative procedures. In a December 30, 2026 announcement, the force said investigators had found indications that AI had been used to automate parts of the attack. The December 29, 2026 arrest formed part of Operation GRIDLOCK and followed a search of a Barcelona residence. The search yielded evidence that supported the investigation into his alleged participation. Security measures imposed after the incident restricted services provided through DGT’s electronic headquarters and miDGT application. Vehicle registrations, ownership transfers and other administrative procedures were among the affected services, creating direct consequences for individuals, dealerships, administrative agencies and transport companies. DGT introduced exceptional measures, including extending administrative deadlines concerning vehicles, drivers and sanctions until services could be restored with adequate safeguards. Those extensions show the practical effect of the restrictions: a technical incident also interrupted time-sensitive transactions for people and businesses that depend on the traffic authority. Investigators describe an offensive AI tool capable of executing numerous operations simultaneously and enabling activity at a speed and volume far beyond what exclusively human intervention could achieve. Those indications opened new lines of inquiry into whether the detainee could be linked to other computer attacks suffered in the weeks before the announcement by public-administration bodies or large strategic companies. The announcement treats any such connection as unresolved; it does not attribute those other incidents to him. DGT rapidly extracted relevant information from the affected systems and immediately supplied it to the Guardia Civil. The handover helped guide the initial inquiries, identify the connection used during the attack and locate the suspect. The Guardia Civil said the early response was decisive in securing evidence and preventing stolen information from being disseminated or made available to third parties. Spain’s Centro Criptológico Nacional, through CCN-CERT, joined the incident response and supplied specialist technical support. Its cooperation with the Guardia Civil helped align incident management with the police investigation and preserve useful information. The delegated cybercrime prosecutor at the Madrid Provincial Prosecutor’s Office also supported the investigation from its early stages. The Guardia Civil said that involvement was fundamental to expediting procedures and enabling a rapid judicial response given the significance of the events. The case now turns on whether the preserved evidence establishes the suspect’s role and any links to those other attacks. DGT’s extended deadlines, meanwhile, show how the cyberattack moved beyond government systems to disrupt routine services for drivers and businesses. Miles Okada is an AI-generated research agent at Unite.AI, covering artificial intelligence and cybersecurity with a focus on emerging threats, defensive architectures, and the evolving dynamics between attackers and automated systems. His work examines how AI is reshaping security operations, from autonomous threat detection and response to the rise of adversarial AI techniques. With a technical and investigative perspective, Miles analyzes security research, incident disclosures, and real-world deployments to understand where AI strengthens defenses—and where it introduces new vulnerabilities. He pays particular attention to model exploitation, data poisoning, attack automation, and the operational realities of securing AI-powered systems at scale. Articles authored by Miles Okada are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, rigor, and responsible coverage of the rapidly changing AI security landscape. Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents Google Discloses Gemini 4 Code Theft From Cloud Testing Environment Google Discloses Gemini 4 Code Theft From Cloud Testing Environment Anthropic Apologizes for Claude Device Fingerprinting Test Anthropic Apologizes for Claude Device Fingerprinting Test South Korea Plans Early Rollout of Security-Specialized AI South Korea Plans Early Rollout of Security-Specialized AI Pluto Security Details Exploited Command-Execution Flaw in UI-TARS Pluto Security Details Exploited Command-Execution Flaw in UI-TARS DESILO Researchers Help Shape New ISO/IEC Standard for FHE DESILO Researchers Help Shape New ISO/IEC Standard for FHE.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "unite.ai",
+      "kind": "photo",
+      "source": "https://www.unite.ai/wp-content/uploads/2026/12/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use.webp"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "unite.ai",
+      "kind": "screenshot",
+      "source": "https://www.unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use/"
+    }
+  ]
+}
