@@ -1,0 +1,37 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+  "source_url": "https://deekoyaai.in/research/cmy9qwt7f000s3qlu0bqrlwp4",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.47046v1",
+    "https://arxiv.org/pdf/2612.47046v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "DyBenchEval: Comprehensive Evaluation Suite for LLM-as-Dynamic-Benchmarker",
+  "description": "Explore DyBenchEval, a new evaluation suite across 4 domains and 7 tasks testing 11 mainstream LLMs for contamination-free dynamic benchmarking.",
+  "caption": "🤖 Researchers have introduced DyBenchEval, a comprehensive evaluation suite designed to measure LLM-as-dynamic-benchmarker performance!\n\n✅ Addresses data contamination by dynamically generating evaluation samples instead of using fixed data sets.\n✅ Features a novel seed dataset across 4 domains and 7 tasks with multi-aspect evaluation metrics.\n✅ Utilizes a cross data filling method for high-quality data augmentation to overcome data scarcity.\n✅ Tests 11 mainstream closed-source and open-source LLMs, revealing current model deficiencies.\n\nSave this post if you found this AI research breakdown helpful, share it with fellow developers, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\n🔗 Read more on https://deekoyaai.in/research/cmy9qwt7f000s3qlu0bqrlwp4 and check out cool tech merchandise on https://shop.deekoyaai.in\n\nSource: arXiv:2612.47046v1",
+  "hashtags": [
+    "#DyBenchEval",
+    "#LLMBenchmark",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#AIFresearch",
+    "#LargeLanguageModels",
+    "#DataContamination",
+    "#OpenSourceAI",
+    "#TechNews",
+    "#AIbyArjunDayaveer",
+    "#DeepLearning",
+    "#NLP"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.47046v1",
+    "https://arxiv.org/pdf/2612.47046v1",
+    "https://arxiv.org/pdf/2612.47046v1",
+    "https://arxiv.org/pdf/2612.47046v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "🤖 Researchers have introduced DyBenchEval, a comprehensive evaluation suite designed to measure LLM-as-dynamic-benchmarker performance!\n\n✅ Addresses data contamination by dynamically generating evaluation samples instead of using fixed data sets.\n✅ Features a novel seed dataset across 4 domains and 7 tasks with multi-aspect evaluation metrics.\n✅ Utilizes a cross data filling method for high-quality data augmentation to overcome data scarcity.\n✅ Tests 11 mainstream closed-source and open-source LLMs, revealing current model deficiencies.\n\nSave this post if you found this AI research breakdown helpful, share it with fellow developers, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\n🔗 Read more on https://deekoyaai.in/research/cmy9qwt7f000s3qlu0bqrlwp4 and check out cool tech merchandise on https://shop.deekoyaai.in\n\nSource: arXiv:2612.47046v1\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#DyBenchEval #LLMBenchmark #ArtificialIntelligence #MachineLearning #AIFresearch #LargeLanguageModels #DataContamination #OpenSourceAI #TechNews #AIbyArjunDayaveer #DeepLearning #NLP",
+  "caption_short": "DyBenchEval: Comprehensive Evaluation Suite for LLM-as-Dynamic-Benchmarker\n\n#DyBenchEval #LLMBenchmark #ArtificialIntelligence\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

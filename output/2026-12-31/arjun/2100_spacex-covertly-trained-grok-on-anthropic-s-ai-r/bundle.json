@@ -1,0 +1,39 @@
+{
+  "title": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way",
+  "url": "https://deekoyaai.in/news/cmyac0gi200023qyrf251wpw2",
+  "section": "news",
+  "description": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way”. This page links to…",
+  "published": "2026-12-30T16:08:40+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://casrai.org/news/spacex-grok-trained-on-anthropic-claude-access-cut-off-2026"
+  ],
+  "text": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way”\nSOURCE ARTICLE: Photo: NASA/Aubrey Gemignani / NASA Image and Video Library, Public domain (cropped). Source · Licence Engineers at Elon Musk’s SpaceX covertly used Anthropic’s AI models to train the Grok chatbot, The New York Times reported on 30 December 2026, citing current and former employees. After Anthropic complained in November, SpaceX and Tesla staff lost access to Claude. SpaceX’s own contract for Grok forbids customers to do the same thing: they may not use its output to train any AI system. The two rivals are also business partners. Anthropic has agreed to pay SpaceX’s AI unit about $3.1 billion a month for computing power once all of it is delivered. Hundreds of workers were on the projects, the report says The Times attributes its account to unnamed people and says how many support each part: Two people said SpaceX engineers had covertly trained Grok on Anthropic’s AI. Three said senior Anthropic leaders complained to SpaceX’s leaders once they learned the extent of it. SpaceX then shut off its employees’ access. Six said SpaceX closed projects that involved hundreds of workers training Grok on Anthropic’s AI. Engineers at SpaceX and Tesla, who relied on Claude for coding and other work, were told their use of Anthropic’s models would be “disabled effective immediately”. The report does not say that Tesla engineers trained Grok on Claude. The practice had gone on for more than a year, according to the Times’ interviews with more than a dozen current and former SpaceX…",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "casrai.org",
+      "kind": "photo",
+      "source": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/spacex-grok-trained-on-anthropic-claude-access-cut-off-2026-8b02.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "casrai.org",
+      "kind": "screenshot",
+      "source": "https://casrai.org/news/spacex-grok-trained-on-anthropic-claude-access-cut-off-2026"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmyac0gi200023qyrf251wpw2"
+    }
+  ]
+}

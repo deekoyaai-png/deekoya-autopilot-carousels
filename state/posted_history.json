@@ -2492,6 +2492,66 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-31T16:39:03.074283+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/tools/reduce-ai-costs",
+      "title": "Reduce Ai Costs: Coding AI tool & alternatives",
+      "tokens": [
+        "costs",
+        "reduce"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2026-12-31T16:39:22.970137+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/research/cmy9qwt7f000s3qlu0bqrlwp4",
+      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "tokens": [
+        "2026",
+        "arxiv",
+        "bosi",
+        "comprehensive",
+        "dec",
+        "dybencheval",
+        "enping",
+        "evaluation",
+        "haitao",
+        "jingye",
+        "lan",
+        "llm-as-dynamic-benchmarker",
+        "luo",
+        "maolin",
+        "measuring",
+        "pei",
+        "peng",
+        "ruyi",
+        "suite",
+        "sun",
+        "wang",
+        "wen"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

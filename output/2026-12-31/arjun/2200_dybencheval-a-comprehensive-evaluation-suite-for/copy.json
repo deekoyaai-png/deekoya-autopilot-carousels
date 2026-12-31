@@ -1,0 +1,186 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Meet DyBenchEval: New LLM Evaluation Suite",
+      "subtitle": "A comprehensive evaluation suite to measure LLM-as-dynamic-benchmarker performance across domains.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "Domains covered"
+        },
+        {
+          "value": "7",
+          "label": "Tasks included"
+        },
+        {
+          "value": "11",
+          "label": "Mainstream LLMs tested"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Introducing DyBenchEval for LLMs",
+      "lead": "Researchers have proposed DyBenchEval, a comprehensive evaluation suite designed to measure the performance of LLM-as-dynamic-benchmarker methods.",
+      "points": [
+        {
+          "title": "Dynamic Benchmarking",
+          "desc": "An essential research direction to avoid data contamination in large language models."
+        },
+        {
+          "title": "Unified Paradigm",
+          "desc": "Addresses the lack of a unified comparison framework for performance across different LLMs."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Static Benchmarks Are Failing",
+      "lead": "",
+      "points": [
+        {
+          "title": "Data Contamination Issues",
+          "desc": "Public benchmark datasets may be improperly included during the training process, leading to unreliable results."
+        },
+        {
+          "title": "Model Selection Hurdle",
+          "desc": "Lack of unified comparison hinders researchers from selecting suitable models for specific domains and tasks."
+        },
+        {
+          "title": "Restricted Domains",
+          "desc": "Most existing dynamic benchmarking works focus only on restricted domains like reasoning and code generation."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY HIGHLIGHTS",
+      "title": "What DyBenchEval Brings",
+      "stats": [
+        {
+          "value": "4 & 7",
+          "label": "Domains and tasks in seed dataset"
+        },
+        {
+          "value": "11",
+          "label": "Mainstream LLMs evaluated"
+        }
+      ],
+      "points": [
+        {
+          "title": "Novel Seed Dataset",
+          "desc": "Constructed across 4 domains and 7 tasks to kickstart robust evaluation."
+        },
+        {
+          "title": "Multi-Aspect Metrics",
+          "desc": "Includes automatic metrics for coherence, correctness, and diversity of generated evaluation samples."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Cross Data Filling Method",
+      "lead": "To overcome data scarcity problems in uncommon domains and tasks, DyBenchEval utilizes a specialized data augmentation technique.",
+      "points": [
+        {
+          "title": "Domain/Task Similarity",
+          "desc": "High-quality data augmentation leverages similarity across different task and domain levels."
+        },
+        {
+          "title": "Overcoming Scarcity",
+          "desc": "Generates robust evaluation samples even for uncommon scenarios without losing quality."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "EVALUATION METRICS",
+      "title": "Measuring Quality & Diversity",
+      "lead": "Automatic metrics look deep into the generated evaluation samples to test reliability.",
+      "points": [
+        {
+          "title": "Coherence & Correctness",
+          "desc": "Measures the respective quality of generated questions and answers simultaneously."
+        },
+        {
+          "title": "Relationship Tracking",
+          "desc": "Evaluates the relationship between the generated questions and answers for better accuracy."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "EXPERIMENTAL INSIGHTS",
+      "title": "What Tests on 11 LLMs Revealed",
+      "lead": "",
+      "points": [
+        {
+          "title": "Deficiencies Revealed",
+          "desc": "Extensive experiments on DyBenchEval revealed deficiencies in 11 mainstream closed-source and open-source LLMs."
+        },
+        {
+          "title": "Targeted Comparison",
+          "desc": "Helps guide model selection for dynamic benchmarking across different domains and tasks."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Research Access & Paper Info",
+      "lead": "",
+      "points": [
+        {
+          "title": "Authors & Affiliations",
+          "desc": "Authored by researchers from UESTC, Tsinghua University, and collaborators on arXiv."
+        },
+        {
+          "title": "Open Research",
+          "desc": "Detailed paper available on arXiv (arXiv:2612.47046v1) published on 29 Dec 2026."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Provides a unified paradigm for dynamic benchmarking",
+        "Overcomes data scarcity with cross data filling",
+        "Evaluates both open and closed-source LLMs comprehensively"
+      ],
+      "limits": [
+        "Requires advanced LLM-as-a-judge setups",
+        "Mainstream models still show notable deficiencies"
+      ],
+      "verdict": "DyBenchEval is a crucial step forward for contamination-free LLM evaluation, offering multi-domain datasets and automated metrics to test mainstream models effectively."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "DyBenchEval: Comprehensive Evaluation Suite for LLM-as-Dynamic-Benchmarker",
+  "description": "Explore DyBenchEval, a new evaluation suite across 4 domains and 7 tasks testing 11 mainstream LLMs for contamination-free dynamic benchmarking.",
+  "caption": "🤖 Researchers have introduced DyBenchEval, a comprehensive evaluation suite designed to measure LLM-as-dynamic-benchmarker performance!\n\n✅ Addresses data contamination by dynamically generating evaluation samples instead of using fixed data sets.\n✅ Features a novel seed dataset across 4 domains and 7 tasks with multi-aspect evaluation metrics.\n✅ Utilizes a cross data filling method for high-quality data augmentation to overcome data scarcity.\n✅ Tests 11 mainstream closed-source and open-source LLMs, revealing current model deficiencies.\n\nSave this post if you found this AI research breakdown helpful, share it with fellow developers, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\n🔗 Read more on https://deekoyaai.in/research/cmy9qwt7f000s3qlu0bqrlwp4 and check out cool tech merchandise on https://shop.deekoyaai.in\n\nSource: arXiv:2612.47046v1",
+  "hashtags": [
+    "#DyBenchEval",
+    "#LLMBenchmark",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#AIFresearch",
+    "#LargeLanguageModels",
+    "#DataContamination",
+    "#OpenSourceAI",
+    "#TechNews",
+    "#AIbyArjunDayaveer",
+    "#DeepLearning",
+    "#NLP"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

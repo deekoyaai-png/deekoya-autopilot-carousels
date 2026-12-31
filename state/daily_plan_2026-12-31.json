@@ -1506,7 +1506,8 @@
           "using",
           "way"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2026-12-31/arjun/2100_spacex-covertly-trained-grok-on-anthropic-s-ai-r"
       },
       {
         "slot_index": 9,

@@ -3,133 +3,117 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Reduce AI Costs Tool Launch",
-      "subtitle": "Apne codebase ko scan karo aur AI inference costs ko reduce karo.",
+      "title": "Reduce AI Costs tool launch",
+      "subtitle": "Apne codebase ko scan karo aur AI inference costs bachao.",
       "stats": [
         {
           "value": "Free",
-          "label": "Tool Cost"
+          "label": "Open source CLI"
         },
         {
           "value": "44",
-          "label": "GitHub Stars"
+          "label": "GitHub stars"
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
-      "title": "Reduce AI Costs Open-Source Tool",
-      "lead": "Ek naya open-source AI tool jo aapke codebase ko locally scan karta hai aur cheaper inference par switch karke monthly savings estimate karta hai.",
+      "title": "Reduce AI Costs open-source tool",
+      "lead": "Ek naya open-source AI tool jo coding category me aya hai. Yeh local codebase scan karta hai aur monthly savings estimate karta hai.",
       "points": [
         {
-          "title": "Local Codebase Scan",
-          "desc": "Apne code ko locally scan karke model compatibility check karo bina kisi hassle ke."
+          "title": "Local Scan",
+          "desc": "Apne codebase ko locally scan karo bina kisi hassle ke."
         },
         {
-          "title": "Free CLI & Agent Skill",
-          "desc": "Ye tool Free CLI aur agent skill ke form me available hai bina kisi API key requirement ke."
+          "title": "Model Compatibility",
+          "desc": "Check karo ki kaunsa model compatible hai switching ke liye."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Save Big On AI Inference",
+      "title": "Cheaper inference par switch karo",
       "lead": "",
       "points": [
         {
           "title": "Volume Discounts",
-          "desc": "Ye customers ki demand ko combine karke direct AI labs ke sath volume discounts negotiate karte hain."
+          "desc": "Customers ki demand combine karke AI labs se direct volume discounts negotiate kiye jate hain."
         },
         {
-          "title": "GitHub Popularity",
-          "desc": "GitHub par cheaper-inference/reduce-ai-costs repository ko 44 stars mil chuke hain."
+          "title": "No API Key Required",
+          "desc": "Yeh tool use karne ke liye kisi API key ki zarurat nahi hai."
         }
       ]
     },
     {
       "type": "stats_image",
       "kicker": "KEY DETAILS",
-      "title": "Tool Features & Stats",
+      "title": "GitHub aur repository stats",
       "stats": [
         {
           "value": "44",
-          "label": "GitHub Stars"
-        },
-        {
-          "value": "Free",
-          "label": "Tool & CLI Access"
+          "label": "GitHub stars recorded"
         }
       ],
       "points": [
         {
           "title": "Repository Topics",
-          "desc": "Is repo ke main topics agent-skills, anthropic aur cheaper-inference hain."
-        }
-      ]
-    },
-    {
-      "type": "image_points",
-      "kicker": "KAAM KAISE KARTA HAI?",
-      "title": "Simple Codebase Scanning",
-      "lead": "",
-      "points": [
-        {
-          "title": "Compatibility Check",
-          "desc": "Check karo ki kaunse models aapke codebase ke sath compatible hain."
-        },
-        {
-          "title": "Monthly Savings Estimate",
-          "desc": "Cheaper inference par switch karne se aapke kitne paise bachenge, uska estimate lagao."
+          "desc": "Yeh tool agent-skills, anthropic aur cheaper-inference topics ke sath listed hai."
         }
       ]
     },
     {
       "type": "image_points",
       "kicker": "FEATURES",
-      "title": "No API Key Required",
+      "title": "Free CLI aur Agent Skill",
       "lead": "",
       "points": [
         {
-          "title": "No API Key Needed",
-          "desc": "Bina kisi API key ke aap is tool ko easily use kar sakte hain."
+          "title": "Free CLI",
+          "desc": "Free command line interface available hai codebase scanning ke liye."
         },
         {
-          "title": "Open Source Code",
-          "desc": "Pura code GitHub par available hai jisse transparency milti hai."
+          "title": "Agent Skill",
+          "desc": "Agent skill support milta hai smooth workflow ke liye."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Codebase scanning aur savings",
+      "lead": "",
+      "points": [
+        {
+          "title": "Estimate Savings",
+          "desc": "Cheaper Inference par switch karne par monthly savings kitni hogi, uska estimate lagao."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "KYUN IMPORTANT HAI?",
-      "title": "Impact For Developers",
+      "kicker": "WHY IT MATTERS",
+      "title": "Developers aur businesses ke liye fayda",
       "lead": "",
       "points": [
         {
           "title": "Cost Cutting",
-          "desc": "Developers aur companies apne AI development ka kharcha kam kar sakte hain."
-        },
-        {
-          "title": "Efficient Workflow",
-          "desc": "Free CLI aur agent skill se development workflow aur asaan ho jata hai."
+          "desc": "AI inference costs ko kam karne ka ek asan tarika milta hai."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "PRICING · ACCESS",
-      "title": "Free Access Details",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Bilkul free tool hai",
       "lead": "",
       "points": [
         {
-          "title": "Listed As Free",
-          "desc": "Ye tool puri tarah se free listed hai aur GitHub par available hai."
-        },
-        {
-          "title": "Detailed Prices",
-          "desc": "Detailed prices official site se abhi check nahi kiye gaye hain."
+          "title": "Free Pricing",
+          "desc": "Tool ko free list kiya gaya hai GitHub repository par cheaper-inference/reduce-ai-costs."
         }
       ]
     },
@@ -138,33 +122,34 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Puri tarah se free CLI aur agent skill",
-        "Local codebase scanning bina API key ke",
-        "Cheaper inference par monthly savings estimate"
+        "Free CLI aur agent skill available hai",
+        "Koi API key required nahi hai",
+        "Local codebase scan aur savings estimate milta hai"
       ],
       "limits": [
-        "Detailed pricing official site par abhi pending hai"
+        "Detailed official prices abhi check nahi kiye gaye hain"
       ],
-      "verdict": "Agar aap AI inference costs kam karna chahte hain, toh Reduce Ai Costs ek behtareen open-source tool hai jo free me available hai."
+      "verdict": "Agar aap AI inference par zyada kharch kar rahe ho, toh Reduce AI Costs ek badiya open-source tool hai codebase scan karke savings check karne ke liye."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Reduce AI Costs Tool: Scan Codebase & Save Money",
-  "description": "Reduce Ai Costs ek open-source AI tool hai jo codebase scan karke cheaper inference par savings estimate karta hai. Free CLI aur agent skill available.",
-  "caption": "🚀 AI inference costs se pareshan ho? Check out Reduce Ai Costs, ek naya open-source tool!\n\n✅ Codebase ko locally scan karo aur model compatibility check karo\n✅ Cheaper inference par switch karke monthly savings estimate karo\n✅ Free CLI aur agent skill, koi API key required nahi\n✅ GitHub par available, 44 stars ke sath\n\n💾 Save karo ye post agar AI cost bachani hai!\n🔄 Share karo apne developer dosto ke sath!\n📲 Follow @deekoya_ai for daily AI updates!\n\nVisit: https://deekoyaai.in/tools/reduce-ai-costs and https://shop.deekoyaai.in\nSource: cheaperinference.com",
+  "seo_title": "Reduce AI Costs Tool: Open Source CLI to Save Money on AI Inference",
+  "description": "Reduce AI Costs ek naya open-source AI tool hai jo local codebase scan karke monthly savings estimate karta hai. Jane features aur pricing.",
+  "caption": "Coding karte ho aur AI costs se pareshan ho? Yeh naya open-source tool try karo!\n\n✅ Local codebase scan aur model compatibility check karo\n✅ Cheaper Inference par switching se monthly savings estimate karo\n✅ Free CLI aur agent skill bina kisi API key ke\n✅ GitHub par cheaper-inference/reduce-ai-costs naam se available\n\nSave karo yeh post agar pasand aai, apne developer dosto ke sath share karo, aur follow karo @deekoya_ai for more updates!\n\n🔗 Tools aur details ke liye visit karo: https://deekoyaai.in/tools/reduce-ai-costs\n🛒 Merchandise ke liye: https://shop.deekoyaai.in\nSource: cheaperinference.com\n\n#ReduceAICosts #AITools #Coding #OpenSource #DeveloperTools #TechNews #AIInference #TechHinglish #DeekoyaAI",
   "hashtags": [
-    "#ReduceAiCosts",
+    "#ReduceAICosts",
     "#AITools",
+    "#Coding",
     "#OpenSource",
     "#DeveloperTools",
-    "#ArtificialIntelligence",
     "#TechNews",
-    "#Coding",
+    "#AIInference",
+    "#TechHinglish",
     "#DeekoyaAI",
-    "#AIIndia",
-    "#Inference"
+    "#Python",
+    "#ArtificialIntelligence"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"

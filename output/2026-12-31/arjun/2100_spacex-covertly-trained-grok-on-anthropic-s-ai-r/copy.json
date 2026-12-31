@@ -1,0 +1,171 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "SpaceX covertly trained Grok on Anthropic AI",
+      "subtitle": "Engineers used Claude for Grok training, report says, despite own terms ban",
+      "stats": [
+        {
+          "value": "$3.1B",
+          "label": "Monthly payment for computing power"
+        },
+        {
+          "value": "November",
+          "label": "When Anthropic complained"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "SpaceX used Anthropic AI for Grok",
+      "lead": "Engineers at Elon Musk’s SpaceX covertly used Anthropic’s AI models to train the Grok chatbot, according to a report citing current and former employees.",
+      "points": [
+        {
+          "title": "Covert training",
+          "desc": "Engineers at SpaceX covertly trained Grok on Anthropic’s AI models over more than a year."
+        },
+        {
+          "title": "The New York Times report",
+          "desc": "The account was reported citing current and former employees and more than a dozen interviews."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why this news is trending everywhere",
+      "lead": "",
+      "points": [
+        {
+          "title": "Anthropic complaint",
+          "desc": "Senior Anthropic leaders complained to SpaceX’s leaders in November once they learned the extent of the training."
+        },
+        {
+          "title": "Access shut off",
+          "desc": "After the complaint, SpaceX and Tesla staff lost access to Claude and projects involving hundreds of workers were closed."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY NUMBERS",
+      "title": "The scale behind the partnership",
+      "stats": [
+        {
+          "value": "$3.1B",
+          "label": "Monthly computing power payment"
+        }
+      ],
+      "points": [
+        {
+          "title": "Business partners",
+          "desc": "Anthropic has agreed to pay SpaceX’s AI unit about $3.1 billion a month for computing power once delivered."
+        },
+        {
+          "title": "Hundreds of workers",
+          "desc": "The report says hundreds of workers were involved across the projects."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT HAPPENED",
+      "title": "Engineers relied on Claude",
+      "lead": "",
+      "points": [
+        {
+          "title": "Coding and other work",
+          "desc": "Engineers at SpaceX and Tesla relied on Claude for coding and other work before access was disabled."
+        },
+        {
+          "title": "Tesla staff impact",
+          "desc": "Tesla engineers used Claude for work, though the report does not say that Tesla engineers trained Grok on Claude."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "RULES & TERMS",
+      "title": "Ban on training AI systems",
+      "lead": "",
+      "points": [
+        {
+          "title": "Grok terms forbid it",
+          "desc": "SpaceX’s own contract for Grok forbids customers to use its output to train any AI system."
+        },
+        {
+          "title": "Immediate disablement",
+          "desc": "Engineers were told their use of Anthropic’s models would be disabled effective immediately."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & TIMELINE",
+      "title": "What the report revealed",
+      "lead": "",
+      "points": [
+        {
+          "title": "Over a year of practice",
+          "desc": "The practice had gone on for more than a year according to interviews with current and former SpaceX personnel."
+        },
+        {
+          "title": "Projects closed",
+          "desc": "SpaceX closed projects that involved hundreds of workers training Grok on Anthropic’s AI."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · PARTNERSHIP",
+      "title": "The business relationship",
+      "lead": "",
+      "points": [
+        {
+          "title": "Computing power deal",
+          "desc": "The two rivals remain business partners as Anthropic agreed to pay billions for SpaceX computing power."
+        },
+        {
+          "title": "Access revoked",
+          "desc": "Staff lost access to Claude immediately following complaints from Anthropic leadership."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "SpaceX secured massive computing power partnerships",
+        "Engineers utilized advanced models for coding work"
+      ],
+      "limits": [
+        "Training models on rival AI violated norms",
+        "Access to Claude was abruptly disabled"
+      ],
+      "verdict": "SpaceX covertly trained Grok on Anthropic AI over a year, leading to complaints, closed projects, and revoked access despite their massive business partnership."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "SpaceX Covertly Trained Grok on Anthropic AI, Report Says",
+  "description": "Report reveals SpaceX engineers covertly trained Grok on Anthropic AI models over a year before access was shut off following complaints.",
+  "caption": "SpaceX covertly trained Grok on Anthropic’s AI models, a recent report reveals.\n\n✅ Engineers used Claude for coding and training over a year\n✅ Anthropic leaders complained in November after learning the extent\n✅ SpaceX shut off employee access to Claude immediately\n✅ Anthropic agreed to pay SpaceX about $3.1 billion a month for computing power\n\nSave and share this update! Follow @ai_by_arjun_dayaveer for more tech news.\n\nRead more: https://deekoyaai.in/news/cmyac0gi200023qyrf251wpw2\nStore: https://shop.deekoyaai.in\nSource URL: https://deekoyaai.in/news/cmyac0gi200023qyrf251wpw2",
+  "hashtags": [
+    "#SpaceX",
+    "#Grok",
+    "#Anthropic",
+    "#ElonMusk",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#MachineLearning",
+    "#Claude",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,5 +1,5 @@
-Reduce AI Costs Tool: Scan Codebase & Save Money
+Reduce AI Costs Tool: Open Source CLI to Save Money on AI Inference
 
-#ReduceAiCosts #AITools #OpenSource
+#ReduceAICosts #AITools #Coding
 https://deekoyaai.in
 https://shop.deekoyaai.in
