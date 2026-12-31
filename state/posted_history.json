@@ -2415,6 +2415,30 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2026-12-31T12:36:06.774642+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/top-10-free-ai-image-generators-compared-for-2026",
+      "title": "Top 10 Free AI Image Generators Compared for 2026",
+      "tokens": [
+        "2026",
+        "compared",
+        "free",
+        "generators",
+        "image",
+        "top"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

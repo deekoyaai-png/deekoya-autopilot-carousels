@@ -136,7 +136,13 @@
       "source": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/b60d462e534637920bc30b85908c711f324dfbf9-5760x3240.jpg"
     },
     {
-      "path": "shot_1.png",
+      "path": "img_01.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/top-10-free-ai-image-generators-compared-for-2026/opengraph-image"
+    },
+    {
+      "path": "shot_2.png",
       "caption": "higgsfield.ai",
       "kind": "screenshot",
       "source": "https://higgsfield.ai/blog/best-free-ai-image-generators"
