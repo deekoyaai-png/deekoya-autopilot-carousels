@@ -2172,6 +2172,14 @@
       "step": "container",
       "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AMTlbiw34q82kY2K514YszU\"}}",
       "recorded_at": "2026-12-31T22:11:03.279729+05:30"
+    },
+    "2026-12-31|arjun|22:00|facebook_reel": {
+      "status": "error",
+      "attempts": 1,
+      "last_attempt": "2026-12-31T22:10:57.385087+05:30",
+      "step": "start",
+      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AeCikxu_-tM-6iNW6PaSYBO\"}}",
+      "recorded_at": "2026-12-31T22:11:08.910025+05:30"
     }
   }
 }
