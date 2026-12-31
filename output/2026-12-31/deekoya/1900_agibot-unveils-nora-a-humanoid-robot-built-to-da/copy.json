@@ -1,0 +1,178 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AGIBOT introduces NORA humanoid robot",
+      "subtitle": "World's first embodied AI idol designed to dance and entertain crowds.",
+      "stats": [
+        {
+          "value": "5.7 ft",
+          "label": "Robot height"
+        },
+        {
+          "value": "108 lbs",
+          "label": "Robot weight"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "AGIBOT ne launch ki NORA",
+      "lead": "AGIBOT ne December 29 ko NORA naam ka humanoid robot unveil kiya hai jo live entertainment aur brand promotions ke liye banaya gaya hai.",
+      "points": [
+        {
+          "title": "First hyper-humanoid",
+          "desc": "Isse company ka pehla hyper-humanoid aur world ka pehla embodied AI idol bataya gaya hai."
+        },
+        {
+          "title": "Virtual idol experience",
+          "desc": "Yeh virtual idol experience ko real world mein lane ke liye design kiya gaya concept robot hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Dance aur expressions mein dum",
+      "lead": "",
+      "points": [
+        {
+          "title": "Advanced facial expressions",
+          "desc": "Head mein 29 degrees of freedom aur 40 groups se zyada artificial facial muscles hain."
+        },
+        {
+          "title": "Quick response time",
+          "desc": "Yeh 30 se zyada facial expressions generate kar sakti hai jiska response time 200 milliseconds se kam hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY SPECS & NUMBERS",
+      "title": "Technical capabilities aur accuracy",
+      "stats": [
+        {
+          "value": "97.31%",
+          "label": "Sound direction accuracy"
+        },
+        {
+          "value": "99.33%",
+          "label": "Chinese wake words accuracy"
+        }
+      ],
+      "points": [
+        {
+          "title": "WITA-Omni AI model",
+          "desc": "Yeh AI model speech, gaze, gesture aur facial expressions ko manage karta hai."
+        },
+        {
+          "title": "Full-duplex communication",
+          "desc": "NORA ek sath sun aur respond kar sakti hai, jiska average response time November mein around 600ms tha."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DESIGN & MOVEMENTS",
+      "title": "Lightweight body aur complex stunts",
+      "lead": "",
+      "points": [
+        {
+          "title": "BioForm architecture",
+          "desc": "Isme titanium-magnesium alloy skeleton, 3D microlattice artificial muscles aur flexible textile skin shamil hai."
+        },
+        {
+          "title": "Dual-rotation waist",
+          "desc": "Yeh feature deep backbends aur torso movement ko support karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DANCE & GESTURES",
+      "title": "Ballet se lekar piano tak",
+      "lead": "",
+      "points": [
+        {
+          "title": "Dance repertoire",
+          "desc": "NORA ke dances mein ballet, flamenco, waltz, Latin aur pop shamil hain."
+        },
+        {
+          "title": "Dexterous hands",
+          "desc": "GO-3 Preview powered hands se yeh 40 se zyada gestures kar sakti hai jisme handshakes aur piano bajana shamil hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "TARGET MARKETS",
+      "title": "Kahan use hogi NORA?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Theme parks & malls",
+          "desc": "AGIBOT ise theme parks, shopping malls aur brand showrooms mein use karne ka soch raha hai."
+        },
+        {
+          "title": "Visitor engagement",
+          "desc": "Yeh visitors ke sath individual interact karegi aur promotional events mein company representative banegi."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Commercial launch aur competitors",
+      "lead": "",
+      "points": [
+        {
+          "title": "Commercial version in 2027",
+          "desc": "Company 2027 mein commercial version laane ki plan kar rahi hai aur partnerships ke liye baat kar rahi hai."
+        },
+        {
+          "title": "Market competition",
+          "desc": "Iska muqabla UBTECH aur LimX Dynamics jaise players se hoga jinke products already market mein hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Advanced facial expressions aur 200ms se kam response time",
+        "WITA-Omni model ke sath full-duplex communication",
+        "Ballet aur pop jese dance forms aur dexterous hands"
+      ],
+      "limits": [
+        "NORA abhi ek concept model hai",
+        "Commercial price aur delivery schedule announce nahi hua hai",
+        "Memory storage aur user tracking details abhi clear nahi hain"
+      ],
+      "verdict": "AGIBOT ki NORA entertainment aur brand promotions ke liye ek shandar embodied AI idol concept hai, jiska commercial success 2027 launch ke baad hi pata chalega."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "AGIBOT Unveils NORA Humanoid Robot Built to Dance And Entertain",
+  "description": "AGIBOT unveiled NORA, a 5.7-foot humanoid robot designed for live entertainment, dancing, and brand promotions, with a commercial version planned for 2027.",
+  "caption": "AGIBOT ne unveil kiya hai NORA ek naya humanoid robot jo dance aur entertainment ke liye banaya gaya hai!\n\n✅ NORA ki height 5.7 feet aur weight 108 pounds hai\n✅ Isme WITA-Omni AI model aur 20-microphone array hai\n✅ Yeh ballet, flamenco aur pop jaise dance forms perform kar sakti hai\n✅ Commercial version 2027 mein aane ki ummeed hai\n\nSave karo yeh post aur share karo tech lovers ke sath!\nFollow @deekoya_ai for more AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmya9ipbg00043qfotqcvjg6p",
+  "hashtags": [
+    "#AGIBOT",
+    "#NORA",
+    "#HumanoidRobot",
+    "#EmbodiedAI",
+    "#Robotics",
+    "#AIInnovation",
+    "#TechNews",
+    "#AIIDol",
+    "#FutureTech",
+    "#DeekoyaAI",
+    "#AINews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

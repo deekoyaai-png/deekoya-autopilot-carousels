@@ -1,0 +1,24 @@
+🤖 EchoCUA is here to accelerate computer-use agents through lossless token speculation and adaptive screenshot handling!
+
+✅ Delivers a 1.55x-3.09x decoding speedup over autoregressive baselines
+✅ Reduces end-to-end task time by 39.7% to 53.8%
+✅ Reuses earlier responses and uses a lightweight draft model for speculation
+✅ Eliminates idle GPU time during interface updates while maintaining task success rates
+
+💾 Save this post and share with fellow AI researchers!
+🔔 Follow @deekoya_ai for daily AI updates.
+
+🌐 https://deekoyaai.in
+🛒 https://shop.deekoyaai.in
+📌 Source: https://deekoyaai.in/research/cmy9qwt6m000i3qlup0sz9qij
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#EchoCUA #ComputerUseAgents #ArtificialIntelligence #AIReporter #MachineLearning #TechNews #DeekoyaAI #ResearchPaper #LLM #Inference

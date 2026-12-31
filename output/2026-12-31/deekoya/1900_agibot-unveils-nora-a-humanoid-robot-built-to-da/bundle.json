@@ -1,0 +1,33 @@
+{
+  "title": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+  "url": "https://deekoyaai.in/news/cmya9ipbg00043qfotqcvjg6p",
+  "section": "news",
+  "description": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”. This page links to the…",
+  "published": "2026-12-30T14:09:00+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot"
+  ],
+  "text": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds”\nSOURCE ARTICLE: AGIBOT unveiled NORA, a 5.7-foot (1.74-meter) humanoid robot designed for live entertainment and brand promotions, on December 29. The company plans to introduce a commercial version in 2027 and is already inviting businesses to discuss potential partnerships.Described as its first “hyper-humanoid” and the “world’s first embodied AI idol,” NORA is all about bringing the virtual idol experience into the real world. It’s a concept robot capable of dancing, interacting with audiences and representing brands at events.Facial expressions bring NORA closer to human interactionNORA’s head has 29 degrees of freedom and over 40 groups of artificial facial muscles. AGIBOT stated this enables over 30 facial expressions to be generated with a response time of less than 200 milliseconds.The robot utilizes WITA-Omni (an AI model), which manages speech, gaze, gesture and facial expression. It was introduced at AGIBOT’s Innovation Day in October. The model supports full-duplex communication, allowing NORA to listen and respond simultaneously.AGIBOT reported an average response time of around 600 milliseconds in November, with its best performance reaching 400 milliseconds.A 20-microphone array is used to identify the direction of the voices and focus on individual speakers. The firm claims 97.31 percent accuracy in sound direction recognition and 99.33 percent accuracy in recognizing Chinese wake words. Six cameras and LiDAR provide environmental awareness.NORA can also remember details from earlier conversations. However, the robotics firm has not explained how it will remember old users or how it deals with the information it stores.Lightweight construction of humanoid robot supports complex movementsNORA stands 5.7 feet tall and weighs approximately 108 pounds (49 kg). Its BioForm architecture combines a titanium-magnesium alloy skeleton, 3D microlattice artificial muscles and flexible textile skin.Its actuators provide a peak thrust of 1,800 pounds-force (8,000 newtons) at 21.7 inches (550 mm) per second. It has a dual-rotation waist to facilitate deep backbends and torso movement.The robot can have up to 103 degrees of freedom when equipped with AGIBOT’s dexterous hands, each featuring 21 degrees of freedom. It is powered by the GO-3 Preview, and the hands can perform over 40 gestures, including handshakes and playing the piano.NORA’s advertised dance repertoire includes ballet, flamenco, waltz, Latin and pop. AGIBOT has not revealed how much of its performances would need advanced programming or human supervision.First, the silence. Then, the strike.Grace meets precision as NORA turns martial arts into cinematic performance.#AGIBOT #NORA #EmbodiedAI #Robotics pic.twitter.com/UWxh36xcMg— AGIBOT (@AGIBOTofficial) December 29, 2026Theme parks and retail stores are initial targetsAGIBOT sees theme parks, shopping malls and brand showrooms as potential markets. NORA could be used to interact with visitors, to engage with them individually and to act as a company representative during promotional events.“In a factory, the value of a robot is often measured by how efficiently it completes a task. In entertainment, the robot itself can be the reason people come to visit,” said Wang Chuang, AGIBOT partner, senior vice president and president of its general-purpose humanoid business.The company already has a track record of deploying robots in public spaces. In September, it began deploying over 300 robots at Chimelong Spaceship Park in Zhuhai. It also reported that 100 X2 humanoids are operating in ASD retail stores.Commercial version expected in 2027AGIBOT will be up against the other companies that are developing humanoids for customer interaction.UBTECH launched its UWORLD U1 series in June with 88 degrees of freedom and prices ranging from 119,800 to 990,000 yuan. LimX Dynamics launched Luna, a 5.2-foot (1.6-meter) humanoid designed for shopping malls and live events, in May at 298,000 yuan.NORA remains a concept model. AGIBOT has yet to announce its commercial price, delivery schedule, or intended markets.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "interestingengineering.com",
+      "kind": "photo",
+      "source": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/NORA.jpg"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "interestingengineering.com",
+      "kind": "screenshot",
+      "source": "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot"
+    }
+  ]
+}

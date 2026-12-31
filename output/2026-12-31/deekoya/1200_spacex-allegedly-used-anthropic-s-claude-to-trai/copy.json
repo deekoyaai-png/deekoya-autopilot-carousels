@@ -1,0 +1,165 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "SpaceX ne train kiya Grok Claude se?",
+      "subtitle": "Secret AI training ka bada khulasa media report me aaya samne.",
+      "stats": [
+        {
+          "value": "$120.5B",
+          "label": "Computing power deals value"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "SpaceX aur Claude ka connection",
+      "lead": "Ek media report ke mutabiq, SpaceX engineers ne Anthropic ke AI models ka use karke Grok chatbot ko train kiya.",
+      "points": [
+        {
+          "title": "Secret training",
+          "desc": "SpaceX engineers ne chhup kar Anthropic ke AI models ka istemal kiya."
+        },
+        {
+          "title": "Grok chatbot",
+          "desc": "Is AI model ka use Elon Musk ki company ke Grok chatbot ki training ke liye hua."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Achanak kyu band hua access?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Anthropic ki complaint",
+          "desc": "Anthropic dwara shikayat kiye jane ke baad staff access last month cut off kar diya gaya."
+        },
+        {
+          "title": "Media report khulasa",
+          "desc": "Wednesday ko aayi ek media report me is baat ka khulasa hua hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BIG NUMBERS",
+      "title": "Business deals aur compute power",
+      "stats": [
+        {
+          "value": "$120.5B",
+          "label": "Compute power deals worth"
+        }
+      ],
+      "points": [
+        {
+          "title": "Renting power",
+          "desc": "Anthropic, Elon Musk ki company se computing power rent par leti hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT HAPPENED",
+      "title": "Engineers ne kiya secret use",
+      "lead": "",
+      "points": [
+        {
+          "title": "No official approval",
+          "desc": "SpaceX engineers ne bina official knowledge ke Claude ka use kiya."
+        },
+        {
+          "title": "Immediate action",
+          "desc": "Shikayat milte hi company ne staff ka access turant hataya."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DEEP DIVE",
+      "title": "Partnership aur deals ka sach",
+      "lead": "",
+      "points": [
+        {
+          "title": "Computing deals",
+          "desc": "Donho companies ke beech $120.5 billion tak ki computing power deals hain."
+        },
+        {
+          "title": "Business relations",
+          "desc": "Is high-value partnership ke bawajood internal use ko lekar vivad hua."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT",
+      "title": "AI industry par iska asar",
+      "lead": "",
+      "points": [
+        {
+          "title": "Strict monitoring",
+          "desc": "Competitor AI tools ke internal use par ab aur sakht nazar rakhi jayegi."
+        },
+        {
+          "title": "Policy check",
+          "desc": "Companies ab apne engineers ke liye AI tool usage policies ko review kar rahi hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access aur current status",
+      "lead": "",
+      "points": [
+        {
+          "title": "Access cut off",
+          "desc": "Grok training ke liye use ho raha staff access pichle mahine se band hai."
+        },
+        {
+          "title": "No India impact",
+          "desc": "Is specific internal incident ka India ke users par koi direct asar nahi hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "High-value compute deals between firms",
+        "Quick action taken after complaints"
+      ],
+      "limits": [
+        "Unauthorized internal model usage",
+        "Access revoked by Anthropic"
+      ],
+      "verdict": "SpaceX engineers ka Anthropic ke Claude ko Grok training ke liye use karna ek bada khulasa hai, jiske baad access turant band kar diya gaya."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "SpaceX Allegedly Used Anthropic Claude To Train Grok | Deekoya AI",
+  "description": "SpaceX engineers allegedly used Anthropic's Claude AI models to train the Grok chatbot before access was cut off. Read full details on Deekoya AI.",
+  "caption": "SpaceX engineers ne reportedly Anthropic ke Claude AI ka use karke Grok chatbot ko train kiya tha! 🚀\n\n✅ SpaceX staff ka access complaint ke baad last month cut off hua\n✅ Anthropic Elon Musk ki company se $120.5B tak ke compute deals rent karti hai\n✅ Media report me hua secret AI training ka bada khulasa\n✅ Aise hi sabhi latest AI updates ke liye follow karein @deekoya_ai\n\nSave this post and share with tech friends!\nVisit https://deekoyaai.in and store https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmyahfabn00093qpe3mgv9mi9",
+  "hashtags": [
+    "#SpaceX",
+    "#Grok",
+    "#Anthropic",
+    "#ClaudeAI",
+    "#ElonMusk",
+    "#Aizawa",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AINews",
+    "#MachineLearning",
+    "#TechUpdates"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

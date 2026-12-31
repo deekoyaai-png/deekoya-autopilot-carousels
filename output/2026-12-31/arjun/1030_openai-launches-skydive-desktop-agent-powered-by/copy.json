@@ -1,0 +1,174 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "OpenAI Launches Skydive Desktop Agent",
+      "subtitle": "Powered by GPT-6.1 Terra for Mac and Windows",
+      "stats": [
+        {
+          "value": "17x",
+          "label": "Faster than previous features"
+        },
+        {
+          "value": "2 mins",
+          "label": "Benchmark task completion time"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "ChatGPT Desktop App Me New Agent",
+      "lead": "OpenAI ne Skydive launch kiya hai - ek real-time desktop AI agent interface jo Mac aur Windows par available hai.",
+      "points": [
+        {
+          "title": "Live Desktop Video",
+          "desc": "Static screenshots ki jagah live video feed aur streaming voice commands use karta hai."
+        },
+        {
+          "title": "Supervised Copilot",
+          "desc": "Ye unattended autopilot nahi hai, balki ek real-time copilot hai jise user actively supervise karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Speed Aur Live Video Streaming",
+      "lead": "",
+      "points": [
+        {
+          "title": "Underlying Infrastructure Upgrade",
+          "desc": "GPT-6.1 Terra par run hota hai, jisme static images ki jagah continuous video streaming use hoti hai."
+        },
+        {
+          "title": "Voice and Action Integration",
+          "desc": "Streaming voice commands accept karta hai aur user ke bolte hi actions execute karna shuru kar deta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "Speed Me Massive Improvement",
+      "stats": [
+        {
+          "value": "17x",
+          "label": "Faster reaction speed"
+        },
+        {
+          "value": "31",
+          "label": "Red team security findings"
+        }
+      ],
+      "points": [
+        {
+          "title": "11 Minutes se 2 Minutes",
+          "desc": "Jo benchmark tasks pehle 11 minutes lete the, wo ab roughly 2 minutes me complete ho jate hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES & HOW IT WORKS",
+      "title": "Clicks, Typing, Aur On-Screen Drawing",
+      "lead": "",
+      "points": [
+        {
+          "title": "App Navigation",
+          "desc": "Buttons click karna, text enter karna, aur applications ke beech switch karna handle karta hai."
+        },
+        {
+          "title": "Visual Aid",
+          "desc": "User ke poochne par screen par directly draw ya circle karke settings ya buttons dikha sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CONTROLS & ACCESSIBILITY",
+      "title": "Human Input Prioritization",
+      "lead": "",
+      "points": [
+        {
+          "title": "Full User Control",
+          "desc": "Ari Weinstein ke mutabiq, tool agent actions par human input ko prioritize karta hai."
+        },
+        {
+          "title": "Assistive Benefits",
+          "desc": "Intent-based voice control motor skill challenges wale users ke liye helpful hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "KAHAN USE HOTA HAI?",
+      "title": "Use Cases Aur Business Impact",
+      "lead": "",
+      "points": [
+        {
+          "title": "Manual Workflows",
+          "desc": "Email data CRM me rekey karna, call records update karna, aur internal databases me logging ke liye ideal."
+        },
+        {
+          "title": "Software Onboarding",
+          "desc": "Call centers jaise high-turnover settings me new hires ko software navigation sikhane ke liye cost-effective."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Availability Aur Enterprise Status",
+      "lead": "",
+      "points": [
+        {
+          "title": "Platform Rollout",
+          "desc": "Mac par launch hone ke baad Dec 18 ko Windows par expand kiya gaya."
+        },
+        {
+          "title": "Enterprise Plan",
+          "desc": "OpenAI ne abhi tak apne Enterprise plan ko Skydive ke liye eligible list nahi kiya hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "17x faster execution speed on desktop tasks",
+        "Live video stream and voice command support",
+        "Great for software training and manual workflows"
+      ],
+      "limits": [
+        "Requires continuous human supervision",
+        "Security risks and prompt injection findings",
+        "Not suited for unattended high-volume automation"
+      ],
+      "verdict": "Skydive ek fast desktop copilot hai jo live video aur voice commands se tasks 17x faster karta hai, par ye active human supervision aur careful security evaluation mangta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "OpenAI Launches Skydive Desktop Agent Powered by GPT-6.1 Terra",
+  "description": "OpenAI has introduced Skydive, a real-time desktop AI agent interface powered by GPT-6.1 Terra for Mac and Windows, operating 17x faster.",
+  "caption": "🚀 OpenAI ne launch kiya hai Skydive - ek real-time desktop AI agent interface jo ChatGPT desktop app me Mac aur Windows ke liye available hai!\n\n✅ Powered by GPT-6.1 Terra, ye live desktop video aur streaming voice commands use karta hai.\n✅ Purane features se 17x faster hai, jisse 11-minute tasks ab sirf 2 minutes me hote hain.\n✅ Screen par direct draw karke buttons dikha sakta hai aur clicks/typing perform kar sakta hai.\n✅ Call center onboarding aur manual administrative workflows ke liye ideal hai.\n\n💾 Save this post for future AI updates!\n🔄 Share with tech friends.\n📲 Follow @ai_by_arjun_dayaveer for daily AI news.\n\nRead more: https://deekoyaai.in/posts/openai-launches-skydive-desktop-agent-powered-by-gpt-6-1-terra\nShop AI gear: https://shop.deekoyaai.in\nSource: siliconangle.com",
+  "hashtags": [
+    "#OpenAI",
+    "#Skydive",
+    "#GPT61Terra",
+    "#AIAgent",
+    "#ChatGPT",
+    "#DesktopAI",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#AIPodcast",
+    "#DeekoyaAI",
+    "#IndiaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

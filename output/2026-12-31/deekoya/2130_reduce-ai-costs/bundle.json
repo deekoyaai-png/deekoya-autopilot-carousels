@@ -1,0 +1,54 @@
+{
+  "title": "Reduce Ai Costs",
+  "url": "https://deekoyaai.in/tools/reduce-ai-costs",
+  "section": "tools",
+  "description": "Reduce Ai Costs is an AI tool for coding. Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper…",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper Inference. Free CLI and agent skill. No API key required."
+    },
+    {
+      "heading": "What is Reduce Ai Costs ?",
+      "text": "Reduce Ai Costs is an open-source AI tool in the Coding category: Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper Inference. Free CLI and agent skill. No API key required. The code is on GitHub at cheaper-inference/reduce-ai-costs, where it had 44 stars when we last checked. Repository topics: agent-skills, anthropic and cheaper-inference. It is listed as free."
+    },
+    {
+      "heading": "Reduce Ai Costs pricing",
+      "text": "Listed as Free. Detailed prices haven't been checked from the official site yet; see Reduce Ai Costs."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Reduce Ai Costs?",
+      "a": "Reduce Ai Costs is an open-source AI tool in the Coding category: Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper Inference. Free CLI and agent skill."
+    },
+    {
+      "q": "Is Reduce Ai Costs free?",
+      "a": "Reduce Ai Costs is listed as free."
+    },
+    {
+      "q": "What are the best alternatives to Reduce Ai Costs?",
+      "a": "Alternatives in Coding include Cursor, ECC, Rea, AutoGPT, Ponytail."
+    }
+  ],
+  "sources": [
+    "https://www.cheaperinference.com"
+  ],
+  "text": "Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper Inference. Free CLI and agent skill. No API key required.\nWhat is Reduce Ai Costs ?: Reduce Ai Costs is an open-source AI tool in the Coding category: Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper Inference. Free CLI and agent skill. No API key required. The code is on GitHub at cheaper-inference/reduce-ai-costs, where it had 44 stars when we last checked. Repository topics: agent-skills, anthropic and cheaper-inference. It is listed as free.\nReduce Ai Costs pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Reduce Ai Costs.\nSOURCE (cheaperinference.com): We combine demand across our customers to negotiate volume discounts directly with AI labs.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "cheaperinference.com",
+      "kind": "photo",
+      "source": "https://www.cheaperinference.com/og?title=Save+on+AI+model+costs&description=Access+leading+AI+models+through+one+OpenAI-compatible+API+and+save+up+to+100%25+on+inference+costs.&eyebrow=CHEAPER+INFERENCE"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "cheaperinference.com",
+      "kind": "screenshot",
+      "source": "https://www.cheaperinference.com"
+    }
+  ]
+}

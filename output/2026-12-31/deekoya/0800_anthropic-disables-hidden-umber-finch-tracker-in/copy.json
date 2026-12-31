@@ -3,16 +3,16 @@
   "slides": [
     {
       "type": "cover",
-      "title": "Anthropic Disables Hidden Tracker in Claude Desktop",
-      "subtitle": "256 KB Umber Finch module scanned Windows devices without user consent.",
+      "title": "Anthropic Disables Hidden Tracker in Claude App",
+      "subtitle": "Unannounced Umber Finch module scanned Windows devices without user consent.",
       "stats": [
         {
           "value": "256 KB",
-          "label": "Umber Finch Module Size"
+          "label": "Hidden tracking module size"
         },
         {
           "value": "153",
-          "label": "Queries Executed"
+          "label": "System queries executed"
         }
       ]
     },
@@ -20,132 +20,120 @@
       "type": "image_points",
       "kicker": "KYA LAUNCH HUA?",
       "title": "Hidden Umber Finch Tracker Exposed",
-      "lead": "Anthropic disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application after independent developers discovered it.",
+      "lead": "Anthropic disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application after independent discovery.",
       "points": [
         {
           "title": "LiteLoaderCC Discovery",
-          "desc": "Independent open-source developers discovered the hidden module during code analysis."
+          "desc": "Independent open-source developers analyzed the desktop client and publicly revealed the hidden system scans."
         },
         {
           "title": "No User Consent",
-          "desc": "The code scanned Windows devices without user disclosure or an opt-out choice."
+          "desc": "The code scanned Windows devices for hardware and security details without disclosure or an opt-out choice."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why It Sparked Massive Controversy",
+      "title": "Why This Discovery Sparked Outrage",
       "lead": "",
       "points": [
         {
-          "title": "Lack Of Transparency",
-          "desc": "Users were not informed or given a refusal option before system scans executed."
+          "title": "Lack of Transparency",
+          "desc": "Users were given no disclosure or refusal option before the device-monitoring mechanism executed."
         },
         {
-          "title": "Community Backlash",
-          "desc": "Developers criticized the silent inclusion of encrypted scanning modules."
-        },
-        {
-          "title": "Addy Osmani Apology",
-          "desc": "Anthropic team member apologized on 29 December, admitting users shouldn't need external tools."
+          "title": "Developer Backlash",
+          "desc": "Technical communities raised serious trust issues over secret telemetry and machine data collection."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "TECHNICAL DETAILS",
-      "title": "What The Scan Collected",
+      "kicker": "DATA COLLECTION SPECS",
+      "title": "What Did Umber Finch Actually Scan?",
       "stats": [
         {
           "value": "136",
-          "label": "Fields In Report"
+          "label": "Fields in system report"
         },
         {
           "value": "<10%",
-          "label": "Users Affected"
+          "label": "Users affected globally"
         }
       ],
       "points": [
         {
-          "title": "Hardware & Security",
-          "desc": "Collected serial numbers, processor/graphics info, OS versions, disk encryption, VPN usage, and TPM/BitLocker."
+          "title": "Hardware and Security",
+          "desc": "Collected serial numbers, GPU/CPU details, OS versions, disk encryption, antivirus, TPM, and BitLocker info."
         },
         {
-          "title": "What Was Excluded",
-          "desc": "Anthropic stated the mechanism did not access user conversations, uploaded files, prompts, or individual keystrokes."
+          "title": "Conversations Safe",
+          "desc": "Anthropic maintained that the mechanism did not access user chats, uploaded files, prompts, or keystrokes."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "STATED PURPOSE",
-      "title": "Combating Subscription Fraud",
-      "lead": "Anthropic stated the experiment was implemented to detect fraudulent accounts and prevent unauthorized resale of Claude subscriptions.",
+      "kicker": "THE ANTI-FRAUD REASON",
+      "title": "Why Did Anthropic Add the Code?",
+      "lead": "The experiment was implemented to catch account farms and prevent the unauthorized resale of Claude subscriptions.",
       "points": [
         {
-          "title": "Targeting Account Farms",
-          "desc": "The anti-fraud test aimed to stop subscription policy violations."
+          "title": "Usage Policy Violation",
+          "desc": "Reselling subscriptions violates company policies, driving the secret anti-fraud testing."
         },
         {
           "title": "Business Tiers Excluded",
-          "desc": "Team, Enterprise, API, Claude Code terminal, and Government users were strictly excluded."
+          "desc": "Team, Enterprise, API, Claude Code terminal, and Government plans were strictly excluded from the scan."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "MOBILE APPS ALSO AFFECTED",
-      "title": "Android and iOS Cleanup",
-      "lead": "Similar testing code was confirmed in mobile applications.",
+      "kicker": "APOLOGY & CLEANUP",
+      "title": "Anthropic Confirms Fix and Apologizes",
+      "lead": "Addy Osmani issued a public apology, admitting users should not have to rely on third-party tools to check data handling.",
       "points": [
         {
-          "title": "Checks Turned Off",
-          "desc": "Anthropic disabled similar tracking checks in its iOS and Android apps."
+          "title": "Version 20.3155.2",
+          "desc": "Anthropic released a desktop update to strip out and completely delete the test code."
         },
         {
-          "title": "Future Updates",
-          "desc": "The code will be completely removed in upcoming mobile app updates."
+          "title": "Mobile Apps Affected",
+          "desc": "Similar testing code in Android and iOS apps was turned off and will be removed in future updates."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "IMPACT FOR INDIA",
-      "title": "What It Means For Indian Users",
+      "title": "What It Means for Indian Users",
       "lead": "",
       "points": [
         {
-          "title": "Check App Version",
-          "desc": "Indian users running Claude Desktop on Windows should check their version immediately."
+          "title": "Check Version Now",
+          "desc": "Individual creators and freelancers on non-enterprise tiers should verify their Claude Desktop updates immediately."
         },
         {
-          "title": "Creators & Freelancers",
-          "desc": "Individuals on non-enterprise tiers should ensure their software updates automatically."
-        },
-        {
-          "title": "IT Organizations",
-          "desc": "Teams managing multiple devices in India should verify desktop installations are updated."
+          "title": "IT Team Consultation",
+          "desc": "Organizations managing multiple devices in India should verify that desktop installations are updated."
         }
       ]
     },
     {
       "type": "points",
       "kicker": "PRICING · ACCESS · INDIA",
-      "title": "How To Remove The Tracker",
+      "title": "How to Remove the Tracking Code",
       "lead": "",
       "points": [
         {
-          "title": "Upgrade to Version 20.3155.2",
-          "desc": "Anthropic released this update to completely remove and delete the test code."
-        },
-        {
-          "title": "Automatic Updates",
-          "desc": "Most desktop users will receive automatic updates, excluding Linux users."
+          "title": "Upgrade Claude Desktop",
+          "desc": "Upgrade to version 20.3155.2, which deletes the test code automatically for most users."
         },
         {
           "title": "Data Deletion Pledge",
-          "desc": "Anthropic committed to erasing all data gathered during the testing period."
+          "desc": "Anthropic stated it will delete all collected hardware and network data gathered during the testing period."
         }
       ]
     },
@@ -154,35 +142,34 @@
       "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Quick apology and swift release of version 20.3155.2 to remove code",
-        "Pledge to delete all collected hardware and security data",
-        "Mobile checks disabled promptly"
+        "Quick public apology issued by Anthropic team",
+        "Update released swiftly to remove tracking code",
+        "User chats and prompts were never accessed"
       ],
       "limits": [
-        "Lack of initial transparency or opt-out mechanism",
-        "Hidden system scans raised serious privacy concerns"
+        "Conducted secret system scans without consent",
+        "Damaged trust among technical developer communities"
       ],
-      "verdict": "Anthropic's removal of the Umber Finch tracker highlights the fine line between stopping fraud and respecting user privacy, underscoring the need for transparent data practices."
+      "verdict": "Anthropic acted quickly to remove the Umber Finch tracker and apologize, but the unannounced device-scanning highlights severe transparency issues in desktop AI software."
     },
     {
       "type": "cta"
     }
   ],
   "seo_title": "Anthropic Disables Hidden Umber Finch Tracker in Claude Desktop App",
-  "description": "Anthropic disabled the hidden 256 KB Umber Finch tracker in Claude Desktop after developer discovery. Learn what it collected and how to update.",
-  "caption": "Anthropic has disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application after independent developers exposed the system scans.\n\n✅ Anthropic released version 20.3155.2 to remove the test code and promised to delete collected data.\n✅ The tracking module scanned Windows devices for hardware, network, and security details without user consent.\n✅ The test affected under 10% of Free, Pro, Max, and Ultra desktop users while excluding enterprise tiers.\n✅ Similar checks in iOS and Android apps were turned off and will be removed in future updates.\n\nSave this post, share with fellow developers, and follow @deekoya_ai for more AI updates!\n\nRead more: https://deekoyaai.in/posts/anthropic-disables-hidden-umber-finch-tracker-in-claude-desktop-app\nShop AI gear: https://shop.deekoyaai.in\nSource: Livemint AI",
+  "description": "Anthropic disables the hidden 256 KB Umber Finch tracking module in Claude Desktop after developer backlash. Read what data was collected and how to update.",
+  "caption": "Anthropic has disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application after independent developers raised privacy concerns! 🚨\n\n✅ Umber Finch scanned Windows devices for hardware, network, and security details without user consent.\n✅ Anthropic apologized, stating users shouldn't have to rely on external tools to know how data is handled.\n✅ Version 20.3155.2 has been released to strip the test code and delete collected data.\n✅ Similar tracking code in iOS and Android apps was turned off and will be removed soon.\n\nSave this post to share with fellow Claude users, and follow @deekoya_ai for more unfiltered AI updates!\n\nVisit https://deekoyaai.in and explore gear at https://shop.deekoyaai.in\n\nSource: Livemint AI",
   "hashtags": [
     "#Anthropic",
     "#ClaudeAI",
-    "#ClaudeDesktop",
-    "#UmberFinch",
-    "#AIDev",
-    "#DataPrivacy",
-    "#CyberSecurity",
-    "#TechNews",
+    "#AIprivacy",
     "#ArtificialIntelligence",
+    "#TechNews",
+    "#AITools",
+    "#CyberSecurity",
+    "#TechUpdates",
     "#DeekoyaAI",
-    "#AINEWS"
+    "#AICommunity"
   ],
   "writer": "gemini",
   "model": "gemini-flash-lite-latest"
