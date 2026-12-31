@@ -1,0 +1,146 @@
+{
+  "title": "Anthropic Disables Hidden Umber Finch Tracker in Claude Desktop App",
+  "url": "https://deekoyaai.in/posts/anthropic-disables-hidden-umber-finch-tracker-in-claude-desktop-app",
+  "section": "posts",
+  "description": "Anthropic disabled its hidden Umber Finch tracker in Claude Desktop after developers revealed unannounced device scanning without user opt-out options.",
+  "published": "2026-12-30T04:43:00+00:00",
+  "tags": [
+    "Anthropic",
+    "Claude Desktop",
+    "Umber Finch",
+    "Data Privacy",
+    "AI Security"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: Anthropic has disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application. Discovered by LiteLoaderCC developers, the code scanned Windows devices for hardware, network, and security details without user consent to combat subscription fraud. Anthropic apologized and released an update to delete the code."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "Anthropic disabled its hidden 256 KB 'Umber Finch' tracking module in Claude Desktop on 27 December. LiteLoaderCC developers revealed the code executed 153 queries and generated a 136-field report on system details. The scan affected under 10% of Free, Pro, Max, and Ultra desktop users while excluding Enterprise and Team tiers. Anthropic apologized, committed to deleting collected data, and released desktop version 20.3155.2 to remove the code. Similar code in iOS and Android apps was turned off and will be removed in future updates."
+    },
+    {
+      "heading": "What happened",
+      "text": "Anthropic disabled an unannounced device-monitoring mechanism within its Claude Desktop application on 27 December. Known internally as Umber Finch, the tracking module was exposed by independent developers after it ran hidden scans on user hardware without disclosure or an opt-out choice. Following community backlash, Anthropic apologized for the lack of transparency and announced that it would erase the data gathered during the testing period."
+    },
+    {
+      "heading": "Background and context",
+      "text": "The tracking experiment was implemented by Anthropic to identify fraudulent accounts and prevent unauthorized resale of Claude subscriptions, which violates the company's usage policies. Rather than announcing the anti-fraud test publicly, the code was included silently in the desktop client. Developers behind the open-source project LiteLoaderCC discovered the hidden module during an analysis of the Claude Desktop application, exposing how the software probed underlying operating systems."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "Anthropic: The AI safety and research company that created Claude and deployed the hidden module. LiteLoaderCC Developers: Independent open-source developers who analyzed the desktop client and publicly revealed the presence of Umber Finch. Addy Osmani: An Anthropic team member involved in Claude Code, who confirmed the testing on X on 27 December and issued a public apology on 29 December. Affected Users: Under 10% of individuals using Free, Pro, Max, and Ultra desktop tiers."
+    },
+    {
+      "heading": "Unannounced Device Scanning",
+      "text": "The Umber Finch mechanism ran system checks on Windows devices without informing users or providing a refusal setting."
+    },
+    {
+      "heading": "Data Collection Scope",
+      "text": "The test collected hardware serial numbers, graphics and processor details, operating system versions, regional configurations, disk encryption, antivirus protections, and proxy or VPN usage. It also tested security features including TPM, BitLocker, and Secure Boot. Additional research indicated checks related to keyboard and mouse usage."
+    },
+    {
+      "heading": "Exclusion of Paid Business Tiers",
+      "text": "Anthropic limited the test code to less than 10% of desktop users across Free, Pro, Max, and Ultra accounts. Accounts under Team, Enterprise, API, Claude Code terminal, and Claude for Government plans were strictly excluded."
+    },
+    {
+      "heading": "Security and Privacy Exclusions",
+      "text": "Anthropic stated that the mechanism did not access user conversations, uploaded files, or submitted prompts. The company also clarified that individual keystrokes were not logged."
+    },
+    {
+      "heading": "Desktop Update and Mobile Cleanup",
+      "text": "Anthropic released Claude Desktop version 20.3155.2 to remove the test code completely. Similar testing code was confirmed in its Android and iOS applications; Anthropic disabled those checks and stated they will be removed in upcoming mobile updates."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "Umber Finch operated as a 256 KB encrypted module embedded inside the Claude Desktop application. Analysis by LiteLoaderCC developers showed that the module executed 153 system queries against Windows machines, compiling a comprehensive report containing 136 distinct data fields for each scanned system."
+    },
+    {
+      "heading": "Stated Purpose and Benefits",
+      "text": "Anti-Fraud Detection: Anthropic designed the module to catch account farms and prevent illegal subscription reselling. Targeted Exclusion: Business, enterprise, and government clients were spared from the experimental scanning."
+    },
+    {
+      "heading": "Limitations and Risks",
+      "text": "Lack of Transparency: Users were not given disclosure or an opt-out mechanism before scans executed. Data Privacy Concerns: Collecting extensive hardware identifiers, VPN configurations, and security settings raised severe trust issues among developers. Reliance on External Detection: As noted by Addy Osmani, users should not have had to rely on third-party analytical tools to discover how their software handles machine data. 1. Anthropic embeds 256 KB encrypted 'Umber Finch' module in Claude Desktop to combat subscription fraud. → 2. LiteLoaderCC developers analyze Claude Desktop code and reveal unannounced system scans. → 3. Anthropic acknowledges testing, apologizes on 29 December, and disables Umber Finch. → 4. Anthropic releases version 20.3155.2 to strip code and pledges to delete collected user data. Diagram: DEEKOYA AI, based on the sources below."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The incident highlights the fine line AI developers walk between combating subscription abuse and respecting user privacy. Deploying encrypted system-scanning modules without disclosure compromises trust, particularly among technical communities and developers who inspect application binaries."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "In DEEKOYA AI's view, this controversy underscores growing scrutiny over telemetry and privacy practices in desktop AI applications. As competition among top AI providers intensifies, companies must maintain transparent data collection practices to avoid damaging user trust, even when attempting to curb fraud."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "In DEEKOYA AI's view, Indian users running Claude Desktop on Windows devices should check their application version immediately. Individual creators, freelancers, and small teams on non-enterprise tiers who use Claude Desktop should ensure their software updates automatically to eliminate the Umber Finch code. Organizations managing multiple devices in India should consult their IT teams to verify that desktop installations are updated to version 20.3155.2."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Anthropic stated it will delete all collected data, including hardware details, network data, and security configurations, except where retention is mandated by law. Most desktop users (excluding Linux users) will receive automatic updates to version 20.3155.2, while mobile updates for iOS and Android will fully strip out the disabled code in future releases."
+    },
+    {
+      "heading": "What was Umber Finch in Claude Desktop?",
+      "text": "Umber Finch was a 256 KB encrypted module embedded in Claude Desktop designed to run system queries and scan Windows devices for hardware, security, and network details without user consent."
+    },
+    {
+      "heading": "Why did Anthropic include the Umber Finch tracking code?",
+      "text": "Anthropic stated the test was created to detect fraudulent Claude accounts and prevent users from selling subscriptions, which violates the company's usage policies."
+    },
+    {
+      "heading": "Did Umber Finch record conversations or keystrokes?",
+      "text": "Anthropic maintained that the mechanism did not record individual keystrokes or access users' conversations, uploaded documents, or prompts."
+    },
+    {
+      "heading": "How can users remove the Umber Finch tracking code?",
+      "text": "Anthropic recommends upgrading Claude Desktop to version 20.3155.2, which deletes the test code."
+    },
+    {
+      "heading": "Sources",
+      "text": "Anthropic disables hidden Claude desktop tracker after scanning users' devices without consent: What we know — Livemint AI (30 Dec 2026)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What was Umber Finch in Claude Desktop?",
+      "a": "Umber Finch was a 256 KB encrypted module embedded in Claude Desktop designed to run system queries and scan Windows devices for hardware, security, and network details without user consent."
+    },
+    {
+      "q": "Why did Anthropic include the Umber Finch tracking code?",
+      "a": "Anthropic stated the test was created to detect fraudulent Claude accounts and prevent users from selling subscriptions, which violates the company's usage policies."
+    },
+    {
+      "q": "Did Umber Finch record conversations or keystrokes?",
+      "a": "Anthropic maintained that the mechanism did not record individual keystrokes or access users' conversations, uploaded documents, or prompts."
+    },
+    {
+      "q": "How can users remove the Umber Finch tracking code?",
+      "a": "Anthropic recommends upgrading Claude Desktop to version 20.3155.2, which deletes the test code."
+    }
+  ],
+  "sources": [
+    "https://www.livemint.com/ai/anthropic-disables-hidden-claude-desktop-tracker-after-scanning-users-devices-without-consent-what-we-know-11798600640714.html"
+  ],
+  "text": "Quick answer: Anthropic has disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application. Discovered by LiteLoaderCC developers, the code scanned Windows devices for hardware, network, and security details without user consent to combat subscription fraud. Anthropic apologized and released an update to delete the code.\nKey takeaways: Anthropic disabled its hidden 256 KB 'Umber Finch' tracking module in Claude Desktop on 27 December. LiteLoaderCC developers revealed the code executed 153 queries and generated a 136-field report on system details. The scan affected under 10% of Free, Pro, Max, and Ultra desktop users while excluding Enterprise and Team tiers. Anthropic apologized, committed to deleting collected data, and released desktop version 20.3155.2 to remove the code. Similar code in iOS and Android apps was turned off and will be removed in future updates.\nWhat happened: Anthropic disabled an unannounced device-monitoring mechanism within its Claude Desktop application on 27 December. Known internally as Umber Finch, the tracking module was exposed by independent developers after it ran hidden scans on user hardware without disclosure or an opt-out choice. Following community backlash, Anthropic apologized for the lack of transparency and announced that it would erase the data gathered during the testing period.\nBackground and context: The tracking experiment was implemented by Anthropic to identify fraudulent accounts and prevent unauthorized resale of Claude subscriptions, which violates the company's usage policies. Rather than announcing the anti-fraud test publicly, the code was included silently in the desktop client. Developers behind the open-source project LiteLoaderCC discovered the hidden module during an analysis of the Claude Desktop application, exposing how the software probed underlying operating systems.\nWho is involved: Anthropic: The AI safety and research company that created Claude and deployed the hidden module. LiteLoaderCC Developers: Independent open-source developers who analyzed the desktop client and publicly revealed the presence of Umber Finch. Addy Osmani: An Anthropic team member involved in Claude Code, who confirmed the testing on X on 27 December and issued a public apology on 29 December. Affected Users: Under 10% of individuals using Free, Pro, Max, and Ultra desktop tiers.\nUnannounced Device Scanning: The Umber Finch mechanism ran system checks on Windows devices without informing users or providing a refusal setting.\nData Collection Scope: The test collected hardware serial numbers, graphics and processor details, operating system versions, regional configurations, disk encryption, antivirus protections, and proxy or VPN usage. It also tested security features including TPM, BitLocker, and Secure Boot. Additional research indicated checks related to keyboard and mouse usage.\nExclusion of Paid Business Tiers: Anthropic limited the test code to less than 10% of desktop users across Free, Pro, Max, and Ultra accounts. Accounts under Team, Enterprise, API, Claude Code terminal, and Claude for Government plans were strictly excluded.\nSecurity and Privacy Exclusions: Anthropic stated that the mechanism did not access user conversations, uploaded files, or submitted prompts. The company also clarified that individual keystrokes were not logged.\nDesktop Update and Mobile Cleanup: Anthropic released Claude Desktop version 20.3155.2 to remove the test code completely. Similar testing code was confirmed in its Android and iOS applications; Anthropic disabled those checks and stated they will be removed in upcoming mobile updates.\nTechnical breakdown: Umber Finch operated as a 256 KB encrypted module embedded inside the Claude Desktop application. Analysis by LiteLoaderCC developers showed that the module executed 153 system queries against Windows machines, compiling a comprehensive report containing 136 distinct data fields for each scanned system.\nStated Purpose and Benefits: Anti-Fraud Detection: Anthropic designed the module to catch account farms and prevent illegal subscription reselling. Targeted Exclusion: Business, enterprise, and government clients were spared from the experimental scanning.\nLimitations and Risks: Lack of Transparency: Users were not given disclosure or an opt-out mechanism before scans executed. Data Privacy Concerns: Collecting extensive hardware identifiers, VPN configurations, and security settings raised severe trust issues among developers. Reliance on External Detection: As noted by Addy Osmani, users should not have had to rely on third-party analytical tools to discover how their software handles machine data. 1. Anthropic embeds 256 KB encrypted 'Umber Finch' module in Claude Desktop to combat subscription fraud. → 2. LiteLoaderCC developers analyze Claude Desktop code and reveal unannounced system scans. → 3. Anthropic acknowledges testing, apologizes on 29 December, and disables Umber Finch. → 4. Anthropic releases version 20.3155.2 to strip code and pledges to delete collected user data. Diagram: DEEKOYA AI, based on the sources below.\nWhy it matters: The incident highlights the fine line AI developers walk between combating subscription abuse and respecting user privacy. Deploying encrypted system-scanning modules without disclosure compromises trust, particularly among technical communities and developers who inspect application binaries.\nImpact on the global AI industry: In DEEKOYA AI's view, this controversy underscores growing scrutiny over telemetry and privacy practices in desktop AI applications. As competition among top AI providers intensifies, companies must maintain transparent data collection practices to avoid damaging user trust, even when attempting to curb fraud.\nWhat it means for users and businesses in India: In DEEKOYA AI's view, Indian users running Claude Desktop on Windows devices should check their application version immediately. Individual creators, freelancers, and small teams on non-enterprise tiers who use Claude Desktop should ensure their software updates automatically to eliminate the Umber Finch code. Organizations managing multiple devices in India should consult their IT teams to verify that desktop installations are updated to version 20.3155.2.\nWhat happens next: Anthropic stated it will delete all collected data, including hardware details, network data, and security configurations, except where retention is mandated by law. Most desktop users (excluding Linux users) will receive automatic updates to version 20.3155.2, while mobile updates for iOS and Android will fully strip out the disabled code in future releases.\nWhat was Umber Finch in Claude Desktop?: Umber Finch was a 256 KB encrypted module embedded in Claude Desktop designed to run system queries and scan Windows devices for hardware, security, and network details without user consent.\nWhy did Anthropic include the Umber Finch tracking code?: Anthropic stated the test was created to detect fraudulent Claude accounts and prevent users from selling subscriptions, which violates the company's usage policies.\nDid Umber Finch record conversations or keystrokes?: Anthropic maintained that the mechanism did not record individual keystrokes or access users' conversations, uploaded documents, or prompts.\nHow can users remove the Umber Finch tracking code?: Anthropic recommends upgrading Claude Desktop to version 20.3155.2, which deletes the test code.\nSources: Anthropic disables hidden Claude desktop tracker after scanning users' devices without consent: What we know — Livemint AI (30 Dec 2026)\nSOURCE (livemint.com): Anthropic on 27 December disabled a hidden device-monitoring mechanism, internally known as Umber Finch, from its Claude Desktop application after independent developers raised concerns about the data it collected. The test reportedly scanned Windows devices for hardware identifiers, security settings, network configurations and other information about the machine – but there was no disclosure or opt-out to the user.The mechanism was added to detect fraudulent Claude accounts and users who are selling Claude subscriptions, in violation of Anthropic's usage policy. The code was revealed by the developers of the open-source project LiteLoaderCC, who analyzed the application's desktop version. Anthropic apologized and said it would delete the information it had gathered, according to a company statement.What is Umber Finch, and what information did it collect?Umber Finch was a 256 KB encrypted module embedded in Claude Desktop. According to the LiteLoaderCC developers, the mechanism executed 153 system queries and generated a report with 136 fields for each scanned device.The data gathered were hardware serial numbers, processor and graphics information, operating system versions, disk encryption, antivirus protection, VPN and proxy usage, and regional settings. It also tested security capabilities such as BitLocker, Secure Boot and TPM.Other researchers identified checks associated with keyboard and mouse use. However, Anthropic maintained that the mechanism did not record individual keystrokes or access users' conversations, uploaded documents or prompts.Why did Anthropic introduce tracking mechanism?The experiment was undertaken to detect account farms and prevent the resale of the subscriptions, said Anthropic. On X on 27 December, Addy Osmani, who is involved in Claude Code at Anthropic, confirmed the testing was taking place on some Claude Desktop accounts.Anthropic says the experiment was sent to less than 10% of free, pro, max and ultra desktop users. The Team, Enterprise, API, Claude Code terminal and Claude for Government users were excluded.Anthropic apologises and promises to delete collected dataThe company was criticised for its lack of transparency and the inability to offer a refusal option for the checks. On 29 December, Osmani apologised, saying that users shouldn't have to rely on extra tools to understand how Claude handles their data.All data collected during the experiment, such as device identifiers, hardware specifics, security configurations, and network data, would be removed by Anthropic, except for information required by law, it said.What should Claude users do now?Anthropic has recommended that users upgrade Claude Desktop to version 20.3155.2, which deletes the test code. Most users, except those on Linux, should receive automatic updates. For devices managed by an organisation, users should contact their organisation's IT team.The company also said it had similar testing code in its iOS and Android apps. Those checks have been turned off and will be deleted in future updates of the mobile apps, Anthropic said.",
+  "images": [
+    {
+      "path": "img_03.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/anthropic-disables-hidden-umber-finch-tracker-in-claude-desktop-app/opengraph-image"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "livemint.com",
+      "kind": "screenshot",
+      "source": "https://www.livemint.com/ai/anthropic-disables-hidden-claude-desktop-tracker-after-scanning-users-devices-without-consent-what-we-know-11798600640714.html"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/posts/anthropic-disables-hidden-umber-finch-tracker-in-claude-desktop-app"
+    }
+  ]
+}

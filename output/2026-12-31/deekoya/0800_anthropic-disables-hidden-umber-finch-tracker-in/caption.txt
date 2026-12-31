@@ -1,0 +1,24 @@
+Anthropic has disabled an unannounced 256 KB tracking module named Umber Finch in its Claude Desktop application after independent developers exposed the system scans.
+
+✅ Anthropic released version 20.3155.2 to remove the test code and promised to delete collected data.
+✅ The tracking module scanned Windows devices for hardware, network, and security details without user consent.
+✅ The test affected under 10% of Free, Pro, Max, and Ultra desktop users while excluding enterprise tiers.
+✅ Similar checks in iOS and Android apps were turned off and will be removed in future updates.
+
+Save this post, share with fellow developers, and follow @deekoya_ai for more AI updates!
+
+Read more: https://deekoyaai.in/posts/anthropic-disables-hidden-umber-finch-tracker-in-claude-desktop-app
+Shop AI gear: https://shop.deekoyaai.in
+Source: Livemint AI
+
+🔗 Follow / visit us everywhere:
+🌐 Website: https://deekoyaai.in
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#Anthropic #ClaudeAI #ClaudeDesktop #UmberFinch #AIDev #DataPrivacy #CyberSecurity #TechNews #ArtificialIntelligence #DeekoyaAI #AINEWS
