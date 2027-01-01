@@ -2711,6 +2711,58 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T13:02:09.880405+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmybqgoru00043qhjyg35b1pv",
+      "title": "Who Will Use The 100,000 Robots Made Next Year?",
+      "tokens": [
+        "000",
+        "100",
+        "made",
+        "next",
+        "robots",
+        "use",
+        "year"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-01T13:02:14.222709+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/young-worker-hiring-drop-started-before-chatgpt-research-shows",
+      "title": "Young Worker Hiring Drop Started Before ChatGPT, Research Shows",
+      "tokens": [
+        "before",
+        "chatgpt",
+        "drop",
+        "hiring",
+        "research",
+        "shows",
+        "started",
+        "worker",
+        "young"
+      ],
+      "slot_ist": "18:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
