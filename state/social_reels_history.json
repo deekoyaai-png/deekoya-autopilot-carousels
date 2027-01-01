@@ -2463,11 +2463,11 @@
     },
     "2027-01-01|deekoya|23:00|facebook_reel": {
       "status": "error",
-      "attempts": 1,
-      "last_attempt": "2027-01-01T23:57:40.618265+05:30",
+      "attempts": 2,
+      "last_attempt": "2027-01-02T00:59:40.804545+05:30",
       "step": "start",
-      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AMN0D5q44IEi9GU5R7XsRTw\"}}",
-      "recorded_at": "2027-01-01T23:57:44.694123+05:30"
+      "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ARO69X-6YXDBytog1wRSiP-\"}}",
+      "recorded_at": "2027-01-02T00:59:42.913395+05:30"
     },
     "2027-01-01|deekoya|23:00|instagram_reel": {
       "status": "error",
