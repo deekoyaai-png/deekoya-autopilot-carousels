@@ -2814,6 +2814,32 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T15:40:50.411208+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmybvdh9800023qe6ooueq1jj",
+      "title": "CMU s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "tokens": [
+        "64.9",
+        "cmu",
+        "latent",
+        "lifts",
+        "minimax-h3",
+        "physics-iq",
+        "programming",
+        "space"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
