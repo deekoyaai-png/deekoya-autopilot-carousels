@@ -446,8 +446,40 @@
           "uday",
           "warning"
         ],
-        "status": "generated",
-        "output_dir": "output/2027-01-01/deekoya/1400_uday-kotak-issues-ai-warning-as-intelligent-mach"
+        "status": "published",
+        "output_dir": "output/2027-01-01/deekoya/1400_uday-kotak-issues-ai-warning-as-intelligent-mach",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2027-01-01/deekoya/1400"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AH86-047m9jS_lEin12YVgE\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AGicqD6hLe7VKnyPnVvT5EH\"}}"
+          },
+          "threads": {
+            "status": "skipped",
+            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 5,
@@ -1289,8 +1321,41 @@
           "highlights",
           "major"
         ],
-        "status": "generated",
-        "output_dir": "output/2027-01-01/arjun/1430_google-ai-highlights-60-major-breakthroughs-and"
+        "status": "published",
+        "output_dir": "output/2027-01-01/arjun/1430_google-ai-highlights-60-major-breakthroughs-and",
+        "publish_results": {
+          "manual_export": {
+            "status": "ready",
+            "dir": "output/ready_to_upload/2027-01-01/arjun/1430"
+          },
+          "facebook": {
+            "status": "error",
+            "step": "upload",
+            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AAVEHVgyGnpvLB_i3g2MF2m\"}}"
+          },
+          "instagram": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AQbn6bClm9ULk8uEB72d75-\"}}"
+          },
+          "threads": {
+            "status": "error",
+            "step": "child",
+            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AfoeZBThyeSfrSD-UpKlH1x\"}}"
+          },
+          "pinterest": {
+            "status": "skipped",
+            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
+          },
+          "telegram": {
+            "status": "posted",
+            "count": 10
+          },
+          "x": {
+            "status": "skipped",
+            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
+          }
+        }
       },
       {
         "slot_index": 5,

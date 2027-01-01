@@ -2662,6 +2662,55 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T10:01:04.248136+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/uday-kotak-issues-ai-warning-as-intelligent-machines-advance",
+      "title": "Uday Kotak Issues AI Warning as Intelligent Machines Advance",
+      "tokens": [
+        "advance",
+        "intelligent",
+        "issues",
+        "kotak",
+        "machines",
+        "uday",
+        "warning"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-01T10:01:08.507152+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/google-ai-highlights-60-major-breakthroughs-and-launches-across-2026",
+      "title": "Google AI Highlights 60 Major Breakthroughs and Launches Across 2026",
+      "tokens": [
+        "2026",
+        "across",
+        "breakthroughs",
+        "google",
+        "highlights",
+        "major"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
