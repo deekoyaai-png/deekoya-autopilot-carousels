@@ -2763,6 +2763,57 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T15:18:01.087712+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmybvt77q00023qbe6a44f3id",
+      "title": "Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk",
+      "tokens": [
+        "bn254",
+        "citing",
+        "drake",
+        "justin",
+        "pools",
+        "risk",
+        "urges",
+        "withdrawals"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-01T15:18:04.114483+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmybqg8nv00033qhjom844g72",
+      "title": "Metalenz to Demonstrate Single-Camera Depth and Color at CES 2027",
+      "tokens": [
+        "2027",
+        "ces",
+        "color",
+        "demonstrate",
+        "depth",
+        "metalenz",
+        "single-camera"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
