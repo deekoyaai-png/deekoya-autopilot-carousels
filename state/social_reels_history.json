@@ -2471,11 +2471,11 @@
     },
     "2027-01-01|deekoya|23:00|instagram_reel": {
       "status": "error",
-      "attempts": 2,
-      "last_attempt": "2027-01-02T00:59:40.804545+05:30",
+      "attempts": 3,
+      "last_attempt": "2027-01-02T02:17:47.072153+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A-QQzBguWszXB66Ow0KZFkv\"}}",
-      "recorded_at": "2027-01-02T00:59:44.415973+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Aqm0fO1bsNXMG77YB1dp1q2\"}}",
+      "recorded_at": "2027-01-02T02:17:52.138882+05:30"
     },
     "2027-01-01|arjun|23:30|facebook_reel": {
       "status": "error",
