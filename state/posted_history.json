@@ -2840,6 +2840,50 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T16:53:14.490331+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmybt8bbi00013q1dmnfczg6j",
+      "title": "South Korea Plans Physical AI Push and Frontier AI Development",
+      "tokens": [
+        "development",
+        "frontier",
+        "korea",
+        "physical",
+        "plans",
+        "push",
+        "south"
+      ],
+      "slot_ist": "21:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-01T16:53:18.353102+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/transformers-2",
+      "title": "Transformers: Voice & Audio AI tool & alternatives",
+      "tokens": [
+        "transformers"
+      ],
+      "slot_ist": "22:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
