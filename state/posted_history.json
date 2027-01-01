@@ -2884,6 +2884,66 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T18:26:54.723324+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/research/cmyb6cohj000f3qy8tqa53qu7",
+      "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+      "tokens": [
+        "2026",
+        "arxiv",
+        "chen",
+        "dead",
+        "dec",
+        "experts",
+        "geometry",
+        "global",
+        "jingxi",
+        "kehan",
+        "liu",
+        "load-balancing",
+        "loss",
+        "rewards",
+        "routing",
+        "sharp",
+        "switch",
+        "when",
+        "xianquan",
+        "xinqi",
+        "yan",
+        "zhaoyun"
+      ],
+      "slot_ist": "23:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-01T18:26:58.557515+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/tools/chaos-destroyer-ai",
+      "title": "Chaos Destroyer Ai: Chatbots & Assistants AI tool",
+      "tokens": [
+        "chaos",
+        "destroyer"
+      ],
+      "slot_ist": "23:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
