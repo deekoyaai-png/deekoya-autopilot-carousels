@@ -2327,11 +2327,11 @@
     },
     "2027-01-01|deekoya|17:30|instagram_reel": {
       "status": "error",
-      "attempts": 1,
-      "last_attempt": "2027-01-01T18:33:18.544055+05:30",
+      "attempts": 2,
+      "last_attempt": "2027-01-01T18:59:28.595721+05:30",
       "step": "container",
-      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AC8RwyQQTfvoQUlgYEFdI4d\"}}",
-      "recorded_at": "2027-01-01T18:33:25.139499+05:30"
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AzzgXrUNqaEQYmt9eAUF7md\"}}",
+      "recorded_at": "2027-01-01T18:59:33.517902+05:30"
     },
     "2027-01-01|arjun|18:30|facebook_reel": {
       "status": "error",
