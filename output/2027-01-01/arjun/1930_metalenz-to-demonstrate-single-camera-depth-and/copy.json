@@ -1,0 +1,168 @@
+{
+  "category": "HARDWARE",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Metalenz CES 2027 Demo",
+      "subtitle": "Single-camera depth, color aur Polar ID face-auth tech ka display!",
+      "stats": [
+        {
+          "value": "CES 2027",
+          "label": "Upcoming demonstration"
+        },
+        {
+          "value": "300M+",
+          "label": "Optics shipped globally"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Metalenz ki nayi technology",
+      "lead": "Metalenz ne announce kiya hai ki woh CES 2027 mein ek single camera demonstrate karega jo robot arm ko guide karne ke liye color aur depth stream karega.",
+      "points": [
+        {
+          "title": "Robot Arm Guidance",
+          "desc": "Single camera jo color aur depth simultaneously stream karega robot arm ko guide karne ke liye."
+        },
+        {
+          "title": "Polar ID Camera",
+          "desc": "Smartphone ke OLED display ke niche mounted face-authentication camera ka bhi demo hoga."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Optics mein bada shift",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Sensor-Fusion Step",
+          "desc": "Natively aligned color aur depth milta hai bina kisi separate sensor-fusion step ke."
+        },
+        {
+          "title": "Less Computation",
+          "desc": "Sensing work ko optics mein shift kiya gaya hai taaki compact devices ko baad mein kam computation ki zaroorat pade."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Demo dates aur location",
+      "stats": [
+        {
+          "value": "Jan 5-7",
+          "label": "CES 2027 Dates"
+        }
+      ],
+      "points": [
+        {
+          "title": "Fontainebleau Las Vegas",
+          "desc": "Ye demonstrations December 31, 2026 ke announcement ke baad January 5-7, 2027 ko Fontainebleau Las Vegas mein by appointment scheduled hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ROBOTICS DEMO",
+      "title": "Transparent objects handling",
+      "lead": "",
+      "points": [
+        {
+          "title": "Everyday Objects",
+          "desc": "Participants robot arm ko locate aur grasp karne ke liye guide karenge, jisme transparent items bhi shamil hain."
+        },
+        {
+          "title": "HoloCoder Technology",
+          "desc": "Transparent static diffractive layer HoloCoder Bayer color filter aur microlens array ko replace karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "POLAR ID TECH",
+      "title": "OLED ke niche secure auth",
+      "lead": "",
+      "points": [
+        {
+          "title": "Live Skin vs 3D Masks",
+          "desc": "System live enrolled person ko identity-matched 3D resin masks se distinguish karke authenticate karega."
+        },
+        {
+          "title": "Payment-Grade Security",
+          "desc": "Metasurface polarized-light information encode karta hai jo real skin ko photos aur 3D masks se alag karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & MANUFACTURING",
+      "title": "Scaling up production",
+      "lead": "",
+      "points": [
+        {
+          "title": "300 Million Shipped",
+          "desc": "Metalenz ab tak high-volume consumer devices mein 300 million se zyada metasurface optics ship kar chuka hai."
+        },
+        {
+          "title": "PxE Acquisition",
+          "desc": "Robotics demo November 11, 2026 ko announced PxE Imaging acquisition par based hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Availability details",
+      "lead": "",
+      "points": [
+        {
+          "title": "CES 2027 Preview",
+          "desc": "Yeh technologies January 2027 mein CES mein by appointment showcase ki jayengi."
+        },
+        {
+          "title": "Standard CMOS Sensors",
+          "desc": "Platform standard CMOS sensors aur semiconductor-scale manufacturing use karta hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Natively aligned color and depth without extra fusion",
+        "Under-OLED Polar ID security against 3D masks",
+        "Reduces later computation for compact devices"
+      ],
+      "limits": [
+        "Processor still needs to decode the hologram",
+        "Practical robotics significance depends on varied objects handling"
+      ],
+      "verdict": "Metalenz ka CES 2027 demo single-camera depth aur Polar ID face authentication ke zariye compact devices aur robotics mein efficient real-time sensing laane ki tayari mein hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Metalenz to Demonstrate Single-Camera Depth and Color at CES 2027",
+  "description": "Metalenz will demonstrate single-camera color and depth streaming alongside Polar ID face authentication at CES 2027.",
+  "caption": "Metalenz la raha hai ek bada hardware update!\n\n✅ CES 2027 mein single-camera depth aur color streaming ka demo hoga.\n✅ Polar ID face-authentication camera OLED display ke niche mount kiya jayega.\n✅ HoloCoder technology ki madad se separate sensor-fusion step eliminate hoga.\n✅ 300 million se zyada metasurface optics already consumer devices mein shipped hain.\n\nSave karo yeh post aur share karo tech enthusiasts ke saath! Follow @ai_by_arjun_dayaveer for more updates.\n\n🌐 Read full details: https://deekoyaai.in/news/cmybqg8nv00033qhjom844g72\n🛍️ Shop AI gear: https://shop.deekoyaai.in",
+  "hashtags": [
+    "#Metalenz",
+    "#CES2027",
+    "#AIHardware",
+    "#Robotics",
+    "#PolarID",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#Innovation",
+    "#FutureTech",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

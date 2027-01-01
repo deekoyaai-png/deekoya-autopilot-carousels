@@ -1,0 +1,177 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "New York's AI Safety Law Takes Effect",
+      "subtitle": "RAISE Act imposes strict rules and heavy fines for AI giants starting Jan. 1.",
+      "stats": [
+        {
+          "value": "$3M",
+          "label": "Max fine for repeat violators"
+        },
+        {
+          "value": "72 hrs",
+          "label": "Incident report deadline"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New York enforces the RAISE Act",
+      "lead": "Signed by Governor Kathy Hochul in 2025, New York's Responsible AI Safety and Education (RAISE) Act officially goes into effect on Friday, January 1.",
+      "points": [
+        {
+          "title": "Federal regulation lags",
+          "desc": "Individual states like New York and California are stepping up to advance AI legislation where federal levels lag."
+        },
+        {
+          "title": "Follows California SB 53",
+          "desc": "The RAISE Act follows in the footsteps of California's SB 53 law, which also took effect on January 1."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Spike in AI safety concerns",
+      "lead": "",
+      "points": [
+        {
+          "title": "Cybersecurity incidents",
+          "desc": "Concerns spiked due to high-profile incidents including OpenAI's breach of Hugging Face."
+        },
+        {
+          "title": "Call for transparency",
+          "desc": "Legislators are demanding transparency on security incidents, training methods, and mitigation efforts."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "RULES & FINES",
+      "title": "Strict reporting and penalties",
+      "stats": [
+        {
+          "value": "$1M",
+          "label": "Fine for failing to report"
+        },
+        {
+          "value": "$3M",
+          "label": "Ceiling after first violation"
+        }
+      ],
+      "points": [
+        {
+          "title": "Quicker timeline",
+          "desc": "Companies must report safety incidents within 72 hours, unlike SB 53's 15-day timeline."
+        },
+        {
+          "title": "Targeting big developers",
+          "desc": "Focuses on larger AI companies with an annual revenue of $500 million or more."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CRITICAL HARM",
+      "title": "Defining major risks",
+      "lead": "The law specifies protections to reduce the risk of critical harm caused by frontier AI models.",
+      "points": [
+        {
+          "title": "Massive damage threshold",
+          "desc": "Defined as death, serious injury of 100+ people, or at least $1 billion in property or rights damages."
+        },
+        {
+          "title": "Dangerous capabilities",
+          "desc": "Covers creating chemical/nuclear weapons or acting without sufficient human oversight."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MANDATES",
+      "title": "Required protections",
+      "lead": "AI companies must comply with specific procedural requirements under the new state law.",
+      "points": [
+        {
+          "title": "Cybersecurity protections",
+          "desc": "Mandates robust cybersecurity measures and detailed testing procedures."
+        },
+        {
+          "title": "Misuse disclosures",
+          "desc": "Requires thorough disclosures of how models could potentially be misused."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "RESEARCH CENTER",
+      "title": "New York Center for AI Responsibility",
+      "lead": "",
+      "points": [
+        {
+          "title": "Public-private partnership",
+          "desc": "Operating out of SUNY Binghamton to test AI models and review company safeguards."
+        },
+        {
+          "title": "Led by experts",
+          "desc": "Computer scientists Jeannette Wing and Greg Morrisett lead the research initiative."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Scope and exemptions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Small startups exempt",
+          "desc": "Companies with under $500 million in annual revenue are currently exempt from mandates."
+        },
+        {
+          "title": "Powerful leaner models",
+          "desc": "Legal experts note leaner models by smaller companies can still fall under powerful scopes."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Fills the gap left by federal regulation",
+        "Establishes a new AI testing center",
+        "Imposes significant financial penalties"
+      ],
+      "limits": [
+        "Does not account for sub-threshold safety incidents",
+        "Does not mandate third-party safety evaluators",
+        "Smaller startups are exempt from rules"
+      ],
+      "verdict": "New York's RAISE Act and testing center provide a meaningful check on the largely unregulated AI industry, setting a strong precedent for state-level safety standards."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "New York AI Safety Law Takes Effect With $3M Fines",
+  "description": "New York's RAISE Act takes effect on Jan 1 with up to $3M fines for repeat violators, quick 72-hour incident reporting, and a new AI testing center.",
+  "caption": "New York's Responsible AI Safety and Education (RAISE) Act is officially taking effect!\n\n✅ RAISE Act goes into effect on January 1 with up to $3M fines for repeat violators.\n✅ Companies must report safety incidents within a quick 72-hour timeline.\n✅ Targets large AI developers with annual revenues of $500M or more.\n✅ New York Center for AI Responsibility and Research will test models.\n\nSave this post and share with tech friends!\nFollow @deekoya_ai for daily AI updates.\n\nVisit https://deekoyaai.in and explore https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmybvt5lf00013qbee628dy2t",
+  "hashtags": [
+    "#AISafety",
+    "#NewYorkAI",
+    "#RAISEAct",
+    "#ArtificialIntelligence",
+    "#AIRegulation",
+    "#TechNews",
+    "#AIResearch",
+    "#MachineLearning",
+    "#DeekoyaAI",
+    "#TechPolicy"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

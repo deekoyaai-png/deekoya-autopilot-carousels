@@ -1,0 +1,27 @@
+{
+  "title": "CMU s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+  "url": "https://deekoyaai.in/news/cmybvdh9800023qe6ooueq1jj",
+  "section": "news",
+  "description": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors…",
+  "published": "2026-12-31T17:58:14+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "MarkTechPost · 31 Dec 2026 Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU s Latent Space Programming Lifts MiniMax-H3."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+  ],
+  "text": "MarkTechPost · 31 Dec 2026 Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU s Latent Space Programming Lifts MiniMax-H3.",
+  "images": [
+    {
+      "path": "shot_0.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmybvdh9800023qe6ooueq1jj"
+    }
+  ]
+}

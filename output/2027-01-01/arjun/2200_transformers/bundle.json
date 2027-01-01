@@ -1,0 +1,84 @@
+{
+  "title": "Transformers",
+  "url": "https://deekoyaai.in/tools/transformers-2",
+  "section": "tools",
+  "description": "Transformers is an AI tool for voice & audio. 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text…",
+  "published": null,
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.\nWhat is Transformers ?: Transformers is an open-source AI tool in the Voice & Audio category: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. The code is on GitHub at huggingface/transformers, where it had 167,693 stars when we last checked. Repository topics: audio, deep-learning, deepseek, gemma and glm. It is listed as free, and our link check confirmed the official website was online on 2026-11-03.\nTransformers pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Transformers.\nLatest Transformers updates: How To Run AI Models In Python With Hugging Face Transformers Dataconomy · 2026-12-29 Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning alphaXiv · 2026-12-24 Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap Ahead of AI (Sebastian Raschka) · 2026-12-19 Ahead of AI (Sebastian Raschka) · 2026-12-19 Looped Transformers for XAI Grok 1.8T Model NextBigFuture.com · 2026-12-14 NextBigFuture.com · 2026-12-14.\nWhat is Transformers? Transformers is an open-source AI tool in the Voice & Audio category: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. The code is on GitHub at huggingface/transformers, where it had 167,693 stars when we last checked.\nIs Transformers free? Transformers is listed as free."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Transformers?",
+      "a": "Transformers is an open-source AI tool in the Voice & Audio category: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. The code is on GitHub at huggingface/transformers, where it had 167,693 stars when we last checked."
+    },
+    {
+      "q": "Is Transformers free?",
+      "a": "Transformers is listed as free."
+    },
+    {
+      "q": "What are the best alternatives to Transformers?",
+      "a": "Alternatives in Voice & Audio include VoiceStudio, Ppt Master, VoxCPM, ChatTTS, OpenVoice."
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/transformers",
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "https://www.nextbigfuture.com/2026/12/looped-transformers-for-xai-grok-1-8t-model.html"
+  ],
+  "text": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.\nWhat is Transformers ?: Transformers is an open-source AI tool in the Voice & Audio category: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. The code is on GitHub at huggingface/transformers, where it had 167,693 stars when we last checked. Repository topics: audio, deep-learning, deepseek, gemma and glm. It is listed as free, and our link check confirmed the official website was online on 2026-11-03.\nTransformers pricing: Listed as Free. Detailed prices haven't been checked from the official site yet; see Transformers.\nLatest Transformers updates: How To Run AI Models In Python With Hugging Face Transformers Dataconomy · 2026-12-29 Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning alphaXiv · 2026-12-24 Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap Ahead of AI (Sebastian Raschka) · 2026-12-19 Ahead of AI (Sebastian Raschka) · 2026-12-19 Looped Transformers for XAI Grok 1.8T Model NextBigFuture.com · 2026-12-14 NextBigFuture.com · 2026-12-14.\nWhat is Transformers? Transformers is an open-source AI tool in the Voice & Audio category: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. The code is on GitHub at huggingface/transformers, where it had 167,693 stars when we last checked.\nIs Transformers free? Transformers is listed as free.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "huggingface.co",
+      "kind": "photo",
+      "source": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/transformers/index.png"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "huggingface.co",
+      "kind": "photo",
+      "source": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/transformers_as_a_model_definition.png"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "magazine.sebastianraschka.com",
+      "kind": "photo",
+      "source": "https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "magazine.sebastianraschka.com",
+      "kind": "photo",
+      "source": "https://substackcdn.com/image/fetch/$s_!VnmR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2af4d4b-07fb-4ebc-b399-e968391f86d9_4644x4644.png"
+    },
+    {
+      "path": "img_04.jpg",
+      "caption": "magazine.sebastianraschka.com",
+      "kind": "photo",
+      "source": "https://substackcdn.com/image/fetch/$s_!RZYP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3688b808-178a-4808-a5a5-3312b71c895c_2002x1384.png"
+    },
+    {
+      "path": "img_05.jpg",
+      "caption": "magazine.sebastianraschka.com",
+      "kind": "photo",
+      "source": "https://substackcdn.com/image/fetch/$s_!0AUc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6ad9329-e05a-46ff-8bc8-329c59a736cc_1920x1920.webp"
+    },
+    {
+      "path": "img_06.jpg",
+      "caption": "magazine.sebastianraschka.com",
+      "kind": "photo",
+      "source": "https://substackcdn.com/image/fetch/$s_!6oOW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d5391bf-f9d9-420a-b570-e290199933a1_1720x1036.png"
+    },
+    {
+      "path": "img_07.jpg",
+      "caption": "magazine.sebastianraschka.com",
+      "kind": "photo",
+      "source": "https://substackcdn.com/image/fetch/$s_!O_3A!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3912cff-1256-43f6-b61a-0d7a9728dcd9_1842x770.png"
+    }
+  ]
+}

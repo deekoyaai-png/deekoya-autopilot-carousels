@@ -1,0 +1,171 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Transformers AI Tool Kya Hai?",
+      "subtitle": "State-of-the-art machine learning models ke liye open-source framework.",
+      "stats": [
+        {
+          "value": "Free",
+          "label": "Open source tool"
+        },
+        {
+          "value": "GitHub",
+          "label": "Code repository available"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Transformers Open-Source Tool",
+      "lead": "Transformers ek model-definition framework hai jo state-of-the-art machine learning models ke liye use hota hai.",
+      "points": [
+        {
+          "title": "Multimodal Support",
+          "desc": "Text, vision, audio, aur multimodal models dono ke liye use hota hai."
+        },
+        {
+          "title": "Inference Aur Training",
+          "desc": "Iska use inference aur training dono ke processes ke liye kiya jata hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Voice & Audio Category Tool",
+      "lead": "",
+      "points": [
+        {
+          "title": "GitHub Repository",
+          "desc": "Code huggingface/transformers par available hai jiske paas kaafi stars hain."
+        },
+        {
+          "title": "Popular Topics",
+          "desc": "Repository topics me audio, deep-learning, deepseek, gemma, aur glm shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Platform Aur Updates",
+      "stats": [
+        {
+          "value": "Free",
+          "label": "Pricing status"
+        },
+        {
+          "value": "Online",
+          "label": "Official website status"
+        }
+      ],
+      "points": [
+        {
+          "title": "Recent Research",
+          "desc": "Looped Weight-Space Programming aur Looped Transformers jaise topics par latest updates aaye hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Machine Learning Framework",
+      "lead": "",
+      "points": [
+        {
+          "title": "Text Aur Vision",
+          "desc": "Text aur vision models ke definition ke liye framework provide karta hai."
+        },
+        {
+          "title": "Audio Models",
+          "desc": "Voice aur audio category ke andar modern AI development me madad karta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Python Aur AI Models",
+      "lead": "",
+      "points": [
+        {
+          "title": "Python Integration",
+          "desc": "Hugging Face transformers ke zariye Python me AI models ko run karna asaan hota hai."
+        },
+        {
+          "title": "Algorithmic Reasoning",
+          "desc": "Long algorithmic reasoning ke liye LLM-written transformers par kaam ho raha hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact Developers Ke Liye",
+      "lead": "",
+      "points": [
+        {
+          "title": "Open-Source Access",
+          "desc": "Developers ko state-of-the-art models banane aur train karne ki freedom milti hai."
+        },
+        {
+          "title": "Advanced Research",
+          "desc": "Looped Transformers aur XAI models jaise naye trends ko explore karne ka mauka milta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access Aur Pricing Info",
+      "lead": "",
+      "points": [
+        {
+          "title": "Listed As Free",
+          "desc": "Transformers tool ko free list kiya gaya hai aur official website online confirm ki gayi hai."
+        },
+        {
+          "title": "GitHub Code",
+          "desc": "Aap official code repository ko GitHub par access kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source machine learning framework",
+        "Supports text, vision, audio, and multimodal models",
+        "Useful for both inference and training"
+      ],
+      "limits": [
+        "Detailed prices from official site have not been fully checked yet"
+      ],
+      "verdict": "Transformers ek powerful open-source AI framework hai jo multimodal machine learning, inference, aur training ke liye zaroori tool hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Transformers AI Tool: Open-Source Machine Learning Framework Explained",
+  "description": "Jaaniye Transformers AI tool ke baare mein jo text, vision, audio aur multimodal models ke liye open-source framework provide karta hai.",
+  "caption": "Transformers ek zabardast open-source AI tool hai jo text, vision, audio aur multimodal models ke liye use hota hai! 🔥\n\n✅ State-of-the-art machine learning framework\n✅ Inference aur training dono ke liye useful\n✅ GitHub par open-source code available\n✅ Voice & audio category me listed free tool\n\nSave karo is post ko aur share karo AI developers ke sath!\n\nFollow @ai_by_arjun_dayaveer for more updates.\n\nWebsite: https://deekoyaai.in/tools/transformers-2\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/transformers-2",
+  "hashtags": [
+    "#Transformers",
+    "#AI",
+    "#MachineLearning",
+    "#OpenSource",
+    "#HuggingFace",
+    "#ArtificialIntelligence",
+    "#Python",
+    "#DeepLearning",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

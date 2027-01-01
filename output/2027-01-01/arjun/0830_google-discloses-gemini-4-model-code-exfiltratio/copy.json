@@ -1,175 +1,178 @@
 {
+  "writer": "extractive",
   "category": "AI NEWS",
   "slides": [
     {
       "type": "cover",
-      "title": "Google Discloses Gemini 4 Code Breach in SEC Filing",
-      "subtitle": "External attacker copied code from Gemini 4 Hydrogen and Carbon models using a compromised employee credential.",
-      "stats": [
-        {
-          "value": "88.2%",
-          "label": "Gemini 4 Carbon SEC-bench score"
-        },
-        {
-          "value": "2 Days",
-          "label": "Breach duration Dec 24-25"
-        }
-      ]
+      "kicker": "",
+      "title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing",
+      "subtitle": "Alphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25.",
+      "stats": []
     },
     {
       "type": "image_points",
-      "kicker": "KYA LAUNCH HUA?",
-      "title": "SEC Form 8-K Filing Submitted",
-      "lead": "Alphabet disclosed an external security breach in a standalone cloud testing environment, marking Google's first Item 1.05 regulatory filing.",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Alphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25. The intruder copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models using an exploited employee credential.",
       "points": [
         {
-          "title": "Item 1.05 Disclosure",
-          "desc": "Alphabet filed its first material cybersecurity incident report for AI model code exfiltration."
-        },
-        {
-          "title": "Isolated Environment",
-          "desc": "The breach occurred in a standalone cloud testing environment and did not affect production systems."
+          "title": "Alphabet filed its first Item",
+          "desc": "Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity Incidents following a two-day cloud breach."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "YE ITNA TREND KYUN?",
-      "title": "Why This SEC Filing Matters",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
       "lead": "",
       "points": [
         {
-          "title": "Model Code Copied",
-          "desc": "An external intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon models."
+          "title": "The disclosure was submitted under",
+          "desc": "The disclosure was submitted under Item 1.05 of Form 8-K, which is specifically designated for reporting \"Material Cybersecurity Incidents\"."
         },
         {
-          "title": "Investor Materiality",
-          "desc": "AI model code exfiltration was treated as material financial information even without service downtime."
+          "title": "This filing marks the first",
+          "desc": "This filing marks the first time Google has utilized this regulatory section for a cybersecurity incident."
+        },
+        {
+          "title": "By submitting under Item 1.05",
+          "desc": "By submitting under Item 1.05, Alphabet indicated that the exfiltration of AI model code from a testing environment is considered material information for financial investors, even in the absence of…"
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY INCIDENT NUMBERS",
-      "title": "The Breach Timeline and Benchmark",
-      "stats": [
-        {
-          "value": "88.2%",
-          "label": "Gemini 4 Carbon score"
-        },
-        {
-          "value": "2 Days",
-          "label": "Dec 24 and 25 breach"
-        }
-      ],
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
       "points": [
         {
-          "title": "SEC-bench Pro",
-          "desc": "Gemini 4 Carbon scored 88.2% for identifying software vulnerabilities in real-world environments."
+          "title": "The breach centered",
+          "desc": "The breach centered on a standalone cloud testing environment segregated from main infrastructure."
         },
         {
-          "title": "Targeted Models",
-          "desc": "Intruders targeted high-value advanced models engineered for complex multi-step problem solving."
+          "title": "The attacker leveraged a compromised",
+          "desc": "The attacker leveraged a compromised employee credential to bypass initial entry controls."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "HOW IT HAPPENED",
-      "title": "Compromised Employee Credential",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
       "lead": "",
       "points": [
         {
-          "title": "Initial Entry",
-          "desc": "The external attacker exploited a vulnerability involving an employee credential to enter testing infrastructure."
+          "title": "Once inside the isolated testing",
+          "desc": "Once inside the isolated testing node, the intruder accessed and copied code assets linked to Gemini 4 Carbon and Gemini 4 Hydrogen."
         },
         {
-          "title": "No Model Tampering",
-          "desc": "Google internal audits confirmed zero signs of model tampering or unauthorized access to training data."
+          "title": "Google's automated security controls",
+          "desc": "Google's automated security controls and incident response protocols subsequently identified the activity and terminated access."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Google blocked the access",
+          "desc": "Google blocked the access and stated that customer data and core operations remain unaffected."
+        },
+        {
+          "title": "Key takeaways",
+          "desc": "Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity Incidents following a two-day cloud breach."
+        },
+        {
+          "title": "Google blocked the access",
+          "desc": "Google blocked the access and stated that customer data and core operations remain unaffected."
+        },
+        {
+          "title": "Key takeaways",
+          "desc": "Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity Incidents following a two-day cloud breach."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "DEFENSE & SECURITY",
-      "title": "Google Security Teams Blocked Access",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
       "lead": "",
       "points": [
         {
-          "title": "Quick Containment",
-          "desc": "Google security personnel discovered the unauthorized activity and stopped the intrusion rapidly."
+          "title": "This event marks an important",
+          "desc": "This event marks an important benchmark in AI governance and corporate reporting."
         },
         {
-          "title": "Secure AI Framework",
-          "desc": "Google employs automated detection tools, anti-distillation sampling, and rapid credential suspension."
+          "title": "By filing a formal Item",
+          "desc": "By filing a formal Item 1.05 material cyber warning, Alphabet established that the unauthorized copying of model code from a testing environment constitutes material information for market…"
+        },
+        {
+          "title": "Additionally, the incident highlights",
+          "desc": "Additionally, the incident highlights the expanding surface area of threat targeting in frontier AI laboratories."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "IMPACT FOR INDIA",
-      "title": "Zero Operational Impact Locally",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
       "lead": "",
       "points": [
         {
-          "title": "Indian Users Safe",
-          "desc": "Google Cloud and Gemini services face zero operational disruptions or data exposure in India."
+          "title": "For enterprise technology leaders",
+          "desc": "For enterprise technology leaders and developers in India, DEEKOYA AI notes that this development provides essential insights into enterprise cloud governance and AI risk management."
         },
         {
-          "title": "Credential Management",
-          "desc": "Indian firms must heighten focus on internal credential lifecycles and multi-factor authentication policies."
-        }
-      ]
-    },
-    {
-      "type": "points",
-      "PRICING · ACCESS · INDIA": "PRICING · ACCESS · INDIA",
-      "title": "Status of Stolen Assets & Access",
-      "lead": "",
-      "points": [
-        {
-          "title": "Model Weights Unknown",
-          "desc": "The regulatory filing left unconfirmed whether model weights were copied alongside source code."
+          "title": "Zero Operational Impact for Indian Users",
+          "desc": "Indian businesses and individual users leveraging Google Cloud and Gemini services face no operational disruptions or data exposure, as user databases were completely isolated from the…"
         },
         {
-          "title": "Attacker Identity",
-          "desc": "The identity and geographic origin of the external intruder remain unknown as investigations continue."
+          "title": "Heightened Focus on Credential Management",
+          "desc": "Organizations operating in India should evaluate their internal credential lifecycles and multi-factor authentication policies, as employee credential vulnerabilities remain primary targets…"
         }
       ]
     },
     {
       "type": "verdict",
-      "kicker": "PROS · LIMITS · VERDICT",
+      "kicker": "QUICK VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "Customer data and core user operations remained completely uncompromised.",
-        "Google security teams successfully contained the breach within testing nodes."
+        "Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity…",
+        "An external intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon…",
+        "The breach occurred in an isolated cloud testing environment via a compromised employee…",
+        "Google reported no evidence of model tampering, insider involvement, or unauthorized…"
       ],
       "limits": [
-        "Model code for Gemini 4 Hydrogen and Carbon was successfully copied.",
-        "Status of model weights and attacker identity remain unconfirmed."
+        "Alphabet confirmed that Google is actively collaborating with law enforcement authorities…",
+        "Operations across Google products continue without disruption."
       ],
-      "verdict": "Alphabet's SEC disclosure sets a major precedent for AI transparency, proving that testing environment code exfiltration is material information for investors even with zero downtime."
+      "verdict": "Alphabet confirmed that Google is actively collaborating with law enforcement authorities to investigate the breach and identify the external intruder. Operations across Google products continue without disruption."
     },
     {
       "type": "cta"
     }
   ],
-  "seo_title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing | AI News",
-  "description": "Alphabet discloses in an SEC Form 8-K filing that an external attacker breached a cloud testing environment and copied Gemini 4 Hydrogen and Carbon model code.",
-  "caption": "Google has reported a security incident involving its Gemini AI models in an SEC Form 8-K filing! \n\n✅ Alphabet disclosed an external attacker breached a cloud testing environment on Dec 24-25.\n✅ Code from Gemini 4 Hydrogen and Gemini 4 Carbon models was copied using a compromised credential.\n✅ Google confirmed zero impact on customer data, user databases, and core production operations.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more at https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\nShop AI gear at https://shop.deekoyaai.in",
+  "seo_title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing",
+  "description": "Alphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25. The intruder copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models using an exploited employee credential.",
+  "caption": "🔥 Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing\n\nAlphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25. The intruder copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models using an exploited employee credential.\n\n✅ Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity Incidents following a two-day cloud breach.\n✅ An external intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24 and December 25.\n✅ The breach occurred in an isolated cloud testing environment via a compromised employee credential.\n✅ Google reported no evidence of model tampering, insider involvement, or unauthorized access to user, customer, or training data.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\n\n#Alphabet #Google #Gemini4Carbon #Gemini4Hydrogen #Cybersecurity #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
   "hashtags": [
-    "#GoogleGemini",
+    "#Alphabet",
+    "#Google",
+    "#Gemini4Carbon",
+    "#Gemini4Hydrogen",
+    "#Cybersecurity",
+    "#AIbyArjunDayaveer",
     "#AINews",
-    "#CyberSecurity",
-    "#Gemini4",
+    "#AITools",
     "#ArtificialIntelligence",
+    "#GenerativeAI",
     "#TechNews",
-    "#GoogleCloud",
-    "#SEC",
-    "#AIModel",
-    "#DeekoyaAI"
-  ],
-  "writer": "gemini",
-  "model": "gemini-flash-lite-latest"
+    "#AIIndia"
+  ]
 }

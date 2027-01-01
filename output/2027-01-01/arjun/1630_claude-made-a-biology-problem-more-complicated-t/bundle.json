@@ -1,0 +1,39 @@
+{
+  "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+  "url": "https://deekoyaai.in/news/cmybm5vy500013qtolk7w11wm",
+  "section": "news",
+  "description": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored…",
+  "published": "2026-12-31T13:31:12+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticis AI tools mentioned: Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+  ],
+  "text": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticis AI tools mentioned: Claude.\nSOURCE ARTICLE: A new analysis of Anthropic's \"Claude Conjecture #163\" argues that Claude overlooked key biological constraints, including where two proteins are located within the cell. Anthropic's AI agents analyzed scientific papers, genomic data, and 3D protein structures to develop hundreds of preliminary hypotheses in biology collectively known as the \" Claude Conjectures.\" The hypothesis in question suggests that a small bacterial enzyme called YgiC could single-handedly attach a long chain of different chemical building blocks to a protein called YgiB. Finish this article and get full access to the Plus archive Use Ask AI to explore different perspectives and get answers about any article Prices are in USD before tax. You may be charged in your local currency.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "the-decoder.com",
+      "kind": "photo",
+      "source": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "the-decoder.com",
+      "kind": "screenshot",
+      "source": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmybm5vy500013qtolk7w11wm"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Uday Kotak Issues Urgent AI Warning!",
+      "subtitle": "Banker warns humans must keep final control as machines advance rapidly towards 2027.",
+      "stats": [
+        {
+          "value": "2027",
+          "label": "Target year for major AI shifts"
+        },
+        {
+          "value": "15",
+          "label": "Predictions by Microsoft AI CEO"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Uday Kotak's warning on AI control",
+      "lead": "Prominent banker Uday Kotak has cautioned that humans must retain final decision-making levers over artificial intelligence as machines get smarter.",
+      "points": [
+        {
+          "title": "Post on X",
+          "desc": "Kotak shared his thoughts on social media regarding the upcoming 2027 technological landscape."
+        },
+        {
+          "title": "Human vs Machine",
+          "desc": "He described an emerging battle between humans and machines, urging people to maintain common sense."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Reaction to Microsoft AI CEO",
+      "lead": "",
+      "points": [
+        {
+          "title": "Mustafa Suleyman's Predictions",
+          "desc": "Kotak's comments were a direct reaction to 15 predictions for 2027 issued by Microsoft AI CEO Mustafa Suleyman."
+        },
+        {
+          "title": "Workplace Automation",
+          "desc": "Suleyman predicted AI could execute most computer-based professional functions by August 2027."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "2027 PREDICTIONS",
+      "title": "What Microsoft AI CEO Forecasts",
+      "stats": [
+        {
+          "value": "Aug 2027",
+          "label": "Professional task automation deadline"
+        },
+        {
+          "value": "1 Lakh",
+          "label": "Humanoid robots global shipment"
+        }
+      ],
+      "points": [
+        {
+          "title": "Professional Roles",
+          "desc": "AI could handle tasks managed by project managers, accountants, and lawyers by August 2027."
+        },
+        {
+          "title": "Humanoid Robotics",
+          "desc": "Major scale-up expected with deployment in warehouses and factories, with China leading manufacturing."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "WORKPLACE SHIFTS",
+      "title": "Impact on jobs and professions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Not Immediate Elimination",
+          "desc": "Automating distinct tasks does not equate to the immediate eradication of complete professions."
+        },
+        {
+          "title": "Employment Disruptions",
+          "desc": "Employment disruptions are expected to unfold across a timeframe exceeding five years."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SCIENCE & HEALTH",
+      "title": "Transforming healthcare and research",
+      "lead": "",
+      "points": [
+        {
+          "title": "Medical Diagnosis",
+          "desc": "Advanced systems could enhance medical diagnoses and speed up studies on proteins and gene therapies."
+        },
+        {
+          "title": "Rigorous Testing",
+          "desc": "Medical applications and scientific discoveries will still demand thorough clinical trials before actual treatment use."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "RISKS & PROMISE",
+      "title": "Superintelligence potential & dangers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Real Dangers",
+          "desc": "The fears and dangers are real, requiring international cooperation between tech firms and governments."
+        },
+        {
+          "title": "Better Life",
+          "desc": "Superintelligence can deliver better medical care globally and spark major scientific breakthroughs."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "What it means for India",
+      "lead": "",
+      "points": [
+        {
+          "title": "Evolving Responsibilities",
+          "desc": "Indian professionals and enterprises face evolving responsibilities as automated systems prepare for complex administrative workflows."
+        },
+        {
+          "title": "Operational Governance",
+          "desc": "Local institutions must navigate workforce role shifts while keeping human oversight central to governance."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Potential for advanced global medical care",
+        "Major scientific and research breakthroughs",
+        "Automation of complex professional tasks"
+      ],
+      "limits": [
+        "Employment disruptions over 5+ years",
+        "Real dangers requiring strict clinical trials",
+        "Tension between machine power and human autonomy"
+      ],
+      "verdict": "Uday Kotak's warning highlights that while AI offers immense promise for society and science, humans must retain ultimate control and decision-making levers as intelligent machines advance towards 2027."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Uday Kotak Issues AI Warning as Intelligent Machines Advance Towards 2027",
+  "description": "Banker Uday Kotak warns humans must retain final control over AI following Microsoft AI CEO Mustafa Suleyman's 2027 automation predictions.",
+  "caption": "Banker Uday Kotak has cautioned that humans must retain the final levers of control over artificial intelligence as machines grow more sophisticated.\n\nHis warning reacts to 15 predictions for 2027 by Microsoft AI CEO Mustafa Suleyman regarding workplace automation and humanoid robotics.\n\n✅ Uday Kotak urges human oversight on X as 2027 approaches\n✅ Mustafa Suleyman predicts AI handling professional tasks by August 2027\n✅ Major expansion expected in humanoid robotics and healthcare research\n✅ India's enterprises face new workforce and governance shifts\n\nSave and share this update! Follow @deekoya_ai for more AI news.\n\nRead more: https://deekoyaai.in/posts/uday-kotak-issues-ai-warning-as-intelligent-machines-advance\nShop AI gear: https://shop.deekoyaai.in\n\nSource: Livemint",
+  "hashtags": [
+    "#UdayKotak",
+    "#ArtificialIntelligence",
+    "#MicrosoftAI",
+    "#MustafaSuleyman",
+    "#AINEWS",
+    "#IndiaAI",
+    "#TechNews",
+    "#Automation",
+    "#FutureOfWork",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

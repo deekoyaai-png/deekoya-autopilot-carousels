@@ -1,0 +1,177 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Switch Routing Loss Myth Busted",
+      "subtitle": "New research proves auxiliary loss can reward dead experts instead of balancing load.",
+      "stats": [
+        {
+          "value": "< 1",
+          "label": "Normalized Loss Below One"
+        },
+        {
+          "value": "ICLR 2027",
+          "label": "Conference Paper"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Challenging the Switch Loss Minimum",
+      "lead": "Top-1 mixture-of-experts routers use the Switch auxiliary loss to couple hard expert frequencies with soft routing probabilities.",
+      "points": [
+        {
+          "title": "The Common Belief",
+          "desc": "It was widely believed that the auxiliary loss attains its minimum value of 1 under uniform routing."
+        },
+        {
+          "title": "New Proof",
+          "desc": "Researchers show this claim is false, proving a sharp global infimum below 1 for N >= 3."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Auxiliary Loss Falls Below 1",
+      "lead": "",
+      "points": [
+        {
+          "title": "Half-Dead Family",
+          "desc": "The bound is approached by routing tokens evenly among roughly half the experts, leaving the rest unused."
+        },
+        {
+          "title": "Negative Correlation",
+          "desc": "Switch regularization can induce negative hard-soft correlation where higher soft mass accompanies lower hard load."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY RESEARCH FINDINGS",
+      "title": "Mathematical Proof & Observations",
+      "stats": [
+        {
+          "value": "3 / 4",
+          "label": "Infimum for N=3 experts"
+        },
+        {
+          "value": "Lean 4",
+          "label": "All theorems formally verified"
+        }
+      ],
+      "points": [
+        {
+          "title": "Global Infimum Formula",
+          "desc": "Proven sharp infimum is N / floor((N+1)^2/4) = 4 + o(1) / N for N >= 3."
+        },
+        {
+          "title": "Unused Experts",
+          "desc": "Unused experts can retain above-uniform soft mass while normalized losses drop below 1."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "MODEL ANALYSIS",
+      "title": "Found in Released LLMs",
+      "lead": "Losses below 1 were explicitly observed in layers of several prominent released models.",
+      "points": [
+        {
+          "title": "Checked Models",
+          "desc": "Switch Transformer, Qwen, DeepSeek, LLM-jp, Trinity, and Marco models exhibit these normalized losses."
+        },
+        {
+          "title": "Coexistence",
+          "desc": "In Switch Transformer, Qwen, and Marco, sub-1 values coexist with unused experts retaining high soft mass."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ROUTING MECHANICS",
+      "title": "Top-k and Post-Selection",
+      "lead": "The study also examined behavior under top-k routing with post-selection renormalization.",
+      "points": [
+        {
+          "title": "Unchanged Outputs",
+          "desc": "Researchers constructed cases where loss decreases while expert assignments and routed outputs remain unchanged."
+        },
+        {
+          "title": "Token Gates",
+          "desc": "Routing probabilities approach a uniform distribution over the assigned expert and unused experts."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & INSIGHTS",
+      "title": "What This Means For Training",
+      "lead": "",
+      "points": [
+        {
+          "title": "Not Balanced Utilization",
+          "desc": "These results show that minimizing the auxiliary loss does not necessarily balance expert utilization."
+        },
+        {
+          "title": "Compute Bottlenecks",
+          "desc": "Understanding load routing is crucial since overloaded experts become bottlenecks and unused experts stop learning."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Paper & Code Availability",
+      "lead": "",
+      "points": [
+        {
+          "title": "Conference Paper",
+          "desc": "Published as a conference paper at ICLR 2027 by authors from the National University of Singapore."
+        },
+        {
+          "title": "Open Source Code",
+          "desc": "Code and formal proofs verified in Lean 4 are available on GitHub via Kaonashi-12/switch-loss-geometry."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Formally verified theorems in Lean 4",
+        "Identifies flaws in standard auxiliary loss interpretation",
+        "Observed in major open-source LLMs"
+      ],
+      "limits": [
+        "Shows auxiliary loss can fail to ensure uniform expert load",
+        "Requires careful re-evaluation of MoE training metrics"
+      ],
+      "verdict": "A breakthrough theoretical paper proving Switch routing auxiliary loss can reward dead experts, challenging standard load-balancing assumptions in Mixture-of-Experts models."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Switch Routing Loss Rewards Dead Experts: ICLR 2027 Paper Analysis",
+  "description": "Discover how new ICLR 2027 research proves Switch auxiliary loss in MoE models can drop below 1 and reward dead experts instead of balancing load.",
+  "caption": "🤖 Major AI Research Update: Switch Routing Loss!\n\nNew research accepted at ICLR 2027 proves that the standard Switch auxiliary loss in Mixture-of-Experts models can fall below 1 and reward unused 'dead' experts.\n\n✅ Disproves the long-held belief that loss minimum of 1 equals uniform routing.\n✅ Formally verified theorems in Lean 4 with an exact infimum formula.\n✅ Losses below 1 observed in Qwen, DeepSeek, Switch Transformer, and Marco.\n✅ Proves auxiliary loss minimization does not guarantee expert load balance.\n\n💾 Save this post for your AI research notes!\n🔄 Share with fellow AI engineers and researchers!\n📌 Follow @deekoya_ai for more breakdowns.\n\n🔗 Read more: https://deekoyaai.in/research/cmyb6cohj000f3qy8tqa53qu7\n🛒 Explore tech finds: https://shop.deekoyaai.in\nSource: arXiv:2612.49105v1",
+  "hashtags": [
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#DeepLearning",
+    "#MixtureOfExperts",
+    "#LLM",
+    "#ICLR2027",
+    "#NeuralNetworks",
+    "#ResearchPaper",
+    "#AIResearch",
+    "#TechNews",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -6,27 +6,29 @@
     "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft"
   ],
   "format": "10-slide carousel, 1080x1440 (3:4)",
-  "title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing | AI News",
-  "description": "Alphabet discloses in an SEC Form 8-K filing that an external attacker breached a cloud testing environment and copied Gemini 4 Hydrogen and Carbon model code.",
-  "caption": "Google has reported a security incident involving its Gemini AI models in an SEC Form 8-K filing! \n\n✅ Alphabet disclosed an external attacker breached a cloud testing environment on Dec 24-25.\n✅ Code from Gemini 4 Hydrogen and Gemini 4 Carbon models was copied using a compromised credential.\n✅ Google confirmed zero impact on customer data, user databases, and core production operations.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more at https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\nShop AI gear at https://shop.deekoyaai.in",
+  "title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing",
+  "description": "Alphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25. The intruder copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models using an exploited employee credential.",
+  "caption": "🔥 Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing\n\nAlphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25. The intruder copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models using an exploited employee credential.\n\n✅ Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity Incidents following a two-day cloud breach.\n✅ An external intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24 and December 25.\n✅ The breach occurred in an isolated cloud testing environment via a compromised employee credential.\n✅ Google reported no evidence of model tampering, insider involvement, or unauthorized access to user, customer, or training data.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\n\n#Alphabet #Google #Gemini4Carbon #Gemini4Hydrogen #Cybersecurity #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
   "hashtags": [
-    "#GoogleGemini",
+    "#Alphabet",
+    "#Google",
+    "#Gemini4Carbon",
+    "#Gemini4Hydrogen",
+    "#Cybersecurity",
+    "#AIbyArjunDayaveer",
     "#AINews",
-    "#CyberSecurity",
-    "#Gemini4",
+    "#AITools",
     "#ArtificialIntelligence",
+    "#GenerativeAI",
     "#TechNews",
-    "#GoogleCloud",
-    "#SEC",
-    "#AIModel",
-    "#DeekoyaAI"
+    "#AIIndia"
   ],
-  "writer": "gemini",
+  "writer": "extractive",
   "images_used": [
     "https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing/opengraph-image",
     "https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing"
   ],
   "qa_issues": {},
-  "caption_long": "Google has reported a security incident involving its Gemini AI models in an SEC Form 8-K filing! \n\n✅ Alphabet disclosed an external attacker breached a cloud testing environment on Dec 24-25.\n✅ Code from Gemini 4 Hydrogen and Gemini 4 Carbon models was copied using a compromised credential.\n✅ Google confirmed zero impact on customer data, user databases, and core production operations.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more at https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\nShop AI gear at https://shop.deekoyaai.in\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#GoogleGemini #AINews #CyberSecurity #Gemini4 #ArtificialIntelligence #TechNews #GoogleCloud #SEC #AIModel #DeekoyaAI",
-  "caption_short": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing | AI News\n\n#GoogleGemini #AINews #CyberSecurity\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+  "caption_long": "🔥 Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing\n\nAlphabet disclosed in a Form 8-K SEC filing that an external attacker breached a standalone cloud testing environment on December 24 and 25. The intruder copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models using an exploited employee credential.\n\n✅ Alphabet filed its first Item 1.05 Form 8-K disclosure under Material Cybersecurity Incidents following a two-day cloud breach.\n✅ An external intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24 and December 25.\n✅ The breach occurred in an isolated cloud testing environment via a compromised employee credential.\n✅ Google reported no evidence of model tampering, insider involvement, or unauthorized access to user, customer, or training data.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#Alphabet #Google #Gemini4Carbon #Gemini4Hydrogen #Cybersecurity #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "caption_short": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing\n\n#Alphabet #Google #Gemini4Carbon\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
 }

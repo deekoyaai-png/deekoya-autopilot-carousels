@@ -129,7 +129,7 @@
           "train",
           "using"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2027-01-01/deekoya/0800_spacex-accused-of-using-anthropic-claude-ai-to-t"
       },
       {
@@ -188,7 +188,7 @@
           "samsung",
           "use"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2027-01-01/deekoya/1000_samsung-account-aiops-practical-use-cases-and-ex"
       },
       {
@@ -329,7 +329,8 @@
           "qwen-image-3.5",
           "targets"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1200_alibaba-qwen-image-3-5-targets-consistency-acros"
       },
       {
         "slot_index": 4,
@@ -445,7 +446,8 @@
           "uday",
           "warning"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1400_uday-kotak-issues-ai-warning-as-intelligent-mach"
       },
       {
         "slot_index": 5,
@@ -494,7 +496,8 @@
           "violators",
           "york"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1600_new-york-s-ai-safety-law-takes-effect-on-jan-1-w"
       },
       {
         "slot_index": 6,
@@ -541,7 +544,8 @@
           "use",
           "year"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1730_who-will-use-the-100-000-robots-made-next-year"
       },
       {
         "slot_index": 7,
@@ -582,7 +586,8 @@
           "best",
           "tools"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1900_the-19-best-tools-of-2026"
       },
       {
         "slot_index": 8,
@@ -630,7 +635,8 @@
           "urges",
           "withdrawals"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/2030_justin-drake-urges-withdrawals-from-bn254-pools"
       },
       {
         "slot_index": 9,
@@ -677,7 +683,8 @@
           "push",
           "south"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/2130_south-korea-plans-physical-ai-push-and-frontier"
       },
       {
         "slot_index": 10,
@@ -742,7 +749,8 @@
           "yan",
           "zhaoyun"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/2300_when-a-load-balancing-loss-rewards-dead-experts"
       }
     ],
     "arjun": [
@@ -883,7 +891,7 @@
           "model",
           "sec"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2027-01-01/arjun/0830_google-discloses-gemini-4-model-code-exfiltratio"
       },
       {
@@ -1010,7 +1018,7 @@
           "shift",
           "strategy"
         ],
-        "status": "planned",
+        "status": "generated",
         "output_dir": "output/2027-01-01/arjun/1030_nvidia-strategy-shift-puts-ai-neocloud-companies"
       },
       {
@@ -1144,7 +1152,8 @@
           "pixel",
           "remove"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1230_google-to-remove-pixel-camera-coach-ai-feature-i"
       },
       {
         "slot_index": 4,
@@ -1280,7 +1289,8 @@
           "highlights",
           "major"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1430_google-ai-highlights-60-major-breakthroughs-and"
       },
       {
         "slot_index": 5,
@@ -1328,7 +1338,8 @@
           "problem",
           "say"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1630_claude-made-a-biology-problem-more-complicated-t"
       },
       {
         "slot_index": 6,
@@ -1450,7 +1461,8 @@
           "worker",
           "young"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1830_young-worker-hiring-drop-started-before-chatgpt"
       },
       {
         "slot_index": 7,
@@ -1497,7 +1509,8 @@
           "metalenz",
           "single-camera"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1930_metalenz-to-demonstrate-single-camera-depth-and"
       },
       {
         "slot_index": 8,
@@ -1535,7 +1548,8 @@
           "programming",
           "space"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/2100_cmu-s-latent-space-programming-lifts-minimax-h3"
       },
       {
         "slot_index": 9,
@@ -1626,7 +1640,8 @@
         "tokens": [
           "transformers"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/2200_transformers"
       },
       {
         "slot_index": 10,
@@ -1679,7 +1694,8 @@
           "chaos",
           "destroyer"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/2330_chaos-destroyer-ai-chatbots-assistants-ai-tool"
       }
     ]
   }

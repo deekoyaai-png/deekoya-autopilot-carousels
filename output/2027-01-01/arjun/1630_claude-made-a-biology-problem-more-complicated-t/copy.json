@@ -1,0 +1,152 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude Conjecture par experts ke sawal",
+      "subtitle": "Anthropic ke AI-generated hypothesis par critics ne uthaye bade sawal.",
+      "stats": [
+        {
+          "value": "$100M",
+          "label": "Research funding program"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "The Claude Conjectures",
+      "lead": "Anthropic ke AI agents ne scientific papers, genomic data, aur 3D protein structures analyze karke biology mein hundreds of preliminary hypotheses banaye hain.",
+      "points": [
+        {
+          "title": "AI-Generated Hypotheses",
+          "desc": "In sabhi preliminary hypotheses ko collectively 'Claude Conjectures' kaha jata hai."
+        },
+        {
+          "title": "Enzyme aur Protein",
+          "desc": "Ek hypothesis ke mutabiq, bacterial enzyme YgiC protein YgiB par chemical building blocks attach kar sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Experts raised serious questions",
+      "lead": "",
+      "points": [
+        {
+          "title": "Biological constraints ignored",
+          "desc": "Critics ka kehna hai ki Claude ne cells ke andar proteins ki location jaise spatial constraints ko ignore kiya."
+        },
+        {
+          "title": "Questionable analogies",
+          "desc": "AI ne highly speculative case banane ke liye sawaliya analogies ka sahara liya."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Claude Conjecture #163 analysis",
+      "stats": [
+        {
+          "value": "#163",
+          "label": "Conjecture under review"
+        }
+      ],
+      "points": [
+        {
+          "title": "Complex problem",
+          "desc": "Critics ke mutabiq, Claude ne ek biology problem ko zaroorat se zyada complicate kar diya."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Analysis of data",
+      "lead": "",
+      "points": [
+        {
+          "title": "Scientific papers",
+          "desc": "AI agents ne research papers ko read karke data extract kiya."
+        },
+        {
+          "title": "Genomic & 3D structures",
+          "desc": "Genomic data aur 3D protein structures ka use karke hypotheses generate kiye gaye."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES",
+      "title": "Research funding project",
+      "lead": "",
+      "points": [
+        {
+          "title": "Funding scale",
+          "desc": "Yeh sabhi hypotheses ek $100 million research funding program ka hissa hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT",
+      "title": "AI in scientific research",
+      "lead": "",
+      "points": [
+        {
+          "title": "New perspectives",
+          "desc": "AI scientific research mein naye ideas laa raha hai, lekin validation abhi bhi zaroori hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS",
+      "title": "Access details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Plus archive access",
+          "desc": "Full access ke liye Plus archive use kar sakte hain, prices USD mein hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "AI generated fast preliminary biological hypotheses",
+        "Analyzed genomic data and 3D protein structures"
+      ],
+      "limits": [
+        "Ignored biological and spatial constraints",
+        "Used questionable analogies for speculative case"
+      ],
+      "verdict": "Claude ne biology problem ko complicated banaya, jisme experts ke mutabiq constraints aur spatial details overlook kiye gaye."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Claude Biology Hypothesis Questioned By Experts | AI News",
+  "description": "Experts question Anthropic's Claude AI hypothesis from a $100M research program, citing ignored biological constraints and speculative analogies.",
+  "caption": "Anthropic ke Claude AI dwara banaye gaye 'Claude Conjecture #163' par experts ne uthaye sawal!\n\n✅ Claude ne biological aur spatial constraints ko ignore kiya\n✅ Bacterial enzyme YgiC aur protein YgiB par di gayi hypothesis\n✅ $100 million research funding program ka hai yeh hissa\n✅ Save karein aur AI community ke sath share karein\n\nFollow @ai_by_arjun_dayaveer for daily AI updates.\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmybm5vy500013qtolk7w11wm",
+  "hashtags": [
+    "#ClaudeAI",
+    "#Anthropic",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#Biology",
+    "#TechNews",
+    "#MachineLearning",
+    "#AIResearch",
+    "#ScientificResearch",
+    "#DeekoyaAI",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

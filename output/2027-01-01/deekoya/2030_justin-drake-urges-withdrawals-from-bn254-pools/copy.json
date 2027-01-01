@@ -1,0 +1,179 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Justin Drake Urges Crypto Withdrawals Citing AI Risks",
+      "subtitle": "AI advances could compromise the BN254 cryptographic curve, warns Justin Drake.",
+      "stats": [
+        {
+          "value": "$500M",
+          "label": "Estimated vulnerable funds"
+        },
+        {
+          "value": "35%",
+          "label": "Tornado Cash shrink"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Crypto Warning Over AI Threat",
+      "lead": "Justin Drake urged users of privacy protocols to withdraw funds quickly due to potential AI risks to BN254.",
+      "points": [
+        {
+          "title": "Protocols Affected",
+          "desc": "Users of Tornado Cash, RAILGUN and Privacy Pools are advised to withdraw funds as soon as safely possible."
+        },
+        {
+          "title": "December Warning",
+          "desc": "The warning was issued on December 31, 2026, advising users not to panic, rush withdrawals, or fall for scams."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why This Warning Is Spreading Fast",
+      "lead": "",
+      "points": [
+        {
+          "title": "No Public Proof",
+          "desc": "Drake supplied no public proof or zero-knowledge proof with his alert, basing it entirely on his personal reputation."
+        },
+        {
+          "title": "Immediate Risk",
+          "desc": "He predicted BN254 pools could be drained within days or weeks, though no such attack has occurred yet."
+        },
+        {
+          "title": "Personal View",
+          "desc": "Drake clarified that his position is personal and not an official stance of the Ethereum Foundation."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DATA & NUMBERS",
+      "title": "Tracked Value And Flow Metrics",
+      "stats": [
+        {
+          "value": "$420.46M",
+          "label": "Value secured across protocols"
+        },
+        {
+          "value": "-$178.54M",
+          "label": "Net flow since advisory"
+        }
+      ],
+      "points": [
+        {
+          "title": "Tornado Cash Share",
+          "desc": "Tornado Cash accounted for $330.96 million of the total value secured."
+        },
+        {
+          "title": "Other Protocols",
+          "desc": "RAILGUN held $79.54 million while Privacy Pools v1 accounted for $7.60 million."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TECHNICAL DETAILS",
+      "title": "How The Claimed Attack Works",
+      "lead": "",
+      "points": [
+        {
+          "title": "Discrete Logarithm",
+          "desc": "The mechanism starts with solving a single discrete logarithm to break a trusted setup used for proofs."
+        },
+        {
+          "title": "Forged Proofs",
+          "desc": "This would allow arbitrarily many proofs to be forged, threatening balances since a BN254 proof is enough to withdraw funds."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PROTOCOL RESPONSES",
+      "title": "Different Paths For Each Protocol",
+      "lead": "",
+      "points": [
+        {
+          "title": "Tornado Cash & Privacy Pools",
+          "desc": "Both are immutably tied to BN254, making orderly exits by individual users the only way forward."
+        },
+        {
+          "title": "RAILGUN Timeline",
+          "desc": "Contributors estimated about one month for a BLS12-381 migration, which Drake considered too late."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & FOUNDATION",
+      "title": "Ethereum Foundation And US Agencies",
+      "lead": "",
+      "points": [
+        {
+          "title": "Base Layer Safe",
+          "desc": "Ethereum's base layer, ETH, and ordinary wallet tokens are unaffected and need no action."
+        },
+        {
+          "title": "US Agency Stance",
+          "desc": "US agencies kept threat assessments unchanged but urged accelerated post-quantum migration for elliptic-curve cryptography."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Safe Withdrawal Guidelines",
+      "lead": "",
+      "points": [
+        {
+          "title": "Deposit by Deposit",
+          "desc": "Tornado Cash withdrawals require handling every deposit individually with its own transaction."
+        },
+        {
+          "title": "Safety Measures",
+          "desc": "Users should withdraw to a controlled wallet, use a fresh address each time, and never share deposit notes."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Highlights potential cryptographic risks early",
+        "Encourages proactive security and migration"
+      ],
+      "limits": [
+        "No public proof provided for the claim",
+        "Individual withdrawals carry operational risks and scam hazards"
+      ],
+      "verdict": "Justin Drake's warning on BN254 security urges caution, but with no public proof provided, users must balance safe, individual withdrawals against unverified timeline fears."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Justin Drake Warns Crypto Users to Withdraw Funds Citing AI Risks to BN254",
+  "description": "Justin Drake urges users of Tornado Cash, RAILGUN and Privacy Pools to withdraw funds safely as advances in AI could compromise BN254.",
+  "caption": "🚨 Justin Drake has urged crypto users to withdraw funds from privacy protocols like Tornado Cash due to potential AI risks to BN254.\n\n✅ Drake warned that AI advances could compromise the BN254 cryptographic curve.\n✅ Roughly $500 million remains vulnerable across various chain pools.\n✅ No public proof was supplied to back the unverified claim.\n✅ Users are advised to make calm, individual withdrawals using fresh addresses.\n\nSave this post and share with crypto friends! Follow @deekoya_ai for daily updates.\n\n🔗 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmybvt77q00023qbe6a44f3id",
+  "hashtags": [
+    "#AI",
+    "#CryptoNews",
+    "#DeekoyaAI",
+    "#Blockchain",
+    "#CyberSecurity",
+    "#Ethereum",
+    "#TornadoCash",
+    "#Privacy",
+    "#TechNews",
+    "#ArtificialIntelligence"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

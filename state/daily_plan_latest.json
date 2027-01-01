@@ -129,7 +129,8 @@
           "train",
           "using"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/0800_spacex-accused-of-using-anthropic-claude-ai-to-t"
       },
       {
         "slot_index": 2,
@@ -187,7 +188,8 @@
           "samsung",
           "use"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1000_samsung-account-aiops-practical-use-cases-and-ex"
       },
       {
         "slot_index": 3,
@@ -327,40 +329,8 @@
           "qwen-image-3.5",
           "targets"
         ],
-        "status": "published",
-        "output_dir": "output/2027-01-01/deekoya/1200_alibaba-qwen-image-3-5-targets-consistency-acros",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2027-01-01/deekoya/1200"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AYZjf3tGppJCuHgRInNdCeG\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AvF8A9LV7oWyFv5UCyjtUwG\"}}"
-          },
-          "threads": {
-            "status": "skipped",
-            "reason": "THREADS_USER_ID_DEEKOYA/THREADS_ACCESS_TOKEN_DEEKOYA not set"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_DEEKOYA/PINTEREST_BOARD_ID_DEEKOYA not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_DEEKOYA OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1200_alibaba-qwen-image-3-5-targets-consistency-acros"
       },
       {
         "slot_index": 4,
@@ -476,7 +446,8 @@
           "uday",
           "warning"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1400_uday-kotak-issues-ai-warning-as-intelligent-mach"
       },
       {
         "slot_index": 5,
@@ -525,7 +496,8 @@
           "violators",
           "york"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1600_new-york-s-ai-safety-law-takes-effect-on-jan-1-w"
       },
       {
         "slot_index": 6,
@@ -572,7 +544,8 @@
           "use",
           "year"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1730_who-will-use-the-100-000-robots-made-next-year"
       },
       {
         "slot_index": 7,
@@ -613,7 +586,8 @@
           "best",
           "tools"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/1900_the-19-best-tools-of-2026"
       },
       {
         "slot_index": 8,
@@ -661,7 +635,8 @@
           "urges",
           "withdrawals"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/2030_justin-drake-urges-withdrawals-from-bn254-pools"
       },
       {
         "slot_index": 9,
@@ -708,7 +683,8 @@
           "push",
           "south"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/2130_south-korea-plans-physical-ai-push-and-frontier"
       },
       {
         "slot_index": 10,
@@ -773,7 +749,8 @@
           "yan",
           "zhaoyun"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/deekoya/2300_when-a-load-balancing-loss-rewards-dead-experts"
       }
     ],
     "arjun": [
@@ -914,7 +891,8 @@
           "model",
           "sec"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/0830_google-discloses-gemini-4-model-code-exfiltratio"
       },
       {
         "slot_index": 2,
@@ -1040,7 +1018,8 @@
           "shift",
           "strategy"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1030_nvidia-strategy-shift-puts-ai-neocloud-companies"
       },
       {
         "slot_index": 3,
@@ -1173,41 +1152,8 @@
           "pixel",
           "remove"
         ],
-        "status": "published",
-        "output_dir": "output/2027-01-01/arjun/1230_google-to-remove-pixel-camera-coach-ai-feature-i",
-        "publish_results": {
-          "manual_export": {
-            "status": "ready",
-            "dir": "output/ready_to_upload/2027-01-01/arjun/1230"
-          },
-          "facebook": {
-            "status": "error",
-            "step": "upload",
-            "detail": "{\"error\":{\"message\":\"Cannot call API for app 1874982680512421 on behalf of user 122152106079001055\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AePcz3sIEotxEBdOoEFifHq\"}}"
-          },
-          "instagram": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AA_RP_DXw9qbpLNUgsSilc1\"}}"
-          },
-          "threads": {
-            "status": "error",
-            "step": "child",
-            "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AAn4g2rixXh1q-tBpwL1AEJ\"}}"
-          },
-          "pinterest": {
-            "status": "skipped",
-            "reason": "PINTEREST_TOKEN_ARJUN/PINTEREST_BOARD_ID_ARJUN not set"
-          },
-          "telegram": {
-            "status": "posted",
-            "count": 10
-          },
-          "x": {
-            "status": "skipped",
-            "reason": "X_*_ARJUN OAuth 1.0a keys not set"
-          }
-        }
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1230_google-to-remove-pixel-camera-coach-ai-feature-i"
       },
       {
         "slot_index": 4,
@@ -1343,7 +1289,8 @@
           "highlights",
           "major"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1430_google-ai-highlights-60-major-breakthroughs-and"
       },
       {
         "slot_index": 5,
@@ -1391,7 +1338,8 @@
           "problem",
           "say"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1630_claude-made-a-biology-problem-more-complicated-t"
       },
       {
         "slot_index": 6,
@@ -1513,7 +1461,8 @@
           "worker",
           "young"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1830_young-worker-hiring-drop-started-before-chatgpt"
       },
       {
         "slot_index": 7,
@@ -1560,7 +1509,8 @@
           "metalenz",
           "single-camera"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/1930_metalenz-to-demonstrate-single-camera-depth-and"
       },
       {
         "slot_index": 8,
@@ -1598,7 +1548,8 @@
           "programming",
           "space"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/2100_cmu-s-latent-space-programming-lifts-minimax-h3"
       },
       {
         "slot_index": 9,
@@ -1689,7 +1640,8 @@
         "tokens": [
           "transformers"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/2200_transformers"
       },
       {
         "slot_index": 10,
@@ -1742,7 +1694,8 @@
           "chaos",
           "destroyer"
         ],
-        "status": "planned"
+        "status": "generated",
+        "output_dir": "output/2027-01-01/arjun/2330_chaos-destroyer-ai-chatbots-assistants-ai-tool"
       }
     ]
   }

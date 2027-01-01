@@ -1,178 +1,168 @@
 {
-  "writer": "extractive",
   "category": "AI NEWS",
   "slides": [
     {
       "type": "cover",
-      "kicker": "",
-      "title": "Google to Remove Pixel Camera Coach AI Feature in January 2027",
-      "subtitle": "Google is automatically removing the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones on January 31, 2027.",
-      "stats": []
+      "title": "Google Killing Pixel Camera Coach AI",
+      "subtitle": "Google is automatically removing the Camera Coach feature from Pixel 10 and Pixel 11 smartphones.",
+      "stats": [
+        {
+          "value": "Jan 31, 2027",
+          "label": "Removal date"
+        },
+        {
+          "value": "2nd",
+          "label": "AI feature pulled"
+        }
+      ]
     },
     {
       "type": "image_points",
-      "kicker": "KYA HUA?",
-      "title": "Kya hai ye update?",
-      "lead": "Google is automatically removing the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones on January 31, 2027. The tool provided real-time photo shooting suggestions using visual AI analysis, but Google is retiring it due to limited user…",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Google removes Camera Coach feature",
+      "lead": "Google has officially communicated to Pixel owners that it plans to pull the AI-powered Camera Coach feature from its Pixel 10 and Pixel 11 lineup.",
       "points": [
         {
-          "title": "Google will automatically remove Camera",
-          "desc": "Google will automatically remove Camera Coach from Pixel 10 and Pixel 11 phones on January 31, 2027."
+          "title": "Automatic removal",
+          "desc": "Users do not need to perform any manual updates or actions, as the system will process the removal automatically."
+        },
+        {
+          "title": "Saved media safe",
+          "desc": "All previously captured photos and videos stored on user devices or accounts will stay fully intact and unaffected."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "BACKGROUND",
-      "title": "Background aur context",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Google is retiring the tool",
       "lead": "",
       "points": [
         {
-          "title": "Camera Coach originally made",
-          "desc": "Camera Coach originally made its debut alongside the Pixel 10 series as part of Google's push to integrate real-time artificial intelligence directly into the native smartphone camera experience."
+          "title": "Limited user use",
+          "desc": "Google confirmed in a statement to Android Authority that the tool is being retired due to limited use."
         },
         {
-          "title": "Designed to act",
-          "desc": "Designed to act as an active assistant during photo sessions, the tool was positioned as a major software capability for Pixel owners."
-        },
-        {
-          "title": "However, Camera Coach is not",
-          "desc": "However, Camera Coach is not the first artificial intelligence tool from the Pixel 10 launch software suite to be retired."
+          "title": "Second AI feature pulled",
+          "desc": "Camera Coach is the second Pixel 10 AI launch feature to be pulled, following Daily Hub's removal in September."
         }
       ]
     },
     {
       "type": "stats_image",
-      "kicker": "KEY DETAILS · NUMBERS",
-      "title": "Key details aur numbers",
-      "lead": "",
-      "stats": [],
+      "kicker": "KEY DETAILS",
+      "title": "Transition timeline and status",
+      "stats": [
+        {
+          "value": "30 Days",
+          "label": "Transition window"
+        }
+      ],
       "points": [
         {
-          "title": "All existing photos and videos",
-          "desc": "All existing photos and videos will remain completely unaffected."
-        },
-        {
-          "title": "Key takeaways",
-          "desc": "Google will automatically remove Camera Coach from Pixel 10 and Pixel 11 phones on January 31, 2027."
+          "title": "Active till January 31",
+          "desc": "Camera Coach will remain functional in the Pixel Camera application on Pixel 10 and Pixel 11 devices until January 31, 2027."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "FEATURES · CAPABILITIES",
-      "title": "Kya naya hai?",
+      "kicker": "HOW IT WORKED",
+      "title": "Real-time AI shooting suggestions",
       "lead": "",
       "points": [
         {
-          "title": "Google confirmed in a statement",
-          "desc": "Google confirmed in a statement to Android Authority that the tool is being retired due to limited use."
+          "title": "Camera icon with AI sparkle",
+          "desc": "Accessible via an icon in the top-right corner of the Pixel Camera user interface displayed as a camera symbol with an AI sparkle graphic."
         },
         {
-          "title": "Existing photos and videos captured",
-          "desc": "Existing photos and videos captured by users will not be affected or deleted."
-        }
-      ]
-    },
-    {
-      "type": "points",
-      "kicker": "FAAYDE · LIMITS",
-      "title": "Benefits aur limitations",
-      "lead": "",
-      "points": [
-        {
-          "title": "As described by Google",
-          "desc": "As described by Google and reported in the source material, the software retirement comes with clear operational parameters."
-        },
-        {
-          "title": "Benefits",
-          "desc": "The removal is executed completely automatically, requiring no manual configuration from smartphone owners."
-        },
-        {
-          "title": "Limitations",
-          "desc": "Users lose access to real-time, automated AI visual suggestions inside the active viewfinder interface."
-        },
-        {
-          "title": "DEEKOYA AI notes that retiring",
-          "desc": "DEEKOYA AI notes that retiring marketed AI features shortly after launch creates software consistency questions for users relying on advertised hardware perks."
+          "title": "Live lens analysis",
+          "desc": "Analyzes what is visible on the camera lens in real time and provides on-screen shooting suggestions like changing angles."
         }
       ]
     },
     {
       "type": "image_points",
-      "kicker": "YE KYUN IMPORTANT HAI?",
-      "title": "Why it matters",
+      "kicker": "ALTERNATIVES",
+      "title": "Where to find photography tips",
       "lead": "",
       "points": [
         {
-          "title": "The retirement of Camera Coach",
-          "desc": "The retirement of Camera Coach after a little over a year of availability highlights the challenges tech manufacturers face in transforming novel AI features into daily user habits."
+          "title": "Camera app help",
+          "desc": "Google advises users to access the help and tips section built directly inside the Camera app."
         },
         {
-          "title": "While on-device AI camera feedback",
-          "desc": "While on-device AI camera feedback served as a practical demonstration of computer vision technology, low engagement metrics indicate that smartphone users may prefer manual framing or traditional…"
-        },
-        {
-          "title": "In DEEKOYA AI's view, Google's",
-          "desc": "In DEEKOYA AI's view, Google's quick retirement of underutilized smartphone AI software signals a broader industry trend toward utility-driven product management."
+          "title": "My Pixel app",
+          "desc": "Users can check available guidance and tips within the My Pixel application."
         }
       ]
     },
     {
       "type": "points",
-      "kicker": "INDIA · CREATORS · BUSINESS",
-      "title": "Aapke liye iska matlab",
+      "kicker": "INDUSTRY IMPACT",
+      "title": "What this means for the AI market",
       "lead": "",
       "points": [
         {
-          "title": "In DEEKOYA AI's view, Indian",
-          "desc": "In DEEKOYA AI's view, Indian consumers holding Pixel 10 and Pixel 11 smartphones will notice a streamlined Camera app interface once the AI sparkle icon vanishes on January 31, 2027."
+          "title": "Utility-driven management",
+          "desc": "Tech companies are increasingly measuring real-time AI tools by actual daily engagement rather than launch marketing value."
         },
         {
-          "title": "For creators, photographers, and general",
-          "desc": "For creators, photographers, and general smartphone buyers in India, the core photo and video capture functions remain entirely unchanged."
+          "title": "Focus on everyday friction",
+          "desc": "Embedded AI features must solve persistent everyday user friction to maintain long-term user retention."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact on Indian Pixel users",
+      "lead": "",
+      "points": [
+        {
+          "title": "Streamlined interface",
+          "desc": "Indian consumers holding Pixel 10 and Pixel 11 smartphones will notice a streamlined Camera app interface once the AI sparkle icon vanishes."
         },
         {
-          "title": "For Indian tech businesses",
-          "desc": "For Indian tech businesses and app developers building AI tools, this decision serves as a key lesson: embedded AI features must solve persistent everyday user friction to maintain long-term user…"
+          "title": "Core functions unchanged",
+          "desc": "For creators and smartphone buyers in India, the core photo and video capture functions remain entirely unchanged."
         }
       ]
     },
     {
       "type": "verdict",
-      "kicker": "QUICK VERDICT",
+      "kicker": "PROS · LIMITS · VERDICT",
       "title": "Quick verdict",
       "pros": [
-        "As described by Google and reported in the source material, the software retirement comes…",
-        "Benefits: The removal is executed completely automatically, requiring no manual…",
-        "Furthermore, existing media collections are entirely unaffected, ensuring no personal…"
+        "Automatic removal requires zero user effort",
+        "Existing photos and videos remain completely safe"
       ],
       "limits": [
-        "Limitations: Users lose access to real-time, automated AI visual suggestions inside the…",
-        "DEEKOYA AI notes that retiring marketed AI features shortly after launch creates software…",
-        "User taps camera icon with AI sparkle in top-right UI of Pixel Camera app. → 2."
+        "Loss of real-time automated AI viewfinder suggestions",
+        "Highlights ongoing questions over long-term feature support"
       ],
-      "verdict": "Camera Coach remains operational for Pixel 10 and Pixel 11 users through the transition period leading up to January 31, 2027. Following that date, the capability will automatically disappear from the Pixel Camera application."
+      "verdict": "Google is scrapping the underused Camera Coach feature from Pixel 10 and 11 phones on January 31, 2027, signalling a shift toward utility-driven AI product management."
     },
     {
       "type": "cta"
     }
   ],
   "seo_title": "Google to Remove Pixel Camera Coach AI Feature in January 2027",
-  "description": "Google is automatically removing the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones on January 31, 2027. The tool provided real-time photo shooting suggestions using visual AI analysis, but Google is retiring it due to limited user engagement.",
-  "caption": "🔥 Google to Remove Pixel Camera Coach AI Feature in January 2027\n\nGoogle is automatically removing the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones on January 31, 2027. The tool provided real-time photo shooting suggestions using visual AI analysis, but Google is retiring it due to limited user engagement.\n\n✅ Google will automatically remove Camera Coach from Pixel 10 and Pixel 11 phones on January 31, 2027.\n✅ Google confirmed in a statement to Android Authority that the tool is being retired due to limited use.\n✅ Existing photos and videos captured by users will not be affected or deleted.\n✅ Camera Coach is the second Pixel 10 AI launch feature to be pulled, following Daily Hub's removal in September of last year.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/google-to-remove-pixel-camera-coach-ai-feature-in-january-2027\n\n#Google #Pixel10 #Pixel11 #CameraCoach #PixelCamera #AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "description": "Google is automatically removing the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones on January 31, 2027 due to limited use.",
+  "caption": "Google is officially removing the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones on January 31, 2027!\n\n✅ Feature is being retired due to limited user engagement\n✅ All existing photos and videos remain completely safe and unaffected\n✅ Google is providing a 30-day transition window before permanent removal\n✅ Users can still find tips inside the Camera app or My Pixel app\n\nSave this post to stay updated on AI news! Share with fellow Pixel users. Follow @ai_by_arjun_dayaveer for more.\n\nRead more: https://deekoyaai.in/posts/google-to-remove-pixel-camera-coach-ai-feature-in-january-2027\nShop AI gear: https://shop.deekoyaai.in\nSource: The Verge AI / Android Authority",
   "hashtags": [
-    "#Google",
+    "#GooglePixel",
     "#Pixel10",
     "#Pixel11",
     "#CameraCoach",
-    "#PixelCamera",
-    "#AIbyArjunDayaveer",
-    "#AINews",
-    "#AITools",
     "#ArtificialIntelligence",
-    "#GenerativeAI",
+    "#AINews",
     "#TechNews",
-    "#AIIndia"
-  ]
+    "#GoogleAI",
+    "#SmartphoneAI",
+    "#PixelCamera",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
 }

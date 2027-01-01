@@ -1,0 +1,36 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+  "source_url": "https://deekoyaai.in/research/cmyb6cohj000f3qy8tqa53qu7",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.49105v1",
+    "https://arxiv.org/pdf/2612.49105v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Switch Routing Loss Rewards Dead Experts: ICLR 2027 Paper Analysis",
+  "description": "Discover how new ICLR 2027 research proves Switch auxiliary loss in MoE models can drop below 1 and reward dead experts instead of balancing load.",
+  "caption": "🤖 Major AI Research Update: Switch Routing Loss!\n\nNew research accepted at ICLR 2027 proves that the standard Switch auxiliary loss in Mixture-of-Experts models can fall below 1 and reward unused 'dead' experts.\n\n✅ Disproves the long-held belief that loss minimum of 1 equals uniform routing.\n✅ Formally verified theorems in Lean 4 with an exact infimum formula.\n✅ Losses below 1 observed in Qwen, DeepSeek, Switch Transformer, and Marco.\n✅ Proves auxiliary loss minimization does not guarantee expert load balance.\n\n💾 Save this post for your AI research notes!\n🔄 Share with fellow AI engineers and researchers!\n📌 Follow @deekoya_ai for more breakdowns.\n\n🔗 Read more: https://deekoyaai.in/research/cmyb6cohj000f3qy8tqa53qu7\n🛒 Explore tech finds: https://shop.deekoyaai.in\nSource: arXiv:2612.49105v1",
+  "hashtags": [
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#DeepLearning",
+    "#MixtureOfExperts",
+    "#LLM",
+    "#ICLR2027",
+    "#NeuralNetworks",
+    "#ResearchPaper",
+    "#AIResearch",
+    "#TechNews",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.49105v1",
+    "https://arxiv.org/pdf/2612.49105v1",
+    "https://arxiv.org/pdf/2612.49105v1",
+    "https://arxiv.org/pdf/2612.49105v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "🤖 Major AI Research Update: Switch Routing Loss!\n\nNew research accepted at ICLR 2027 proves that the standard Switch auxiliary loss in Mixture-of-Experts models can fall below 1 and reward unused 'dead' experts.\n\n✅ Disproves the long-held belief that loss minimum of 1 equals uniform routing.\n✅ Formally verified theorems in Lean 4 with an exact infimum formula.\n✅ Losses below 1 observed in Qwen, DeepSeek, Switch Transformer, and Marco.\n✅ Proves auxiliary loss minimization does not guarantee expert load balance.\n\n💾 Save this post for your AI research notes!\n🔄 Share with fellow AI engineers and researchers!\n📌 Follow @deekoya_ai for more breakdowns.\n\n🔗 Read more: https://deekoyaai.in/research/cmyb6cohj000f3qy8tqa53qu7\n🛒 Explore tech finds: https://shop.deekoyaai.in\nSource: arXiv:2612.49105v1\n\n🔗 Follow / visit us everywhere:\n🌐 Website: https://deekoyaai.in\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#ArtificialIntelligence #MachineLearning #DeepLearning #MixtureOfExperts #LLM #ICLR2027 #NeuralNetworks #ResearchPaper #AIResearch #TechNews #DeekoyaAI",
+  "caption_short": "Switch Routing Loss Rewards Dead Experts: ICLR 2027 Paper Analysis\n\n#ArtificialIntelligence #MachineLearning #DeepLearning\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

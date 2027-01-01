@@ -1,0 +1,167 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Chaos Destroyer Ai: Open-Source AI Characters",
+      "subtitle": "Live AI characters platform ke sath Android aur web app!",
+      "stats": [
+        {
+          "value": "98",
+          "label": "GitHub stars count"
+        },
+        {
+          "value": "Free",
+          "label": "Tool pricing status"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Meet Chaos Destroyer Ai tool",
+      "lead": "Chaos Destroyer Ai ek open-source AI tool hai jo Chatbots & Assistants category mein aata hai. Ye live AI characters ki ek open-source platform hai.",
+      "points": [
+        {
+          "title": "Live AI Characters",
+          "desc": "Ye ek open-source platform hai jisme live AI characters milte hain."
+        },
+        {
+          "title": "Chatbots & Assistants",
+          "desc": "Is tool ko chatbots aur assistants category mein list kiya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Open-source AI companion platform",
+      "lead": "",
+      "points": [
+        {
+          "title": "GitHub par available",
+          "desc": "Iska code GitHub par rumantic/chaos-destroyer-ai par available hai."
+        },
+        {
+          "title": "Popular topics",
+          "desc": "Repository topics mein ai-characters, ai-companion, android aur celer shamil hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY STATS",
+      "title": "GitHub traction aur details",
+      "stats": [
+        {
+          "value": "98",
+          "label": "GitHub stars"
+        }
+      ],
+      "points": [
+        {
+          "title": "Repository check",
+          "desc": "Last check par is repository par 98 stars the."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES & TECH",
+      "title": "Platform ke unique features",
+      "lead": "",
+      "points": [
+        {
+          "title": "Daily Schedule",
+          "desc": "AI characters ka apna daily schedule aur mood hota hai."
+        },
+        {
+          "title": "Feed aur Selfies",
+          "desc": "Platform par characters ki feed aur selfies bhi milti hain."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TECH STACK",
+      "title": "Kaunsi technologies use hui hain?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Android App",
+          "desc": "Android side par Kotlin aur Compose ka use kiya gaya hai."
+        },
+        {
+          "title": "Backend aur Frontend",
+          "desc": "Backend ke liye Django aur LangGraph, aur frontend ke liye Vue ka use hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "AI companions ka naya tareeka",
+      "lead": "",
+      "points": [
+        {
+          "title": "Open Source Freedom",
+          "desc": "Developers aur AI enthusiasts ke liye ye ek open-source project hai."
+        },
+        {
+          "title": "Interactive AI",
+          "desc": "Live AI characters ke sath interaction ko naye level par le jata hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Pricing aur access details",
+      "lead": "",
+      "points": [
+        {
+          "title": "Completely Free",
+          "desc": "Chaos Destroyer Ai ko free list kiya gaya hai."
+        },
+        {
+          "title": "Official Check",
+          "desc": "Detailed prices official site se abhi check nahi kiye gaye hain."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Open-source platform aur GitHub par code available",
+        "Android app Kotlin/Compose ke sath",
+        "Free to use hai"
+      ],
+      "limits": [
+        "Detailed official pricing abhi checked nahi hai"
+      ],
+      "verdict": "Chaos Destroyer Ai ek interesting open-source AI companions platform hai jo Android, Django, LangGraph aur Vue par bana hai. Agar aap AI characters explore karna chahte hain toh ye free option hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Chaos Destroyer Ai: Open-Source AI Characters Platform Features & Pricing",
+  "description": "Chaos Destroyer Ai ke baare mein jaanein. Yeh ek open-source live AI characters platform hai with Android, Django, LangGraph aur Vue. Free to use!",
+  "caption": "Chaos Destroyer Ai ek open-source AI tool hai jo live AI characters platform provide karta hai! 🤖✨\n\n✅ Android (Kotlin/Compose) + Django + LangGraph + Vue tech stack\n✅ Rashtriye schedule, mood, feed aur selfies features\n✅ GitHub par rumantic/chaos-destroyer-ai par available (98 stars)\n✅ Listed as free tool\n\nSave karo aur doston ke sath share karo! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nWebsite: https://deekoyaai.in/tools/chaos-destroyer-ai\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/tools/chaos-destroyer-ai",
+  "hashtags": [
+    "#ChaosDestroyerAi",
+    "#AICharacters",
+    "#AICompanion",
+    "#OpenSourceAI",
+    "#AndroidDev",
+    "#LangGraph",
+    "#Django",
+    "#AITools",
+    "#TechNews",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

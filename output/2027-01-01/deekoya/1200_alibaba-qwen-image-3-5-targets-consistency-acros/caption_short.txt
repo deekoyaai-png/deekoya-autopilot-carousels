@@ -1,5 +1,5 @@
-Alibaba Qwen-Image-3.5 Launched: Consistency Across 100 Edits
+Alibaba Qwen-Image-3.5 Launched: Consistency Across 100+ Edits & RGBA Output
 
-#QwenImage35 #AlibabaAI #AIImageGenerator
+#QwenImage35 #AlibabaAI #AIImageGeneration
 https://deekoyaai.in
 https://shop.deekoyaai.in

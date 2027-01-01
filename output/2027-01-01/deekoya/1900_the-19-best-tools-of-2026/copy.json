@@ -1,0 +1,167 @@
+{
+  "category": "AI TOOL",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "The 19 Best Tools of 2026",
+      "subtitle": "Discover the most useful sites and apps featured by Wonder Tools to save time.",
+      "stats": [
+        {
+          "value": "19",
+          "label": "Best tools of the year"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Smart AI agents & apps",
+      "lead": "AI agents are helping users avoid small mistakes by noticing calendar errors, missed emails, and forgotten subscriptions.",
+      "points": [
+        {
+          "title": "Slashy",
+          "desc": "An AI-enhanced email service that unifies multiple addresses and provides morning summaries."
+        },
+        {
+          "title": "Hark",
+          "desc": "A free AI agent that helps with complex travel bookings, buying tickets, and reservations."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Tools making life easier",
+      "lead": "",
+      "points": [
+        {
+          "title": "Dots in ChatGPT",
+          "desc": "AI agents that take the initiative, like reminding you about appointments mentioned in emails."
+        },
+        {
+          "title": "Claude Duet",
+          "desc": "Anthropic's new AI agent that emerged from research preview in December."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "RESEARCH & NOTES",
+      "title": "Gemini Notebook & Granola",
+      "stats": [
+        {
+          "value": "1 GB",
+          "label": "Pinpoint free storage"
+        }
+      ],
+      "points": [
+        {
+          "title": "Gemini Notebook",
+          "desc": "Turns messy research into an organized notebook to generate mind maps, infographics, and summaries."
+        },
+        {
+          "title": "Granola",
+          "desc": "Meeting memory app that enhances your notes with details from AI transcripts."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DOCUMENTS & PRIVACY",
+      "title": "Pinpoint & Jan offline AI",
+      "lead": "",
+      "points": [
+        {
+          "title": "Pinpoint",
+          "desc": "Free research tool to search vast collections of documents, handling up to 200,000 files."
+        },
+        {
+          "title": "Jan",
+          "desc": "Free and offline AI running locally on your laptop to avoid sending private material to servers."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CREATIVE TOOLS",
+      "title": "ChatGPT Sites & Ideogram",
+      "lead": "",
+      "points": [
+        {
+          "title": "ChatGPT Sites",
+          "desc": "Quickly and easily build websites like book group pages or reading bookshelves."
+        },
+        {
+          "title": "Ideogram",
+          "desc": "Create posters, graphics, and logos with precision editing and image upscaling."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRODUCTIVITY & GADGETS",
+      "title": "Voice typing & smart gear",
+      "lead": "",
+      "points": [
+        {
+          "title": "Wispr Flow",
+          "desc": "Background voice typing app letting you dictate into any app with a single key."
+        },
+        {
+          "title": "Nex Playground",
+          "desc": "Rubik's cube-sized TV gaming system with a motion camera for fitness and family games."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Plan costs and requirements",
+      "lead": "",
+      "points": [
+        {
+          "title": "ChatGPT Plus & Sites",
+          "desc": "Dots and ChatGPT Sites require at least a Plus plan priced at $20/month."
+        },
+        {
+          "title": "Nex Playground System",
+          "desc": "The gaming system costs $299 with an $89/year subscription for over 60 games."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Saves time and avoids calendar or email mistakes",
+        "Great variety of tools for writing, research, and privacy"
+      ],
+      "limits": [
+        "Some advanced agents require paid monthly plans",
+        "Certain hardware gadgets involve extra subscription costs"
+      ],
+      "verdict": "The 19 selected tools offer great utility ranging from smart AI agents and research assistants to offline models and hardware gadgets."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "The 19 Best AI Tools and Apps of 2026 Featured in Wonder Tools",
+  "description": "Explore the top 19 AI tools, apps, and gadgets of 2026 including AI agents, email assistants, research tools, and smart devices.",
+  "caption": "Wonder Tools has released its list of the best 19 sites, apps, and gadgets of the year!\n\n✅ Discover smart AI agents like Slashy and Hark for email and travel\n✅ Organize research and meeting notes with Gemini Notebook and Granola\n✅ Build websites easily and generate images with Ideogram\n✅ Track focus and play fitness games with innovative hardware\n\nSave this post and share with your tech friends!\n\nRead more on https://deekoyaai.in\nShop AI gear on https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmybfar0k00023qtxwp7811z7",
+  "hashtags": [
+    "#AITools",
+    "#WonderTools",
+    "#ArtificialIntelligence",
+    "#TechTrends",
+    "#ProductivityApps",
+    "#AI2026",
+    "#SmartAgents",
+    "#DeekoyaAI",
+    "#TechNews",
+    "#Innovation"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

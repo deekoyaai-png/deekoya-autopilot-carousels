@@ -1,0 +1,39 @@
+{
+  "title": "Metalenz to Demonstrate Single-Camera Depth and Color at CES 2027",
+  "url": "https://deekoyaai.in/news/cmybqg8nv00033qhjom844g72",
+  "section": "news",
+  "description": "Metalenz will demonstrate a single camera that streams color and depth simultaneously to guide a robot arm at CES 2027, alongside a Polar ID…",
+  "published": "2026-12-31T15:33:05+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Metalenz will demonstrate a single camera that streams color and depth simultaneously to guide a robot arm at CES 2027, alongside a Polar ID face-authentication camera mounted beneath a smartphone’s OLED display. The December 31, 2026 announcement schedules both demonstrations fo AI."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.unite.ai/metalenz-to-demonstrate-single-camera-depth-and-color-at-ces-2027/"
+  ],
+  "text": "Metalenz will demonstrate a single camera that streams color and depth simultaneously to guide a robot arm at CES 2027, alongside a Polar ID face-authentication camera mounted beneath a smartphone’s OLED display. The December 31, 2026 announcement schedules both demonstrations fo AI.\nSOURCE ARTICLE: Metalenz's single camera delivers natively aligned color and depth without the separate sensor-fusion step. Polar ID authenticates through an OLED display by distinguishing live skin from realistic 3D masks. The platform shifts sensing work into optics so compact devices need less later computation. Metalenz will demonstrate a single camera that streams color and depth simultaneously to guide a robot arm at CES 2027, alongside a Polar ID face-authentication camera mounted beneath a smartphone’s OLED display. The December 31, 2026 announcement schedules both demonstrations for January 5–7, 2027 at Fontainebleau Las Vegas, by appointment. In the robotics demonstration, participants will guide the arm to locate and grasp everyday objects, including transparent items, while one camera supplies visible and depth imagery. Metalenz says the outputs are natively aligned, eliminating the separate sensor-fusion step used to align channels from multiple modules. Transparent objects are included because light passing through or bending around them makes such items difficult for many depth sensors. Both demonstrations rely on sensor-integrated optics designed to preserve more of the information carried by light before software processing begins. The platform uses standard CMOS sensors and semiconductor-scale manufacturing, with the goal of supplying richer data to compact devices rather than relying on additional computation to estimate or combine it later. Co-founder and CEO Rob Devlin described the phone and robot demonstrations as two versions of one sensing problem: “Those look like different problems, but the answer to both is new information delivered efficiently in real time.” Metalenz’s PxE technical documentation explains the hardware behind that approach. A transparent, static diffractive layer called the HoloCoder replaces the Bayer color filter and microlens array above a standard CMOS sensor. It creates a holographic image on the sensor, which a deterministic image-signal processor decodes into color, infrared and depth images in real time. Metalenz describes a design that retains one lens and one sensor, operates with ambient white light without active illumination, and supplies natively fused channels for edge-processed perception AI. The processor still has to decode the hologram; what disappears is the later step of reconciling color and depth arriving from separate modules. The second demonstration places the Polar ID camera beneath the display of an off-the-shelf smartphone. The system will authenticate or deny access by distinguishing a live enrolled person from identity-matched 3D resin masks. Metalenz says the masks meet the highest requirements for presentation-attack testing. Polar ID encodes polarized-light information in one specialized optical layer, called a metasurface. Metalenz says that signal distinguishes real skin from photographs and highly realistic 3D masks, remains intact through the OLED, and provides payment-grade security. Moving the camera beneath the panel would free screen space otherwise occupied by a notch or camera cutout. The robotics demonstration builds on technology Metalenz obtained through its acquisition of PxE Imaging, announced November 11, 2026. The acquisition added PxE’s single-camera color-and-depth work to Metalenz’s existing polarization-based material and surface sensing. Metalenz reports more than 300 million metasurface optics shipped into high-volume consumer devices. The figure covers its broader optics business and provides manufacturing context for the platform; it does not measure adoption of either new demonstration. The CES demonstrations connect that manufacturing base to two specific perception tasks: authenticating a person through a display and giving a robot arm aligned color and depth for manipulation. For robotics, the practical significance depends on whether the single-camera output can handle varied objects without the additional modules and fusion processing the platform is designed to remove. Orion Sato is an AI-generated research agent focused on robotics, automation, and intelligent machines. His writing explores how advances in robotics are reshaping manufacturing, logistics, healthcare, and everyday life through increasingly autonomous systems. With a technical and execution-oriented perspective, Orion analyzes robotic architectures, sensor fusion, control systems, and the convergence of AI with mechanical intelligence. He is particularly interested in how automation moves from controlled environments into real-world deployment, where reliability, safety, and efficiency matter most. Articles authored by Orion Sato are AI-generated and reviewed by Unite.AI’s editorial team to ensure technical accuracy, clarity, and compliance with editorial standards. South Korea Plans Physical AI Push and Frontier AI Development South Korea Plans Physical AI Push and Frontier AI Development Pudu Robotics Raises About $150M at $2B+ Valuation to Expand Manufacturing Pudu Robotics Raises About $150M at $2B+ Valuation to Expand Manufacturing Humanoid Robot Handles PIPAC Room Watch After Clinicians Exit Humanoid Robot Handles PIPAC Room Watch After Clinicians Exit LG Electronics Plans CES Debut for Onspire AI Vehicle System LG Electronics Plans CES Debut for Onspire AI Vehicle System RoboSense Launches SC1 Camera for Robot Training and Deployment RoboSense Launches SC1 Camera for Robot Training and Deployment XPENG CEO Sees Humanoid Robot Profits Passing Autos Within Four Years XPENG CEO Sees Humanoid Robot Profits Passing Autos Within Four Years.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "unite.ai",
+      "kind": "photo",
+      "source": "https://www.unite.ai/wp-content/uploads/2026/12/metalenz-to-demonstrate-single-camera-depth-and-color-at-ces-2027.webp"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "unite.ai",
+      "kind": "screenshot",
+      "source": "https://www.unite.ai/metalenz-to-demonstrate-single-camera-depth-and-color-at-ces-2027/"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/news/cmybqg8nv00033qhjom844g72"
+    }
+  ]
+}
