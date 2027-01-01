@@ -1,0 +1,196 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Samsung Account Runs Multiagent AIOps",
+      "subtitle": "Operating a global service for 2.1 billion users with Amazon Bedrock AgentCore.",
+      "stats": [
+        {
+          "value": "2.1B",
+          "label": "Global users connected"
+        },
+        {
+          "value": "26",
+          "label": "Active agents in snapshot"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Samsung's Multiagent AIOps System",
+      "lead": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to operate its massive service around the clock.",
+      "points": [
+        {
+          "title": "Global User Scale",
+          "desc": "Connects approximately 2.1 billion users worldwide to Samsung devices and services."
+        },
+        {
+          "title": "Expanding Autonomy",
+          "desc": "System has expanded from read-only analysis to planning and executing approved operations."
+        },
+        {
+          "title": "Human Control",
+          "desc": "People retain final control over any changes made to the production environment."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Daily Operations & Agentic Shift",
+      "lead": "",
+      "points": [
+        {
+          "title": "Day-to-Day Work",
+          "desc": "How the system is used daily and how team roles have shifted toward agentic engineering."
+        },
+        {
+          "title": "Dual Interfaces",
+          "desc": "Operators work through both a web console and Slack for questions and urgent issues."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "SYSTEM STATS",
+      "title": "Dashboard Performance Snapshot",
+      "stats": [
+        {
+          "value": "694",
+          "label": "Calls today"
+        },
+        {
+          "value": "10.2M",
+          "label": "Tokens used"
+        },
+        {
+          "value": "100%",
+          "label": "Average success rate"
+        }
+      ],
+      "points": [
+        {
+          "title": "Response Time",
+          "desc": "A 20.5-second average response time recorded in the system dashboard snapshot."
+        },
+        {
+          "title": "Active Agents",
+          "desc": "A total of 26 active agents running in the displayed system production snapshot."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "CONSOLE FEATURES",
+      "title": "Inside the Web Console & Slack",
+      "lead": "",
+      "points": [
+        {
+          "title": "Slack Integration",
+          "desc": "Provides a natural language interface for asking questions and handling urgent issues remotely."
+        },
+        {
+          "title": "Console Tabs",
+          "desc": "Eight top tabs organize the console, focusing on MAIN, AGENTS, BLACKBOARD, and TRACE TRAIL."
+        },
+        {
+          "title": "Persistent Chat Panel",
+          "desc": "Right-hand chat panel lets operators ask questions in natural language without leaving their screen."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TABS & TRACES",
+      "title": "Managing Tasks and Infrastructure",
+      "lead": "",
+      "points": [
+        {
+          "title": "Blackboard Tab",
+          "desc": "Shows full request lifecycle: task-planner prepares plans, and task-executor handles execution."
+        },
+        {
+          "title": "Skill Documents",
+          "desc": "Operators attach validated procedures like ElastiCache patches or Aurora DDL changes."
+        },
+        {
+          "title": "Trace Trail",
+          "desc": "Combines AWS CloudTrail and deployment pipeline history to answer what changed recently."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "REAL-WORLD USE",
+      "title": "Parallel Incident Response",
+      "lead": "",
+      "points": [
+        {
+          "title": "Automated Alerts",
+          "desc": "Anomalous metrics trigger alerts sent directly to Slack without waiting for operator acknowledgment."
+        },
+        {
+          "title": "Parallel Analysis",
+          "desc": "Incident-supervisor and db-supervisor analyze scope and database state simultaneously."
+        },
+        {
+          "title": "Fast Evidence",
+          "desc": "Pinpoints transient issues like DynamoDB errors quickly to contact AWS promptly."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "System Access and Architecture",
+      "lead": "",
+      "points": [
+        {
+          "title": "Built on Bedrock",
+          "desc": "Powered by Amazon Bedrock AgentCore infrastructure and multiagent workflows."
+        },
+        {
+          "title": "Production Control",
+          "desc": "Strict approvals ensure humans review and approve plans before execution occurs."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Operates seamlessly for 2.1 billion users with 100% success rate snapshots",
+        "Automated parallel agent analysis drastically reduces incident response time",
+        "Maintains human oversight with mandatory approvals for production changes"
+      ],
+      "limits": [
+        "Requires structured Skill documents and careful workflow configuration",
+        "Production system relies heavily on continuous AWS infrastructure stability"
+      ],
+      "verdict": "Samsung Account's AIOps system on Amazon Bedrock AgentCore sets a strong benchmark for scaling SRE teams with multiagent autonomy while keeping human operators securely in control."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Samsung Account AIOps: Multiagent System on Amazon Bedrock AgentCore",
+  "description": "Explore how Samsung Account's SRE team operates a multiagent AIOps system on Amazon Bedrock AgentCore for 2.1 billion users.",
+  "caption": "Samsung Account's SRE team is running a multiagent AIOps system on Amazon Bedrock AgentCore to manage services for 2.1 billion users! 🚀\n\n✅ Multiagent system handles day-to-day operations and parallel incident analysis\n✅ Operators use web console and Slack for natural language queries\n✅ Blackboard tab tracks complete task lifecycles using custom Skill documents\n✅ Trace trail combines AWS CloudTrail and deployment histories\n\n👉 Save and share this post with your tech network!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 Visit: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n\nSource URL: https://deekoyaai.in/news/cmybqg4yf00013qhjfcifhyxp",
+  "hashtags": [
+    "#SamsungAI",
+    "#AIOps",
+    "#AmazonBedrock",
+    "#CloudComputing",
+    "#ArtificialIntelligence",
+    "#SRE",
+    "#AWS",
+    "#DevOps",
+    "#TechNews",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

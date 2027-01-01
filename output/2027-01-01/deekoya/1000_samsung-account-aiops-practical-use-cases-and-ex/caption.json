@@ -1,0 +1,32 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+  "source_url": "https://deekoyaai.in/news/cmybqg4yf00013qhjfcifhyxp",
+  "official_sources": [
+    "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Samsung Account AIOps: Multiagent System on Amazon Bedrock AgentCore",
+  "description": "Explore how Samsung Account's SRE team operates a multiagent AIOps system on Amazon Bedrock AgentCore for 2.1 billion users.",
+  "caption": "Samsung Account's SRE team is running a multiagent AIOps system on Amazon Bedrock AgentCore to manage services for 2.1 billion users! 🚀\n\n✅ Multiagent system handles day-to-day operations and parallel incident analysis\n✅ Operators use web console and Slack for natural language queries\n✅ Blackboard tab tracks complete task lifecycles using custom Skill documents\n✅ Trace trail combines AWS CloudTrail and deployment histories\n\n👉 Save and share this post with your tech network!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 Visit: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n\nSource URL: https://deekoyaai.in/news/cmybqg4yf00013qhjfcifhyxp",
+  "hashtags": [
+    "#SamsungAI",
+    "#AIOps",
+    "#AmazonBedrock",
+    "#CloudComputing",
+    "#ArtificialIntelligence",
+    "#SRE",
+    "#AWS",
+    "#DevOps",
+    "#TechNews",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+    "https://deekoyaai.in/news/cmybqg4yf00013qhjfcifhyxp"
+  ],
+  "qa_issues": {},
+  "caption_long": "Samsung Account's SRE team is running a multiagent AIOps system on Amazon Bedrock AgentCore to manage services for 2.1 billion users! 🚀\n\n✅ Multiagent system handles day-to-day operations and parallel incident analysis\n✅ Operators use web console and Slack for natural language queries\n✅ Blackboard tab tracks complete task lifecycles using custom Skill documents\n✅ Trace trail combines AWS CloudTrail and deployment histories\n\n👉 Save and share this post with your tech network!\n🔔 Follow @deekoya_ai for daily AI updates.\n\n🌐 Visit: https://deekoyaai.in\n🛒 Shop: https://shop.deekoyaai.in\n\nSource URL: https://deekoyaai.in/news/cmybqg4yf00013qhjfcifhyxp\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#SamsungAI #AIOps #AmazonBedrock #CloudComputing #ArtificialIntelligence #SRE #AWS #DevOps #TechNews #DeekoyaAI",
+  "caption_short": "Samsung Account AIOps: Multiagent System on Amazon Bedrock AgentCore\n\n#SamsungAI #AIOps #AmazonBedrock\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

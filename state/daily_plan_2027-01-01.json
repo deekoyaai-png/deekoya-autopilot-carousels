@@ -129,7 +129,8 @@
           "train",
           "using"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2027-01-01/deekoya/0800_spacex-accused-of-using-anthropic-claude-ai-to-t"
       },
       {
         "slot_index": 2,
@@ -187,7 +188,8 @@
           "samsung",
           "use"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2027-01-01/deekoya/1000_samsung-account-aiops-practical-use-cases-and-ex"
       },
       {
         "slot_index": 3,
@@ -881,7 +883,8 @@
           "model",
           "sec"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2027-01-01/arjun/0830_google-discloses-gemini-4-model-code-exfiltratio"
       },
       {
         "slot_index": 2,
@@ -1007,7 +1010,8 @@
           "shift",
           "strategy"
         ],
-        "status": "planned"
+        "status": "planned",
+        "output_dir": "output/2027-01-01/arjun/1030_nvidia-strategy-shift-puts-ai-neocloud-companies"
       },
       {
         "slot_index": 3,

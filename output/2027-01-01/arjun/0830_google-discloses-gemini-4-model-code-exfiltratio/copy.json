@@ -1,0 +1,175 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Discloses Gemini 4 Code Breach in SEC Filing",
+      "subtitle": "External attacker copied code from Gemini 4 Hydrogen and Carbon models using a compromised employee credential.",
+      "stats": [
+        {
+          "value": "88.2%",
+          "label": "Gemini 4 Carbon SEC-bench score"
+        },
+        {
+          "value": "2 Days",
+          "label": "Breach duration Dec 24-25"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "SEC Form 8-K Filing Submitted",
+      "lead": "Alphabet disclosed an external security breach in a standalone cloud testing environment, marking Google's first Item 1.05 regulatory filing.",
+      "points": [
+        {
+          "title": "Item 1.05 Disclosure",
+          "desc": "Alphabet filed its first material cybersecurity incident report for AI model code exfiltration."
+        },
+        {
+          "title": "Isolated Environment",
+          "desc": "The breach occurred in a standalone cloud testing environment and did not affect production systems."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why This SEC Filing Matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Model Code Copied",
+          "desc": "An external intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon models."
+        },
+        {
+          "title": "Investor Materiality",
+          "desc": "AI model code exfiltration was treated as material financial information even without service downtime."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY INCIDENT NUMBERS",
+      "title": "The Breach Timeline and Benchmark",
+      "stats": [
+        {
+          "value": "88.2%",
+          "label": "Gemini 4 Carbon score"
+        },
+        {
+          "value": "2 Days",
+          "label": "Dec 24 and 25 breach"
+        }
+      ],
+      "points": [
+        {
+          "title": "SEC-bench Pro",
+          "desc": "Gemini 4 Carbon scored 88.2% for identifying software vulnerabilities in real-world environments."
+        },
+        {
+          "title": "Targeted Models",
+          "desc": "Intruders targeted high-value advanced models engineered for complex multi-step problem solving."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT HAPPENED",
+      "title": "Compromised Employee Credential",
+      "lead": "",
+      "points": [
+        {
+          "title": "Initial Entry",
+          "desc": "The external attacker exploited a vulnerability involving an employee credential to enter testing infrastructure."
+        },
+        {
+          "title": "No Model Tampering",
+          "desc": "Google internal audits confirmed zero signs of model tampering or unauthorized access to training data."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DEFENSE & SECURITY",
+      "title": "Google Security Teams Blocked Access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Quick Containment",
+          "desc": "Google security personnel discovered the unauthorized activity and stopped the intrusion rapidly."
+        },
+        {
+          "title": "Secure AI Framework",
+          "desc": "Google employs automated detection tools, anti-distillation sampling, and rapid credential suspension."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT FOR INDIA",
+      "title": "Zero Operational Impact Locally",
+      "lead": "",
+      "points": [
+        {
+          "title": "Indian Users Safe",
+          "desc": "Google Cloud and Gemini services face zero operational disruptions or data exposure in India."
+        },
+        {
+          "title": "Credential Management",
+          "desc": "Indian firms must heighten focus on internal credential lifecycles and multi-factor authentication policies."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "PRICING · ACCESS · INDIA": "PRICING · ACCESS · INDIA",
+      "title": "Status of Stolen Assets & Access",
+      "lead": "",
+      "points": [
+        {
+          "title": "Model Weights Unknown",
+          "desc": "The regulatory filing left unconfirmed whether model weights were copied alongside source code."
+        },
+        {
+          "title": "Attacker Identity",
+          "desc": "The identity and geographic origin of the external intruder remain unknown as investigations continue."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Customer data and core user operations remained completely uncompromised.",
+        "Google security teams successfully contained the breach within testing nodes."
+      ],
+      "limits": [
+        "Model code for Gemini 4 Hydrogen and Carbon was successfully copied.",
+        "Status of model weights and attacker identity remain unconfirmed."
+      ],
+      "verdict": "Alphabet's SEC disclosure sets a major precedent for AI transparency, proving that testing environment code exfiltration is material information for investors even with zero downtime."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing | AI News",
+  "description": "Alphabet discloses in an SEC Form 8-K filing that an external attacker breached a cloud testing environment and copied Gemini 4 Hydrogen and Carbon model code.",
+  "caption": "Google has reported a security incident involving its Gemini AI models in an SEC Form 8-K filing! \n\n✅ Alphabet disclosed an external attacker breached a cloud testing environment on Dec 24-25.\n✅ Code from Gemini 4 Hydrogen and Gemini 4 Carbon models was copied using a compromised credential.\n✅ Google confirmed zero impact on customer data, user databases, and core production operations.\n✅ Gemini 4 Carbon scored 88.2% on SEC-bench Pro for identifying software vulnerabilities.\n\nSave and share this post with your tech friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nRead more at https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing\nShop AI gear at https://shop.deekoyaai.in",
+  "hashtags": [
+    "#GoogleGemini",
+    "#AINews",
+    "#CyberSecurity",
+    "#Gemini4",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#GoogleCloud",
+    "#SEC",
+    "#AIModel",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

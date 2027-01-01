@@ -1,0 +1,179 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Alibaba Qwen-Image-3.5 Launched",
+      "subtitle": "Maintains consistency across 100+ edits without cumulative drift.",
+      "stats": [
+        {
+          "value": "100+",
+          "label": "Consistent edit rounds"
+        },
+        {
+          "value": "10",
+          "label": "Max reference images"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Alibaba Qwen-Image-3.5",
+      "lead": "Alibaba ne Qwen-Image-3.5 launch kiya hai, jo ki ek advanced image generation aur editing model hai.",
+      "points": [
+        {
+          "title": "Available on Cloud",
+          "desc": "Developers aur creative teams isko QwenCloud aur Alibaba Cloud Model Studio ke zariye access kar sakte hain."
+        },
+        {
+          "title": "Official Launch Date",
+          "desc": "Release logs ke mutabiq, yeh model officially December 30, 2026 ko launch kiya gaya tha."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Fixing Cumulative Drift",
+      "lead": "Puraane models mein 3 se 5 edits ke baad details kharab ho jaati thi.",
+      "points": [
+        {
+          "title": "No Spatial Degradation",
+          "desc": "Qwen-Image-3.5 unedited regions mein pixel-level consistency maintain karta hai over 100 rounds."
+        },
+        {
+          "title": "Proven Benchmarks",
+          "desc": "Model ne 158 edits mein letter aur 500 edits mein Mona Lisa ke wardrobe changes test kiye hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY FEATURES",
+      "title": "Power of 10 References",
+      "stats": [
+        {
+          "value": "4-Channel",
+          "label": "RGBA transparent output"
+        },
+        {
+          "value": "1-6",
+          "label": "Images per request"
+        }
+      ],
+      "points": [
+        {
+          "title": "Multi-Reference Blending",
+          "desc": "Ek request mein up to 10 reference images de sakte hain log, products aur backgrounds ke liye."
+        },
+        {
+          "title": "Automatic Alignment",
+          "desc": "Model scale, perspective aur lighting ko automatically align karta hai distinct photos se."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Consistent Edit Mode",
+      "lead": "API mein `consistent_edit` parameter milta hai jo long editing chains ko sambhalta hai.",
+      "points": [
+        {
+          "title": "Opt-In Setting",
+          "desc": "Yeh setting default mein off hoti hai aur RGB reference image demand karti hai."
+        },
+        {
+          "title": "Resubmission Chain",
+          "desc": "Editing chain chalane ke liye previous output ko next step ka input banana padta hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TRANSPARENCY & TEXT",
+      "title": "RGBA and Multilingual Support",
+      "lead": "Extra background removal tools ki zaroorat nahi padti ab.",
+      "points": [
+        {
+          "title": "Force RGBA Toggle",
+          "desc": "Native 4-channel RGBA output alpha channel deta hai exact pixel opacity ke sath."
+        },
+        {
+          "title": "Multilingual Rendering",
+          "desc": "Dozens of languages mein text render kar sakta hai bina lighting aur composition bigade."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Impact on Creators & Business",
+      "lead": "",
+      "points": [
+        {
+          "title": "Automated Workflows",
+          "desc": "Media tools aur automated production pipelines ke liye developer-focused design."
+        },
+        {
+          "title": "India Market Utility",
+          "desc": "Indian digital agencies aur e-commerce brands asset localization ke liye use kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "API Costs & Free Quota",
+      "lead": "",
+      "points": [
+        {
+          "title": "Lower Output Fees",
+          "desc": "Pehle ke models se kam output fees hain, lekin har resubmitted image input charge hoti hai."
+        },
+        {
+          "title": "Singapore Free Quota",
+          "desc": "Singapore mein 10 images ka free quota milta hai jo inputs aur outputs par 90 days valid hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Maintains pixel consistency across 100+ edits",
+        "Native four-channel RGBA transparent output",
+        "Supports up to 10 multi-reference images"
+      ],
+      "limits": [
+        "consistent_edit and force_rgba are mutually exclusive",
+        "Resubmitting prior outputs incurs input charges",
+        "OpenAI-compatible endpoints lack streaming or masks"
+      ],
+      "verdict": "Qwen-Image-3.5 solves cumulative drift in multi-step AI editing, making it powerful for commercial design workflows despite recurring input charges."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Alibaba Qwen-Image-3.5 Launched: Consistency Across 100 Edits",
+  "description": "Alibaba has launched Qwen-Image-3.5 with 100+ edit consistency, RGBA transparent output, and 10-image reference blending via Alibaba Cloud.",
+  "caption": "Alibaba ne launch kiya hai naya Qwen-Image-3.5 model jo multi-step editing mein kamaal kar raha hai!\n\n✅ 100+ rounds tak pixel consistency maintain karta hai\n✅ Native 4-channel RGBA transparent output deta hai\n✅ Ek request mein up to 10 reference images accept karta hai\n✅ Multilingual text rendering aur web-search agent support\n\nSave karo yeh post aur share karo tech friends ke sath! Follow @deekoya_ai for daily AI updates.\n\nRead more on https://deekoyaai.in/posts/alibaba-qwen-image-3-5-targets-consistency-across-100-edits\nCheck out our shop: https://shop.deekoyaai.in\n\nSource: Unite.AI",
+  "hashtags": [
+    "#QwenImage35",
+    "#AlibabaAI",
+    "#AIImageGenerator",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNewsIndia",
+    "#DeepLearning",
+    "#AITools",
+    "#DeekoyaAI",
+    "#ImageEditing",
+    "#CloudComputing",
+    "#MachineLearning"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

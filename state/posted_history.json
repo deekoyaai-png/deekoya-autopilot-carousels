@@ -2611,6 +2611,57 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-01T07:34:08.044783+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/alibaba-qwen-image-3-5-targets-consistency-across-100-edits",
+      "title": "Alibaba Qwen-Image-3.5 Targets Consistency Across 100 Edits",
+      "tokens": [
+        "100",
+        "across",
+        "alibaba",
+        "consistency",
+        "edits",
+        "qwen-image-3.5",
+        "targets"
+      ],
+      "slot_ist": "12:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-01T07:34:38.371254+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/google-to-remove-pixel-camera-coach-ai-feature-in-january-2027",
+      "title": "Google to Remove Pixel Camera Coach AI Feature in January 2027",
+      "tokens": [
+        "2027",
+        "camera",
+        "coach",
+        "feature",
+        "google",
+        "january",
+        "pixel",
+        "remove"
+      ],
+      "slot_ist": "12:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
