@@ -2724,6 +2724,14 @@
       "step": "container",
       "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A5oxJ3gRo--z8D_PkpsRaJ6\"}}",
       "recorded_at": "2027-01-02T21:11:00.932806+05:30"
+    },
+    "2027-01-02|arjun|21:00|threads_video": {
+      "status": "error",
+      "attempts": 1,
+      "last_attempt": "2027-01-02T21:10:45.937324+05:30",
+      "step": "container",
+      "detail": "{\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AMtkwkzIZXxynGWy5MxcdGa\"}}",
+      "recorded_at": "2027-01-02T21:11:03.012313+05:30"
     }
   }
 }
