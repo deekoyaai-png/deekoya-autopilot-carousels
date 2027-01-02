@@ -3022,6 +3022,64 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-02T11:40:45.230241+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmycptkc900013qz0e29dxmj5",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "tokens": [
+        "anthropic",
+        "claude",
+        "data",
+        "detection",
+        "discloses",
+        "fraud",
+        "involving",
+        "leak",
+        "second",
+        "sift",
+        "vendor"
+      ],
+      "slot_ist": "16:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-02T11:40:48.207578+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmydbb75m00063qk3zf4zmt35",
+      "title": "Telangana High Court Limits AI in Property Decisions",
+      "tokens": [
+        "18m",
+        "ago",
+        "court",
+        "decisions",
+        "high",
+        "india",
+        "limits",
+        "policy",
+        "property",
+        "telangana",
+        "urbanacres.in"
+      ],
+      "slot_ist": "16:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
