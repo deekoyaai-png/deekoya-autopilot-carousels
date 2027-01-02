@@ -3080,6 +3080,32 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-02T12:00:48.149515+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/microsoft-ai-chief-mustafa-suleyman-warns-ai-could-outsmart-humans-by-2027",
+      "title": "Microsoft AI Chief Mustafa Suleyman Warns AI Could Outsmart Humans by 2027",
+      "tokens": [
+        "2027",
+        "chief",
+        "humans",
+        "microsoft",
+        "mustafa",
+        "outsmart",
+        "suleyman",
+        "warns"
+      ],
+      "slot_ist": "17:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
