@@ -2944,6 +2944,30 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-02T02:41:43.056851+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/spacexsi-launches-grok-5-beta-model-with-musk-claims",
+      "title": "SpaceXSI Launches Grok 5 Beta Model with Musk Claims",
+      "tokens": [
+        "beta",
+        "claims",
+        "grok",
+        "model",
+        "musk",
+        "spacexsi"
+      ],
+      "slot_ist": "08:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }

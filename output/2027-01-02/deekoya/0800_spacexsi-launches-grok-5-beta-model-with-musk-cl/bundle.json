@@ -1,0 +1,126 @@
+{
+  "title": "SpaceXSI Launches Grok 5 Beta Model with Musk Claims",
+  "url": "https://deekoyaai.in/posts/spacexsi-launches-grok-5-beta-model-with-musk-claims",
+  "section": "posts",
+  "description": "SpaceXSI has released the beta version of Grok 5, its 1.8 trillion parameter looped transformer model trained on 220,000 Nvidia GPUs in 11 days.",
+  "published": "2027-01-01T03:51:34+00:00",
+  "tags": [
+    "Grok 5",
+    "SpaceXSI",
+    "Elon Musk",
+    "Artificial Intelligence",
+    "Nvidia"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: SpaceXSI has officially launched the beta version of its Grok 5 artificial intelligence model. Elon Musk's company claims the new system outperforms competitors like Claude Opus 5.6 on specific Tesla and SpaceX engineering benchmarks."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "SpaceXSI released the Grok 5 beta on January 1, 2027. The model features 1.8 trillion parameters and was trained on 220,000 Nvidia GPUs in 11 days. SpaceXSI states Grok 5 scored 85.3% on TeslaBench, beating Claude Opus 5.6 at 82.7%. The base API pricing is set at $2 per million input tokens and $6 per million output tokens, halved during beta."
+    },
+    {
+      "heading": "What happened",
+      "text": "SpaceXSI has officially launched the beta version of Grok 5, its newest large language model built for coding, engineering, scientific research, and knowledge-based tasks. Announced on January 1, 2027, the release follows claims from the company and Elon Musk that the model surpasses competing systems on internal engineering tests derived from real-world work at Tesla and SpaceX."
+    },
+    {
+      "heading": "Background and context",
+      "text": "This launch follows the acquisition of xAI by SpaceX in February 2026. Following the purchase, the artificial intelligence business adopted the SpaceXSI name in October 2026. Grok 5 represents a substantial evolution from its predecessor, Grok 4.7, designed to tackle complex demands in technical fields."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "SpaceXSI, led by Elon Musk, developed the model. The company competes with major industry players such as Anthropic, OpenAI, and Google. Independent evaluations of the model's capabilities were also referenced from Artificial Analysis."
+    },
+    {
+      "heading": "Core Architecture and Training",
+      "text": "According to SpaceXSI, Grok 5 is a 100 trillion token, 1.8 trillion parameter looped transformer model. It is noted as the first model developed using the company's new C++ training framework. Training utilized 220,000 Nvidia GPUs over a period of 11 days, with the median GB300 NVL72 rack operating at 86% of its rated power during the process."
+    },
+    {
+      "heading": "Benchmarks and Performance Claims",
+      "text": "SpaceXSI states that Grok 5 achieved an 85.3% score on its proprietary TeslaBench, compared to an 82.7% score by Anthropic's Claude Opus 5.6. On SpaceX's guidance, navigation, and control test, Grok 5 reached 94.8%, marking a major increase over Grok 4.7's 33.1% score. The firm highlights that the model is specialized for difficult engineering challenges, including vehicle software, robotics, aerospace systems, and chip design."
+    },
+    {
+      "heading": "Independent Evaluations",
+      "text": "Independent assessments by Artificial Analysis gave Grok 5 an Intelligence Index score of 60, reflecting a 25-point improvement over Grok 4.7. By comparison, Claude Opus 5.6 scored 65, OpenAI's GPT-6.3 Astra scored 61, and Google's Gemini 4 Neon scored 59. Grok 5 secured the top performance on the AA-Briefcase benchmark for long-running AI agent tasks involving professional knowledge work, recording 1,822 Elo ahead of GPT-6.3 Astra and Claude Opus 5.6. Its reported hallucination rate stands at 6%. However, Grok 5 does not lead every category. Claude Opus 5.6 achieved 75.9% on the reasoning task of the HLE-Diamond dataset, whereas Grok 5 scored 60.2%. Claude Opus 5.6 also scored 73.7% of the runs on Terminal-Bench 4.1."
+    },
+    {
+      "heading": "Pricing and Safety",
+      "text": "The base API rate is established at $2 per million input tokens and $6 per million output tokens, with both rates cut in half during the beta stage. The company has guaranteed increased usage for beta testers. Safety testing for Grok 5 covered biological risks, cybersecurity, child safety, self-harm resistance, and jailbreak resistance. High-risk assessments involved independent external assessors, with detailed findings scheduled for publication in the upcoming Grok 5 model card."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "DEEKOYA AI notes that while Grok 5 shows strong performance on engineering benchmarks and long-running agent tasks like AA-Briefcase, it trails competitors such as Claude Opus 5.6 on specific reasoning datasets like HLE-Diamond and Terminal-Bench 4.1. The model offers specialized capabilities for aerospace and vehicle software, alongside discounted beta pricing. 1. SpaceX acquires xAI in February 2026 → 2. AI business adopts the SpaceXSI name in October 2026 → 3. Model trained on 220,000 Nvidia GPUs using a new C++ framework → 4. SpaceXSI launches the Grok 5 beta on January 1, 2027 Diagram: DEEKOYA AI, based on the sources below."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The release of Grok 5 highlights the rapid scale of infrastructure investment in AI, utilizing 220,000 Nvidia GPUs for a multi-trillion parameter model. The claims regarding Tesla and SpaceX engineering tasks demonstrate an increasing focus on vertical integration between AI development and physical engineering applications."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "DEEKOYA AI observes that intense competition among frontier model providers like SpaceXSI, Anthropic, OpenAI, and Google continues to push benchmark scores higher across intelligence indexes and specialized professional agent tasks."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "DEEKOYA AI views the beta release and its API pricing structure as factors that will influence how developers and enterprises in India evaluate large language models for coding, engineering automation, and specialized technical workflows."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Detailed safety and evaluation results will be published in the next model card for Grok 5."
+    },
+    {
+      "heading": "What is Grok 5?",
+      "text": "Grok 5 is a 1.8 trillion parameter looped transformer model developed by SpaceXSI for coding, engineering, scientific research, and knowledge-based tasks."
+    },
+    {
+      "heading": "How long did it take to train Grok 5?",
+      "text": "The model took 220,000 Nvidia GPUs 11 days to train."
+    },
+    {
+      "heading": "What is the API pricing for Grok 5 during beta?",
+      "text": "During the beta stage, the API rates are halved to $1 per million input tokens and $3 per million output tokens, from base rates of $2 and $6 respectively."
+    },
+    {
+      "heading": "Sources",
+      "text": "SpaceXSI launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in Tesla and SpaceX engineering tests — Livemint AI (1 Jan 2027)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Grok 5?",
+      "a": "Grok 5 is a 1.8 trillion parameter looped transformer model developed by SpaceXSI for coding, engineering, scientific research, and knowledge-based tasks."
+    },
+    {
+      "q": "How long did it take to train Grok 5?",
+      "a": "The model took 220,000 Nvidia GPUs 11 days to train."
+    },
+    {
+      "q": "What is the API pricing for Grok 5 during beta?",
+      "a": "During the beta stage, the API rates are halved to $1 per million input tokens and $3 per million output tokens, from base rates of $2 and $6 respectively."
+    }
+  ],
+  "sources": [
+    "https://www.livemint.com/ai/spacexsi-launches-grok-5-beta-elon-musk-claims-ai-model-beats-claude-opus-5-6-in-tesla-and-spacex-engineering-tests-11798772790228.html"
+  ],
+  "text": "Quick answer: SpaceXSI has officially launched the beta version of its Grok 5 artificial intelligence model. Elon Musk's company claims the new system outperforms competitors like Claude Opus 5.6 on specific Tesla and SpaceX engineering benchmarks.\nKey takeaways: SpaceXSI released the Grok 5 beta on January 1, 2027. The model features 1.8 trillion parameters and was trained on 220,000 Nvidia GPUs in 11 days. SpaceXSI states Grok 5 scored 85.3% on TeslaBench, beating Claude Opus 5.6 at 82.7%. The base API pricing is set at $2 per million input tokens and $6 per million output tokens, halved during beta.\nWhat happened: SpaceXSI has officially launched the beta version of Grok 5, its newest large language model built for coding, engineering, scientific research, and knowledge-based tasks. Announced on January 1, 2027, the release follows claims from the company and Elon Musk that the model surpasses competing systems on internal engineering tests derived from real-world work at Tesla and SpaceX.\nBackground and context: This launch follows the acquisition of xAI by SpaceX in February 2026. Following the purchase, the artificial intelligence business adopted the SpaceXSI name in October 2026. Grok 5 represents a substantial evolution from its predecessor, Grok 4.7, designed to tackle complex demands in technical fields.\nWho is involved: SpaceXSI, led by Elon Musk, developed the model. The company competes with major industry players such as Anthropic, OpenAI, and Google. Independent evaluations of the model's capabilities were also referenced from Artificial Analysis.\nCore Architecture and Training: According to SpaceXSI, Grok 5 is a 100 trillion token, 1.8 trillion parameter looped transformer model. It is noted as the first model developed using the company's new C++ training framework. Training utilized 220,000 Nvidia GPUs over a period of 11 days, with the median GB300 NVL72 rack operating at 86% of its rated power during the process.\nBenchmarks and Performance Claims: SpaceXSI states that Grok 5 achieved an 85.3% score on its proprietary TeslaBench, compared to an 82.7% score by Anthropic's Claude Opus 5.6. On SpaceX's guidance, navigation, and control test, Grok 5 reached 94.8%, marking a major increase over Grok 4.7's 33.1% score. The firm highlights that the model is specialized for difficult engineering challenges, including vehicle software, robotics, aerospace systems, and chip design.\nIndependent Evaluations: Independent assessments by Artificial Analysis gave Grok 5 an Intelligence Index score of 60, reflecting a 25-point improvement over Grok 4.7. By comparison, Claude Opus 5.6 scored 65, OpenAI's GPT-6.3 Astra scored 61, and Google's Gemini 4 Neon scored 59. Grok 5 secured the top performance on the AA-Briefcase benchmark for long-running AI agent tasks involving professional knowledge work, recording 1,822 Elo ahead of GPT-6.3 Astra and Claude Opus 5.6. Its reported hallucination rate stands at 6%. However, Grok 5 does not lead every category. Claude Opus 5.6 achieved 75.9% on the reasoning task of the HLE-Diamond dataset, whereas Grok 5 scored 60.2%. Claude Opus 5.6 also scored 73.7% of the runs on Terminal-Bench 4.1.\nPricing and Safety: The base API rate is established at $2 per million input tokens and $6 per million output tokens, with both rates cut in half during the beta stage. The company has guaranteed increased usage for beta testers. Safety testing for Grok 5 covered biological risks, cybersecurity, child safety, self-harm resistance, and jailbreak resistance. High-risk assessments involved independent external assessors, with detailed findings scheduled for publication in the upcoming Grok 5 model card.\nBenefits and limitations: DEEKOYA AI notes that while Grok 5 shows strong performance on engineering benchmarks and long-running agent tasks like AA-Briefcase, it trails competitors such as Claude Opus 5.6 on specific reasoning datasets like HLE-Diamond and Terminal-Bench 4.1. The model offers specialized capabilities for aerospace and vehicle software, alongside discounted beta pricing. 1. SpaceX acquires xAI in February 2026 → 2. AI business adopts the SpaceXSI name in October 2026 → 3. Model trained on 220,000 Nvidia GPUs using a new C++ framework → 4. SpaceXSI launches the Grok 5 beta on January 1, 2027 Diagram: DEEKOYA AI, based on the sources below.\nWhy it matters: The release of Grok 5 highlights the rapid scale of infrastructure investment in AI, utilizing 220,000 Nvidia GPUs for a multi-trillion parameter model. The claims regarding Tesla and SpaceX engineering tasks demonstrate an increasing focus on vertical integration between AI development and physical engineering applications.\nImpact on the global AI industry: DEEKOYA AI observes that intense competition among frontier model providers like SpaceXSI, Anthropic, OpenAI, and Google continues to push benchmark scores higher across intelligence indexes and specialized professional agent tasks.\nWhat it means for users and businesses in India: DEEKOYA AI views the beta release and its API pricing structure as factors that will influence how developers and enterprises in India evaluate large language models for coding, engineering automation, and specialized technical workflows.\nWhat happens next: Detailed safety and evaluation results will be published in the next model card for Grok 5.\nWhat is Grok 5?: Grok 5 is a 1.8 trillion parameter looped transformer model developed by SpaceXSI for coding, engineering, scientific research, and knowledge-based tasks.\nHow long did it take to train Grok 5?: The model took 220,000 Nvidia GPUs 11 days to train.\nWhat is the API pricing for Grok 5 during beta?: During the beta stage, the API rates are halved to $1 per million input tokens and $3 per million output tokens, from base rates of $2 and $6 respectively.\nSources: SpaceXSI launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in Tesla and SpaceX engineering tests — Livemint AI (1 Jan 2027)\nSOURCE (livemint.com): SpaceXSI, Elon Musk's artificial intelligence company, has launched the beta version of Grok 5, its latest large language model designed for coding, engineering, scientific research and knowledge-based tasks. Announced on January 1, 2027, the new model is being positioned as a major upgrade over Grok 4.7, with SpaceXSI claiming that it outperforms publicly available AI models on real-world engineering benchmarks developed using work from SpaceX and Tesla.The company said Grok 5 scored 85.3% on its own test, TeslaBench, compared to Anthropic's Claude Opus 5.6, which scored 82.7%. It has also achieved a score of 94.8% on SpaceX's guidance, navigation and control test, whereas Grok 4.7 managed 33.1%. The firm notes that the model is specialised for difficult engineering problems, such as vehicle software, robotics, aerospace systems and chip design.Grok 5 scores 60 on the Artificial Intelligence IndexIndependent evaluations also indicate significant improvements. According to Artificial Analysis, Grok 5 scored 60 on its Intelligence Index, a 25-point improvement over Grok 4.7. Claude Opus 5.6, with a score of 65, and OpenAI's GPT-6.3 Astra at 61 outperform it. Google's Gemini 4 Neon scored 59.Grok 5 achieved the best performance on the Artificial Analysis' AA-Briefcase benchmark, a test of long-running AI agent capabilities in professional knowledge work. It scored 1,822 Elo points ahead of GPT-6.3 Astra and 5.6 Claude Opus. Its reported hallucination rate stands at 6%.However, the model does not lead every evaluation. Claude Opus 5.6 achieved a score of 75.9% on the reasoning task of the HLE-Diamond dataset compared to Grok 5's 60.2%. It also scored 73.7% across the runs on Terminal-Bench 4.1.1.8 trillion parameters and 220,000 Nvidia GPUsAccording to SpaceXSI, Grok 5 is a 100-trillion-token, 1.8-trillion-parameter looped transformer model. The first one was developed with the company's new C++ training framework.The company said it took 220,000 Nvidia GPUs to train in 11 days. During the training, the median GB300 NVL72 rack operated at 86% of its rated power.Grok 5 beta pricing and availabilitySpaceXSI has opened applications for Grok 5 beta access through its official website, Grok.com. Enterprise customers can approach their account teams, while existing subscribers to the $200-per-month Ultra plan reportedly already have access, according to 9to5Mac.The base API rate is $2 per million input tokens and $6 per million output tokens. Both rates are half price during the programme's beta stage. The company has also guaranteed increased usage for beta testers.SpaceXSI said that Grok 5 had been safety-tested for biological risks, cybersecurity, child safety, self-harm resistance, and jailbreak resistance. High-risk assessments included independent external assessors. Detailed results will be available in the next model card, Grok 5.The launch comes after SpaceX acquired xAI in February 2026, with the AI business adopting the SpaceXSI name in October 2026.",
+  "images": [
+    {
+      "path": "img_03.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/spacexsi-launches-grok-5-beta-model-with-musk-claims/opengraph-image"
+    },
+    {
+      "path": "shot_1.png",
+      "caption": "livemint.com",
+      "kind": "screenshot",
+      "source": "https://www.livemint.com/ai/spacexsi-launches-grok-5-beta-elon-musk-claims-ai-model-beats-claude-opus-5-6-in-tesla-and-spacex-engineering-tests-11798772790228.html"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "deekoyaai.in",
+      "kind": "screenshot",
+      "source": "https://deekoyaai.in/posts/spacexsi-launches-grok-5-beta-model-with-musk-claims"
+    }
+  ]
+}
