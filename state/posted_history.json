@@ -2968,6 +2968,60 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-02T09:28:33.460430+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmyd8nks600013qjju5khjrkq",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "tokens": [
+        "anthropic",
+        "chat",
+        "data",
+        "location",
+        "party",
+        "sent",
+        "third",
+        "unintentionally"
+      ],
+      "slot_ist": "14:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-02T09:28:37.081636+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmyd9qn4c00013q5ql6gpzc2x",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "tokens": [
+        "automate",
+        "busy",
+        "cheaper",
+        "cyberattacks",
+        "easier",
+        "hackers",
+        "had",
+        "holiday",
+        "made",
+        "season"
+      ],
+      "slot_ist": "14:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
