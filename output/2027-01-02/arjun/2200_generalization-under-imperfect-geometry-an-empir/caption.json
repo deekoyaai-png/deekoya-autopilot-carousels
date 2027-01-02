@@ -1,0 +1,36 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+  "source_url": "https://deekoyaai.in/research/cmyclsj0u000b3qw77fx7ilpn",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.51095v1",
+    "https://arxiv.org/pdf/2612.51095v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "LLM Robot Coding Agents Handle Imperfect Geometry via Visual Feedback",
+  "description": "New research explores how GPT-based robot coding agents maintain high success rates under unreliable spatial info, camera bias, and lower resolutions.",
+  "caption": "🤖 New AI research reveals how GPT-based robot coding agents handle imperfect geometry and sensor errors!\n\n✅ LLM agents successfully complete tasks even when target coordinates are missing or biased.\n✅ Both Astra models outperformed SOL, especially at the largest camera translation offset.\n✅ GPT-6.2 Astra retains high performance even when image resolution is reduced from 512 to 224 pixels.\n✅ Robustness stems from shorter, incremental movements and frequent visual feedback loops.\n\nSave this post if you love AI robotics research! Share with fellow tech enthusiasts and follow @ai_by_arjun_dayaveer for daily AI updates.\n\nVisit https://deekoyaai.in and our merch store at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmyclsj0u000b3qw77fx7ilpn",
+  "hashtags": [
+    "#AIRobotics",
+    "#GPT6",
+    "#RobotAgents",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
+    "#TechResearch",
+    "#AIBot",
+    "#RoboticsNews",
+    "#DeepLearning",
+    "#ComputerVision",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.51095v1",
+    "https://arxiv.org/pdf/2612.51095v1",
+    "https://arxiv.org/pdf/2612.51095v1",
+    "https://arxiv.org/pdf/2612.51095v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "🤖 New AI research reveals how GPT-based robot coding agents handle imperfect geometry and sensor errors!\n\n✅ LLM agents successfully complete tasks even when target coordinates are missing or biased.\n✅ Both Astra models outperformed SOL, especially at the largest camera translation offset.\n✅ GPT-6.2 Astra retains high performance even when image resolution is reduced from 512 to 224 pixels.\n✅ Robustness stems from shorter, incremental movements and frequent visual feedback loops.\n\nSave this post if you love AI robotics research! Share with fellow tech enthusiasts and follow @ai_by_arjun_dayaveer for daily AI updates.\n\nVisit https://deekoyaai.in and our merch store at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmyclsj0u000b3qw77fx7ilpn\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#AIRobotics #GPT6 #RobotAgents #MachineLearning #ArtificialIntelligence #TechResearch #AIBot #RoboticsNews #DeepLearning #ComputerVision #AIbyArjunDayaveer",
+  "caption_short": "LLM Robot Coding Agents Handle Imperfect Geometry via Visual Feedback\n\n#AIRobotics #GPT6 #RobotAgents\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

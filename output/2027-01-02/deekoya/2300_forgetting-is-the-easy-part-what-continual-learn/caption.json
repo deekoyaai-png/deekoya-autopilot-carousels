@@ -1,0 +1,32 @@
+{
+  "brand": "DEEKOYA AI Official",
+  "topic": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+  "source_url": "https://deekoyaai.in/research/cmyclsj0l00093qw73d1w99p3",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.51103v1",
+    "https://arxiv.org/pdf/2612.51103v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to…",
+  "description": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.",
+  "caption": "🔥 Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory\n\nA deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.\n\n✅ In our tests, retaining prior knowledge was the most tractable requirement.\n✅ When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B…\n✅ On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row…\n✅ For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmyclsj0l00093qw73d1w99p3\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ],
+  "writer": "extractive",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.51103v1",
+    "https://arxiv.org/pdf/2612.51103v1",
+    "https://arxiv.org/pdf/2612.51103v1",
+    "https://arxiv.org/pdf/2612.51103v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "🔥 Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory\n\nA deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.\n\n✅ In our tests, retaining prior knowledge was the most tractable requirement.\n✅ When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B…\n✅ On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row…\n✅ For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmyclsj0l00093qw73d1w99p3\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/deekoya_ai/\n▶️ YouTube: https://www.youtube.com/@deekoyaai.official\n📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858\n🧵 Threads: https://www.threads.net/@deekoya_ai\n📌 Pinterest: https://www.pinterest.com/deekoyaai/\n❓ Quora: https://www.quora.com/profile/DEEKOYA-AI\n✈️ Telegram: https://t.me/deekoyaai\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "caption_short": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to…\n\n#DeekoyaAI #AINews #AITools\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

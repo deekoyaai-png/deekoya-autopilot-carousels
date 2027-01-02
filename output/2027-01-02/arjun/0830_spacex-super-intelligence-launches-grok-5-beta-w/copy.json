@@ -1,0 +1,176 @@
+{
+  "category": "AI MODEL LAUNCH",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "SpaceX Launch Karta Hai Grok 5 Beta",
+      "subtitle": "Engineering aur coding ke liye naya 1.8 trillion parameter model with 50% API discount.",
+      "stats": [
+        {
+          "value": "1.8T",
+          "label": "Parameters"
+        },
+        {
+          "value": "50%",
+          "label": "API discount"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Grok 5 Beta Dec 31 Ko Hua Live",
+      "lead": "SpaceX Super Intelligence ne December 31, 2026 ko Grok 5 ko beta mein launch kiya hai, jo engineering, coding aur knowledge work par focus karta hai.",
+      "points": [
+        {
+          "title": "Looped Transformer",
+          "desc": "Naye looped transformer architecture ka use jo per token zyada layers run karta hai."
+        },
+        {
+          "title": "Developer Access",
+          "desc": "Grok Build platform par developers ke liye immediate beta access available hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Tesla aur SpaceX Ke Liye Optimized",
+      "lead": "",
+      "points": [
+        {
+          "title": "Industrial Focus",
+          "desc": "Pichle models general-purpose the, par Grok 5 ko specialized industrial applications ke liye banaya gaya hai."
+        },
+        {
+          "title": "Production Codebases",
+          "desc": "Yeh model production-grade codebases aur real-time simulation environments ko handle kar sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "BENCHMARKS & SPECS",
+      "title": "TeslaBench Par Top Performance",
+      "stats": [
+        {
+          "value": "85.3%",
+          "label": "TeslaBench score"
+        },
+        {
+          "value": "11 Days",
+          "label": "Training time"
+        }
+      ],
+      "points": [
+        {
+          "title": "TeslaBench Score",
+          "desc": "Grok 5 Beta ne 85.3% score kiya, jo Claude Opus 5.6 (82.7%) aur GPT-6.3 Astra (82.0%) se aage hai."
+        },
+        {
+          "title": "Massive Hardware",
+          "desc": "220,000 NVIDIA GPUs par 100 trillion tokens ke saath sirf 11 din mein train kiya gaya."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ARCHITECTURE & SPEED",
+      "title": "Naya C++ Stack aur Inference Engine",
+      "lead": "",
+      "points": [
+        {
+          "title": "In-house Engine",
+          "desc": "CUDA aur inline PTX mein performance-critical operations likhe gaye hain bina external libraries ke."
+        },
+        {
+          "title": "5x Token Throughput",
+          "desc": "Fleet ab Grok 4.7 ke mukable har GPU par 5 guna zyada tokens serve karti hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "PERFORMANCE GAINS",
+      "title": "Grok Bot Orchestrator",
+      "lead": "",
+      "points": [
+        {
+          "title": "Faster Response",
+          "desc": "First response lagbhag 60% fast hai aur performance 25% se 40% tak fast per turn milti hai."
+        },
+        {
+          "title": "Task Delegation",
+          "desc": "Main orchestrator specialized helpers ko tasks delegate karta hai aur effort level adjust karta hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "Vertical AI ki Taraf Ek Bada Kadam",
+      "lead": "",
+      "points": [
+        {
+          "title": "Real-World Engineering",
+          "desc": "AI ab sirf digital tasks nahi balki high-stakes real-world engineering bhi handle kar sakta hai."
+        },
+        {
+          "title": "India ke R&D Sector ke Liye",
+          "desc": "India ke automotive aur embedded systems startups ke liye R&D accelerate karne ka accha mauka hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Beta API Pricing aur Cost Efficiency",
+      "lead": "",
+      "points": [
+        {
+          "title": "Discounted Rates",
+          "desc": "API pricing beta mein $2 per million input tokens aur $6 per million output tokens hai."
+        },
+        {
+          "title": "Task Cost",
+          "desc": "Artificial Analysis Briefcase par task cost $7.93 aayi, jabki GPT-6.3 Astra par yeh $17.58 thi."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "TeslaBench par top engineering performance",
+        "50% API discount aur higher usage limits",
+        "Fast inference with custom C++ stack"
+      ],
+      "limits": [
+        "CodeBench 4.1 par GPT-6.3 Astra se thoda piche",
+        "HLE-Diamond reasoning mein Claude Opus 5.6 se peeche"
+      ],
+      "verdict": "Grok 5 Beta engineering aur coding ke liye ek powerful tool hai, par iska real test customer codebases par hoga."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "SpaceX Launches Grok 5 Beta with 1.8T Parameters & 50% API Discount",
+  "description": "SpaceX Super Intelligence launched Grok 5 in beta with a 1.8-trillion-parameter looped transformer, 50% API discount, and top engineering benchmark scores.",
+  "caption": "🚀 SpaceX Super Intelligence ne launch kar diya hai Grok 5 Beta!\n\nYeh rahe kuch main highlights:\n✅ 1.8-trillion-parameter looped transformer architecture trained on 100 trillion tokens.\n✅ TeslaBench par 85.3% score karke top performance dikhayi.\n✅ Beta phase mein 50% API discount ($2 input / $6 output per million tokens).\n✅ Custom C++ stack aur in-house inference engine se 5x token throughput.\n\nSave this post agar aapko AI updates pasand aaye! Share karein apne developer friends ke sath aur follow karein @ai_by_arjun_dayaveer.\n\n🔗 Website: https://deekoyaai.in\n🛍️ Shop: https://shop.deekoyaai.in\n📄 Source: https://deekoyaai.in/posts/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount",
+  "hashtags": [
+    "#Grok5",
+    "#SpaceX",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#MachineLearning",
+    "#Developer",
+    "#Coding",
+    "#Tesla",
+    "#AIBurst"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

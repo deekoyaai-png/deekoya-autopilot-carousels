@@ -1,0 +1,23 @@
+Google has disclosed a security incident involving Gemini 4 models in a recent SEC filing! 🚨
+
+✅ Alphabet reported that an external attacker breached an isolated testing environment on Dec 24-25.
+✅ Code for Gemini 4 Hydrogen and Carbon models was copied using compromised credentials.
+✅ Google confirmed zero impact on customer data, training sets, or user services.
+✅ The incident highlights rising security challenges around frontier AI model testing infrastructure.
+
+Save this post and share with your tech network! Follow @deekoya_ai for daily AI updates.
+
+Read more: https://deekoyaai.in
+Shop AI gear: https://shop.deekoyaai.in
+Source: https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#Google #Gemini4 #ArtificialIntelligence #CyberSecurity #TechNews #AISecurity #GoogleGemini #CloudSecurity #DeekoyaAI #AINews

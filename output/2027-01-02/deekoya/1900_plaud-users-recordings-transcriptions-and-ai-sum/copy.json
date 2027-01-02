@@ -1,0 +1,164 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Plaud data breach me recordings access hue!",
+      "subtitle": "AI notetaking company Plaud ne disclose kiya ek recent cybersecurity incident.",
+      "stats": [
+        {
+          "value": "Dec 15",
+          "label": "Incident discovered date"
+        },
+        {
+          "value": "90 Days",
+          "label": "Free membership gesture"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Plaud data breach incident details",
+      "lead": "AI notetaking company Plaud ne disclose kiya hai ek recent cybersecurity incident jisme unauthorized actor ne data access kiya.",
+      "points": [
+        {
+          "title": "Unauthorized Access",
+          "desc": "Ek unauthorized actor ne certain recordings, transcriptions aur AI summaries access kiye jo subset of customers ke the."
+        },
+        {
+          "title": "AWS Cloud Storage",
+          "desc": "Ye security incident Plaud ke AWS cloud storage ke ek limited portion ko affect kiya."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Audio recordings aur transcriptions leak",
+      "lead": "",
+      "points": [
+        {
+          "title": "Sensitive Data",
+          "desc": "Users ke personal aur professional recordings aur transcriptions ka access compromise hona ek badi chinta hai."
+        },
+        {
+          "title": "Notification by Email",
+          "desc": "Affected users ko company dwara email par notify kiya ja raha hai."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS",
+      "title": "Investigation aur remediation",
+      "stats": [
+        {
+          "value": "90 Days",
+          "label": "Free membership"
+        }
+      ],
+      "points": [
+        {
+          "title": "Experts Help",
+          "desc": "Plaud law enforcement aur independent cybersecurity experts ke sath milkar kaam kar rahi hai."
+        },
+        {
+          "title": "Remediation Done",
+          "desc": "Company ke anusar unauthorized access ko remediated kar diya gaya hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "AFFECTED DATA",
+      "title": "Individual data par kya asar pada?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Varies By Individual",
+          "desc": "Affected information har individual ke liye alag alag ho sakti hai."
+        },
+        {
+          "title": "No Misuse Evidence",
+          "desc": "Abhi tak company ke paas koi evidence nahi hai ki affected data ka kisi bhi tarah misuse hua hai."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FILES INFO",
+      "title": "Specific files ki jankari",
+      "lead": "",
+      "points": [
+        {
+          "title": "File-Specific Info",
+          "desc": "Plaud ne abhi tak customers ko specific files ki jankari nahi di hai jo access hui thin."
+        },
+        {
+          "title": "Working Securely",
+          "desc": "Company secure tarike se file-specific information provide karne ke liye kaam kar rahi hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "IMPACT & STEPS",
+      "title": "Company kya action le rahi hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Page Updates",
+          "desc": "Plaud apne security notice page ko update karegi jaise jaise incident ke bare mein aur pata chalega."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Affected workspaces ke liye goodwill gesture",
+      "lead": "",
+      "points": [
+        {
+          "title": "Free Membership",
+          "desc": "Affected personal aur team workspaces ko 90 days ki membership free di ja rahi hai as a gesture of goodwill."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Unauthorized access ko remediate kiya gaya",
+        "Affected users ko email par notify kiya gaya",
+        "90 days free membership goodwill gesture"
+      ],
+      "limits": [
+        "Recordings aur transcriptions access hue",
+        "Specific files ki jankari abhi pending hai"
+      ],
+      "verdict": "Plaud data breach mein certain recordings aur transcriptions access hue the. Remediation ho chuka hai aur affected users ko email par notify karke free membership di ja rahi hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Plaud Users' Recordings & AI Summaries Accessed in Cybersecurity Breach",
+  "description": "AI notetaking company Plaud disclosed a cybersecurity incident where unauthorized actors accessed certain customer recordings, transcriptions, and AI summaries.",
+  "caption": "🚨 Plaud data breach update!\n\nAI notetaking company Plaud ne ek recent cybersecurity incident disclose kiya hai jisme kuch recordings, transcriptions aur AI summaries access ho gaye.\n\n✅ Breach discover hua December 15 ko\n✅ AWS cloud storage ka limited portion affected\n✅ Affected users ko email par notify kiya gaya\n✅ 90 days free membership di ja rahi hai\n\nSave this post, share with fellow creators, and follow @deekoya_ai for daily AI updates!\n\n🔗 https://deekoyaai.in/news/cmyd93z7v00013qn22cvpabph\n🛒 https://shop.deekoyaai.in\n\nSource: Plaud security notice",
+  "hashtags": [
+    "#Plaud",
+    "#DataBreach",
+    "#AINews",
+    "#CyberSecurity",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#DeekoyaAI",
+    "#AINotetaking",
+    "#SecurityIncident",
+    "#CloudSecurity"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,178 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Telangana HC bars AI in property decisions",
+      "subtitle": "Court sets strict rules for AI usage by government officials in property matters.",
+      "stats": [
+        {
+          "value": "32",
+          "label": "Landowner petitions filed"
+        },
+        {
+          "value": "8",
+          "label": "Disputed orders set aside"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "New guidelines for AI in administration",
+      "lead": "Justice N.V. Shravan Kumar issued guidelines regulating AI use by government officials and revenue authorities.",
+      "points": [
+        {
+          "title": "Property rights barred",
+          "desc": "Authorities cannot use AI to determine property rights, eligibility, liabilities, or penalties."
+        },
+        {
+          "title": "Statutory powers",
+          "desc": "Officials cannot delegate their statutory decision-making powers to technology."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Land dispute petitions spark ruling",
+      "lead": "",
+      "points": [
+        {
+          "title": "Jangaon district case",
+          "desc": "Guidelines followed 32 petitions filed by landowners challenging district collector orders."
+        },
+        {
+          "title": "Factual verification missing",
+          "desc": "The disputed orders had allegedly used AI without adequate factual verification."
+        },
+        {
+          "title": "Orders set aside",
+          "desc": "The court set aside disputed orders in eight writ petitions for fresh consideration."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "WHAT AI CAN DO",
+      "title": "Allowed uses of AI",
+      "stats": [
+        {
+          "value": "Allowed",
+          "label": "Preliminary research & grammar"
+        }
+      ],
+      "points": [
+        {
+          "title": "Assistance tasks",
+          "desc": "AI can assist with improving language, correcting grammar, summarising records, and preliminary research."
+        },
+        {
+          "title": "No digital signing",
+          "desc": "AI systems are strictly prohibited from digitally signing, authenticating, or issuing official proceedings."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "STRICT RULES",
+      "title": "Independent verification mandatory",
+      "lead": "",
+      "points": [
+        {
+          "title": "No unverified orders",
+          "desc": "Orders generated through AI cannot be issued without independent verification and approval."
+        },
+        {
+          "title": "Application of mind",
+          "desc": "Every official order must demonstrate independent application of mind by the authorized officer."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "OFFICIAL DUTIES",
+      "title": "Checking records and precedents",
+      "lead": "",
+      "points": [
+        {
+          "title": "Verify source data",
+          "desc": "Authorities must examine original applications, related records, and AI-generated information."
+        },
+        {
+          "title": "Check provisions",
+          "desc": "Officials must independently check statutory provisions, government orders, circulars, and judicial precedents."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "HEARING & REASONS",
+      "title": "Accountability stays with officers",
+      "lead": "",
+      "points": [
+        {
+          "title": "Opportunity of hearing",
+          "desc": "Officials must provide affected parties a hearing wherever required by law."
+        },
+        {
+          "title": "Record specific reasons",
+          "desc": "Must record specific reasons for accepting or rejecting objections."
+        },
+        {
+          "title": "Legal responsibility",
+          "desc": "Responsibility for legality and correctness remains with the officer who approves it."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Implementation steps ordered",
+      "lead": "",
+      "points": [
+        {
+          "title": "Written instructions",
+          "desc": "Principal secretary of revenue department directed to issue instructions to district collectors."
+        },
+        {
+          "title": "Training & checklists",
+          "desc": "Ordered training programmes, approved templates, and a mandatory verification checklist."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERdict",
+      "title": "Quick verdict",
+      "pros": [
+        "Protects citizens from unverified AI decisions in property matters",
+        "Mandates independent judicial application of mind and official accountability"
+      ],
+      "limits": [
+        "Bars officials from fully automating statutory or quasi-judicial duties"
+      ],
+      "verdict": "The ruling allows AI to support administrative work, but keeps legal judgment, verification, and accountability strictly with government officials."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Telangana High Court Bars AI in Property Decisions & Land Disputes",
+  "description": "Telangana High Court bars government officials from using AI for property rights and disputes, setting strict guidelines for verification.",
+  "caption": "Telangana High Court has barred government officials from using AI to determine property rights, eligibility, liabilities, or penalties.\n\n✅ Court issued strict guidelines after 32 landowner petitions from Jangaon district.\n✅ AI can assist in drafting or summarizing, but cannot digitally sign orders.\n✅ Officials must independently verify facts, records, and judicial precedents.\n✅ Ultimate legal responsibility remains with the approving officer.\n\nSave this post and share with friends! Follow @ai_by_arjun_dayaveer for daily AI updates.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmydbb75m00063qk3zf4zmt35",
+  "hashtags": [
+    "#TelanganaHighCourt",
+    "#AIinGovernment",
+    "#PropertyRights",
+    "#LandDisputes",
+    "#IndianLaw",
+    "#ArtificialIntelligence",
+    "#LegalNews",
+    "#AIUpdate",
+    "#IndiaAI",
+    "#TechNews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,200 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "River AI Launches Open-Source River-1-Base Model With 2.66T Parameters",
+      "subtitle": "River AI Inc. has open-sourced River-1-Base, a large language model featuring 2.66 trillion parameters.",
+      "stats": [
+        {
+          "value": "2.66 trillion",
+          "label": "Quick answer: River AI Inc. has…"
+        },
+        {
+          "value": "1.38 million",
+          "label": "Training consumed  graphics card…"
+        },
+        {
+          "value": "$1.1 billion",
+          "label": "A few months after its founding…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "River AI Inc. has open-sourced River-1-Base, a large language model featuring 2.66 trillion parameters. Developed by a four-person team in just 60 days, the model outperformed DeepSeek-V4-Pro-Base across 18 benchmarks while consuming significantly less…",
+      "points": [
+        {
+          "title": "River-1-Base features 2.66 trillion parameters",
+          "desc": "River-1-Base features 2.66 trillion parameters and was trained in 60 days."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "River AI was founded",
+          "desc": "River AI was founded in April in Palo Alto, California, by three former xAI Corp. researchers."
+        },
+        {
+          "title": "A few months after",
+          "desc": "A few months after its founding, the company raised $1.1 billion from a consortium that included Nvidia Corp. and AMD Ventures."
+        },
+        {
+          "title": "Alongside training large language models",
+          "desc": "Alongside training large language models, River provides a cloud service designed to simplify tasks such as fine-tuning models for specific use cases."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "2.66 trillion",
+          "label": "Quick answer: River AI Inc. has…"
+        },
+        {
+          "value": "1.38 million",
+          "label": "Training consumed  graphics card…"
+        },
+        {
+          "value": "$1.1 billion",
+          "label": "A few months after its founding…"
+        }
+      ],
+      "points": [
+        {
+          "title": "The four-person development team built",
+          "desc": "The four-person development team built a custom software stack to orchestrate the training workflow."
+        },
+        {
+          "title": "This stack achieved an MPU",
+          "desc": "This stack achieved an MPU processing efficiency measure of 57% during training, which the company notes is double the level achieved by earlier open-source models."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "While based on the standard",
+          "desc": "While based on the standard Transformer architecture, River-1-Base incorporates two recent architectural optimizations: Engram conditional memory: This technology replaces the default data retrieval…"
+        },
+        {
+          "title": "The module accounts for just",
+          "desc": "The module accounts for just under one tenth of the model's 2.66 trillion parameters."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "According to DEEKOYA AI's view",
+          "desc": "According to DEEKOYA AI's view of the source material, River-1-Base offers high parameter efficiency, faster training times, and reduced hardware costs compared to traditional frontier models."
+        },
+        {
+          "title": "Its open-source availability on Hugging",
+          "desc": "Its open-source availability on Hugging Face allows companies to fine-tune it with proprietary datasets."
+        },
+        {
+          "title": "Founded by three former xAI",
+          "desc": "Founded by three former xAI Corp. researchers in Palo Alto in April → 2."
+        },
+        {
+          "title": "Raised $1.1 billion from Nvidia",
+          "desc": "Raised $1.1 billion from Nvidia Corp., AMD Ventures, and others → 3."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "The release of River-1-Base demonstrates",
+          "desc": "The release of River-1-Base demonstrates that highly capable large language models can be trained rapidly and cost-effectively using significantly lower volumes of data and hardware hours than…"
+        },
+        {
+          "title": "By open-sourcing the model",
+          "desc": "By open-sourcing the model and integrating advanced memory and attention optimizations, River AI provides the broader developer ecosystem with an efficient foundation for specialized enterprise…"
+        },
+        {
+          "title": "DEEKOYA AI notes",
+          "desc": "DEEKOYA AI notes that the emergence of heavily optimized, rapidly trained open-source base models like River-1-Base could shift competitive dynamics in the global AI sector."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "From DEEKOYA AI's perspective, Indian",
+          "desc": "From DEEKOYA AI's perspective, Indian enterprises and developers looking to deploy and customize large language models stand to benefit from open-source releases hosted on platforms like Hugging Face."
+        },
+        {
+          "title": "The availability of a base",
+          "desc": "The availability of a base model that requires less training data and lower hardware capacity could make fine-tuning proprietary models more accessible for local organizations seeking domain-specific…"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "According to DEEKOYA AI's view of the source material, River-1-Base offers high parameter…",
+        "Its open-source availability on Hugging Face allows companies to fine-tune it with…",
+        "However, the source material does not outline specific limitations of the model."
+      ],
+      "limits": [
+        "Founded by three former xAI Corp. researchers in Palo Alto in April → 2.",
+        "Raised $1.1 billion from Nvidia Corp., AMD Ventures, and others → 3.",
+        "Trained model in 60 days using 1.38 million graphics card hours → 4."
+      ],
+      "verdict": "Details regarding future model iterations or roadmap announcements have not yet been disclosed by River AI. The source material notes that the code for River-1-Base is currently available on Hugging Face for developers and companies to…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "River AI Launches Open-Source River-1-Base Model With 2.66T Parameters",
+  "description": "River AI Inc. has open-sourced River-1-Base, a large language model featuring 2.66 trillion parameters. Developed by a four-person team in just 60 days, the model outperformed DeepSeek-V4-Pro-Base across 18 benchmarks while consuming significantly less training data and hardware capacity.",
+  "caption": "🔥 River AI Launches Open-Source River-1-Base Model With 2.66T Parameters\n\nRiver AI Inc. has open-sourced River-1-Base, a large language model featuring 2.66 trillion parameters. Developed by a four-person team in just 60 days, the model outperformed DeepSeek-V4-Pro-Base across 18 benchmarks while consuming significantly less training data and hardware capacity.\n\n✅ River-1-Base features 2.66 trillion parameters and was trained in 60 days.\n✅ The model achieved higher scores across 18 benchmarks compared to DeepSeek-V4-Pro-Base.\n✅ Training consumed 1.38 million graphics card hours valued at about $7.5 million.\n✅ The model integrates Engram conditional memory and exclusive self-attention architecture optimizations.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/river-ai-launches-open-source-river-1-base-model-with-2-66t-parameters\n\n#RiverAI #River1Base #OpenSource #LargeLanguageModels #Nvidia #DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#RiverAI",
+    "#River1Base",
+    "#OpenSource",
+    "#LargeLanguageModels",
+    "#Nvidia",
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

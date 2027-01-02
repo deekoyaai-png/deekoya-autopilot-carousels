@@ -1,0 +1,134 @@
+{
+  "title": "River AI Launches Open-Source River-1-Base Model With 2.66T Parameters",
+  "url": "https://deekoyaai.in/posts/river-ai-launches-open-source-river-1-base-model-with-2-66t-parameters",
+  "section": "posts",
+  "description": "Palo Alto-based startup River AI has open-sourced River-1-Base, a 2.66 trillion parameter large language model developed in just 60 days.",
+  "published": "2027-01-01T00:52:06+00:00",
+  "tags": [
+    "River AI",
+    "River-1-Base",
+    "Open Source",
+    "Large Language Models",
+    "Nvidia"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Quick answer: River AI Inc. has open-sourced River-1-Base, a large language model featuring 2.66 trillion parameters. Developed by a four-person team in just 60 days, the model outperformed DeepSeek-V4-Pro-Base across 18 benchmarks while consuming significantly less training data and hardware capacity."
+    },
+    {
+      "heading": "Key takeaways",
+      "text": "River-1-Base features 2.66 trillion parameters and was trained in 60 days. The model achieved higher scores across 18 benchmarks compared to DeepSeek-V4-Pro-Base. Training consumed 1.38 million graphics card hours valued at about $7.5 million. The model integrates Engram conditional memory and exclusive self-attention architecture optimizations."
+    },
+    {
+      "heading": "What happened",
+      "text": "Palo Alto, California-based startup River AI Inc. has open-sourced its new large language model, named River-1-Base. The model features 2.66 trillion parameters and was built using a custom software stack developed by a four-person team. According to the company, the model was trained in just 60 days, utilizing a fraction of the hardware capacity typically required to develop frontier large language models. The code for River-1-Base has been made available on Hugging Face as a base model, allowing organizations to fine-tune it using proprietary datasets."
+    },
+    {
+      "heading": "Background and context",
+      "text": "River AI was founded in April in Palo Alto, California, by three former xAI Corp. researchers. A few months after its founding, the company raised $1.1 billion from a consortium that included Nvidia Corp. and AMD Ventures. Alongside training large language models, River provides a cloud service designed to simplify tasks such as fine-tuning models for specific use cases. To evaluate River-1-Base, the company measured its performance against DeepSeek -V4-Pro-Base, described as one of the most capable open-source large language models available on the market. River states that its model achieved higher scores across 18 distinct benchmarks covering fields including programming, math, chemistry, and physics."
+    },
+    {
+      "heading": "Who is involved",
+      "text": "The development of River-1-Base was led by a four-person team at River AI Inc. The company itself was founded by three former researchers from xAI Corp. Financial backing came from a funding consortium that included Nvidia Corp. and AMD Ventures. Furthermore, the model incorporates technological innovations originally introduced by researchers at DeepSeek and Apple Inc."
+    },
+    {
+      "heading": "Rapid training and cost efficiency",
+      "text": "River-1-Base was trained in a span of 60 days. During this timeframe, the model utilized 1.38 million graphics card hours, with a reported value of about $7.5 million. The company highlights that this represents a small fraction of the hardware capacity normally deployed for frontier language models."
+    },
+    {
+      "heading": "Data efficiency",
+      "text": "Achieving competitive coding and reasoning capabilities typically demands more than 30 trillion tokens of training data. River reports that it trained River-1-Base using approximately half that data volume."
+    },
+    {
+      "heading": "Custom software stack and architecture optimizations",
+      "text": "The four-person development team built a custom software stack to orchestrate the training workflow. This stack achieved an MPU processing efficiency measure of 57% during training, which the company notes is double the level achieved by earlier open-source models. While based on the standard Transformer architecture, River-1-Base incorporates two recent architectural optimizations: Engram conditional memory: This technology replaces the default data retrieval approach of the Transformer architecture, boosting output quality and lowering the hardware footprint. The module accounts for just under one tenth of the model's 2.66 trillion parameters. Exclusive self-attention: Originally introduced by Apple Inc. in a March paper, this implementation offers a more efficient way to interpret prompts by reducing the amount of data the model must process."
+    },
+    {
+      "heading": "Technical breakdown",
+      "text": "River-1-Base relies on a 2.66 trillion parameter architecture augmented by Engram conditional memory and exclusive self-attention. The Engram conditional memory module handles data retrieval more directly than standard Transformer implementations, avoiding convoluted processing steps. The exclusive self-attention mechanism reduces the volume of data processed during prompt interpretation. During the 60-day training cycle, the model consumed 1.38 million graphics card hours, valued at approximately $7.5 million, utilizing roughly half the data volume traditionally required for models with competitive coding reasoning capabilities."
+    },
+    {
+      "heading": "Benefits and limitations",
+      "text": "According to DEEKOYA AI's view of the source material, River-1-Base offers high parameter efficiency, faster training times, and reduced hardware costs compared to traditional frontier models. Its open-source availability on Hugging Face allows companies to fine-tune it with proprietary datasets. However, the source material does not outline specific limitations of the model. 1. Founded by three former xAI Corp. researchers in Palo Alto in April → 2. Raised $1.1 billion from Nvidia Corp., AMD Ventures, and others → 3. Trained model in 60 days using 1.38 million graphics card hours → 4. Open-sourced code on Hugging Face for enterprise fine-tuning Diagram: DEEKOYA AI, based on the sources below. Figures as reported by SiliconANGLE AI. Chart: DEEKOYA AI."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The release of River-1-Base demonstrates that highly capable large language models can be trained rapidly and cost-effectively using significantly lower volumes of data and hardware hours than previously assumed. By open-sourcing the model and integrating advanced memory and attention optimizations, River AI provides the broader developer ecosystem with an efficient foundation for specialized enterprise applications."
+    },
+    {
+      "heading": "Impact on the global AI industry",
+      "text": "DEEKOYA AI notes that the emergence of heavily optimized, rapidly trained open-source base models like River-1-Base could shift competitive dynamics in the global AI sector. By lowering the financial and computational barriers associated with frontier-level performance, startups and enterprises alike gain access to advanced architectures that challenge established benchmarks with reduced resource overhead."
+    },
+    {
+      "heading": "What it means for users and businesses in India",
+      "text": "From DEEKOYA AI's perspective, Indian enterprises and developers looking to deploy and customize large language models stand to benefit from open-source releases hosted on platforms like Hugging Face. The availability of a base model that requires less training data and lower hardware capacity could make fine-tuning proprietary models more accessible for local organizations seeking domain-specific artificial intelligence solutions."
+    },
+    {
+      "heading": "What happens next",
+      "text": "Details regarding future model iterations or roadmap announcements have not yet been disclosed by River AI. The source material notes that the code for River-1-Base is currently available on Hugging Face for developers and companies to begin fine-tuning."
+    },
+    {
+      "heading": "How many parameters does River-1-Base have?",
+      "text": "River-1-Base has 2.66 trillion parameters."
+    },
+    {
+      "heading": "How long did it take to train River-1-Base?",
+      "text": "The model was trained in just 60 days."
+    },
+    {
+      "heading": "Where is River AI based?",
+      "text": "River AI is based in Palo Alto, California."
+    },
+    {
+      "heading": "Where can the code for River-1-Base be accessed?",
+      "text": "The code for River-1-Base is available on Hugging Face."
+    },
+    {
+      "heading": "Sources",
+      "text": "River AI releases cutting-edge River-1-Base model developed in 60 days — SiliconANGLE AI (1 Jan 2027)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many parameters does River-1-Base have?",
+      "a": "River-1-Base has 2.66 trillion parameters."
+    },
+    {
+      "q": "How long did it take to train River-1-Base?",
+      "a": "The model was trained in just 60 days."
+    },
+    {
+      "q": "Where is River AI based?",
+      "a": "River AI is based in Palo Alto, California."
+    },
+    {
+      "q": "Where can the code for River-1-Base be accessed?",
+      "a": "The code for River-1-Base is available on Hugging Face."
+    }
+  ],
+  "sources": [
+    "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+  ],
+  "text": "Quick answer: River AI Inc. has open-sourced River-1-Base, a large language model featuring 2.66 trillion parameters. Developed by a four-person team in just 60 days, the model outperformed DeepSeek-V4-Pro-Base across 18 benchmarks while consuming significantly less training data and hardware capacity.\nKey takeaways: River-1-Base features 2.66 trillion parameters and was trained in 60 days. The model achieved higher scores across 18 benchmarks compared to DeepSeek-V4-Pro-Base. Training consumed 1.38 million graphics card hours valued at about $7.5 million. The model integrates Engram conditional memory and exclusive self-attention architecture optimizations.\nWhat happened: Palo Alto, California-based startup River AI Inc. has open-sourced its new large language model, named River-1-Base. The model features 2.66 trillion parameters and was built using a custom software stack developed by a four-person team. According to the company, the model was trained in just 60 days, utilizing a fraction of the hardware capacity typically required to develop frontier large language models. The code for River-1-Base has been made available on Hugging Face as a base model, allowing organizations to fine-tune it using proprietary datasets.\nBackground and context: River AI was founded in April in Palo Alto, California, by three former xAI Corp. researchers. A few months after its founding, the company raised $1.1 billion from a consortium that included Nvidia Corp. and AMD Ventures. Alongside training large language models, River provides a cloud service designed to simplify tasks such as fine-tuning models for specific use cases. To evaluate River-1-Base, the company measured its performance against DeepSeek -V4-Pro-Base, described as one of the most capable open-source large language models available on the market. River states that its model achieved higher scores across 18 distinct benchmarks covering fields including programming, math, chemistry, and physics.\nWho is involved: The development of River-1-Base was led by a four-person team at River AI Inc. The company itself was founded by three former researchers from xAI Corp. Financial backing came from a funding consortium that included Nvidia Corp. and AMD Ventures. Furthermore, the model incorporates technological innovations originally introduced by researchers at DeepSeek and Apple Inc.\nRapid training and cost efficiency: River-1-Base was trained in a span of 60 days. During this timeframe, the model utilized 1.38 million graphics card hours, with a reported value of about $7.5 million. The company highlights that this represents a small fraction of the hardware capacity normally deployed for frontier language models.\nData efficiency: Achieving competitive coding and reasoning capabilities typically demands more than 30 trillion tokens of training data. River reports that it trained River-1-Base using approximately half that data volume.\nCustom software stack and architecture optimizations: The four-person development team built a custom software stack to orchestrate the training workflow. This stack achieved an MPU processing efficiency measure of 57% during training, which the company notes is double the level achieved by earlier open-source models. While based on the standard Transformer architecture, River-1-Base incorporates two recent architectural optimizations: Engram conditional memory: This technology replaces the default data retrieval approach of the Transformer architecture, boosting output quality and lowering the hardware footprint. The module accounts for just under one tenth of the model's 2.66 trillion parameters. Exclusive self-attention: Originally introduced by Apple Inc. in a March paper, this implementation offers a more efficient way to interpret prompts by reducing the amount of data the model must process.\nTechnical breakdown: River-1-Base relies on a 2.66 trillion parameter architecture augmented by Engram conditional memory and exclusive self-attention. The Engram conditional memory module handles data retrieval more directly than standard Transformer implementations, avoiding convoluted processing steps. The exclusive self-attention mechanism reduces the volume of data processed during prompt interpretation. During the 60-day training cycle, the model consumed 1.38 million graphics card hours, valued at approximately $7.5 million, utilizing roughly half the data volume traditionally required for models with competitive coding reasoning capabilities.\nBenefits and limitations: According to DEEKOYA AI's view of the source material, River-1-Base offers high parameter efficiency, faster training times, and reduced hardware costs compared to traditional frontier models. Its open-source availability on Hugging Face allows companies to fine-tune it with proprietary datasets. However, the source material does not outline specific limitations of the model. 1. Founded by three former xAI Corp. researchers in Palo Alto in April → 2. Raised $1.1 billion from Nvidia Corp., AMD Ventures, and others → 3. Trained model in 60 days using 1.38 million graphics card hours → 4. Open-sourced code on Hugging Face for enterprise fine-tuning Diagram: DEEKOYA AI, based on the sources below. Figures as reported by SiliconANGLE AI. Chart: DEEKOYA AI.\nWhy it matters: The release of River-1-Base demonstrates that highly capable large language models can be trained rapidly and cost-effectively using significantly lower volumes of data and hardware hours than previously assumed. By open-sourcing the model and integrating advanced memory and attention optimizations, River AI provides the broader developer ecosystem with an efficient foundation for specialized enterprise applications.\nImpact on the global AI industry: DEEKOYA AI notes that the emergence of heavily optimized, rapidly trained open-source base models like River-1-Base could shift competitive dynamics in the global AI sector. By lowering the financial and computational barriers associated with frontier-level performance, startups and enterprises alike gain access to advanced architectures that challenge established benchmarks with reduced resource overhead.\nWhat it means for users and businesses in India: From DEEKOYA AI's perspective, Indian enterprises and developers looking to deploy and customize large language models stand to benefit from open-source releases hosted on platforms like Hugging Face. The availability of a base model that requires less training data and lower hardware capacity could make fine-tuning proprietary models more accessible for local organizations seeking domain-specific artificial intelligence solutions.\nWhat happens next: Details regarding future model iterations or roadmap announcements have not yet been disclosed by River AI. The source material notes that the code for River-1-Base is currently available on Hugging Face for developers and companies to begin fine-tuning.\nHow many parameters does River-1-Base have?: River-1-Base has 2.66 trillion parameters.\nHow long did it take to train River-1-Base?: The model was trained in just 60 days.\nWhere is River AI based?: River AI is based in Palo Alto, California.\nWhere can the code for River-1-Base be accessed?: The code for River-1-Base is available on Hugging Face.\nSources: River AI releases cutting-edge River-1-Base model developed in 60 days — SiliconANGLE AI (1 Jan 2027)\nSOURCE (siliconangle.com): River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp. and AMD Ventures. In addition to training LLMs, the company offers a cloud service that eases tasks such as fine-tuning models for specific use cases. River evaluated River-1-Base’s performance by measuring how it fares against DeepSeek-V4-Pro-Base, one of the most capable open-source LLMs on the market. The company says that its model achieved higher scores across 18 benchmarks. The evaluations spanned fields such as programming, math, chemistry and physics. River-1-Base’s performance is particularly notable because River trained it in just 60 days. During that time frame, the model consumed 1.38 million graphics card hours worth about $7.5 million. That’s a small fraction of the hardware capacity used to develop frontier LLMs. One factor behind River-1-Base’s cost-efficiency is that River used a relatively small amount of data to train it. According to the company, equipping an LLM with competitive coding reasoning capabilities usually requires more than 30 trillion tokens worth of data. River used about half that amount. The four-person team that developed the model built a custom software stack to orchestrate the training workflow. The stack’s MPU, a measure of processing efficiency, reached 57% during training, double what earlier open-source models achieved. Like virtually all frontier LLMs, River-1-Base is based on the Transformer model architecture. River extended the architecture with two optimizations invented in the past year. Standard Transformer implementations lack a dedicated mechanism for retrieving data. As a result, LLMs have to perform a convoluted series of processing steps to extract the information they need for a task. That workflow slows down processing. River-1-Base replaces the Transformer architecture’s default data retrieval approach with so-called Engram conditional memory. The technology, which was introduced in January by the researchers behind DeepSeek, boosts LLMs’ output quality and lowers their hardware footprint. River’s Engram conditional memory module accounts for just under one tenth of its 2.66 trillion parameters. River-1-Base also incorporates a technology called exclusive self-attention. It’s a more efficient implementation of the attention mechanism that LLMs use to interpret prompts. Apple Inc., which introduced the technology in a March paper, says that it lowers LLMs’ hardware usage by reducing the amount of data they must process to answer prompts. The code for River-1-Base is available on Hugging Face. It’s a so-called base model, which means that companies can fine-tune it using their proprietary training datasets with relative ease. Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities. 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations. FCC approves Starcloud's plan to put 88,000 AI data center satellites into orbit FCC approves Starcloud's plan to put 88,000 AI data center satellites into orbit FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence ChatGPT Desktop bug sent users’ code to OpenAI servers ChatGPT Desktop bug sent users’ code to OpenAI servers Datadog confirms leaked employee credentials gave hackers access to partner accounts Datadog confirms leaked employee credentials gave hackers access to partner accounts SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests 2027 will be the year of the AI backlash AI - BY ROBERT HOF. 16 HOURS AGO FCC approves Starcloud's plan to put 88,000 AI data center satellites into orbit EMERGING TECH - BY MIKE WHEATLEY. 1 DAY AGO FCC approves Starcloud's plan to put 88,000 AI data center satellites into orbit FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence AI - BY MIKE WHEATLEY. 1 DAY AGO FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence ChatGPT Desktop bug sent users’ code to OpenAI servers SECURITY - BY MARIA DEUTSCHER. 1 DAY AGO ChatGPT Desktop bug sent users’ code to OpenAI servers Datadog confirms leaked employee credentials gave hackers access to partner accounts SECURITY - BY DUNCAN RILEY. 1 DAY AGO Datadog confirms leaked employee credentials gave hackers access to partner accounts SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests AI - BY DUNCAN RILEY. 1 DAY AGO SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "siliconangle.com",
+      "kind": "photo",
+      "source": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Unsplash-1-1.png"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "deekoyaai.in",
+      "kind": "photo",
+      "source": "https://deekoyaai.in/posts/river-ai-launches-open-source-river-1-base-model-with-2-66t-parameters/opengraph-image"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "siliconangle.com",
+      "kind": "screenshot",
+      "source": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+    }
+  ]
+}

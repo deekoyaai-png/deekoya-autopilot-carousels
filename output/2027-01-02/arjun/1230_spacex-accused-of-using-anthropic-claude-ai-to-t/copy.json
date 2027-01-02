@@ -1,0 +1,171 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "SpaceX Accused Of Using Anthropic Claude To Train Grok",
+      "subtitle": "SpaceX engineers allegedly used Claude AI outputs for unauthorized model distillation.",
+      "stats": [
+        {
+          "value": "100,000",
+          "label": "Coding examples gathered"
+        },
+        {
+          "value": "500M",
+          "label": "Target tokens in data"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "SpaceX vs Anthropic AI Dispute",
+      "lead": "SpaceX has been cut off from accessing Anthropic's Claude AI models following allegations that engineers used Claude-generated responses to train Elon Musk's Grok chatbot without authorization.",
+      "points": [
+        {
+          "title": "Unauthorized Model Distillation",
+          "desc": "SpaceX engineers allegedly used Anthropic's technology to generate training data for Grok."
+        },
+        {
+          "title": "Access Cut Off",
+          "desc": "Anthropic restricted access to its AI models after discovering the practice, halting several internal projects."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "The Controversy Behind Grok Training",
+      "lead": "",
+      "points": [
+        {
+          "title": "Terms of Service Violation",
+          "desc": "Using proprietary outputs to train a competing model goes against Anthropic's terms of service."
+        },
+        {
+          "title": "Over a Year of Comparison",
+          "desc": "Engineers had been comparing Grok's outputs against Claude for more than a year to elevate performance."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DATA NUMBERS",
+      "title": "The Scale Of Data Gathering",
+      "stats": [
+        {
+          "value": "1M",
+          "label": "Target coding tasks"
+        },
+        {
+          "value": "100K",
+          "label": "Collected examples"
+        }
+      ],
+      "points": [
+        {
+          "title": "Token Target",
+          "desc": "SpaceX aimed for roughly 500 million tokens before stopping the data gathering initiative."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "WORKAROUNDS",
+      "title": "How SpaceX Handled Access Blocks",
+      "lead": "",
+      "points": [
+        {
+          "title": "January 2026 Memo",
+          "desc": "Tony Wu informed internal teams that Anthropic had initially blocked company access."
+        },
+        {
+          "title": "Personal Accounts & Third Parties",
+          "desc": "Engineers used personal accounts and tools like Blackbox AI when direct access was limited."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "DEALS & TENSIONS",
+      "title": "Compute Leases And Feature Expansion",
+      "lead": "",
+      "points": [
+        {
+          "title": "April 2026 Computing Deal",
+          "desc": "Relations temporarily improved after SpaceX leased computing capacity to Anthropic."
+        },
+        {
+          "title": "October 2026 Concerns",
+          "desc": "Anthropic executives grew worried that Grok outsourcing features would harvest detailed problem-solving records."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "ELON'S TAKE",
+      "title": "Elon Musk's Response On X",
+      "lead": "",
+      "points": [
+        {
+          "title": "Tainted Data Disagreement",
+          "desc": "Musk described the situation as a disagreement about tainted data."
+        },
+        {
+          "title": "Intellectual Property Argument",
+          "desc": "Musk argued that using third-party software should not grant ownership rights over SpaceX or Tesla IP."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Impact On Indian Tech & Startups",
+      "lead": "",
+      "points": [
+        {
+          "title": "Examine Service Terms",
+          "desc": "Indian companies relying on commercial AI APIs must closely check rules on data harvesting."
+        },
+        {
+          "title": "Risk Of Bans",
+          "desc": "Capturing outputs from frontier models to fine-tune internal systems can trigger immediate bans."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Highlights tightening enforcement on synthetic dataset creation",
+        "Encourages strict compliance with AI platform terms of service"
+      ],
+      "limits": [
+        "Leads to internal project suspensions and workflow disruptions",
+        "Blocks engineering teams from accessing frontier AI tools"
+      ],
+      "verdict": "As frontier labs tighten controls on model distillation, tech companies must carefully navigate terms of service to avoid sudden API lockouts and project delays."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "SpaceX Accused of Using Anthropic Claude to Train Grok AI",
+  "description": "SpaceX engineers allegedly used Anthropic Claude AI outputs to train Elon Musk's Grok chatbot, leading to access restrictions and industry-wide scrutiny.",
+  "caption": "SpaceX has been accused of using Anthropic's Claude AI outputs without permission to train Elon Musk's Grok chatbot!\n\n✅ SpaceX engineers allegedly plugged Claude answers into Grok to improve technical capabilities.\n✅ Anthropic restricted access after discovering unauthorized model distillation practices.\n✅ Elon Musk called the situation a disagreement about tainted data on X.\n✅ Indian startups using commercial AI APIs must closely examine service terms to avoid bans.\n\nSave this post to stay updated on AI industry news! Share with fellow tech enthusiasts.\n\nFollow @ai_by_arjun_dayaveer for more.\n\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/posts/spacex-accused-of-using-anthropic-claude-ai-to-train-grok",
+  "hashtags": [
+    "#SpaceX",
+    "#Anthropic",
+    "#Grok",
+    "#ElonMusk",
+    "#ClaudeAI",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#MachineLearning",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

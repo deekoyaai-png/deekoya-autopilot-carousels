@@ -1,0 +1,178 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic Shared Claude Data",
+      "subtitle": "Chat titles and metadata sent to a fraud vendor for over two years.",
+      "stats": [
+        {
+          "value": "2+ Years",
+          "label": "Data sharing duration"
+        },
+        {
+          "value": "Sift",
+          "label": "Fraud vendor involved"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Anthropic ka bada privacy lapse",
+      "lead": "Anthropic ne unintentionally Claude ke user data ko ek third-party fraud-detection firm Sift ke sath share kiya.",
+      "points": [
+        {
+          "title": "Kya share hua?",
+          "desc": "Chat titles, project titles, artifact titles, aur page addresses share kiye gaye jo prompts ke words contain kar sakte hain."
+        },
+        {
+          "title": "Full chats nahi gaye",
+          "desc": "Anthropic ne clear kiya ki full conversations ko share nahi kiya gaya tha, sirf auto-generated titles aur metadata gaya."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Privacy systems fail hone par bada sawaal",
+      "lead": "",
+      "points": [
+        {
+          "title": "CTO ne maani galti",
+          "desc": "CTO Rahul Patil ne publically privacy systems ki failures aur user notification delay ko admit kiya."
+        },
+        {
+          "title": "Auto-generated titles ka risk",
+          "desc": "Kyunki Claude conversation content se titles auto-generate karta hai, isme user ke prompts ke direct words bhi shamil ho sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "TIMELINE & DETAILS",
+      "title": "Kaunse products aur kab affect hue?",
+      "stats": [
+        {
+          "value": "June 2024",
+          "label": "Web & Desktop start"
+        },
+        {
+          "value": "Dec 2026",
+          "label": "Window end date"
+        }
+      ],
+      "points": [
+        {
+          "title": "Web & Desktop plans",
+          "desc": "Claude on the web aur Claude Desktop sabhi plans ke liye June 2024 se December 2026 tak affected rahe."
+        },
+        {
+          "title": "Location data access",
+          "desc": "Kuch mobile app releases me limited cases me location data bhi expose hua, sirf un users ke liye jinhone access diya tha."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SCOPE & EXCLUSIONS",
+      "title": "Kaunsi services safe thin?",
+      "lead": "Sari Claude services is data exposure me shamil nahi thin, kuch important exclusions bhi hain.",
+      "points": [
+        {
+          "title": "API requests & Govt accounts",
+          "desc": "API users, government accounts, aur terminal par Claude Code completely excluded the."
+        },
+        {
+          "title": "Third-party mode",
+          "desc": "Claude Desktop in third-party mode aur API requests/responses bhi is disclosure ke scope se bahar the."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "VENDOR RESPONSE",
+      "title": "Sift aur deletion par kya update hai?",
+      "lead": "Anthropic ke mutabiq Sift ne data par models train nahi kiye, lekin deletion abhi bhi unverified hai.",
+      "points": [
+        {
+          "title": "No model training",
+          "desc": "Sift ne assure kiya hai ki title data ka use apne khud ke models ko train karne ke liye nahi kiya gaya."
+        },
+        {
+          "title": "Independent verification missing",
+          "desc": "Records delete ho rahe hain ya nahi, iska koi independent verification abhi tak bahar ke sources se nahi aaya hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FUTURE STEPS",
+      "title": "Anthropic ka naya action plan",
+      "lead": "",
+      "points": [
+        {
+          "title": "Data audit",
+          "desc": "Company apne data collection practices aur outside vendors ke sath sharing ko audit karegi."
+        },
+        {
+          "title": "Privacy principles",
+          "desc": "Unnecessary data ko remove kiya jayega aur formal privacy principles publish kiye jayenge."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "User impact aur numbers par status",
+      "lead": "",
+      "points": [
+        {
+          "title": "Affected users unknown",
+          "desc": "Anthropic ne ye disclose nahi kiya hai ki kitne users affect hue ya Sift ko kitne records mile."
+        },
+        {
+          "title": "No deadline fixed",
+          "desc": "Sift data delete karne par kaam kar raha hai, par koi specific deadline disclose nahi ki gayi hai."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Full conversations share nahi huin",
+        "Company ne publically galti maani",
+        "Future audits aur principles ka vaada"
+      ],
+      "limits": [
+        "Metadata aur titles expose hue",
+        "Deletion independently verified nahi",
+        "Affected users ki exact count unknown"
+      ],
+      "verdict": "Anthropic ka Claude chat titles ko fraud vendor ke sath share karna ek bada privacy lapse hai. Halanki full chats safe thin, par metadata leak aur delay notification ne AI safety par bade sawaal khade kar diye hain."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Shared Claude Chat Titles With Fraud Vendor Sift for Two Years",
+  "description": "Anthropic admitted unintentionally sharing Claude chat titles and metadata with fraud-detection firm Sift for over two years. Read the details.",
+  "caption": "✅ Anthropic ne unintentionally Claude ke chat titles aur metadata ko fraud-detection firm Sift ke sath 2 saal se zyada share kiye.\n✅ CTO Rahul Patil ne privacy systems ki failure aur user notification me delay ke liye public apology di.\n✅ Full conversations share nahi huin, par auto-generated titles me prompt text aa sakta hai.\n✅ Kitne users affected hue aur data deletion ki koi independent verification abhi nahi hai.\n\nSave karo is post ko aur share karo tech friends ke sath!\n\nFollow @ai_by_arjun_dayaveer for more AI updates.\n\n🌐 https://deekoyaai.in\n🛒 https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmyd82i3n00073qri9huh15go",
+  "hashtags": [
+    "#Anthropic",
+    "#ClaudeAI",
+    "#AIPrivacy",
+    "#ArtificialIntelligence",
+    "#AINews",
+    "#TechNews",
+    "#AIUpdates",
+    "#CyberSecurity",
+    "#MachineLearning",
+    "#TechSafety",
+    "#AIByArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,36 @@
+{
+  "brand": "AI by Arjun Dayaveer",
+  "topic": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+  "source_url": "https://deekoyaai.in/research/cmyclsj1u000f3qw7gqjkt0g6",
+  "official_sources": [
+    "https://arxiv.org/abs/2612.51073v1",
+    "https://arxiv.org/pdf/2612.51073v1"
+  ],
+  "format": "10-slide carousel, 1080x1440 (3:4)",
+  "title": "PersonalOSWorld: Benchmarking Persistent Personal AI Agents on Desktops",
+  "description": "Discover PersonalOSWorld, a new benchmark by Tsinghua University evaluating persistent personal AI agents in real computer environments across multi-session tasks.",
+  "caption": "AI personal agents are evolving into persistent stewards, but how well do they handle real desktop environments over multiple sessions?\n\nTsinghua University researchers introduced PersonalOSWorld, an executable benchmark featuring 46 persistent personal worlds and 102 multi-session tasks.\n\n✅ Evaluates agents across 12+ coupled desktop and web applications with 1 year of evolving history\n✅ Tests non-omniscient user simulation, clarification, and social pressure resistance\n✅ Shows that even GPT-6.3 Astra achieves only a 24.5% Overall Pass Rate\n✅ Exposes critical safety-capability cliffs in modern multimodal AI models\n\nSave this post if you track AI research, share with tech friends, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://arxiv.org/abs/2612.51073",
+  "hashtags": [
+    "#PersonalOSWorld",
+    "#AIAgents",
+    "#MachineLearning",
+    "#TsinghuaUniversity",
+    "#AIResearch",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#ComputerVision",
+    "#LargeLanguageModels",
+    "#AIbyArjunDayaveer",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "images_used": [
+    "https://arxiv.org/pdf/2612.51073v1",
+    "https://arxiv.org/pdf/2612.51073v1",
+    "https://arxiv.org/pdf/2612.51073v1",
+    "https://arxiv.org/pdf/2612.51073v1"
+  ],
+  "qa_issues": {},
+  "caption_long": "AI personal agents are evolving into persistent stewards, but how well do they handle real desktop environments over multiple sessions?\n\nTsinghua University researchers introduced PersonalOSWorld, an executable benchmark featuring 46 persistent personal worlds and 102 multi-session tasks.\n\n✅ Evaluates agents across 12+ coupled desktop and web applications with 1 year of evolving history\n✅ Tests non-omniscient user simulation, clarification, and social pressure resistance\n✅ Shows that even GPT-6.3 Astra achieves only a 24.5% Overall Pass Rate\n✅ Exposes critical safety-capability cliffs in modern multimodal AI models\n\nSave this post if you track AI research, share with tech friends, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://arxiv.org/abs/2612.51073\n\n🔗 Follow / visit us everywhere:\n📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/\n▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer\n📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099\n📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/\n❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer\n✈️ Telegram: https://t.me/aibyarjundayaveer\n\n#PersonalOSWorld #AIAgents #MachineLearning #TsinghuaUniversity #AIResearch #ArtificialIntelligence #TechNews #ComputerVision #LargeLanguageModels #AIbyArjunDayaveer #DeekoyaAI",
+  "caption_short": "PersonalOSWorld: Benchmarking Persistent Personal AI Agents on Desktops\n\n#PersonalOSWorld #AIAgents #MachineLearning\nhttps://deekoyaai.in\nhttps://shop.deekoyaai.in"
+}

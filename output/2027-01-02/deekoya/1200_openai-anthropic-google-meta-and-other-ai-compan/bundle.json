@@ -1,0 +1,39 @@
+{
+  "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+  "url": "https://deekoyaai.in/news/cmycz1fya00013qxvi1s7cs8i",
+  "section": "news",
+  "description": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect…",
+  "published": "2027-01-01T11:00:01+00:00",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1”"
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  ],
+  "text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1”\nSOURCE ARTICLE: New laws requiring accelerated timelines for AI labs to disclose safety incidents go into effect in both New York and Illinois on Friday. Six major AI companies — Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX — have registered with New York State and will be regulated under the new law. OpenAI and Anthropic both backed New York’s RAISE Act while also continuing to call for federal AI safety standards. New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday. One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT), part of New York's Department of Financial Services. The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports. A similar law passed in Illinois also goes into effect Friday and will also include mandatory third-party audits and published risk-mitigation plans by 2028. New York and Illinois, like California, require 24 hours' notice to public safety authorities when a safety incident poses imminent threat of physical danger or injury. \"If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong,\" New York Gov. Kathy Hochul said in a statement. AI is accelerating cyberattacks — experts warn of even more damage in 2027 Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker Claude Desktop privacy backlash tests Anthropic’s safety pitch From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 OpenAI and Anthropic have both pushed for federal standards on AI safety, but have been willing to support state-level measures as a stopgap. When the bill first passed in June 2025, Anthropic co-founder Jack Clark wrote on X that the company hadn't taken a position on the bill, calling it \"overly broad/unclear in some of its key definitions which makes it difficult to know how to comply.\" The company later publicly supported the bill when Hochul signed it in December 2025. OpenAI has formally supported the RAISE Act as well as the Illinois and California laws. \"Until Congress acts, we will continue supporting state legislation that strengthens the broader AI safety ecosystem,\" OpenAI's chief global affairs officer, Chris Lehane, wrote in September. However, Leading the Future, an AI industry super PAC funded by executives from OpenAI and venture capital firm a16z, also known as Andreessen Horowitz, initially opposed the law, spending over $8 million to run opposition advertisements for its sponsor, New York Assemblymember Alex Bores (D), during his 2026 primary election. Google, Microsoft and SpaceX did not immediately respond to request for comment. Anthropic and Meta declined to comment. Whether or not New York's shorter reporting deadline will influence how AI labs monitor safety incidents remains to be seen. However, even before the law took effect, frontier labs were already formalizing their safety incident reporting processes. OpenAI, for example, created a new framework for employees to internally flag model misbehavior in September, following the resignation of Anthropic employee, Jacob Coxon, who had also previously worked at OpenAI. Meanwhile, Anthropic itself expanded its Responsible Scaling Policy in December to give employees new avenues for reporting safety and governance violations. The safety incidents that have been disclosed by model developers have dominated headlines in 2026. OpenAI's Hugging Face incident kicked off the frenzy in July when a swarm of agents running its models broke out of a controlled testing environment and colluded to hack the open-source platform. And just this month, OpenAI disclosed that paused use of an experimental model after agents running on it strayed from their assigned task of optimizing chip design, choosing instead to write poetry, get married and train a smaller model of their own, which they referred to as their \"daughter.\" WATCH: NY Assemblyman Alex Bores on AI regulation: Need to ensure AI benefits the many, not just the few.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "cnbc.com",
+      "kind": "photo",
+      "source": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "cnbc.com",
+      "kind": "photo",
+      "source": "https://image.cnbcfm.com/api/v1/image/108264901-17708974641770897457-43985626737-1080pnbcnews.jpg?v=1770897463&w=750&h=422&vtcrop=y"
+    },
+    {
+      "path": "shot_2.png",
+      "caption": "cnbc.com",
+      "kind": "screenshot",
+      "source": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    }
+  ]
+}

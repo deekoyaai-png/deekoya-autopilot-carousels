@@ -1,0 +1,22 @@
+🤖 New AI research reveals how GPT-based robot coding agents handle imperfect geometry and sensor errors!
+
+✅ LLM agents successfully complete tasks even when target coordinates are missing or biased.
+✅ Both Astra models outperformed SOL, especially at the largest camera translation offset.
+✅ GPT-6.2 Astra retains high performance even when image resolution is reduced from 512 to 224 pixels.
+✅ Robustness stems from shorter, incremental movements and frequent visual feedback loops.
+
+Save this post if you love AI robotics research! Share with fellow tech enthusiasts and follow @ai_by_arjun_dayaveer for daily AI updates.
+
+Visit https://deekoyaai.in and our merch store at https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/research/cmyclsj0u000b3qw77fx7ilpn
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/ai_by_arjun_dayaveer/
+▶️ YouTube: https://www.youtube.com/@AI_by_Arjun_Dayaveer
+📘 Facebook: https://www.facebook.com/profile.php?id=61596976897099
+📌 Pinterest: https://www.pinterest.com/aibyarjundayaveer/
+❓ Quora: https://www.quora.com/profile/AI-by-Arjun-Dayaveer
+✈️ Telegram: https://t.me/aibyarjundayaveer
+
+#AIRobotics #GPT6 #RobotAgents #MachineLearning #ArtificialIntelligence #TechResearch #AIBot #RoboticsNews #DeepLearning #ComputerVision #AIbyArjunDayaveer

@@ -1,0 +1,178 @@
+{
+  "writer": "extractive",
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+      "subtitle": "Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer…",
+      "stats": []
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the company’s slow communication. In a statement…",
+      "points": [
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "Anthropic's CTO apologized personally after users learned of Claude privacy incidents elsewhere first."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "Privacy Principles Are Intended",
+          "desc": "Privacy Principles Are Intended to Be Public Commitments Anthropic expects to publish the principles over the next few days and weeks."
+        },
+        {
+          "title": "Patil said the initial set",
+          "desc": "Patil said the initial set may be limited and expand later, and is intended to give users a public basis for judging the company’s conduct."
+        },
+        {
+          "title": "That frames the response",
+          "desc": "That frames the response as more than remediation of two known issues: the forthcoming principles are intended to govern how Anthropic operates around user privacy."
+        },
+        {
+          "title": "The vendor audit is already",
+          "desc": "The vendor audit is already underway and covers all vendor relationships, with a commitment to report any findings."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [],
+      "points": [
+        {
+          "title": "Anthropic will audit all vendor",
+          "desc": "Anthropic will audit all vendor relationships and its own data collection to identify unnecessary information."
+        },
+        {
+          "title": "Anthropic plans public privacy principles",
+          "desc": "Anthropic plans public privacy principles and more staffing to give users a basis for judging conduct."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "In a statement published through",
+          "desc": "In a statement published through Anthropic’s official account on January 1, 2027, Patil acknowledged that users may have learned about the incidents elsewhere before hearing from Anthropic directly."
+        },
+        {
+          "title": "The response also includes public",
+          "desc": "The response also includes public user-privacy operating principles and increased staffing and infrastructure investment."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "Privacy Principles Are Intended",
+          "desc": "Privacy Principles Are Intended to Be Public Commitments Anthropic expects to publish the principles over the next few days and weeks."
+        },
+        {
+          "title": "Patil said the initial set",
+          "desc": "Patil said the initial set may be limited and expand later, and is intended to give users a public basis for judging the company’s conduct."
+        },
+        {
+          "title": "Privacy Principles Are Intended",
+          "desc": "Privacy Principles Are Intended to Be Public Commitments Anthropic expects to publish the principles over the next few days and weeks."
+        },
+        {
+          "title": "Patil said the initial set",
+          "desc": "Patil said the initial set may be limited and expand later, and is intended to give users a public basis for judging the company’s conduct."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "Privacy Principles Are Intended",
+          "desc": "Privacy Principles Are Intended to Be Public Commitments Anthropic expects to publish the principles over the next few days and weeks."
+        },
+        {
+          "title": "Patil said the initial set",
+          "desc": "Patil said the initial set may be limited and expand later, and is intended to give users a public basis for judging the company’s conduct."
+        },
+        {
+          "title": "That frames the response",
+          "desc": "That frames the response as more than remediation of two known issues: the forthcoming principles are intended to govern how Anthropic operates around user privacy."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "Privacy Principles Are Intended",
+          "desc": "Privacy Principles Are Intended to Be Public Commitments Anthropic expects to publish the principles over the next few days and weeks."
+        },
+        {
+          "title": "Patil said the initial set",
+          "desc": "Patil said the initial set may be limited and expand later, and is intended to give users a public basis for judging the company’s conduct."
+        },
+        {
+          "title": "That frames the response",
+          "desc": "That frames the response as more than remediation of two known issues: the forthcoming principles are intended to govern how Anthropic operates around user privacy."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Anthropic is auditing all of its vendor relationships and its own data collection after…",
+        "In a statement published through Anthropic AI tools mentioned: Claude AI.",
+        "SOURCE ARTICLE: Anthropic's CTO apologized personally after users learned of Claude…",
+        "Anthropic will audit all vendor relationships and its own data collection to identify…"
+      ],
+      "limits": [
+        "Anthropic said it did not read chats, documents or typed content, but that its code…",
+        "Users have filed proposed class actions over the test since December 30, 2026; no court…",
+        "Axios reported on January 1 that Anthropic had also removed a second fingerprinting tool…"
+      ],
+      "verdict": "Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the company’s slow communication.…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+  "description": "Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the company’s slow communication. In a statement published through Anthropic AI tools…",
+  "caption": "🔥 Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits\n\nAnthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the company’s slow communication. In a statement published through Anthropic AI tools mentioned: Claude AI.\n\n✅ Anthropic will audit all vendor relationships and its own data collection to identify unnecessary information.\n✅ Anthropic plans public privacy principles and more staffing to give users a basis for judging conduct.\n✅ In a statement published through Anthropic’s official account on January 1, 2027, Patil acknowledged that users may have learned about the incidents elsewhere…\n✅ The response also includes public user-privacy operating principles and increased staffing and infrastructure investment.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @ai_by_arjun_dayaveer\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/news/cmycgt7zv00023qpcsjk6qm0w\n\n#AIbyArjunDayaveer #AINews #AITools #ArtificialIntelligence #GenerativeAI #TechNews #AIIndia",
+  "hashtags": [
+    "#AIbyArjunDayaveer",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#GenerativeAI",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

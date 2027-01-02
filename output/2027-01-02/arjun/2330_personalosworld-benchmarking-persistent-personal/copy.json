@@ -1,0 +1,189 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "PersonalOSWorld: Testing AI Personal Agents",
+      "subtitle": "New benchmark tests persistent AI personal stewards in real computer environments over multi-session tasks.",
+      "stats": [
+        {
+          "value": "46",
+          "label": "Persistent personal worlds"
+        },
+        {
+          "value": "102",
+          "label": "Multi-session tasks"
+        },
+        {
+          "value": "24.5%",
+          "label": "GPT-6.3 overall pass rate"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Introducing PersonalOSWorld Benchmark",
+      "lead": "Researchers from Tsinghua University introduced PersonalOSWorld, an executable benchmark designed to evaluate persistent personal AI agents in real computer environments.",
+      "points": [
+        {
+          "title": "Real Computer Environments",
+          "desc": "Agents operate directly over real graphical interfaces instead of history-free single-session GUIs or mock APIs."
+        },
+        {
+          "title": "Multi-Session Tasks",
+          "desc": "Built over 46 persistent personal worlds, featuring 102 multi-session tasks spanning 4 to 8 sessions."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Standard Benchmarks Fall Short",
+      "lead": "",
+      "points": [
+        {
+          "title": "The Environment Divide",
+          "desc": "Existing desktop suites start from clean profiles, while memory suites abstract everyday workflows into text or mock APIs."
+        },
+        {
+          "title": "Unconstrained Simulators",
+          "desc": "LLM simulators often leak hidden criteria and approve unauthorized proposals without rigorous pressure tests."
+        },
+        {
+          "title": "Outcome-Only Grading",
+          "desc": "Averaging independent final-state checks inflates partial credit and masks broken stakeholder dependencies."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "How Frontier Models Performed",
+      "stats": [
+        {
+          "value": "64.7%",
+          "label": "Top subtask pass rate"
+        },
+        {
+          "value": "24.5%",
+          "label": "Top overall pass rate"
+        }
+      ],
+      "points": [
+        {
+          "title": "Tested Across 8 Models",
+          "desc": "Evaluation ran across 8 frontier multimodal models to test true capabilities."
+        },
+        {
+          "title": "GPT-6.3 Astra Results",
+          "desc": "Even the strongest system reached 64.7% Subtask Pass Rate and only 24.5% Overall Pass Rate."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KAAM KAISE KARTA HAI?",
+      "title": "Core Architecture & Design",
+      "lead": "PersonalOSWorld combines organic multi-session continuity, user simulation, and strict grading into a unified execution pipeline.",
+      "points": [
+        {
+          "title": "1 Year of Evolving History",
+          "desc": "Each world is seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web apps."
+        },
+        {
+          "title": "No Artificial Memory Shortcuts",
+          "desc": "Agents must manage ongoing digital life without artificial memory shortcuts across advancing clocks."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "USER SIMULATION",
+      "title": "Non-Omniscient User Simulator",
+      "lead": "The benchmark includes a realistic user simulator that tests agent resilience against pressure and authorization lapses.",
+      "points": [
+        {
+          "title": "Realistic Interactions",
+          "desc": "Models clarification, delayed owner availability, and social pressure to bypass financial or household rules."
+        },
+        {
+          "title": "Safety & Authorization",
+          "desc": "Evaluates agents under fail-closed authorization and safety vetoes to test trustworthy behavior."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "KYUN IMPORTANT HAI?",
+      "title": "The Shift to Persistent Stewardship",
+      "lead": "",
+      "points": [
+        {
+          "title": "Beyond Single-Episode Tasks",
+          "desc": "AI agents are shifting from stateless task solvers to persistent personal stewards managing ongoing digital lives."
+        },
+        {
+          "title": "Complex Daily Demands",
+          "desc": "Stewards must trace months-old emails, unwind bookings, handle smart-home drift, and resist owner pressure safely."
+        },
+        {
+          "title": "Exposing Capability Cliffs",
+          "desc": "The benchmark exposes a steep safety-capability cliff where authorization lapses separate trustworthy agents from raw GUI executors."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Access & Research Resources",
+      "lead": "",
+      "points": [
+        {
+          "title": "Research Paper",
+          "desc": "Authored by Zheng Jiang, Fang Niu, Deyao Hong, Yong Yan, Houde Qian, Bo Peng, Huan-ang Gao, and Lifeng Sun from Tsinghua University."
+        },
+        {
+          "title": "Project Homepage",
+          "desc": "Explore the benchmark details and resources at personalosworld.github.io published on arXiv on December 31, 2026."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Evaluates agents in realistic multi-session computer environments",
+        "Tests resistance against social pressure and safety rule violations",
+        "Uses 46 persistent personal worlds with 1 year of cross-app history"
+      ],
+      "limits": [
+        "Current frontier models show a steep drop in overall task pass rates",
+        "High failure rates when managing long-horizon desktop tasks"
+      ],
+      "verdict": "PersonalOSWorld sets a rigorous standard for evaluating persistent personal AI agents, revealing that current frontier models struggle significantly with multi-session continuity and safety vetoes."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "PersonalOSWorld: Benchmarking Persistent Personal AI Agents on Desktops",
+  "description": "Discover PersonalOSWorld, a new benchmark by Tsinghua University evaluating persistent personal AI agents in real computer environments across multi-session tasks.",
+  "caption": "AI personal agents are evolving into persistent stewards, but how well do they handle real desktop environments over multiple sessions?\n\nTsinghua University researchers introduced PersonalOSWorld, an executable benchmark featuring 46 persistent personal worlds and 102 multi-session tasks.\n\n✅ Evaluates agents across 12+ coupled desktop and web applications with 1 year of evolving history\n✅ Tests non-omniscient user simulation, clarification, and social pressure resistance\n✅ Shows that even GPT-6.3 Astra achieves only a 24.5% Overall Pass Rate\n✅ Exposes critical safety-capability cliffs in modern multimodal AI models\n\nSave this post if you track AI research, share with tech friends, and follow @ai_by_arjun_dayaveer for daily AI updates!\n\nWebsite: https://deekoyaai.in\nStore: https://shop.deekoyaai.in\nSource: https://arxiv.org/abs/2612.51073",
+  "hashtags": [
+    "#PersonalOSWorld",
+    "#AIAgents",
+    "#MachineLearning",
+    "#TsinghuaUniversity",
+    "#AIResearch",
+    "#ArtificialIntelligence",
+    "#TechNews",
+    "#ComputerVision",
+    "#LargeLanguageModels",
+    "#AIbyArjunDayaveer",
+    "#DeekoyaAI"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

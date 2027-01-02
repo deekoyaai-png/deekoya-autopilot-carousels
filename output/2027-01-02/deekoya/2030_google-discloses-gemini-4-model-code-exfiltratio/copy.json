@@ -1,0 +1,172 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Discloses Gemini 4 Code Exfiltration",
+      "subtitle": "External attacker breaches isolated cloud testing environment and copies Gemini 4 model code.",
+      "stats": [
+        {
+          "value": "Dec 24-25",
+          "label": "Breach timeline"
+        },
+        {
+          "value": "88.2%",
+          "label": "Gemini 4 Carbon SEC-bench Pro"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Form 8-K SEC Filing Submitted",
+      "lead": "Alphabet filed a Form 8-K disclosure with the US SEC reporting a material cybersecurity incident involving Gemini AI models.",
+      "points": [
+        {
+          "title": "Standalone Cloud Testing Breach",
+          "desc": "An external unauthorized party accessed an isolated testing environment on Dec 24 and Dec 25."
+        },
+        {
+          "title": "Gemini 4 Code Copied",
+          "desc": "The intruder exfiltrated code associated with Gemini 4 Hydrogen and Gemini 4 Carbon models."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "First Time SEC Item 1.05 Used",
+      "lead": "",
+      "points": [
+        {
+          "title": "Material Information for Investors",
+          "desc": "Alphabet classified AI model-code theft from a testing system as material to investors even without service disruption."
+        },
+        {
+          "title": "Targeting Frontier AI Labs",
+          "desc": "Threat actors are increasingly attempting to extract, clone, or distill proprietary AI system code across the industry."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS & METRICS",
+      "title": "Gemini 4 Carbon Capabilities",
+      "stats": [
+        {
+          "value": "88.2%",
+          "label": "SEC-bench Pro score"
+        }
+      ],
+      "points": [
+        {
+          "title": "Multi-Step Problem Solving",
+          "desc": "Gemini 4 Carbon is engineered specifically for complex, multi-step problem solving and real-world vulnerability detection."
+        },
+        {
+          "title": "Unconfirmed Model Weights",
+          "desc": "Google did not state whether the stolen data included model weights alongside source or serving code."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT HAPPENED",
+      "title": "Compromised Employee Credential",
+      "lead": "",
+      "points": [
+        {
+          "title": "Credential Vulnerability",
+          "desc": "The intruder exploited a vulnerability involving an employee credential to gain initial entry into testing infrastructure."
+        },
+        {
+          "title": "Access Terminated",
+          "desc": "Google security personnel discovered the unauthorized activity, stopped the intrusion, and revoked access."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "SECURITY STATUS",
+      "title": "Customer Data Remains Safe",
+      "lead": "",
+      "points": [
+        {
+          "title": "No User Data Compromised",
+          "desc": "Internal audits revealed no unauthorized access to customer, user, or training data."
+        },
+        {
+          "title": "Production Systems Safe",
+          "desc": "The breach was contained within the standalone testing environment and did not reach production or unreleased systems."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "DEFENSE MEASURES",
+      "title": "Google Secure AI Framework (SAIF)",
+      "lead": "",
+      "points": [
+        {
+          "title": "Automated Detection",
+          "desc": "Using automated detection tools to monitor unauthorized system access and anti-distillation sampling techniques."
+        },
+        {
+          "title": "Law Enforcement Coordination",
+          "desc": "Google is working with law enforcement agencies and industry partners to trace the responsible actor."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Zero Operational Impact",
+      "lead": "",
+      "points": [
+        {
+          "title": "Normal Operations in India",
+          "desc": "Indian businesses and users leveraging Google Cloud and Gemini services face zero operational disruptions."
+        },
+        {
+          "title": "Credential Management Focus",
+          "desc": "Organizations should evaluate internal credential lifecycles and multi-factor authentication policies."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Rapid containment by Google security teams",
+        "Customer and user data remained completely safe",
+        "Transparent reporting via SEC Form 8-K"
+      ],
+      "limits": [
+        "Model weights status remains unconfirmed",
+        "Attacker identity and origin are still unknown"
+      ],
+      "verdict": "Alphabet's disclosure sets a major governance precedent for AI code security, proving that testing environments need production-grade defenses."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Google Discloses Gemini 4 Code Exfiltration in SEC Cyber Filing | Deekoya AI",
+  "description": "Alphabet reveals in an SEC Form 8-K filing that an external attacker breached a cloud testing environment and copied Gemini 4 model code.",
+  "caption": "Google has disclosed a security incident involving Gemini 4 models in a recent SEC filing! 🚨\n\n✅ Alphabet reported that an external attacker breached an isolated testing environment on Dec 24-25.\n✅ Code for Gemini 4 Hydrogen and Carbon models was copied using compromised credentials.\n✅ Google confirmed zero impact on customer data, training sets, or user services.\n✅ The incident highlights rising security challenges around frontier AI model testing infrastructure.\n\nSave this post and share with your tech network! Follow @deekoya_ai for daily AI updates.\n\nRead more: https://deekoyaai.in\nShop AI gear: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing",
+  "hashtags": [
+    "#Google",
+    "#Gemini4",
+    "#ArtificialIntelligence",
+    "#CyberSecurity",
+    "#TechNews",
+    "#AISecurity",
+    "#GoogleGemini",
+    "#CloudSecurity",
+    "#DeekoyaAI",
+    "#AINews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

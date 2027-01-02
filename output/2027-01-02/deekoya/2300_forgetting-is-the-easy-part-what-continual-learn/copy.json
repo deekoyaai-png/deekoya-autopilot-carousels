@@ -1,0 +1,196 @@
+{
+  "writer": "extractive",
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "subtitle": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change.",
+      "stats": [
+        {
+          "value": "7B",
+          "label": "When replay covered the earlier…"
+        },
+        {
+          "value": "8B",
+          "label": "The update. experiments use…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA HUA?",
+      "title": "Kya hai ye update?",
+      "lead": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed…",
+      "points": [
+        {
+          "title": "Abstract",
+          "desc": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "BACKGROUND",
+      "title": "Background aur context",
+      "lead": "",
+      "points": [
+        {
+          "title": "The model learned whatever pairing",
+          "desc": "The model learned whatever pairing was written (deliberately wrong ones included) in the direction written."
+        },
+        {
+          "title": "Trained models ranked the new",
+          "desc": "Trained models ranked the new call first far more often than they."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website."
+        },
+        {
+          "title": "Both individuals and organizations",
+          "desc": "Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and…"
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "KEY DETAILS · NUMBERS",
+      "title": "Key details aur numbers",
+      "lead": "",
+      "stats": [
+        {
+          "value": "7B",
+          "label": "When replay covered the earlier…"
+        },
+        {
+          "value": "8B",
+          "label": "The update. experiments use…"
+        }
+      ],
+      "points": [
+        {
+          "title": "In our tests, retaining prior",
+          "desc": "In our tests, retaining prior knowledge was the most tractable requirement."
+        },
+        {
+          "title": "When replay covered the earlier",
+          "desc": "When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B mixture-of-experts model (in these runs replay…"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "FEATURES · CAPABILITIES",
+      "title": "Kya naya hai?",
+      "lead": "",
+      "points": [
+        {
+          "title": "On one instrument, rows rendered",
+          "desc": "On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row replay (5.0% against 3.1%) and returned the…"
+        },
+        {
+          "title": "For renamed APIs, omitting",
+          "desc": "For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "FAAYDE · LIMITS",
+      "title": "Benefits aur limitations",
+      "lead": "",
+      "points": [
+        {
+          "title": "The model learned whatever pairing",
+          "desc": "The model learned whatever pairing was written (deliberately wrong ones included) in the direction written."
+        },
+        {
+          "title": "Trained models ranked the new",
+          "desc": "Trained models ranked the new call first far more often than they."
+        },
+        {
+          "title": "The model learned whatever pairing",
+          "desc": "The model learned whatever pairing was written (deliberately wrong ones included) in the direction written."
+        },
+        {
+          "title": "Trained models ranked the new",
+          "desc": "Trained models ranked the new call first far more often than they."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "YE KYUN IMPORTANT HAI?",
+      "title": "Why it matters",
+      "lead": "",
+      "points": [
+        {
+          "title": "The model learned whatever pairing",
+          "desc": "The model learned whatever pairing was written (deliberately wrong ones included) in the direction written."
+        },
+        {
+          "title": "Trained models ranked the new",
+          "desc": "Trained models ranked the new call first far more often than they."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "INDIA · CREATORS · BUSINESS",
+      "title": "Aapke liye iska matlab",
+      "lead": "",
+      "points": [
+        {
+          "title": "The model learned whatever pairing",
+          "desc": "The model learned whatever pairing was written (deliberately wrong ones included) in the direction written."
+        },
+        {
+          "title": "Trained models ranked the new",
+          "desc": "Trained models ranked the new call first far more often than they."
+        },
+        {
+          "title": "SOURCE ARTICLE",
+          "desc": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "QUICK VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Abstract: A deployed language model stays fixed, whereas the libraries and facts it was…",
+        "We ask what continued training from a store of versioned facts must contain for a model…",
+        "In our tests, retaining prior knowledge was the most tractable requirement.",
+        "When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4…"
+      ],
+      "limits": [
+        "Family, size and adapter placement change together across these bases,. so we make no…",
+        "Where a store was too large to replay in full, coverage. determined what was retained.",
+        "On one person’s working store, the facts replayed on the second night. held at about 79%…"
+      ],
+      "verdict": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a…"
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to…",
+  "description": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.",
+  "caption": "🔥 Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory\n\nA deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.\n\n✅ In our tests, retaining prior knowledge was the most tractable requirement.\n✅ When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B…\n✅ On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row…\n✅ For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction.\n\n📌 Save karo aur apne dost ko share karo!\n🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai\n\n🌐 AI tools, news & research: https://deekoyaai.in\n🛒 AI products & deals: https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmyclsj0l00093qw73d1w99p3\n\n#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia",
+  "hashtags": [
+    "#DeekoyaAI",
+    "#AINews",
+    "#AITools",
+    "#ArtificialIntelligence",
+    "#AIUpdates",
+    "#TechNews",
+    "#AIIndia"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "category": "AI NEWS",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Anthropic reveals second Claude data leak",
+      "subtitle": "UserData accidentally shared with fraud detection vendor Sift.",
+      "stats": [
+        {
+          "value": "2nd",
+          "label": "Data leak disclosed"
+        },
+        {
+          "value": "Sift",
+          "label": "Vendor involved"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Claude data leak details",
+      "lead": "Anthropic ne disclose kiya hai ki user data accidentally share ho gaya fraud detection provider Sift ke sath.",
+      "points": [
+        {
+          "title": "Summer 2024 leak",
+          "desc": "Yeh incident aur data sharing dates back to summer 2024."
+        },
+        {
+          "title": "Shared data types",
+          "desc": "Page URLs aur chats, projects, and artifacts ke titles share hue."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "What exactly got exposed?",
+      "lead": "",
+      "points": [
+        {
+          "title": "Titles aur prompts",
+          "desc": "Most titles auto-generated summaries hote hain, par kuch mein prompts word for word quote ho sakte hain."
+        },
+        {
+          "title": "Search terms in URLs",
+          "desc": "Kuch URLs mein prefilled prompts ya search terms bhi shamil ho sakte hain."
+        },
+        {
+          "title": "Location data",
+          "desc": "Kuch cases mein Sift ne mobile devices se location data bhi collect kiya agar permission di gayi thi."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "DATA SAFETY UPDATE",
+      "title": "What was NOT shared?",
+      "stats": [
+        {
+          "value": "No",
+          "label": "Full chats shared"
+        },
+        {
+          "value": "Safe",
+          "label": "API and Cloud"
+        }
+      ],
+      "points": [
+        {
+          "title": "Full conversations safe",
+          "desc": "Anthropic ke mutabiq full conversations, API requests, ya API responses share nahi hue."
+        },
+        {
+          "title": "Bedrock and Vertex safe",
+          "desc": "Cloud services jaise Bedrock aur Vertex AI par iska koi asar nahi pada."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "TIMELINE AUR PLATFORMS",
+      "title": "Affected apps and duration",
+      "lead": "Yeh issue kai platforms par long period ke liye active tha.",
+      "points": [
+        {
+          "title": "Affected platforms",
+          "desc": "Claude on web, Claude Desktop, Claude Code, aur Claude Duet affect hue."
+        },
+        {
+          "title": "Duration",
+          "desc": "Yeh issue June 2024 se December 2026 tak affect karta raha."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "ACTION TAKEN",
+      "title": "Anthropic and Sift response",
+      "lead": "Company issue ko fix karne aur data delete karwane par kaam kar rahi hai.",
+      "points": [
+        {
+          "title": "Fixing the issue",
+          "desc": "Anthropic is issue ko fix kar raha hai aur Sift ke sath milkar data delete kar raha hai."
+        },
+        {
+          "title": "Vendor audit",
+          "desc": "Sift ne confirm kiya hai ki woh titles model training ke liye use nahi karte. Anthropic baaki vendors ko bhi audit kar raha hai."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "LEGAL TROUBLE",
+      "title": "Lawsuit over Umber Finch",
+      "lead": "",
+      "points": [
+        {
+          "title": "Federal court lawsuit",
+          "desc": "Do Claude subscribers ne California mein federal court mein Umber Finch ko lekar lawsuit file kiya hai."
+        },
+        {
+          "title": "Device checks allegation",
+          "desc": "Users ka arop hai ki Anthropic ne bina proper info ya consent ke users ke devices par checks run kiye."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Demands from users",
+      "lead": "",
+      "points": [
+        {
+          "title": "Seeking damages",
+          "desc": "Lawsuit mein damages maange ja rahe hain."
+        },
+        {
+          "title": "Explicit consent",
+          "desc": "Court se yeh bhi maang ki gayi hai ki future mein aise checks ke liye explicit consent liya jaye."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "API and cloud services like Bedrock remain unaffected",
+        "Vendor Sift confirmed no training on titles",
+        "Anthropic is actively auditing other vendors"
+      ],
+      "limits": [
+        "Second data leak disclosed for Claude",
+        "User titles, prompts, and location data exposed",
+        "Faces ongoing lawsuits regarding user privacy checks"
+      ],
+      "verdict": "Anthropic ka second Claude data leak Sift ke sath data sharing ko expose karta hai. Jabki full chats safe hain, yeh privacy aur vendor audits par bade sawaal khade karta hai."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "Anthropic Discloses Second Claude Data Leak Involving Sift",
+  "description": "Anthropic disclosed a second Claude data leak involving fraud detection vendor Sift, exposing chat titles, URLs, and location data.",
+  "caption": "Anthropic ne disclose kiya hai Claude ka second data leak, jo fraud detection vendor Sift ke sath hua tha! \n\n✅ June 2024 se December 2026 tak web aur desktop versions hue affect\n✅ Chat titles, page URLs, aur location data hue share\n✅ Full conversations aur API requests safe rahe\n✅ Subscribers ne Umber Finch ko lekar lawsuit bhi file kiya hai\n\nSave karo yeh post aur share karo tech friends ke sath! Follow @deekoya_ai for daily AI updates.\n\nWebsite: https://deekoyaai.in\nShop: https://shop.deekoyaai.in\nSource: https://deekoyaai.in/news/cmycptkc900013qz0e29dxmj5",
+  "hashtags": [
+    "#Anthropic",
+    "#ClaudeAI",
+    "#AIHacking",
+    "#DataLeak",
+    "#AICode",
+    "#TechNews",
+    "#ArtificialIntelligence",
+    "#MachineLearning",
+    "#CyberSecurity",
+    "#DeekoyaAI",
+    "#AINews"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}

@@ -1,0 +1,27 @@
+🔥 Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory
+
+A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.
+
+✅ In our tests, retaining prior knowledge was the most tractable requirement.
+✅ When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B…
+✅ On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row…
+✅ For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction.
+
+📌 Save karo aur apne dost ko share karo!
+🔔 Daily AI news, tools & research ke liye follow karo @deekoya_ai
+
+🌐 AI tools, news & research: https://deekoyaai.in
+🛒 AI products & deals: https://shop.deekoyaai.in
+
+Source: https://deekoyaai.in/research/cmyclsj0l00093qw73d1w99p3
+
+🔗 Follow / visit us everywhere:
+📸 Instagram: https://www.instagram.com/deekoya_ai/
+▶️ YouTube: https://www.youtube.com/@deekoyaai.official
+📘 Facebook: https://www.facebook.com/profile.php?id=61580031655858
+🧵 Threads: https://www.threads.net/@deekoya_ai
+📌 Pinterest: https://www.pinterest.com/deekoyaai/
+❓ Quora: https://www.quora.com/profile/DEEKOYA-AI
+✈️ Telegram: https://t.me/deekoyaai
+
+#DeekoyaAI #AINews #AITools #ArtificialIntelligence #AIUpdates #TechNews #AIIndia

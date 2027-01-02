@@ -1,0 +1,57 @@
+{
+  "title": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years",
+  "url": "https://deekoyaai.in/news/cmyd82i3n00073qri9huh15go",
+  "section": "news",
+  "description": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years”",
+  "published": "2027-01-01T16:31:19.000Z",
+  "tags": [],
+  "sections": [
+    {
+      "heading": "Overview",
+      "text": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years”. AI tools mentioned: Claude."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    "https://www.gadgetreview.com/anthropic-shared-claude-chat-titles-with-fraud-vendor-for-over-two-years"
+  ],
+  "text": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years”. AI tools mentioned: Claude.\nSOURCE ARTICLE: Claude auto-generated chat titles, which can mirror prompt text, reached fraud-detection firm Sift across a span of roughly two and a half years Elon Musk Says Neuralink’s Blindsight Brain Implant Is Ready for Its First Human, Pending FDA Approval Elon Musk Says Neuralink’s Blindsight Brain Implant Is Ready for Its First Human, Pending FDA Approval Anthropic unintentionally shared Claude chat titles with fraud vendor Sift for over two years. Sift claims it never trained models on the data, but deletion remains independently unverified. CTO Rahul Patil publicly admitted failures in privacy systems and delayed user notification. Anthropic disclosed that it unintentionally sent chat titles, project titles, and artifact titles to Sift, a third-party fraud-detection firm, over a period spanning more than two years. Page addresses were also shared, and those addresses could contain prompt text or other user-entered material. The key distinction Anthropic draws is that full conversations were not shared. Because Claude auto-generates chat titles from conversation content, those titles can include words taken directly from a user’s prompts. Mobile location data may also have been collected by Sift in limited cases. That exposure applied only to users who had granted the Claude app location access on their devices. Most Claude consumer products fall within the disclosure’s scope, though API users and government accounts were excluded. Claude on the web and Claude Desktop across all plans were affected from June 2024 through December 2026, a window of roughly two and a half years. Claude Code on the web carries a separate January through May 2026 window, while Claude Code Desktop spans January through December 2026. Claude Duet on the web and Desktop falls under a September through December 2026 window, according to Anthropic’s notice. Mobile location data exposure applied to certain Claude app releases from September 2025 through July 2026. Several products were not in scope. API requests and responses, Claude Code in the terminal, Claude Desktop in third-party mode, and Claude for Government were all excluded from the disclosure. Anthropic says Sift did not train on the data, but deletion has not been independently verified. According to Anthropic, Sift assured the company that the title data was not used to train Sift’s own models. Sift is working to delete the relevant records, Anthropic says. Neither claim has been independently verified from outside sources. A public apology from CTO Rahul Patil acknowledged two failures: errors in Anthropic’s privacy systems and a delay in notifying users. Patil cited mistakes in both the company’s privacy and anti-fraud systems and said Anthropic was too slow to communicate with users about what had happened. His remarks were reported as a public post attributed to Anthropic’s official account. The company says it plans to audit its data collection practices and what it shares with outside vendors. It also says it will remove data it does not need and publish formal privacy principles. All of those commitments come from Anthropic’s own statements and have not been independently assessed. Anthropic has not disclosed how many users were affected or when Sift’s deletion will be confirmed. The company’s notice does not specify how many users were affected or how many records Sift received. Anthropic says Sift is working to delete relevant data promptly, but no specific deadline has been disclosed or independently verified. What the sourced material confirms is narrow: certain metadata, not full conversation content, moved to an outside vendor. Anthropic says it should not have been sent, and the company has promised structural changes. Whether those changes produce measurable results remains to be seen. • Andy Cohen Called Out AI on Live TV During CNN’s New Year’s Eve Broadcast • Andy Cohen Called Out AI on Live TV During CNN’s New Year’s Eve Broadcast • A Scottish Castle Survived 1,000 Years, but an AI Data Center Could Threaten Its Future • A Scottish Castle Survived 1,000 Years, but an AI Data Center Could Threaten Its Future • Ohio State President Calls Students “Guinea Pigs of Our Time” as University Goes All-In on AI • Ohio State President Calls Students “Guinea Pigs of Our Time” as University Goes All-In on AI At Gadget Review, our guides, reviews, and news are driven by thorough human expertise and use our Trust Rating system and the True Score. AI assists in refining our editorial process, ensuring that every article is engaging, clear and succinct. See how we write our content here → Join 150,000+ readers discovering the coolest gadgets, smart buying guides, and the tech news that actually matters. 8 Budget EDC Tools Under $20 That Actually Deliver Dec 29, 2026 6 Wicked Fast Wi-Fi Routers for Fast Home Networks Dec 28, 2026 7 of the Best Wireless CarPlay Adapters for Any Budget Dec 28, 2026 7 of the Best Wireless CarPlay Adapters for Any Budget With over 25 years of experience, our editorial process is built on human expertise, ensuring that every article is reliable and trustworthy. AI helps us shape our content to be as succinct and engaging as possible. Learn more about our commitment to integrity in our Code of Ethics.",
+  "images": [
+    {
+      "path": "img_00.jpg",
+      "caption": "gadgetreview.com",
+      "kind": "photo",
+      "source": "https://www.gadgetreview.com/wp-content/uploads/Claude-Hack.jpg"
+    },
+    {
+      "path": "img_01.jpg",
+      "caption": "gadgetreview.com",
+      "kind": "photo",
+      "source": "https://www.gadgetreview.com/wp-content/uploads/Historic-Environment-Scotland-assessed-Camilla-Castle-as-meeting-the-criteria-for-formal-scheduling-protection-then-declined-to-designate-it.jpg"
+    },
+    {
+      "path": "img_02.jpg",
+      "caption": "gadgetreview.com",
+      "kind": "photo",
+      "source": "https://www.gadgetreview.com/wp-content/uploads/supermarket-Self-checkout.jpg"
+    },
+    {
+      "path": "img_03.jpg",
+      "caption": "gadgetreview.com",
+      "kind": "photo",
+      "source": "https://www.gadgetreview.com/wp-content/uploads/Ohio-States-AI-Experiment-Is-Already-Producing-Consequences.jpg"
+    },
+    {
+      "path": "img_04.jpg",
+      "caption": "gadgetreview.com",
+      "kind": "photo",
+      "source": "https://www.gadgetreview.com/wp-content/uploads/Raise-Act.jpg"
+    },
+    {
+      "path": "img_05.jpg",
+      "caption": "gadgetreview.com",
+      "kind": "photo",
+      "source": "https://www.gadgetreview.com/wp-content/uploads/The-Worlds-500-Richest-Added-617-Billion-in-2026.jpg"
+    }
+  ]
+}

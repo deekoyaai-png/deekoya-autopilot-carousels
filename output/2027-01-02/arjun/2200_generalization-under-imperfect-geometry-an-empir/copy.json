@@ -1,0 +1,177 @@
+{
+  "category": "AI RESEARCH PAPER",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Robots Se Seekhte Hain: LLM Agents Fix Errors Mid-Motion",
+      "subtitle": "New research shows GPT-based robot coding agents handle bad spatial info using visual feedback.",
+      "stats": [
+        {
+          "value": "175/200",
+          "label": "Libero-Pro tasks without geometry tools"
+        },
+        {
+          "value": "512 to 224",
+          "label": "Robocasa pixel resolution test"
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "KYA LAUNCH HUA?",
+      "title": "Imperfect Geometry Study on Robot Agents",
+      "lead": "Researchers investigated how robust GPT-based robot-use agents (RUAs) are when facing unreliable spatial information in simulated tasks.",
+      "points": [
+        {
+          "title": "Code-based RUAs",
+          "desc": "They achieve high success rates on tabletop grasping and complex kitchen tasks using language models."
+        },
+        {
+          "title": "The Sensor Problem",
+          "desc": "Many RUAs rely on grasp points from depth measurements and camera calibration, making them vulnerable to real-world errors."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "YE ITNA TREND KYUN?",
+      "title": "Why Robot Agents Handle Errors Well",
+      "lead": "",
+      "points": [
+        {
+          "title": "Human-Like Adjustment",
+          "desc": "Humans continuously adjust their reach by observing hands; these AI agents revise initial estimates as the gripper approaches."
+        },
+        {
+          "title": "Resilient To Bias",
+          "desc": "Tests show agents can successfully complete tasks even when target coordinates are missing or systematically biased."
+        }
+      ]
+    },
+    {
+      "type": "stats_image",
+      "kicker": "PERFORMANCE BENCHMARKS",
+      "title": "How Models Performed Under Stress",
+      "stats": [
+        {
+          "value": "33/36",
+          "label": "Astra 6.2 at largest shift offset"
+        },
+        {
+          "value": "18/36",
+          "label": "SOL model at largest offset trials"
+        }
+      ],
+      "points": [
+        {
+          "title": "Astra vs SOL",
+          "desc": "Both Astra models outperformed SOL, especially at the largest offset during camera translation tests."
+        },
+        {
+          "title": "Angle Test Results",
+          "desc": "On 12 tasks, three models together completed 33/36 trials at 0 degrees, 32/36 at 1 degree, and 25/36 at 5 degrees."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "HOW IT WORKS",
+      "title": "Shorter Movements & Visual Feedback",
+      "lead": "",
+      "points": [
+        {
+          "title": "Incremental Steps",
+          "desc": "When target coordinates were unavailable, GPT-6.2 Astra made more decisions per task and moved shorter distances."
+        },
+        {
+          "title": "Visual Correction Loop",
+          "desc": "Each additional decision gives the agent another opportunity to observe the gripper and adjust its reach."
+        }
+      ]
+    },
+    {
+      "type": "image_points",
+      "kicker": "RESOLUTION IMPACT",
+      "title": "Testing Image Detail & Robustness",
+      "lead": "",
+      "points": [
+        {
+          "title": "RoboCasa Comparison",
+          "desc": "Reducing RGB and depth resolution from 512 to 224 pixels lowered Astra 6.2's success rate by only 5.22 percentage points."
+        },
+        {
+          "title": "Retains Performance",
+          "desc": "At reduced image resolutions, GPT 6.2 Astra retains much of its overall performance capabilities."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "WHY IT MATTERS",
+      "title": "What This Means For AI Robotics",
+      "lead": "",
+      "points": [
+        {
+          "title": "Overcoming Sensor Noise",
+          "desc": "Agents do not rely blindly on initial estimates when facing spatial errors, missing coordinates, or visual noise."
+        },
+        {
+          "title": "Trajectory Correction",
+          "desc": "Frequent visual checks allow robots to observe the gripper and correct trajectory while closing in on targets."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "PRICING · ACCESS · INDIA",
+      "title": "Research Access & Frameworks",
+      "lead": "",
+      "points": [
+        {
+          "title": "Authors & Institutions",
+          "desc": "Authored by researchers from MSRA, UCLA, Tokenwave.AI, and LlamaFactory published via arXiv."
+        },
+        {
+          "title": "Project Blog",
+          "desc": "Detailed project information and updates are available on the official research blog."
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "kicker": "PROS · LIMITS · VERDICT",
+      "title": "Quick verdict",
+      "pros": [
+        "Successfully completes tasks despite missing or biased coordinates",
+        "Astra models outperform SOL at large camera offsets",
+        "Retains strong performance even at reduced image resolutions"
+      ],
+      "limits": [
+        "Tested primarily in simulated manipulation tasks",
+        "Performance drops slightly at higher camera rotation angles like 5 degrees"
+      ],
+      "verdict": "GPT-based robot coding agents prove robust against imperfect geometry by using incremental movements and visual feedback loops to correct trajectory mid-motion."
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "seo_title": "LLM Robot Coding Agents Handle Imperfect Geometry via Visual Feedback",
+  "description": "New research explores how GPT-based robot coding agents maintain high success rates under unreliable spatial info, camera bias, and lower resolutions.",
+  "caption": "🤖 New AI research reveals how GPT-based robot coding agents handle imperfect geometry and sensor errors!\n\n✅ LLM agents successfully complete tasks even when target coordinates are missing or biased.\n✅ Both Astra models outperformed SOL, especially at the largest camera translation offset.\n✅ GPT-6.2 Astra retains high performance even when image resolution is reduced from 512 to 224 pixels.\n✅ Robustness stems from shorter, incremental movements and frequent visual feedback loops.\n\nSave this post if you love AI robotics research! Share with fellow tech enthusiasts and follow @ai_by_arjun_dayaveer for daily AI updates.\n\nVisit https://deekoyaai.in and our merch store at https://shop.deekoyaai.in\n\nSource: https://deekoyaai.in/research/cmyclsj0u000b3qw77fx7ilpn",
+  "hashtags": [
+    "#AIRobotics",
+    "#GPT6",
+    "#RobotAgents",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
+    "#TechResearch",
+    "#AIBot",
+    "#RoboticsNews",
+    "#DeepLearning",
+    "#ComputerVision",
+    "#AIbyArjunDayaveer"
+  ],
+  "writer": "gemini",
+  "model": "gemini-flash-lite-latest"
+}
