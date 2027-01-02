@@ -3106,6 +3106,57 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-02T14:00:08.009349+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/news/cmyd93z7v00013qn22cvpabph",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "tokens": [
+        "accessed",
+        "breach",
+        "plaud",
+        "recent",
+        "recordings",
+        "summaries",
+        "transcriptions",
+        "users"
+      ],
+      "slot_ist": "19:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-02T14:00:11.682928+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/news/cmycgt7zv00023qpcsjk6qm0w",
+      "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+      "tokens": [
+        "anthropic",
+        "apologizes",
+        "audits",
+        "claude",
+        "cto",
+        "lapses",
+        "privacy"
+      ],
+      "slot_ist": "19:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
