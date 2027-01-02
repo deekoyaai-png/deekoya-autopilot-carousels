@@ -3157,6 +3157,59 @@
         "telegram": "posted",
         "x": "skipped"
       }
+    },
+    {
+      "date": "2027-01-02T15:39:45.162110+00:00",
+      "brand": "deekoya",
+      "url": "https://deekoyaai.in/posts/google-discloses-gemini-4-model-code-exfiltration-in-sec-cyber-filing",
+      "title": "Google Discloses Gemini 4 Model Code Exfiltration in SEC Cyber Filing",
+      "tokens": [
+        "code",
+        "cyber",
+        "discloses",
+        "exfiltration",
+        "filing",
+        "gemini",
+        "google",
+        "model",
+        "sec"
+      ],
+      "slot_ist": "20:30",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "skipped",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
+    },
+    {
+      "date": "2027-01-02T15:39:49.768980+00:00",
+      "brand": "arjun",
+      "url": "https://deekoyaai.in/posts/nvidia-strategy-shift-puts-ai-neocloud-companies-at-financial-risk",
+      "title": "Nvidia Strategy Shift Puts AI Neocloud Companies at Financial Risk",
+      "tokens": [
+        "companies",
+        "financial",
+        "neocloud",
+        "nvidia",
+        "puts",
+        "risk",
+        "shift",
+        "strategy"
+      ],
+      "slot_ist": "21:00",
+      "results": {
+        "manual_export": "ready",
+        "facebook": "error",
+        "instagram": "error",
+        "threads": "error",
+        "pinterest": "skipped",
+        "telegram": "posted",
+        "x": "skipped"
+      }
     }
   ]
 }
